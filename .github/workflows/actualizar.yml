@@ -1,0 +1,65 @@
+# Cada lunes revisa las páginas de los fabricantes y los repositorios open source, y propone los cambios en un
+# Pull Request. Nada se publica sin que alguien lo revise y lo acepte.
+#
+# Configuración (una vez, en Settings del repositorio):
+#   Actions → General → Workflow permissions: marcar «Allow GitHub Actions to create and approve pull requests».
+#   Secrets and variables → Actions: GROQ_API_KEY. Sin ella solo avisa qué páginas cambiaron.
+name: Actualizar datos
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # lunes 11:17 UTC (6:17 en Colombia)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install --quiet -r requirements-dev.txt
+
+      - name: Revisar fuentes, repositorios y enlaces
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python -m wikirobot actualizar
+          { echo; echo "### Enlaces"; echo; echo '```'; python -m wikirobot enlaces; echo '```'; } >> informe-actualizacion.md
+          cat informe-actualizacion.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Un PR creado con el token de Actions no dispara «Pruebas»: por eso se corren aquí.
+      - name: Probar los datos nuevos
+        run: |
+          python -m wikirobot construir
+          python -m pytest -q
+
+      - name: Abrir o actualizar el Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data estado
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c datos/actualizacion
+          git commit -q -m "Datos: actualización del $(date -u +%F)"
+          git push --force origin datos/actualizacion
+          if [ "$(gh pr list --head datos/actualizacion --state open --json number --jq length)" = "0" ]; then
+            gh pr create --head datos/actualizacion --title "Datos: actualización del $(date -u +%F)" --body-file informe-actualizacion.md
+          else
+            gh pr edit datos/actualizacion --title "Datos: actualización del $(date -u +%F)" --body-file informe-actualizacion.md
+          fi
