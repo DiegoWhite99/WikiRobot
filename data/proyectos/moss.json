@@ -1,0 +1,31 @@
+{
+  "id": "moss",
+  "nombre": "MOSS",
+  "repo": "https://github.com/metrox-eth/moss",
+  "clase": "robot",
+  "resumen": "Robot de orugas impreso en 3D que recoge basura con un brazo.",
+  "agentico": {
+    "nivel": 2,
+    "evidencia": "Sigue órdenes de voz; la recogida autónoma está en desarrollo."
+  },
+  "placas": [
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Opción de mayor cómputo"
+    },
+    {
+      "id": "raspberry-pi",
+      "papel": "Opción intermedia"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "licencia_hardware": "CC BY-NC-SA 4.0",
+  "uso_comercial": "No: el hardware prohíbe el uso comercial",
+  "materiales": "https://github.com/metrox-eth/moss/blob/HEAD/BOM.md",
+  "guia": "https://www.showrobotics.ai/moss/build/",
+  "costo": "Entre US$600 y US$1.390 según la opción",
+  "estado": "activo",
+  "estrellas": 189,
+  "ultimo_push": "2026-12-22",
+  "consultado": "2026-12-30"
+}

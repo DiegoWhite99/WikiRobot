@@ -1,0 +1,244 @@
+{
+  "id": "pudu",
+  "nombre": "Pudu Robotics",
+  "pais": "CN",
+  "ciudad": "Shenzhen",
+  "pais_fuente": "pudu1",
+  "web": "https://www.pudurobotics.com/en",
+  "resumen": "Robots de reparto, limpieza y transporte interno para comercio y hostelería.",
+  "fuentes": {
+    "pudubella": {
+      "titulo": "BellaBot · página oficial",
+      "url": "https://www.pudurobotics.com/en/products/bellabot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "puducc1c": {
+      "titulo": "PUDU CC1 Pro · página oficial",
+      "url": "https://www.pudurobotics.com/en/products/cc1-pro",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pudu1": {
+      "titulo": "Pudu Robotics · Company",
+      "url": "https://www.pudurobotics.com/en/company",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Pudu Robotics founded in Shenzhen»; país según la ciudad y razón social"
+    }
+  },
+  "robots": [
+    {
+      "id": "pudu-bellabot",
+      "nombre": "BellaBot",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero con cara de gato, bandejas inteligentes y respuesta al tacto.",
+      "url": "https://www.pudurobotics.com/en/products/bellabot",
+      "imagen": "https://www.pudurobotics.com/_next/image?url=https%3A%2F%2Fcdn.pudutech.com%2Fpop_bellabot_6dbb362a0b.png&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega con LiDAR y SLAM visual y evita obstáculos en 3D.",
+        "fuente": "pudubella"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "pudubella"
+        },
+        {
+          "id": "marketing",
+          "uso": "Tiendas",
+          "fuente": "pudubella"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "56.5*53.7*129 cm",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "altura",
+          "valor": "129 cm",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "peso",
+          "valor": "55 kg",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 kg",
+          "condicion": "Máxima",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "10 kg",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.5-1.2 m/s",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "≤ 5°",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "13h",
+          "condicion": "Sin carga",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4.5 H",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3 cámaras RGBD y LiDAR",
+          "fuente": "pudubella"
+        },
+        {
+          "clave": "material",
+          "valor": "ABS/aircraft-grade aluminum alloy",
+          "fuente": "pudubella"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "BellaBot atendiendo en un restaurante",
+          "url": "https://cdn.pudutech.com/video_en_d89a8df7b2.mp4",
+          "tipo": "demostracion",
+          "lugar": "Restaurante, en una puesta en escena",
+          "autor": "Pudu Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "pudu-cc1-pro",
+      "nombre": "CC1 Pro",
+      "tipo": "Limpieza",
+      "resumen": "Robot 4 en 1 que friega, barre, aspira y pasa mopa, y revisa su propio trabajo.",
+      "url": "https://www.pudurobotics.com/en/products/cc1-pro",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Usa visión con IA para detectar manchas y ajustar la limpieza.",
+        "fuente": "puducc1c"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Espacios comerciales",
+          "fuente": "puducc1c"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "629 x 552 x 695 mm",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "altura",
+          "valor": "695 mm",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "peso",
+          "valor": "75 kg",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.2 m/s ~ 1.2 m/s",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "70 cm",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5h",
+          "condicion": "Fregado",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5h",
+          "condicion": "Barrido y aspirado",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4h",
+          "condicion": "Aspirado de alfombra",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9h",
+          "condicion": "Mopa silenciosa",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "bateria",
+          "valor": "50 Ah",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 h",
+          "condicion": "Aproximado",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "500 mm",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "700-1000 ㎡/h",
+          "condicion": "Cobertura completa",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1500-3000 ㎡/h",
+          "condicion": "Limpieza por manchas",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "depositos",
+          "valor": "15 L limpia, 15 L sucia; polvo 2.5 L",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.1-inch LCD",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "LiDAR + Visual Fusion Positioning",
+          "fuente": "puducc1c"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4G, Wi-Fi, Bluetooth",
+          "fuente": "puducc1c"
+        }
+      ]
+    }
+  ]
+}

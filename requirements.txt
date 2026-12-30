@@ -1,0 +1,8 @@
+# Versiones fijadas y probadas. Para actualizarlas, corre las pruebas antes de subir.
+streamlit==1.65.0
+pandas==2.3.3
+altair==6.2.2
+requests==2.34.2
+python-dotenv==1.2.4
+beautifulsoup4==4.15.0
+pypdf==7.4.2

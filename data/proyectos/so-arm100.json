@@ -1,0 +1,28 @@
+{
+  "id": "so-arm100",
+  "nombre": "SO-ARM100 / SO-101",
+  "repo": "https://github.com/TheRobotStudio/SO-ARM100",
+  "clase": "brazo",
+  "resumen": "El brazo abierto más usado para aprender manipulación con IA.",
+  "pais": "FR",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Es el brazo de referencia de LeRobot para entrenar y ejecutar políticas."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador compatible"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Computador compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "guia": "https://huggingface.co/docs/lerobot/so101",
+  "estado": "activo",
+  "estrellas": 8730,
+  "ultimo_push": "2026-11-20",
+  "consultado": "2026-12-30"
+}

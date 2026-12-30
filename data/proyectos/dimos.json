@@ -1,0 +1,26 @@
+{
+  "id": "dimos",
+  "nombre": "DimOS",
+  "repo": "https://github.com/dimensionalOS/dimos",
+  "clase": "software",
+  "resumen": "Sistema operativo de agentes para humanoides, cuadrúpedos, drones y brazos.",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Controla robots con agentes, navegación y manipulación."
+  },
+  "placas": [
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Compatible"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 4914,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

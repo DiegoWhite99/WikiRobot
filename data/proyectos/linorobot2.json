@@ -1,0 +1,27 @@
+{
+  "id": "linorobot2",
+  "nombre": "linorobot2",
+  "repo": "https://github.com/linorobot/linorobot2",
+  "clase": "software",
+  "resumen": "Base para robots móviles autónomos con ROS 2 y Nav2.",
+  "pais": "SG",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Navegación autónoma con Nav2 y LiDAR."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador a bordo"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Computador a bordo"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 1135,
+  "ultimo_push": "2026-12-29",
+  "consultado": "2026-12-30"
+}

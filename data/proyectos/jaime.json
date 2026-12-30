@@ -1,0 +1,23 @@
+{
+  "id": "jaime",
+  "nombre": "Jaime",
+  "repo": "https://github.com/ronibandini/Jaime",
+  "clase": "robot",
+  "resumen": "Carro autónomo que recibe órdenes en lenguaje natural, como «estaciona en el primer lugar libre».",
+  "pais": "AR",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Un agente interpreta la orden y usa sensores de distancia, línea y brújula para cumplirla."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-q",
+      "papel": "Placa principal"
+    }
+  ],
+  "licencia_software": "MIT",
+  "estado": "activo",
+  "estrellas": 3,
+  "ultimo_push": "2026-07-31",
+  "consultado": "2026-12-30"
+}

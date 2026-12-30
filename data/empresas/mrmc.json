@@ -1,0 +1,221 @@
+{
+  "id": "mrmc",
+  "nombre": "Mark Roberts Motion Control",
+  "pais": "GB",
+  "ciudad": "Surrey",
+  "pais_fuente": "mrmcc",
+  "web": "https://www.mrmoco.com/",
+  "resumen": "Brazos robóticos de cámara para cine, publicidad y fotografía de producto.",
+  "fuentes": {
+    "mrmcbolt": {
+      "titulo": "Bolt · página oficial",
+      "url": "https://www.mrmoco.com/motion-control/bolt/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mrmcmini": {
+      "titulo": "Cinebot Mini · página oficial",
+      "url": "https://www.mrmoco.com/motion-control/cinebot-mini/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mrmcc": {
+      "titulo": "MRMC · Contact",
+      "url": "https://www.mrmoco.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "mrmc-bolt",
+      "nombre": "Bolt",
+      "tipo": "Cámara robótica",
+      "resumen": "Brazo de cámara de alta velocidad para tomas repetibles en cine y publicidad.",
+      "url": "https://www.mrmoco.com/motion-control/bolt/",
+      "imagen": "https://www.mrmoco.com/nitropack_static/SfxDVJRWawUqJxDlpmLKnXlLCUQzkCAu/assets/images/optimized/rev-18412de/www.mrmoco.com/wp-content/uploads/2024/12/Bolt-5.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta movimientos programados con el software Flair.",
+        "fuente": "mrmcbolt"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Cine, publicidad y alta velocidad",
+          "fuente": "mrmcbolt"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "3.5m",
+          "condicion": "Altura máxima de cámara",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "peso",
+          "valor": "600kg",
+          "condicion": "Brazo y base",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "carga",
+          "valor": "20kg",
+          "condicion": "Cámara",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2.0m",
+          "condicion": "Desde el centro de rotación",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "7 m/s",
+          "condicion": "Brazo en arco",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "12 m/s",
+          "condicion": "Brazo con riel",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "5 m/s",
+          "condicion": "Riel",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6 DoF",
+          "condicion": "7 con riel",
+          "fuente": "mrmcbolt"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "3x 400 volts, 32 amps, 50-60Hz",
+          "fuente": "mrmcbolt"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Selección de rodajes con robots de cámara, 2024",
+          "url": "https://www.youtube.com/watch?v=phbQF8GDB8s",
+          "tipo": "demostracion",
+          "lugar": "Selección de rodajes reales",
+          "autor": "MultiDyne Robotics and Motion Control",
+          "oficial": true
+        },
+        {
+          "titulo": "Bolt en un plató",
+          "url": "https://videos.files.wordpress.com/R9N8nlXI/bolt-website-header-1.mp4",
+          "tipo": "demostracion",
+          "lugar": "Plató de rodaje",
+          "autor": "MultiDyne Robotics and Motion Control",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "mrmc-cinebot-mini",
+      "nombre": "Cinebot Mini",
+      "tipo": "Cámara robótica",
+      "resumen": "Brazo de cámara portátil que se mueve a mano para grabar la toma.",
+      "url": "https://www.mrmoco.com/motion-control/cinebot-mini/",
+      "imagen": "https://www.mrmoco.com/nitropack_static/SfxDVJRWawUqJxDlpmLKnXlLCUQzkCAu/assets/images/optimized/rev-18412de/www.mrmoco.com/wp-content/uploads/2024/07/Cinebot-Mini-r.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta movimientos programados o guiados a mano (PushMoco).",
+        "fuente": "mrmcmini"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Rodajes en locación y contenido de marca",
+          "fuente": "mrmcmini"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "2.6m",
+          "condicion": "Altura máxima de cámara en riel",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "peso",
+          "valor": "33.5kg",
+          "condicion": "Brazo",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "peso",
+          "valor": "37.5kg",
+          "condicion": "Solo la base",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "carga",
+          "valor": "10kg",
+          "condicion": "Cámara",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1.3m",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "2.7m/s",
+          "condicion": "Brazo en arco",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "4.7m/s",
+          "condicion": "Con riel",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "2m/s",
+          "condicion": "Riel",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6 DoF",
+          "fuente": "mrmcmini"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "110 - 240 VAC",
+          "fuente": "mrmcmini"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Rodaje en exterior con Cinebot Mini",
+          "url": "https://www.youtube.com/watch?v=WFiVUWgkwdc",
+          "tipo": "terreno",
+          "lugar": "Bosque, rodaje de Robotface",
+          "autor": "MultiDyne Robotics and Motion Control",
+          "oficial": true
+        },
+        {
+          "titulo": "Anuncio de Creamsource con Cinebot Mini",
+          "url": "https://www.youtube.com/watch?v=m6laicFUK_I",
+          "tipo": "terreno",
+          "lugar": "Plató de publicidad",
+          "autor": "MultiDyne Robotics and Motion Control",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

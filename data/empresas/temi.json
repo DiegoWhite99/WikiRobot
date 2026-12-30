@@ -1,0 +1,126 @@
+{
+  "id": "temi",
+  "nombre": "temi",
+  "pais": "IL",
+  "ciudad": "Tel Aviv",
+  "pais_fuente": "temi2",
+  "web": "https://www.robotemi.com/",
+  "resumen": "Robot personal asistente para empresas, salud y comercio.",
+  "fuentes": {
+    "temi": {
+      "titulo": "temi · página oficial",
+      "url": "https://www.robotemi.com/product/temi/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "temi2": {
+      "titulo": "temi · Privacy Policy",
+      "url": "https://www.robotemi.com/privacy-policy/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Our main registered office is: Menachem Begin 156 Tel Aviv, Israel»"
+    }
+  },
+  "robots": [
+    {
+      "id": "temi-v3",
+      "nombre": "temi V3",
+      "tipo": "Servicio y recepción",
+      "resumen": "Asistente móvil con pantalla para videollamadas, guía y aplicaciones propias.",
+      "url": "https://www.robotemi.com/product/temi/",
+      "imagen": "https://robotemi.wpenginepowered.com/wp-content/uploads/2018/09/temi3_Black_45Degree-320x430.jpg",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Reconoce voz y rostros, sigue personas y navega solo.",
+        "fuente": "temi"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y atención",
+          "fuente": "temi"
+        },
+        {
+          "id": "educacion",
+          "uso": "Aulas",
+          "fuente": "temi"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "100H x 35W x 45D cm",
+          "fuente": "temi"
+        },
+        {
+          "clave": "altura",
+          "valor": "100 cm",
+          "fuente": "temi"
+        },
+        {
+          "clave": "peso",
+          "valor": "12 kg",
+          "fuente": "temi"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1 m/s",
+          "condicion": "Hasta",
+          "fuente": "temi"
+        },
+        {
+          "clave": "carga",
+          "valor": "3KG",
+          "condicion": "Bandeja, según montaje",
+          "fuente": "temi"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 Hours",
+          "condicion": "Hasta",
+          "fuente": "temi"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3”, 1920X1080",
+          "fuente": "temi"
+        },
+        {
+          "clave": "precision",
+          "valor": "5cm",
+          "fuente": "temi"
+        },
+        {
+          "clave": "sensores",
+          "valor": "360 degrees LIDAR, 2 cámaras de profundidad, RGB, IMU y 6 sensores ToF",
+          "fuente": "temi"
+        },
+        {
+          "clave": "computo",
+          "valor": "Dos CPU de seis núcleos (Cortex-A72 + Cortex-A53), Android 11",
+          "fuente": "temi"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Full SDK Available",
+          "fuente": "temi"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WIFI 5, Bluetooth 5.1; 4G/5G opcional",
+          "fuente": "temi"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "temi: videollamadas en casa",
+          "url": "https://content.jwplatform.com/videos/5YsGfkIp-hIKXbm21.mp4",
+          "tipo": "demostracion",
+          "lugar": "Hogar, en una puesta en escena",
+          "autor": "temi",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

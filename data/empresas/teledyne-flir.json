@@ -1,0 +1,184 @@
+{
+  "id": "teledyne-flir",
+  "nombre": "Teledyne FLIR Defense",
+  "pais": "US",
+  "ciudad": "Chelmsford, Massachusetts",
+  "pais_fuente": "flir510.pdf",
+  "web": "https://defense.flir.com/",
+  "resumen": "Robots terrestres tácticos para desactivación de explosivos, reconocimiento y detección de amenazas.",
+  "fuentes": {
+    "flir510": {
+      "titulo": "PackBot 510 · página oficial",
+      "url": "https://defense.flir.com/defense-products/packbot-510/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "flir525": {
+      "titulo": "PackBot 525 · página oficial",
+      "url": "https://defense.flir.com/defense-products/packbot-525/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "flir510.pdf": {
+      "titulo": "PackBot 510 · ficha técnica (PDF, 2022)",
+      "url": "https://defense.flir.com/globalassets/defense/datasheets--brochures/packbot-510_datasheet-a4-22-0419-web.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30",
+      "nota": "Dirección de la empresa en el pie de la ficha"
+    }
+  },
+  "robots": [
+    {
+      "id": "flir-packbot-510",
+      "nombre": "PackBot 510",
+      "familia": "PackBot",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot portátil para desactivar explosivos, reconocimiento y materiales peligrosos.",
+      "url": "https://defense.flir.com/defense-products/packbot-510/",
+      "imagen": "https://defense.flir.com/globalassets/defense/images/product-lync-images/packbot-510_thumbs.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Un operador lo controla con la tableta uPoint.",
+        "fuente": "flir510"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Desactivación de explosivos y reconocimiento",
+          "fuente": "flir510"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Materiales peligrosos",
+          "fuente": "flir510"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "52.7 lb (23.9 kg)",
+          "condicion": "Sin baterías",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5.8 mph (9.3 km/h)",
+          "condicion": "Máxima",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hrs",
+          "condicion": "Hasta, con 2 baterías BB-2590",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hrs",
+          "condicion": "Hasta, con 4 baterías BB-2590",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "43°",
+          "condicion": "Subida y bajada",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40°",
+          "condicion": "Lateral",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "escalon",
+          "valor": "21.6 cm",
+          "condicion": "Escalera de 40°",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "44 lb (20 kg)",
+          "condicion": "Cerca del cuerpo",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "11 lb (5 kg)",
+          "condicion": "Extendido",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "alcance",
+          "valor": "187 cm",
+          "condicion": "Extensión máxima",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "sensores",
+          "valor": "4 cámaras; térmica opcional",
+          "fuente": "flir510.pdf"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wave Relay MANET (radio MPU5)",
+          "fuente": "flir510.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "PackBot 510 en exteriores e instalaciones",
+          "url": "https://www.youtube.com/watch?v=kV0GwG269xQ",
+          "tipo": "terreno",
+          "lugar": "Terreno rocoso, instalación industrial y ejercicio policial",
+          "autor": "Teledyne FLIR",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "flir-packbot-525",
+      "nombre": "PackBot 525",
+      "familia": "PackBot",
+      "tipo": "Terrestre táctico",
+      "resumen": "Evolución del PackBot con cámaras mejoradas, para explosivos y agentes peligrosos.",
+      "url": "https://defense.flir.com/defense-products/packbot-525/",
+      "imagen": "https://defense.flir.com/globalassets/defense/images/product-lync-images/kobra_725-product-shot-ko/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Un operador lo controla con el sistema uPoint.",
+        "fuente": "flir525"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Desactivación de explosivos",
+          "fuente": "flir525"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Materiales peligrosos",
+          "fuente": "flir525"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "44 lb (20 kg)",
+          "condicion": "Máxima",
+          "fuente": "flir525"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "PackBot 525 en ejercicios tácticos",
+          "url": "https://www.youtube.com/watch?v=1H3cMRoiTt8",
+          "tipo": "terreno",
+          "lugar": "Ejercicio con personal y equipos de protección",
+          "autor": "Teledyne FLIR",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

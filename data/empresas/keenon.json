@@ -1,0 +1,249 @@
+{
+  "id": "keenon",
+  "nombre": "KEENON Robotics",
+  "pais": "CN",
+  "ciudad": "Shanghái",
+  "pais_fuente": "keenonhome",
+  "web": "https://www.keenon.com/en/",
+  "resumen": "Robots de servicio para restaurantes, hoteles y supermercados, y humanoides de servicio.",
+  "fuentes": {
+    "keenonhome": {
+      "titulo": "KEENON · página principal",
+      "url": "https://www.keenon.com/en/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Razón social: Shanghai Keenon Robotics Co., Ltd."
+    },
+    "keenont10": {
+      "titulo": "DINERBOT T10 · página oficial",
+      "url": "https://www.keenon.com/en/product/T10",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "keenont11": {
+      "titulo": "DINERBOT T11 · página oficial",
+      "url": "https://www.keenon.com/en/product/T11",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "keenonx": {
+      "titulo": "XMAN-R1 · página oficial",
+      "url": "https://www.keenon.com/en/product/XMAN-R1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "keenon-dinerbot-t10",
+      "nombre": "DINERBOT T10",
+      "familia": "DINERBOT",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero con pantalla grande para reparto y promoción.",
+      "url": "https://www.keenon.com/en/product/T10",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma y se gestiona a distancia.",
+        "fuente": "keenont10"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "keenont10"
+        },
+        {
+          "id": "marketing",
+          "uso": "Promoción y supermercados",
+          "fuente": "keenont10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "48.6 x 55.5 x 139.9 cm",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "altura",
+          "valor": "139.9 cm",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "peso",
+          "valor": "58kg",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "carga",
+          "valor": "40kg",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1m/s",
+          "condicion": "Máxima",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "59cm",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9h-12.5h",
+          "fuente": "keenont10"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "5.5h",
+          "fuente": "keenont10"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "T10 en Burger King Finlandia",
+          "url": "https://www.youtube.com/watch?v=2bUUkzk3qlQ",
+          "tipo": "terreno",
+          "lugar": "Restaurante Burger King, Finlandia",
+          "autor": "KEENON ROBOTICS",
+          "oficial": true
+        },
+        {
+          "titulo": "Robots KEENON en un supermercado",
+          "url": "https://www.youtube.com/watch?v=nGtymFArZRQ",
+          "tipo": "terreno",
+          "lugar": "Supermercado",
+          "autor": "KEENON ROBOTICS",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "keenon-dinerbot-t11",
+      "nombre": "DINERBOT T11",
+      "familia": "DINERBOT",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero estrecho para locales con pasillos de 49 cm.",
+      "url": "https://www.keenon.com/en/product/T11",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma en pasillos estrechos.",
+        "fuente": "keenont11"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes con poco espacio",
+          "fuente": "keenont11"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "463 * 384 * 1123 mm",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "altura",
+          "valor": "1123 mm",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "peso",
+          "valor": "38kg",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.1 to 1.0 m/s",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "49cm",
+          "fuente": "keenont11"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "13.5H",
+          "condicion": "Hasta",
+          "fuente": "keenont11"
+        }
+      ]
+    },
+    {
+      "id": "keenon-xman-r1",
+      "nombre": "XMAN-R1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide con ruedas para tareas de servicio en hoteles y restaurantes.",
+      "url": "https://www.keenon.com/en/product/XMAN-R1",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "El fabricante describe una pila completa de inteligencia corporal guiada por escenarios comerciales.",
+        "fuente": "keenonx"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Tareas de servicio",
+          "fuente": "keenonx"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1.74m",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "peso",
+          "valor": "110kg",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 hours",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3.5 hours",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "2K flexible, facial",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "audio",
+          "valor": "Matriz de seis micrófonos",
+          "fuente": "keenonx"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "0.54m × 0.56m",
+          "condicion": "Base",
+          "fuente": "keenonx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "open-duck-mini",
+  "nombre": "Open Duck Mini",
+  "repo": "https://github.com/apirrone/Open_Duck_Mini",
+  "clase": "robot",
+  "resumen": "Versión pequeña del droide BDX que aprende a caminar en simulación.",
+  "pais": "FR",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Camina con una política entrenada por refuerzo."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Raspberry Pi Zero 2 W"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "costo": "Menos de US$400, según el proyecto",
+  "estado": "activo",
+  "estrellas": 4972,
+  "ultimo_push": "2026-01-31",
+  "consultado": "2026-12-30",
+  "videos": [
+    {
+      "titulo": "Open Duck Mini caminando",
+      "url": "https://www.youtube.com/watch?v=IIHKgM1Um_0",
+      "tipo": "demostracion",
+      "lugar": "Taller",
+      "autor": "Zihao Zhang",
+      "oficial": false
+    }
+  ]
+}

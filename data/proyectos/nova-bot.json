@@ -1,0 +1,23 @@
+{
+  "id": "nova-bot",
+  "nombre": "nova-bot",
+  "repo": "https://github.com/prasodium/nova-bot",
+  "clase": "robot",
+  "resumen": "Carro que ve, escucha y habla; un modelo de visión en la nube decide el siguiente paso.",
+  "pais": "IN",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "«The LLM decides what to do next», con cámara, micrófono, IMU y motores en lazo cerrado."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "Cuerpo y sentidos (2 placas)"
+    }
+  ],
+  "licencia_software": "MIT",
+  "estado": "activo",
+  "estrellas": 40,
+  "ultimo_push": "2026-12-29",
+  "consultado": "2026-12-30"
+}

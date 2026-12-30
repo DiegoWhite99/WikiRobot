@@ -1,0 +1,71 @@
+{
+  "id": "ubtech",
+  "nombre": "UBTECH",
+  "web": "https://www.ubtrobot.com/en/",
+  "resumen": "Humanoides industriales y robots educativos.",
+  "fuentes": {
+    "ubtech": {
+      "titulo": "Walker S2 · página oficial",
+      "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "ubtech-walker-s2",
+      "nombre": "Walker S2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide industrial que cambia su propia batería para trabajar sin pausa.",
+      "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Combina BrainNet 2.0 y agentes (Co-Agent) para planear y ejecutar tareas en fábrica.",
+        "fuente": "ubtech"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fábricas y líneas de producción",
+          "fuente": "ubtech"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "15kg",
+          "condicion": "Entre 0 y 1.8 metros",
+          "fuente": "ubtech"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Doble, con cambio autónomo en caliente",
+          "fuente": "ubtech"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Visión binocular estéreo RGB",
+          "fuente": "ubtech"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Walker S2 cambiando su batería en fábrica",
+          "url": "https://owebsite-cdn.ubtrobot.com/resources/video/2025/07/23/700932933050437.mp4",
+          "tipo": "terreno",
+          "lugar": "Planta industrial",
+          "autor": "UBTECH",
+          "oficial": true
+        },
+        {
+          "titulo": "Walker S2 moviendo cajas junto a un AGV",
+          "url": "https://owebsite-cdn.ubtrobot.com/resources/video/2025/07/23/700908730232901.mp4",
+          "tipo": "terreno",
+          "lugar": "Planta industrial",
+          "autor": "UBTECH",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

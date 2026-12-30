@@ -1,0 +1,259 @@
+{
+  "id": "bear-robotics",
+  "nombre": "Bear Robotics",
+  "pais": "US",
+  "ciudad": "Redwood City, California",
+  "pais_fuente": "bear2",
+  "web": "https://www.bearrobotics.ai/",
+  "resumen": "Robots para restaurantes y transporte interno en almacenes y fábricas.",
+  "fuentes": {
+    "bearplus": {
+      "titulo": "Servi Plus · página oficial",
+      "url": "https://www.bearrobotics.ai/servi-plus",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "bearq": {
+      "titulo": "Servi Q · página oficial",
+      "url": "https://www.bearrobotics.ai/servi-q",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "bearc": {
+      "titulo": "Carti 100 · página oficial",
+      "url": "https://www.bearrobotics.ai/carti",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "bear2": {
+      "titulo": "Bear Robotics · Privacy Policy",
+      "url": "https://www.bearrobotics.ai/privacy-policy",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«United States, where Bear Robotics, Inc. is headquartered»"
+    }
+  },
+  "robots": [
+    {
+      "id": "bear-servi-plus",
+      "nombre": "Servi Plus",
+      "familia": "Servi",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero de hasta 40 kg con bandejas configurables.",
+      "url": "https://www.bearrobotics.ai/servi-plus",
+      "imagen": "http://static1.squarespace.com/static/652cbb3fb1f91809d4610dc0/t/6ad994e6279fea43f5ad8fc8/1792644326389/servi-plus-og.jpg?format=1500w",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robots autónomos que trabajan en flota.",
+        "fuente": "bearplus"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "bearplus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "53.5 × 59 × 123 cm",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "altura",
+          "valor": "123 cm",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "carga",
+          "valor": "88 lb (40 kg)",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "22 lb (10 kg)",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.1 ~ 1.2 m/s",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "65 cm",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10-12 hrs",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4-6 hrs",
+          "fuente": "bearplus"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.4 in",
+          "fuente": "bearplus"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Servi en restaurantes de clientes",
+          "url": "https://www.youtube.com/watch?v=XMnhPSxI8b4",
+          "tipo": "terreno",
+          "lugar": "Varios restaurantes en servicio",
+          "autor": "Bear Robotics, Inc.",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "bear-servi-q",
+      "nombre": "Servi Q",
+      "familia": "Servi",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero compacto para pasillos de 45 cm, con pantalla publicitaria.",
+      "url": "https://www.bearrobotics.ai/servi-q",
+      "imagen": "http://static1.squarespace.com/static/652cbb3fb1f91809d4610dc0/t/6ad995095825d56fc8dd1c06/1792644361218/servi-q-og.jpg?format=1500w",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma, solo o en flota.",
+        "fuente": "bearq"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Locales estrechos",
+          "fuente": "bearq"
+        },
+        {
+          "id": "marketing",
+          "uso": "Pantalla publicitaria",
+          "fuente": "bearq"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "35 × 46.6 × 106 cm",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "altura",
+          "valor": "106 cm",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "peso",
+          "valor": "99.2 lbs (45 kg)",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "carga",
+          "valor": "66.1 lb (30 kg)",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "22 lb (10 kg)",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.7 m/s",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "45 cm",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥ 12 h",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4-6 h",
+          "fuente": "bearq"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "8 in táctil; 18.5 in publicitaria",
+          "fuente": "bearq"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Servi Q: recorrido entre mesas",
+          "url": "https://www.bearrobotics.ai/s/optimized_260514_Servi_Q_Top_Down_Animation.mp4",
+          "tipo": "animacion",
+          "autor": "Bear Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "bear-carti-100",
+      "nombre": "Carti 100",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil de 100 kg para almacenes y fábricas, con estantes ajustables.",
+      "url": "https://www.bearrobotics.ai/carti",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Orquestación de varios robots, ruta y carga automáticas.",
+        "fuente": "bearc"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Almacenes y fábricas",
+          "fuente": "bearc"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "53.7 × 57 × 151.8 cm",
+          "fuente": "bearc"
+        },
+        {
+          "clave": "altura",
+          "valor": "151.8 cm",
+          "fuente": "bearc"
+        },
+        {
+          "clave": "peso",
+          "valor": "121 lb (55 kg)",
+          "fuente": "bearc"
+        },
+        {
+          "clave": "carga",
+          "valor": "220 lb (100 kg)",
+          "fuente": "bearc"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8-11 hours",
+          "condicion": "Según velocidad y carga",
+          "fuente": "bearc"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Carti 100: configuraciones",
+          "url": "https://www.bearrobotics.ai/s/amr-warehouse-robot-efficiency.mp4",
+          "tipo": "animacion",
+          "autor": "Bear Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

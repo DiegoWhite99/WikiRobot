@@ -1,0 +1,27 @@
+{
+  "id": "rosa",
+  "nombre": "ROSA (NASA JPL)",
+  "repo": "https://github.com/nasa-jpl/rosa",
+  "clase": "software",
+  "resumen": "Agente para consultar y operar sistemas ROS en lenguaje natural.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Agente con herramientas sobre ROS 1 y ROS 2."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Compatible"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 1715,
+  "ultimo_push": "2026-11-18",
+  "consultado": "2026-12-30"
+}

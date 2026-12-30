@@ -1,0 +1,438 @@
+{
+  "id": "unitree",
+  "nombre": "Unitree Robotics",
+  "pais": "CN",
+  "ciudad": "Hangzhou",
+  "pais_fuente": "unitreec",
+  "web": "https://www.unitree.com/",
+  "resumen": "Cuadrúpedos y humanoides para investigación, consumo e industria.",
+  "fuentes": {
+    "unitreeg1": {
+      "titulo": "G1 · página oficial",
+      "url": "https://www.unitree.com/g1/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "unitreeb2": {
+      "titulo": "B2 · página oficial",
+      "url": "https://www.unitree.com/b2/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "unitreec": {
+      "titulo": "Unitree · Contact",
+      "url": "https://www.unitree.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Hangzhou Headquarters»"
+    }
+  },
+  "robots": [
+    {
+      "id": "unitree-g1",
+      "nombre": "G1",
+      "familia": "G1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide compacto de precio publicado, orientado a investigación y demostraciones.",
+      "url": "https://www.unitree.com/g1/",
+      "imagen": "https://www.unitree.com/images/39d02ea5ef314413855ae4790812e9ff_1920x1080.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El movimiento se entrena por imitación y refuerzo, pero el fabricante advierte que parte de las funciones siguen en desarrollo.",
+        "fuente": "unitreeg1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y desarrollo",
+          "fuente": "unitreeg1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1320x450x200mm",
+          "condicion": "De pie",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "690x450x300mm",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "altura",
+          "valor": "1320mm",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "peso",
+          "valor": "35kg",
+          "condicion": "Aproximado, con batería",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "90N.m",
+          "condicion": "Rodilla",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "2kg",
+          "condicion": "Aproximada",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2h",
+          "condicion": "Aproximada",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "9000mAh, 13 celdas en serie",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Depth Camera + 3D LiDAR",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "audio",
+          "valor": "4 micrófonos y altavoz de 5 W",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6, Bluetooth 5.2",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "garantia",
+          "valor": "8 Months",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "23",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "precio",
+          "valor": "US $13.5K",
+          "condicion": "Sin impuestos ni envío",
+          "fuente": "unitreeg1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "G1 caminando en la calle y sobre piedras",
+          "url": "https://www.unitree.com/images/7504897529034b05890225e149d3af28.mp4",
+          "tipo": "terreno",
+          "lugar": "Calle comercial y terreno con piedras",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "G1 manipulando objetos",
+          "url": "https://www.unitree.com/images/7e51cf20dc6145cf99ae0d0b6ea4d2c5.mp4",
+          "tipo": "demostracion",
+          "lugar": "Laboratorio",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "unitree-g1-edu",
+      "nombre": "G1 EDU",
+      "familia": "G1",
+      "tipo": "Humanoide",
+      "resumen": "Versión para desarrollo, con más articulaciones y módulo de cómputo adicional.",
+      "url": "https://www.unitree.com/g1/",
+      "imagen": "https://www.unitree.com/images/432cf5ea3e8a413497f6b92902feb6e8_1920x1080.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El movimiento se entrena por imitación y refuerzo, pero el fabricante advierte que parte de las funciones siguen en desarrollo.",
+        "fuente": "unitreeg1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y desarrollo",
+          "fuente": "unitreeg1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1320x450x200mm",
+          "condicion": "De pie",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "690x450x300mm",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "altura",
+          "valor": "1320mm",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "peso",
+          "valor": "35kg",
+          "condicion": "Aproximado, con batería",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "120N.m",
+          "condicion": "Rodilla",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3kg",
+          "condicion": "Aproximada",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2h",
+          "condicion": "Aproximada",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "9000mAh, 13 celdas en serie",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Depth Camera + 3D LiDAR",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "audio",
+          "valor": "4 micrófonos y altavoz de 5 W",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6, Bluetooth 5.2",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "garantia",
+          "valor": "18 Months",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "23 - 43 DoF",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "manos",
+          "valor": "Dex3-1 de tres dedos, opcional",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "computo",
+          "valor": "8-core high-performance CPU; módulos como Orin",
+          "fuente": "unitreeg1"
+        },
+        {
+          "clave": "precio",
+          "valor": "Contact sales",
+          "fuente": "unitreeg1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "G1 caminando en la calle y sobre piedras",
+          "url": "https://www.unitree.com/images/7504897529034b05890225e149d3af28.mp4",
+          "tipo": "terreno",
+          "lugar": "Calle comercial y terreno con piedras",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "G1 manipulando objetos",
+          "url": "https://www.unitree.com/images/7e51cf20dc6145cf99ae0d0b6ea4d2c5.mp4",
+          "tipo": "demostracion",
+          "lugar": "Laboratorio",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "unitree-b2",
+      "nombre": "B2",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo industrial de gran carga para inspección eléctrica y rescate.",
+      "url": "https://www.unitree.com/b2/",
+      "imagen": "https://oss-global-cdn.unitree.com/static/55974d98b9564521ac82128f5378b52f_1920x1080.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "«Parte de las funciones requiere operación humana o desarrollo secundario».",
+        "fuente": "unitreeb2"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección eléctrica e industrial",
+          "fuente": "unitreeb2"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Rescate",
+          "fuente": "unitreeb2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1098mm×450mm×645mm",
+          "condicion": "De pie",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "880mm×460mm×330mm",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "altura",
+          "valor": "645mm",
+          "condicion": "De pie",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "peso",
+          "valor": "60kg",
+          "condicion": "Con batería",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "> 6m/s",
+          "condicion": "En configuraciones especiales",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "carga",
+          "valor": "> 40kg",
+          "condicion": "Caminando",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "carga",
+          "valor": "≥ 120kg",
+          "condicion": "De pie",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "360N.m",
+          "condicion": "Aproximado",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4-6h",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "> 5h",
+          "condicion": "Caminando sin carga",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "> 4h",
+          "condicion": "Caminando con 20 kg",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "distancia",
+          "valor": "20km",
+          "condicion": "Más de, sin carga",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "distancia",
+          "valor": "15km",
+          "condicion": "Más de, con 20 kg",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "> 45°",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "escalon",
+          "valor": "40cm",
+          "condicion": "Escalón hacia adelante",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20~25cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20℃ ~ 55℃",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "bateria",
+          "valor": "45Ah (2250Wh), 58V",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "computo",
+          "valor": "Intel Core i5 e i7; Orin NX opcional",
+          "fuente": "unitreeb2"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR ×1 + Depth camera ×2 + Optical camera ×2",
+          "fuente": "unitreeb2"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "B2 subiendo escaleras de piedra",
+          "url": "https://oss-global-cdn.unitree.com/static/19a9663841a047ec93e6a267bfc849b5.mp4",
+          "tipo": "terreno",
+          "lugar": "Escalinata exterior",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "B2 sobre obstáculos y escaleras",
+          "url": "https://oss-global-cdn.unitree.com/static/27716f42ddee47dfaa85e9ae942a8d48.mp4",
+          "tipo": "terreno",
+          "lugar": "Pila de madera y escaleras",
+          "autor": "Unitree Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

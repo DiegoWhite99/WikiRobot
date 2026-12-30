@@ -1,0 +1,31 @@
+{
+  "id": "stack-chan",
+  "nombre": "Stack-chan (comunidad)",
+  "repo": "https://github.com/stack-chan/stack-chan",
+  "clase": "robot",
+  "resumen": "El robot kawaii original en JavaScript, con cajas, esquemas y aplicaciones.",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "La base es programable con módulos; la IA depende del módulo que se instale."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "M5Stack"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 1987,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30",
+  "videos": [
+    {
+      "titulo": "Stack-chan: presentación",
+      "url": "https://www.youtube.com/watch?v=fZb_mF08xV0",
+      "tipo": "demostracion",
+      "autor": "Comunidad Stack-chan",
+      "oficial": true
+    }
+  ]
+}

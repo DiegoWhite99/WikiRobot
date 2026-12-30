@@ -1,0 +1,140 @@
+{
+  "id": "mir",
+  "nombre": "Mobile Industrial Robots",
+  "pais": "DK",
+  "ciudad": "Odense",
+  "pais_fuente": "ur2",
+  "web": "https://mobile-industrial-robots.com/",
+  "resumen": "Robots móviles autónomos para transporte interno.",
+  "fuentes": {
+    "mir": {
+      "titulo": "MiR250 · Specifications",
+      "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ur2": {
+      "titulo": "Universal Robots · Our history",
+      "url": "https://www.universal-robots.com/about-universal-robots/our-history/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Sede conjunta de MiR y Universal Robots en Odense"
+    }
+  },
+  "robots": [
+    {
+      "id": "mir-250",
+      "nombre": "MiR250",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil bajo y rápido para mover hasta 250 kg en fábricas y almacenes.",
+      "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+      "imagen": "https://a.storyblok.com/f/230581/2000x1248/71f728b230/mir250-transparent.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporte interno autónomo con campos de protección.",
+        "fuente": "mir"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno",
+          "fuente": "mir"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "800 × 580 × 300 mm",
+          "fuente": "mir"
+        },
+        {
+          "clave": "altura",
+          "valor": "300 mm",
+          "fuente": "mir"
+        },
+        {
+          "clave": "peso",
+          "valor": "94 kg",
+          "fuente": "mir"
+        },
+        {
+          "clave": "carga",
+          "valor": "250 kg",
+          "fuente": "mir"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.0 m/s",
+          "fuente": "mir"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "17 h",
+          "condicion": "Sin carga, hasta 17 h 30 min",
+          "fuente": "mir"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "13 h",
+          "condicion": "Con carga máxima",
+          "fuente": "mir"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "800 mm",
+          "condicion": "Puerta, configuración mínima",
+          "fuente": "mir"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20 mm",
+          "condicion": "Hueco que atraviesa",
+          "fuente": "mir"
+        },
+        {
+          "clave": "precision",
+          "valor": "± 3 mm",
+          "condicion": "Acoplando a marcador",
+          "fuente": "mir"
+        },
+        {
+          "clave": "precision",
+          "valor": "± 60 mm",
+          "condicion": "Moviéndose a una posición",
+          "fuente": "mir"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5–40°C",
+          "fuente": "mir"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MiR250 en Cummins",
+          "url": "https://www.youtube.com/watch?v=IOLecRS123A",
+          "tipo": "terreno",
+          "lugar": "Fábrica de motores",
+          "autor": "Mobile Industrial Robots",
+          "oficial": true
+        },
+        {
+          "titulo": "Flota de MiR250 en Denso",
+          "url": "https://www.youtube.com/watch?v=u0mq5U-u-04",
+          "tipo": "terreno",
+          "lugar": "Planta de Denso",
+          "autor": "Mobile Industrial Robots",
+          "oficial": true
+        },
+        {
+          "titulo": "MiR250 en TN Værktøjsslibning",
+          "url": "https://www.youtube.com/watch?v=IyM23uk2x7g",
+          "tipo": "terreno",
+          "lugar": "Taller industrial",
+          "autor": "Mobile Industrial Robots",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

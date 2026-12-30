@@ -1,0 +1,26 @@
+{
+  "id": "lekiwi",
+  "nombre": "LeKiwi",
+  "repo": "https://github.com/SIGRobotics-UIUC/LeKiwi",
+  "clase": "robot",
+  "resumen": "Base omnidireccional con brazo SO-101, integrada con LeRobot.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Compatible con LeRobot: se teleopera, se graban datos y se ejecutan políticas aprendidas."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador a bordo"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "materiales": "https://github.com/SIGRobotics-UIUC/LeKiwi/blob/HEAD/BOM.md",
+  "guia": "https://huggingface.co/docs/lerobot/lekiwi",
+  "costo": "US$482 a 499, según el proyecto",
+  "estado": "activo",
+  "estrellas": 1582,
+  "ultimo_push": "2026-08-05",
+  "consultado": "2026-12-30"
+}

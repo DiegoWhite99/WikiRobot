@@ -1,0 +1,145 @@
+{
+  "id": "1x",
+  "nombre": "1X",
+  "pais": "US",
+  "ciudad": "San Carlos, California",
+  "pais_fuente": "neoabout",
+  "web": "https://www.1x.tech/",
+  "resumen": "Humanoides para el hogar.",
+  "fuentes": {
+    "neo": {
+      "titulo": "NEO · página oficial",
+      "url": "https://www.1x.tech/neo",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "neoabout": {
+      "titulo": "1X · About",
+      "url": "https://www.1x.tech/about",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«based in San Carlos, CA»"
+    }
+  },
+  "robots": [
+    {
+      "id": "1x-neo",
+      "nombre": "NEO",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de cuerpo blando para tareas del hogar.",
+      "url": "https://www.1x.tech/neo",
+      "imagen": "https://cdn.sanity.io/images/qka6yvsc/production/fdda789a2e7c6caa9a798dd920b8a0acb254ea9d-1200x630.jpg?fit=max&auto=format",
+      "nota": "Pensado para el hogar; se clasifica junto a hostelería porque la biblioteca no tiene un entorno doméstico.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Aprende y repite tareas con el modelo Redwood AI; llega con autonomía básica que crece con el tiempo.",
+        "fuente": "neo"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Tareas domésticas",
+          "fuente": "neo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "5’6”",
+          "fuente": "neo"
+        },
+        {
+          "clave": "peso",
+          "valor": "66 lbs",
+          "fuente": "neo"
+        },
+        {
+          "clave": "carga",
+          "valor": "55 lbs",
+          "condicion": "Transportando",
+          "fuente": "neo"
+        },
+        {
+          "clave": "carga",
+          "valor": "154 lbs",
+          "condicion": "Levantando",
+          "fuente": "neo"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "18 lbs",
+          "fuente": "neo"
+        },
+        {
+          "clave": "gdl",
+          "valor": "75",
+          "condicion": "Suma de lo publicado: manos 22 × 2, brazos 7 × 2, cuello 3, columna 2 y piernas 6 × 2",
+          "fuente": "neo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/s",
+          "condicion": "Caminando",
+          "fuente": "neo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6.2 m/s",
+          "condicion": "Corriendo, máxima",
+          "fuente": "neo"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4h",
+          "fuente": "neo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "842 Wh",
+          "fuente": "neo"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "6min",
+          "condicion": "Por cada hora de uso",
+          "fuente": "neo"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP44 (cuerpo), IP68 (manos)",
+          "fuente": "neo"
+        },
+        {
+          "clave": "ruido",
+          "valor": "22dB",
+          "fuente": "neo"
+        },
+        {
+          "clave": "computo",
+          "valor": "1X NEO Cortex (Nvidia Jetson Thor), hasta 2070 FP4 TFLOPS",
+          "fuente": "neo"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Dual 8.85MP 90Hz Stereo Fisheye",
+          "fuente": "neo"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wifi, Bluetooth, 5G",
+          "fuente": "neo"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "NEO: presentación",
+          "url": "https://www.youtube.com/watch?v=LTYMWadOW7c",
+          "tipo": "demostracion",
+          "lugar": "Hogar, en una puesta en escena",
+          "autor": "1X",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

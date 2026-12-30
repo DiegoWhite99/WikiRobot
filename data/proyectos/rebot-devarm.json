@@ -1,0 +1,22 @@
+{
+  "id": "rebot-devarm",
+  "nombre": "reBot-DevArm",
+  "repo": "https://github.com/Seeed-Projects/reBot-DevArm",
+  "clase": "brazo",
+  "resumen": "Brazo robótico abierto para desarrolladores.",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una plataforma de desarrollo; la inteligencia la aporta el software que se instale."
+  },
+  "placas": [
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Computador compatible"
+    }
+  ],
+  "licencia_software": "CERN-OHL-W-2.0",
+  "estado": "activo",
+  "estrellas": 4980,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

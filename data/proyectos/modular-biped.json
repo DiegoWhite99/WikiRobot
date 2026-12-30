@@ -1,0 +1,26 @@
+{
+  "id": "modular-biped",
+  "nombre": "Modular Biped",
+  "repo": "https://github.com/makerforgetech/modular-biped",
+  "clase": "robot",
+  "resumen": "Compañero bípedo modular con visión y piezas para imprimir.",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Reconoce con la cámara de IA IMX500 y combina módulos de comportamiento."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador principal"
+    },
+    {
+      "id": "arduino-uno-r4",
+      "papel": "Control de servos"
+    }
+  ],
+  "licencia_software": "GPL-3.0",
+  "estado": "activo",
+  "estrellas": 496,
+  "ultimo_push": "2026-10-06",
+  "consultado": "2026-12-30"
+}

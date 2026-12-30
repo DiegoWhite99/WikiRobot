@@ -1,0 +1,27 @@
+{
+  "id": "ugv-jetson",
+  "nombre": "Waveshare UGV",
+  "repo": "https://github.com/waveshareteam/ugv_jetson",
+  "clase": "robot",
+  "resumen": "Programa para los vehículos UGV de Waveshare: video, cámara móvil y visión.",
+  "pais": "CN",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Hace visión por computador a bordo; el ESP32 controla los motores."
+  },
+  "placas": [
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Computador principal"
+    },
+    {
+      "id": "esp32",
+      "papel": "Control de motores"
+    }
+  ],
+  "licencia_software": "AGPL-3.0",
+  "estado": "activo",
+  "estrellas": 22,
+  "ultimo_push": "2026-06-27",
+  "consultado": "2026-12-30"
+}

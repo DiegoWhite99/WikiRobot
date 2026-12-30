@@ -1,0 +1,28 @@
+{
+  "id": "donkeycar",
+  "nombre": "Donkeycar",
+  "repo": "https://github.com/autorope/donkeycar",
+  "clase": "robot",
+  "resumen": "Carro a escala que aprende a conducir solo a partir de tus vueltas.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Conduce de forma autónoma con una red entrenada por imitación."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador preferido"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Alternativa"
+    }
+  ],
+  "licencia_software": "MIT",
+  "guia": "https://docs.donkeycar.com/",
+  "estado": "activo",
+  "estrellas": 3570,
+  "ultimo_push": "2026-12-17",
+  "consultado": "2026-12-30"
+}

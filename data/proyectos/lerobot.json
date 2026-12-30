@@ -1,0 +1,27 @@
+{
+  "id": "lerobot",
+  "nombre": "LeRobot",
+  "repo": "https://github.com/huggingface/lerobot",
+  "clase": "software",
+  "resumen": "La biblioteca de referencia para entrenar robots con demostraciones.",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Incluye políticas de imitación, refuerzo y modelos VLA."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Teleoperación y captura"
+    },
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Inferencia"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "guia": "https://huggingface.co/docs/lerobot",
+  "estado": "activo",
+  "estrellas": 29805,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

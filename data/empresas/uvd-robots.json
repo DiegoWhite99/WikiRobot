@@ -1,0 +1,58 @@
+{
+  "id": "uvd-robots",
+  "nombre": "UVD Robots (Blue Ocean Robotics)",
+  "pais": "DK",
+  "ciudad": "Odense",
+  "pais_fuente": "uvd",
+  "web": "https://uvd.blue-ocean-robotics.com/",
+  "resumen": "Robots autónomos de desinfección con luz ultravioleta.",
+  "fuentes": {
+    "uvd": {
+      "titulo": "UVD Robots · página oficial",
+      "url": "https://uvd.blue-ocean-robotics.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "uvd-robot",
+      "nombre": "UVD Robot",
+      "tipo": "Desinfección",
+      "resumen": "Robot que desinfecta habitaciones y quirófanos con luz UV-C.",
+      "url": "https://uvd.blue-ocean-robotics.com/",
+      "imagen": "https://uvd.blue-ocean-robotics.com/hubfs/UVD%20Robot%20Model%20C%20-%20product%20_listing%20v.1.png",
+      "nota": "El fabricante no publica cifras técnicas en su página. Declara una reducción de carga biológica de 99.99 %.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Conducción 100 % autónoma según el fabricante.",
+        "fuente": "uvd"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Desinfección de hospitales",
+          "fuente": "uvd"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "UVD Robot en Heart of America Medical Center",
+          "url": "https://www.youtube.com/watch?v=NQBXVcwpF1o",
+          "tipo": "terreno",
+          "lugar": "Hospital",
+          "autor": "Heart of America Medical Center",
+          "oficial": false
+        },
+        {
+          "titulo": "UVD Robot recorriendo un edificio",
+          "url": "https://uvd.blue-ocean-robotics.com/hubfs/10-6-62-V2-EN%20-%20UVD%20Robots%20Bannervideo_2023.mp4",
+          "tipo": "demostracion",
+          "lugar": "Pasillos de un edificio",
+          "autor": "UVD Robots (Blue Ocean Robotics)",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

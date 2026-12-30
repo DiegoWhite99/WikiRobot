@@ -1,0 +1,22 @@
+{
+  "id": "openpi",
+  "nombre": "openpi",
+  "repo": "https://github.com/Physical-Intelligence/openpi",
+  "clase": "software",
+  "resumen": "Modelos VLA π₀ y π₀.₅ con ejemplos para robots reales.",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Modelos de visión, lenguaje y acción preentrenados con más de 10.000 horas de datos."
+  },
+  "placas": [
+    {
+      "id": "jetson-agx-orin",
+      "papel": "No documentado por el proyecto, requiere GPU"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 15130,
+  "ultimo_push": "2026-08-24",
+  "consultado": "2026-12-30"
+}

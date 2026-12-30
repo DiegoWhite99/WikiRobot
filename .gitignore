@@ -1,0 +1,13 @@
+.venv/
+.env
+.streamlit/secrets.toml
+wikirobot.db*
+__pycache__/
+*.pyc
+.pytest_cache/
+# Documentos recibidos de los fabricantes: se citan, no se publican
+*.pdf
+*.eml
+documentos/
+paquete-notebooklm/
+informe-actualizacion.md

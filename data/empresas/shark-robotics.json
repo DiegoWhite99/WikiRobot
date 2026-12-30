@@ -1,0 +1,156 @@
+{
+  "id": "shark-robotics",
+  "nombre": "Shark Robotics",
+  "pais": "FR",
+  "ciudad": "La Rochelle",
+  "pais_fuente": "sharkc",
+  "web": "https://www.shark-robotics.com/",
+  "resumen": "Robots terrestres para bomberos, seguridad industrial y ambientes peligrosos.",
+  "fuentes": {
+    "shark": {
+      "titulo": "Colossus · página oficial",
+      "url": "https://www.shark-robotics.com/colossus-firefighting-robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sharkc": {
+      "titulo": "Shark Robotics · Contact",
+      "url": "https://www.shark-robotics.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "shark-colossus",
+      "nombre": "Colossus",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot bombero que lanza agua, arrastra mangueras y evacúa en zonas muy peligrosas.",
+      "url": "https://www.shark-robotics.com/colossus-firefighting-robot/",
+      "imagen": "https://www.shark-robotics.com/wp-content/uploads/2025/08/colossus-firefighting-robot-base.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se opera a distancia, con alcance de control de unos 1.000 m.",
+        "fuente": "shark"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Extinción de incendios y evacuación",
+          "fuente": "shark"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "160 × 78 × 76 cm",
+          "fuente": "shark"
+        },
+        {
+          "clave": "altura",
+          "valor": "76 cm",
+          "fuente": "shark"
+        },
+        {
+          "clave": "peso",
+          "valor": "525 kg",
+          "condicion": "Bruto",
+          "fuente": "shark"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.5 km/h",
+          "condicion": "Máxima",
+          "fuente": "shark"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 h",
+          "fuente": "shark"
+        },
+        {
+          "clave": "carga",
+          "valor": "500 kg",
+          "fuente": "shark"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "1.100 kg",
+          "fuente": "shark"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40° / 30°",
+          "condicion": "Frontal / lateral",
+          "fuente": "shark"
+        },
+        {
+          "clave": "escalon",
+          "valor": "30 cm",
+          "condicion": "Hasta",
+          "fuente": "shark"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "78 cm",
+          "fuente": "shark"
+        },
+        {
+          "clave": "caudal",
+          "valor": "3,000 L/min",
+          "condicion": "Hasta",
+          "fuente": "shark"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "shark"
+        },
+        {
+          "clave": "bateria",
+          "valor": "6 × Lithium-ion",
+          "fuente": "shark"
+        },
+        {
+          "clave": "sensores",
+          "valor": "HD zoom + thermal",
+          "fuente": "shark"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Colossus con los Bomberos de París",
+          "url": "https://www.youtube.com/watch?v=6G-79XpzgNc",
+          "tipo": "terreno",
+          "lugar": "Calles de París, con la brigada",
+          "autor": "Shark Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Colossus 2.4: terreno, remolque y ataque al fuego",
+          "url": "https://www.youtube.com/watch?v=6gBY48ReRQI",
+          "tipo": "terreno",
+          "lugar": "Terreno abierto y remolque de un vehículo",
+          "autor": "Shark Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Colossus lanzando agua en zona industrial",
+          "url": "https://www.shark-robotics.com/wp-content/uploads/2025/08/shark-robotics-colossus-missions-min-v2.mp4",
+          "tipo": "terreno",
+          "lugar": "Área de tanques industriales",
+          "autor": "Shark Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Colossus en el incendio de Notre-Dame",
+          "url": "https://www.youtube.com/watch?v=109lZVuI5Dc",
+          "tipo": "terreno",
+          "lugar": "Reportaje sobre la intervención de 2019",
+          "autor": "Mashable",
+          "oficial": false
+        }
+      ]
+    }
+  ]
+}

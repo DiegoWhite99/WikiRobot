@@ -1,0 +1,155 @@
+{
+  "id": "boston-dynamics",
+  "nombre": "Boston Dynamics",
+  "pais": "US",
+  "pais_fuente": "bd2",
+  "web": "https://bostondynamics.com/",
+  "resumen": "Robots móviles para inspección industrial y logística.",
+  "fuentes": {
+    "bdspot": {
+      "titulo": "Spot · página oficial",
+      "url": "https://bostondynamics.com/products/spot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "bd2": {
+      "titulo": "Boston Dynamics · Privacy Policy",
+      "url": "https://bostondynamics.com/privacy-policy/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Boston Dynamics is based in the United States»"
+    }
+  },
+  "robots": [
+    {
+      "id": "boston-dynamics-spot",
+      "nombre": "Spot",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo para inspección autónoma de plantas y sitios peligrosos.",
+      "url": "https://bostondynamics.com/products/spot/",
+      "imagen": "https://bostondynamics.com/wp-content/uploads/2024/02/spot-stairs-safety-lights.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace rondas autónomas, vuelve a cargar, replanifica ante obstáculos y se levanta si cae.",
+        "fuente": "bdspot"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Plantas y mantenimiento predictivo",
+          "fuente": "bdspot"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Zonas peligrosas",
+          "fuente": "bdspot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1100mm × 500 mm × 610 mm",
+          "condicion": "Altura caminando",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "altura",
+          "valor": "610 mm",
+          "condicion": "Caminando",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "peso",
+          "valor": "33.8 kg",
+          "condicion": "Con batería",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.6 m/s",
+          "condicion": "Máxima",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "carga",
+          "valor": "20.43 kg",
+          "condicion": "Máxima",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "condicion": "Subida y bajada (±)",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "escalon",
+          "valor": "300 mm",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "90 mins",
+          "condicion": "Promedio",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "60 mins",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "bateria",
+          "valor": "564 Wh",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to 55°C",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Available software API",
+          "fuente": "bdspot"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 2.4GHz / 5GHz, Ethernet",
+          "fuente": "bdspot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Spot en Cargill",
+          "url": "https://www.youtube.com/watch?v=AqRquSReZHY",
+          "tipo": "terreno",
+          "lugar": "Planta de Cargill",
+          "autor": "Boston Dynamics",
+          "oficial": true
+        },
+        {
+          "titulo": "Spot en Ash Grove Cement",
+          "url": "https://www.youtube.com/watch?v=4s7_ng-pSow",
+          "tipo": "terreno",
+          "lugar": "Planta de cemento",
+          "autor": "Boston Dynamics",
+          "oficial": true
+        },
+        {
+          "titulo": "Spot en Nestlé Purina",
+          "url": "https://www.youtube.com/watch?v=XPOpnJSldUg",
+          "tipo": "terreno",
+          "lugar": "Planta de alimentos para mascotas",
+          "autor": "Boston Dynamics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

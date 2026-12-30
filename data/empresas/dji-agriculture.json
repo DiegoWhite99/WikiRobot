@@ -1,0 +1,232 @@
+{
+  "id": "dji-agriculture",
+  "nombre": "DJI Agriculture",
+  "pais": "CN",
+  "ciudad": "Shenzhen",
+  "pais_fuente": "dji2",
+  "web": "https://ag.dji.com/",
+  "resumen": "Drones agrícolas para pulverizar, esparcir y transportar.",
+  "fuentes": {
+    "dji50": {
+      "titulo": "AGRAS T50 · Specs",
+      "url": "https://ag.dji.com/t50/specs",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dji100": {
+      "titulo": "AGRAS T100 · Specs",
+      "url": "https://ag.dji.com/t100/specs",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dji2": {
+      "titulo": "DJI · Company",
+      "url": "https://www.dji.com/company",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Headquartered in Shenzhen»"
+    }
+  },
+  "robots": [
+    {
+      "id": "dji-agras-t50",
+      "nombre": "Agras T50",
+      "tipo": "Dron",
+      "resumen": "Dron agrícola para pulverizar hasta 40 kg o esparcir hasta 50 kg.",
+      "url": "https://ag.dji.com/t50/specs",
+      "imagen": "https://www-cdn.djiits.com/cms/uploads/01a263d016fe2160032808e7d5fbbf0d@374*374.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Ejecuta vuelos de aplicación con posicionamiento RTK y radar.",
+        "fuente": "dji50"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Pulverización y fertilización",
+          "fuente": "dji50"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "2800×3085×820 mm",
+          "condicion": "Desplegado",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "1115×750×900 mm",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "altura",
+          "valor": "820 mm",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "peso",
+          "valor": "39.9 kg",
+          "condicion": "Sin batería",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "peso",
+          "valor": "52 kg",
+          "condicion": "Con batería",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 kg",
+          "condicion": "Pulverización",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "carga",
+          "valor": "50 kg",
+          "condicion": "Esparcido",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "volumen",
+          "valor": "40 L",
+          "condicion": "Tanque de pulverización",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "volumen",
+          "valor": "75 L",
+          "condicion": "Tanque de esparcido",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "caudal",
+          "valor": "16 L/min",
+          "condicion": "2 aspersores",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "caudal",
+          "valor": "24 L/min",
+          "condicion": "4 aspersores",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "4-11 m",
+          "condicion": "A 3 m sobre el cultivo",
+          "fuente": "dji50"
+        },
+        {
+          "clave": "precision",
+          "valor": "±10 cm",
+          "condicion": "Con RTK",
+          "fuente": "dji50"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Agras T50 en un cultivo de papa en México",
+          "url": "https://www.youtube.com/watch?v=K41ph99lO-Y",
+          "tipo": "terreno",
+          "lugar": "Cultivo de papa, México",
+          "autor": "Wonderfull Inc.",
+          "oficial": false
+        },
+        {
+          "titulo": "Pruebas del T50 en un viñedo",
+          "url": "https://www.youtube.com/watch?v=syRU4IAVmtI",
+          "tipo": "terreno",
+          "lugar": "Viñedo",
+          "autor": "Droneland Australia",
+          "oficial": false
+        }
+      ]
+    },
+    {
+      "id": "dji-agras-t100",
+      "nombre": "Agras T100",
+      "tipo": "Dron",
+      "resumen": "Dron agrícola de gran capacidad para pulverizar, esparcir y levantar carga.",
+      "url": "https://ag.dji.com/t100/specs",
+      "imagen": "https://www-cdn.djiits.com/cms/uploads/5729359464f3579031b1a5dee918f42a@374*374.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Ejecuta vuelos de aplicación con posicionamiento RTK y radar.",
+        "fuente": "dji100"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Pulverización, esparcido y transporte",
+          "fuente": "dji100"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "3220 mm × 3224 mm × 975 mm",
+          "condicion": "Desplegado",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "1105 mm × 1265 mm × 975 mm",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "altura",
+          "valor": "975 mm",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "peso",
+          "valor": "75 kg",
+          "condicion": "Pulverización, 2 boquillas",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "peso",
+          "valor": "65 kg",
+          "condicion": "Con sistema de elevación",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "volumen",
+          "valor": "100 L",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 °C to 40 °C",
+          "fuente": "dji100"
+        },
+        {
+          "clave": "precision",
+          "valor": "±10 cm",
+          "condicion": "Con RTK",
+          "fuente": "dji100"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Presentación del Agras T100",
+          "url": "https://www.youtube.com/watch?v=Nlee3cffZJw",
+          "tipo": "demostracion",
+          "lugar": "Demostración en ladera con cultivos",
+          "autor": "DJI Agriculture",
+          "oficial": true
+        },
+        {
+          "titulo": "Jornada de pulverización con T100 en pastizal",
+          "url": "https://www.youtube.com/watch?v=ItuQkmvrtRA",
+          "tipo": "terreno",
+          "lugar": "Pastizal en ladera",
+          "autor": "Drones For Hire",
+          "oficial": false
+        }
+      ]
+    }
+  ]
+}

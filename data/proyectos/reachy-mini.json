@@ -1,0 +1,25 @@
+{
+  "id": "reachy-mini",
+  "nombre": "Reachy Mini",
+  "repo": "https://github.com/pollen-robotics/reachy_mini",
+  "clase": "robot",
+  "resumen": "Robot de escritorio expresivo para crear aplicaciones de IA en Python.",
+  "pais": "FR",
+  "agentico": {
+    "nivel": 2,
+    "evidencia": "Pensado para aplicaciones con modelos de lenguaje, voz y visión."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "CM4 en la versión inalámbrica"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "licencia_hardware": "CC BY-SA-NC",
+  "uso_comercial": "No: el hardware prohíbe el uso comercial",
+  "estado": "activo",
+  "estrellas": 1757,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

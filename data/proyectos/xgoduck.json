@@ -1,0 +1,25 @@
+{
+  "id": "xgoduck",
+  "nombre": "XGO-Duck",
+  "repo": "https://github.com/LuwuDynamics/xgoduck_hardware",
+  "clase": "robot",
+  "resumen": "Pato bípedo impreso en 3D que camina con una política aprendida.",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Camina con una política de aprendizaje por refuerzo que corre en la placa."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-q",
+      "papel": "Placa principal"
+    }
+  ],
+  "licencia_hardware": "CC BY-NC-SA 4.0",
+  "uso_comercial": "No: el hardware prohíbe el uso comercial",
+  "materiales": "https://github.com/LuwuDynamics/xgoduck_hardware/blob/HEAD/BOM.md",
+  "guia": "https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck",
+  "estado": "activo",
+  "estrellas": 2296,
+  "ultimo_push": "2026-12-22",
+  "consultado": "2026-12-30"
+}

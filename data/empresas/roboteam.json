@@ -1,0 +1,110 @@
+{
+  "id": "roboteam",
+  "nombre": "Roboteam",
+  "pais": "IL",
+  "ciudad": "Petah Tikva",
+  "pais_fuente": "roboteamc",
+  "web": "https://robo-team.com/",
+  "resumen": "Robots terrestres tácticos ligeros y software para manejar flotas.",
+  "fuentes": {
+    "roboteam20": {
+      "titulo": "RT-20 (MTGR) · página oficial",
+      "url": "https://robo-team.com/products/rt-20/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "roboteamc": {
+      "titulo": "Roboteam · Contact",
+      "url": "https://robo-team.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Israel Headquarters»"
+    }
+  },
+  "robots": [
+    {
+      "id": "roboteam-rt-20",
+      "nombre": "RT-20 (MTGR)",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot táctico ligero que una persona puede cargar, con brazo y visión de 360°.",
+      "url": "https://robo-team.com/products/rt-20/",
+      "imagen": "https://robo-team.com/wp-content/uploads/2025/07/CampDawson_Day03-191-Custom.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Robot operado a distancia.",
+        "fuente": "roboteam20"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Reconocimiento y desactivación de explosivos",
+          "fuente": "roboteam20"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Conciencia situacional",
+          "fuente": "roboteam20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "45.5cm x 36.8cm x 14.5cm",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "altura",
+          "valor": "14.5cm",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "peso",
+          "valor": "16 lbs / 7.3 kg",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "peso",
+          "valor": "19 lbs / 8.6 kg",
+          "condicion": "Con ruedas para todo terreno",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "carga",
+          "valor": "22 lbs / 10 kg",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45°",
+          "condicion": "Escaleras",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20 cm",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "roboteam20"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to 60°C",
+          "fuente": "roboteam20"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MTGR en campo",
+          "url": "https://vimeo.com/1012014324",
+          "tipo": "terreno",
+          "lugar": "Terreno exterior",
+          "autor": "Roboteam",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

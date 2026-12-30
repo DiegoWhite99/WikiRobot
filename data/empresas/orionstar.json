@@ -1,0 +1,1309 @@
+{
+  "id": "orionstar",
+  "nombre": "OrionStar",
+  "pais": "CN",
+  "ciudad": "Pekín",
+  "pais_fuente": "orion-autodoor",
+  "web": "https://es.orionstar.com/",
+  "resumen": "Fabricante de robots de servicio con voz e IA: reparto, recepción, transporte interno y limpieza.",
+  "fuentes": {
+    "orion-c5": {
+      "titulo": "CleaniBot C5 · página oficial en español",
+      "url": "https://es.orionstar.com/cleanibot-c5.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-k1": {
+      "titulo": "CleaniBot K1 · página oficial en español",
+      "url": "https://es.orionstar.com/cleanibot-k1.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-m1": {
+      "titulo": "CleaniBot M1 · página oficial en español",
+      "url": "https://es.orionstar.com/cleanibot-m1.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-cleaning": {
+      "titulo": "CleaniBot S55 Pro · página oficial en español",
+      "url": "https://es.orionstar.com/cleaning.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-lucki": {
+      "titulo": "LuckiBot · página oficial en español",
+      "url": "https://es.orionstar.com/lucki.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-luckipro": {
+      "titulo": "LuckiBot Pro · página oficial en español",
+      "url": "https://es.orionstar.com/lucki-pro.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-autodoor": {
+      "titulo": "LuckiBot Pro Autodoor · página oficial en español",
+      "url": "https://es.orionstar.com/autodoor.html",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "País según la razón social publicada: Beijing OrionStar Technology Co., Ltd."
+    },
+    "orion-ad": {
+      "titulo": "GreetingBot AD · página oficial en español",
+      "url": "https://es.orionstar.com/greetingbot-ad.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-mini": {
+      "titulo": "GreetingBot Mini · página oficial en español",
+      "url": "https://es.orionstar.com/mini.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-nova": {
+      "titulo": "GreetingBot Nova · página oficial en español",
+      "url": "https://es.orionstar.com/nova.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orion-carry": {
+      "titulo": "CarryBot · página oficial en español",
+      "url": "https://es.orionstar.com/carry.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pdf-lucki": {
+      "titulo": "AI Delivery Robot LuckiBot (presentación, 2024), «LuckiBot Key Specifications»",
+      "tipo": "documento",
+      "consultado": "2026-12-30",
+      "nota": "Presentación comercial recibida del fabricante; no se distribuye."
+    }
+  },
+  "robots": [
+    {
+      "id": "orionstar-cleanibot-c5",
+      "nombre": "CleaniBot C5",
+      "familia": "CleaniBot",
+      "tipo": "Limpieza",
+      "resumen": "Robot de limpieza autónomo para espacios medianos y grandes, con estación de servicio.",
+      "url": "https://es.orionstar.com/cleanibot-c5.html",
+      "imagen": "https://es.orionstar.com/images/legacy/cleanibot-c5/ow001_20251215_ffbb749421f9405984ecd496ddf34ae8.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpieza totalmente autónoma con percepción por visión y nube de puntos.",
+        "fuente": "orion-c5"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Almacenes, centros comerciales y centros de transporte",
+          "fuente": "orion-c5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "820x680x1130mm",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "altura",
+          "valor": "1130mm",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "peso",
+          "valor": "170 kilos",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1,2 m/s",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "escalon",
+          "valor": "15mm",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "800 mm",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "ruido",
+          "valor": "<68dB(A)",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24V 80Ah",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1,5 h",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3h",
+          "condicion": "Fregado",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8h",
+          "condicion": "Mopa",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "550 mm",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1980㎡/h",
+          "fuente": "orion-c5"
+        },
+        {
+          "clave": "depositos",
+          "valor": "45/45 L (agua limpia/sucia); polvo 1,8 L",
+          "fuente": "orion-c5"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CleaniBot C5 limpiando un centro comercial",
+          "url": "https://es.orionstar.com/videos/en-US/cleanibot-home.mp4",
+          "tipo": "demostracion",
+          "lugar": "Pasillo comercial, con gráficos añadidos",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-cleanibot-k1",
+      "nombre": "CleaniBot K1",
+      "familia": "CleaniBot",
+      "tipo": "Limpieza",
+      "resumen": "Aspirador compacto para alfombras y pisos duros en espacios reducidos.",
+      "url": "https://es.orionstar.com/cleanibot-k1.html",
+      "imagen": "https://es.orionstar.com/images/legacy/cleanibot-k1/ow001_20251211_e878b48f9932aeb13a16b4a1bba56614.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot autónomo de aspirado con mapeo.",
+        "fuente": "orion-k1"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Hotelería y oficinas",
+          "fuente": "orion-k1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "660x525x718mm",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "altura",
+          "valor": "718mm",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "peso",
+          "valor": "46 kilos",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1,2 m/s",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20mm",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "10°",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "880 mm",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "ruido",
+          "valor": "<75dB(A)",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "28,8 VCC 30 Ah",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1,5 h",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Aspirado",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 h",
+          "condicion": "Mopa",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "440 mm",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "700㎡/h",
+          "fuente": "orion-k1"
+        },
+        {
+          "clave": "depositos",
+          "valor": "Polvo 10 L",
+          "fuente": "orion-k1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CleaniBot K1 en pasillos y oficinas",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20251212_362447269128b6c6190757857f2aaae2.mp4",
+          "tipo": "demostracion",
+          "lugar": "Pasillo y oficina",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-cleanibot-m1",
+      "nombre": "CleaniBot M1",
+      "familia": "CleaniBot",
+      "tipo": "Limpieza",
+      "resumen": "Robot que friega, barre y pasa la mopa en edificios comerciales.",
+      "url": "https://es.orionstar.com/cleanibot-m1.html",
+      "imagen": "https://es.orionstar.com/legacy-it/catalog/robots/cleanibot-m1.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Totalmente autónomo, con 11 sensores y ajuste de ruta en tiempo real.",
+        "fuente": "orion-m1"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Edificios de oficinas y espacios comerciales",
+          "fuente": "orion-m1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "775x681,5x1012mm",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "altura",
+          "valor": "1012mm",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "peso",
+          "valor": "121,7 kg",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1,2 m/s",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20mm",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "8°",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "780 mm",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "28,8 VCC 60 Ah",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 h",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3,5h",
+          "condicion": "Fregado",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8h",
+          "condicion": "La tabla oficial repite «Fregado»; no aclara el modo",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "500 mm",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1200㎡/h",
+          "fuente": "orion-m1"
+        },
+        {
+          "clave": "depositos",
+          "valor": "35/33 L (agua limpia/sucia); polvo 0.9L",
+          "fuente": "orion-m1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CleaniBot M1: presentación",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20251210_2786becdebb755c3a3ee7c9caba5fc67.mp4",
+          "tipo": "animacion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-s55-pro",
+      "nombre": "CleaniBot S55 Pro",
+      "familia": "CleaniBot",
+      "tipo": "Limpieza",
+      "resumen": "Robot compacto con módulos intercambiables para pisos duros y alfombra.",
+      "url": "https://es.orionstar.com/cleaning.html",
+      "imagen": "https://es.orionstar.com/static/demo/img/robot/cleaning/0.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpieza autónoma con modos por tipo de piso.",
+        "fuente": "orion-cleaning"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Hoteles y espacios comerciales",
+          "fuente": "orion-cleaning"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "650×580×550 mm",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "altura",
+          "valor": "550 mm",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "peso",
+          "valor": "70 kg",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "700 mm",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "<4 h",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1197 ㎡/h",
+          "condicion": "Según el modo",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1368 ㎡/h",
+          "condicion": "Según el modo",
+          "fuente": "orion-cleaning"
+        },
+        {
+          "clave": "depositos",
+          "valor": "22/15 L",
+          "fuente": "orion-cleaning"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "S55 Pro: módulos de limpieza",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20250703_97b5cd4c45c74416ee6bf6e04c8ada8b.mp4",
+          "tipo": "animacion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-luckibot",
+      "nombre": "LuckiBot",
+      "familia": "LuckiBot",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero de bandejas para restaurantes, hoteles, hospitales y oficinas.",
+      "url": "https://es.orionstar.com/lucki.html",
+      "imagen": "https://es.orionstar.com/assets/us-es/53b735fec1baa161d6ff.webp",
+      "nota": "El fabricante publica dos cargas totales distintas (40 kg y 37 kg); se muestran ambas.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Entiende órdenes de voz con IA en más de 30 idiomas y navega solo con LiDAR y visión.",
+        "fuente": "orion-lucki"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Reparto de platos y recogida de mesas",
+          "fuente": "orion-lucki"
+        },
+        {
+          "id": "marketing",
+          "uso": "Promoción y publicidad móvil",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "id": "salud",
+          "uso": "Hospitales y residencias",
+          "fuente": "pdf-lucki"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "530×500×1320 mm",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "altura",
+          "valor": "1320 mm",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "peso",
+          "valor": "39 Kg",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "10 Kg",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 Kg",
+          "condicion": "Tabla de especificaciones",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "carga",
+          "valor": "37 Kg",
+          "condicion": "Sección de bandejas de la misma página",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 Kg",
+          "condicion": "Presentación en PDF",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,5~1,2 m/s",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 h",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4,5 h",
+          "fuente": "orion-lucki"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.1-inch 1080P",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "computo",
+          "valor": "Qualcomm 8-core chip + 32-Bit Microchip MCU",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "LiDAR + Visual Positioning + Visual Obstacle Avoidance + Odometer + IMU",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "audio",
+          "valor": "6 micrófonos en anillo, 360°, hasta 5 m",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "Más de 30",
+          "fuente": "pdf-lucki"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4 G, WiFi 2.4 G/5 G",
+          "fuente": "pdf-lucki"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "LuckiBot: puntos clave",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20231010_d27206346493f5c61ed46a718425e842.mp4",
+          "tipo": "demostracion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-luckibot-pro",
+      "nombre": "LuckiBot Pro",
+      "familia": "LuckiBot",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero de mayor carga, con cámara que identifica platos y suspensión.",
+      "url": "https://es.orionstar.com/lucki-pro.html",
+      "imagen": "https://es.orionstar.com/assets/us-es/ec07800376b386f84d6c.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Interacción por voz con IA (hasta 97 % de precisión declarada) y navegación autónoma.",
+        "fuente": "orion-luckipro"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "id": "marketing",
+          "uso": "Modo promoción",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "id": "logistica",
+          "uso": "Reparto en oficinas",
+          "fuente": "orion-luckipro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "558×525×1375 mm",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "altura",
+          "valor": "1375 mm",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "peso",
+          "valor": "59 Kg",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "15 kg",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "carga",
+          "valor": "60 kg",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 h",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4.5 h",
+          "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "audio",
+          "valor": "6 micrófonos; precisión de voz declarada de hasta 97 %",
+          "fuente": "orion-luckipro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Tutorial: modo reparto",
+          "url": "https://www.youtube.com/watch?v=StxkOD-oAXY",
+          "tipo": "demostracion",
+          "lugar": "Oficina de demostración",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "LuckiBot Pro: puntos clave",
+          "url": "https://www.youtube.com/watch?v=p9gOYP0gP0w",
+          "tipo": "demostracion",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-luckibot-autodoor",
+      "nombre": "LuckiBot Pro Autodoor",
+      "familia": "LuckiBot",
+      "tipo": "Reparto",
+      "resumen": "Versión con compartimentos y puerta automática para entregas cerradas.",
+      "url": "https://es.orionstar.com/autodoor.html",
+      "imagen": "https://es.orionstar.com/images/legacy/en-autodoor/ow001_20231103_03842633349baddc10148627265ab226.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Interacción de voz y navegación autónoma con recarga automática.",
+        "fuente": "orion-autodoor"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Entregas en hoteles",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "id": "salud",
+          "uso": "Hospitales",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "id": "logistica",
+          "uso": "Fábricas",
+          "fuente": "orion-autodoor"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "558*525*1375mm",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "altura",
+          "valor": "1375mm",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "volumen",
+          "valor": "69 L",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "volumen",
+          "valor": "138L",
+          "condicion": "Cifra del video oficial",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 Kg",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,5~1,2 m/s",
+          "fuente": "orion-autodoor"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 H",
+          "fuente": "orion-autodoor"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Autodoor: apertura automática",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20231115_34ec220e580d0dae47c688591ef3747d.mp4",
+          "tipo": "animacion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-greetingbot-mini",
+      "nombre": "GreetingBot Mini",
+      "familia": "GreetingBot",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de recepción compacto que saluda, guía y conversa por voz.",
+      "url": "https://es.orionstar.com/mini.html",
+      "imagen": "https://es.orionstar.com/static/demo/img/robot/mini/32.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Detecta personas, inicia la conversación y ofrece plataforma de desarrollo abierta.",
+        "fuente": "orion-mini"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y guía",
+          "fuente": "orion-mini"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Bienvenida",
+          "fuente": "orion-mini"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "410×410×1000 mm",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "altura",
+          "valor": "1000 mm",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "peso",
+          "valor": "21kg",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "14\"",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 h",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "≤4,5 h",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "55 cm",
+          "fuente": "orion-mini"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Plataforma de desarrollo abierta",
+          "fuente": "orion-mini"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "GreetingBot Mini: saludo y conversación",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20230302_81b06a149fc50b41f8ab201ae0542d94.mp4",
+          "tipo": "animacion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-greetingbot-nova",
+      "nombre": "GreetingBot Nova",
+      "familia": "GreetingBot",
+      "tipo": "Servicio y recepción",
+      "resumen": "Recepcionista con modelo de lenguaje para museos, empresas, hospitales y restaurantes.",
+      "url": "https://es.orionstar.com/nova.html",
+      "imagen": "https://es.orionstar.com/static/demo/img/robot/nova/0.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Usa un gran modelo de lenguaje: ChatGPT, Google Dialogue u OrionStar LLM.",
+        "fuente": "orion-nova"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y visitas guiadas",
+          "fuente": "orion-nova"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "orion-nova"
+        },
+        {
+          "id": "salud",
+          "uso": "Hospitales",
+          "fuente": "orion-nova"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "558x525x1350 mm",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "altura",
+          "valor": "1350 mm",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "peso",
+          "valor": "56 kg",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,5~1,2 m/s",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12-14 H",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4,5 H",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "Más de 30",
+          "fuente": "orion-nova"
+        },
+        {
+          "clave": "computo",
+          "valor": "LLM: ChatGPT, Google Dialogue u OrionStar LLM",
+          "fuente": "orion-nova"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Nova en el parque oceánico Chengdu Polar Ocean Park",
+          "url": "https://www.youtube.com/watch?v=d4mfflIC-3A",
+          "tipo": "terreno",
+          "lugar": "Acuario con visitantes, Chengdu",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Nova en el centro de innovación de SAP Labs China",
+          "url": "https://www.youtube.com/watch?v=iKXLTrbB42s",
+          "tipo": "terreno",
+          "lugar": "Centro de innovación",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Nova: detección de obstáculos",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20240612_29fb6e282e3866f388ab4c5bbd5959a1.mp4",
+          "tipo": "animacion",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-greetingbot-ad",
+      "nombre": "GreetingBot AD",
+      "familia": "GreetingBot",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de publicidad y ventas para tiendas, con pantalla grande frontal.",
+      "url": "https://es.orionstar.com/greetingbot-ad.html",
+      "imagen": "https://es.orionstar.com/images/legacy/greetingbot-ad-en/ow001_20260710_fc7ac960a4de93f4526dd545979a9602.png",
+      "nota": "El fabricante no publica dimensiones, peso ni velocidad en texto.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Responde detalles de producto, reglas de promoción y preguntas frecuentes de la tienda.",
+        "fuente": "orion-ad"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Publicidad y ventas en tienda",
+          "fuente": "orion-ad"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "pantalla",
+          "valor": "21,5\" + 14\"",
+          "fuente": "orion-ad"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "60cm",
+          "fuente": "orion-ad"
+        },
+        {
+          "clave": "bateria",
+          "valor": "20Ah NMC",
+          "fuente": "orion-ad"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8–10 h",
+          "fuente": "orion-ad"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6 + 4G",
+          "fuente": "orion-ad"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "Más de 46",
+          "fuente": "orion-ad"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "GreetingBot AD en un supermercado",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20260708_ab8407f78d3b90ddaf718545e4725e18.mp4",
+          "tipo": "terreno",
+          "lugar": "Pasillos de supermercado",
+          "autor": "OrionStar",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-carrybot-1",
+      "nombre": "CarryBot 1",
+      "familia": "CarryBot",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot de transporte interno para fábricas y almacenes, con carga de hasta 100 kg.",
+      "url": "https://es.orionstar.com/carry.html",
+      "imagen": "https://es.orionstar.com/assets/us-es/28ff066c3e46aba47ade.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma VSLAM.",
+        "fuente": "orion-carry"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manufactura discreta y almacenes",
+          "fuente": "orion-carry"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "650×525×1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "altura",
+          "valor": "1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "peso",
+          "valor": "48 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,3~1,0 m/s",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4,5 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "65 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "precision",
+          "valor": "1 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "VSLAM + navegación autónoma",
+          "fuente": "orion-carry"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CarryBot en una línea de producción",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20240827_47eb42a4ce28e12e0c424ac259e11dbb.mp4",
+          "tipo": "terreno",
+          "lugar": "Almacén y línea de ensamblaje",
+          "autor": "OrionStar",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot: navegación de alta precisión",
+          "url": "https://www.youtube.com/watch?v=RcHgUwpx2LA",
+          "tipo": "demostracion",
+          "lugar": "Área de pruebas",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot en la feria BI-MU 2024, Italia",
+          "url": "https://www.youtube.com/watch?v=HH-DMs7FMDs",
+          "tipo": "demostracion",
+          "lugar": "Feria industrial",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-carrybot-2",
+      "nombre": "CarryBot 2",
+      "familia": "CarryBot",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot de transporte interno para fábricas y almacenes, con carga de hasta 100 kg.",
+      "url": "https://es.orionstar.com/carry.html",
+      "imagen": "https://es.orionstar.com/assets/us-es/c4391299436923341422.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma VSLAM.",
+        "fuente": "orion-carry"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manufactura discreta y almacenes",
+          "fuente": "orion-carry"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "650×525×1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "altura",
+          "valor": "1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "peso",
+          "valor": "58 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,3~1,0 m/s",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4,5 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "65 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "precision",
+          "valor": "1 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "VSLAM + navegación autónoma",
+          "fuente": "orion-carry"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CarryBot en una línea de producción",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20240827_47eb42a4ce28e12e0c424ac259e11dbb.mp4",
+          "tipo": "terreno",
+          "lugar": "Almacén y línea de ensamblaje",
+          "autor": "OrionStar",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot: navegación de alta precisión",
+          "url": "https://www.youtube.com/watch?v=RcHgUwpx2LA",
+          "tipo": "demostracion",
+          "lugar": "Área de pruebas",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot en la feria BI-MU 2024, Italia",
+          "url": "https://www.youtube.com/watch?v=HH-DMs7FMDs",
+          "tipo": "demostracion",
+          "lugar": "Feria industrial",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "orionstar-carrybot-3",
+      "nombre": "CarryBot 3",
+      "familia": "CarryBot",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot de transporte interno para fábricas y almacenes, con carga de hasta 100 kg.",
+      "url": "https://es.orionstar.com/carry.html",
+      "imagen": "https://es.orionstar.com/assets/us-es/e5f9b01f9791242c0e54.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma VSLAM.",
+        "fuente": "orion-carry"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manufactura discreta y almacenes",
+          "fuente": "orion-carry"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "650×525×1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "altura",
+          "valor": "1377 mm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "peso",
+          "valor": "67 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0,3~1,0 m/s",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4,5 h",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "65 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "precision",
+          "valor": "1 cm",
+          "fuente": "orion-carry"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "VSLAM + navegación autónoma",
+          "fuente": "orion-carry"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CarryBot en una línea de producción",
+          "url": "https://jiedai.ainirobot.com/orics/down/ow001_20240827_47eb42a4ce28e12e0c424ac259e11dbb.mp4",
+          "tipo": "terreno",
+          "lugar": "Almacén y línea de ensamblaje",
+          "autor": "OrionStar",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot: navegación de alta precisión",
+          "url": "https://www.youtube.com/watch?v=RcHgUwpx2LA",
+          "tipo": "demostracion",
+          "lugar": "Área de pruebas",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "CarryBot en la feria BI-MU 2024, Italia",
+          "url": "https://www.youtube.com/watch?v=HH-DMs7FMDs",
+          "tipo": "demostracion",
+          "lugar": "Feria industrial",
+          "autor": "OrionStar Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "jbr-001",
+  "nombre": "JBR-001",
+  "repo": "https://github.com/syntheticAIdata/JBR-001",
+  "clase": "robot",
+  "resumen": "Compañero de escritorio impreso en 3D con cámara, pantalla y tres servos.",
+  "pais": "DK",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Usa visión en la propia placa para reaccionar a lo que tiene cerca."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-q",
+      "papel": "Placa principal"
+    }
+  ],
+  "licencia_software": "CC0-1.0",
+  "estado": "activo",
+  "estrellas": 22,
+  "ultimo_push": "2026-10-12",
+  "consultado": "2026-12-30"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "primo",
+  "nombre": "Primo",
+  "repo": "https://github.com/AlessioPagliai/primo",
+  "clase": "robot",
+  "resumen": "Diseño de humanoide de 30 actuadores para imprimir, con Jetson AGX Thor.",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Solo hay una política de caminata entrenada en simulación; el robot no se ha construido."
+  },
+  "placas": [
+    {
+      "id": "jetson-thor",
+      "papel": "Computador previsto"
+    }
+  ],
+  "licencia_software": "CC0",
+  "materiales": "https://github.com/AlessioPagliai/primo/blob/HEAD/bom/bom.xlsx",
+  "costo": "Cerca de €30.000, según el proyecto",
+  "estado": "en diseño",
+  "estrellas": 33,
+  "ultimo_push": "2026-09-21",
+  "consultado": "2026-12-30",
+  "videos": [
+    {
+      "titulo": "Primo: diseño y simulación",
+      "url": "https://www.youtube.com/watch?v=6nTcHpFmKbQ",
+      "tipo": "animacion",
+      "autor": "AlessioPagliai",
+      "oficial": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "alohamini",
+  "nombre": "AlohaMini",
+  "repo": "https://github.com/liyiteng/AlohaMini",
+  "clase": "robot",
+  "resumen": "Robot móvil de dos brazos con elevador motorizado para tareas del hogar.",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Usa LeRobot para grabar demostraciones y ejecutar políticas aprendidas."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador a bordo"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Alternativa"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "materiales": "https://github.com/liyiteng/AlohaMini#bill-of-materials-bom",
+  "costo": "Menos de US$1.000, según el proyecto",
+  "estado": "activo",
+  "estrellas": 1147,
+  "ultimo_push": "2026-12-26",
+  "consultado": "2026-12-30",
+  "videos": [
+    {
+      "titulo": "AlohaMini recogiendo ropa y abriendo la nevera",
+      "url": "https://www.youtube.com/watch?v=6D0SmArW1as",
+      "tipo": "terreno",
+      "lugar": "Casa",
+      "autor": "Bots Doing Work",
+      "oficial": false
+    }
+  ]
+}

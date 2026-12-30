@@ -1,0 +1,208 @@
+{
+  "id": "pal-robotics",
+  "nombre": "PAL Robotics",
+  "pais": "ES",
+  "ciudad": "Barcelona",
+  "pais_fuente": "palc",
+  "web": "https://pal-robotics.com/",
+  "resumen": "Robots de servicio e investigación: manipuladores móviles y humanoides.",
+  "fuentes": {
+    "paltiago": {
+      "titulo": "TIAGo · página oficial",
+      "url": "https://pal-robotics.com/robot/tiago/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "paltiagopro": {
+      "titulo": "TIAGo Pro · página oficial",
+      "url": "https://pal-robotics.com/robot/tiago-pro/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "palc": {
+      "titulo": "PAL Robotics · Contact",
+      "url": "https://pal-robotics.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«HEADQUARTERS … Barcelona, Spain»"
+    }
+  },
+  "robots": [
+    {
+      "id": "pal-tiago",
+      "nombre": "TIAGo",
+      "familia": "TIAGo",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot con base móvil y brazo para investigación en salud, hogar e industria.",
+      "url": "https://pal-robotics.com/robot/tiago/",
+      "imagen": "https://pal-robotics.com/wp-content/uploads/2024/04/TIAGo-Robot.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Incluye navegación con láser y manipulación en ROS.",
+        "fuente": "paltiago"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación",
+          "fuente": "paltiago"
+        },
+        {
+          "id": "salud",
+          "uso": "Proyectos de asistencia",
+          "fuente": "paltiago"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "110-145 cm",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "ø 54 cm",
+          "condicion": "Base",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "gdl",
+          "valor": "7 DoF",
+          "condicion": "Brazo",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 Kg",
+          "condicion": "Sin efector final",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4-5h",
+          "condicion": "1 batería",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8-10h",
+          "condicion": "2 baterías",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Láser de 5.6 m, 10 m o 25 m",
+          "fuente": "paltiago"
+        },
+        {
+          "clave": "computo",
+          "valor": "Ubuntu LTS, Real Time OS",
+          "fuente": "paltiago"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "TIAGo en la prueba del proyecto SANDRo",
+          "url": "https://www.youtube.com/watch?v=qSM9h7JRdBM",
+          "tipo": "terreno",
+          "lugar": "Prueba del proyecto SANDRo",
+          "autor": "PALRobotics",
+          "oficial": true
+        },
+        {
+          "titulo": "TIAGo en salud: proyecto OpenDR",
+          "url": "https://www.youtube.com/watch?v=Z9y8FXwqxbM",
+          "tipo": "demostracion",
+          "lugar": "Cocina de pruebas",
+          "autor": "PALRobotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "pal-tiago-pro",
+      "nombre": "TIAGo Pro",
+      "familia": "TIAGo",
+      "tipo": "Manipulador móvil",
+      "resumen": "Manipulador móvil de dos brazos con control de par para investigación e industria.",
+      "url": "https://pal-robotics.com/robot/tiago-pro/",
+      "imagen": "https://pal-robotics.com/wp-content/uploads/2025/01/FeturedImage_TPRO-scaled.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Incluye navegación autónoma (Nav2) y manipulación (MoveIt2); la GPU Jetson es opcional.",
+        "fuente": "paltiagopro"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación",
+          "fuente": "paltiagopro"
+        },
+        {
+          "id": "logistica",
+          "uso": "Manufactura ágil",
+          "fuente": "paltiagopro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "23 DoF",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "alcance",
+          "valor": "236 cm",
+          "condicion": "Horizontal, de extremo a extremo",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "alcance",
+          "valor": "92 cm",
+          "condicion": "Vertical",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "computo",
+          "valor": "Intel i5, RAM 16GB, 512 GB SSD",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "sensores",
+          "valor": "2 láseres de 10 m, 360°, y cámara RGB-D",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, MoveIt2, Nav2, ros2_control",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-fi 6, Bluetooth 5.2",
+          "fuente": "paltiagopro"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "Omnidireccional, 4 ruedas Mecanum",
+          "fuente": "paltiagopro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "TIAGo Pro: manipulación móvil",
+          "url": "https://www.youtube.com/watch?v=PC7Vuh00sfA",
+          "tipo": "demostracion",
+          "lugar": "Estudio",
+          "autor": "PALRobotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

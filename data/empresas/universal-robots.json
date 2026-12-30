@@ -1,0 +1,234 @@
+{
+  "id": "universal-robots",
+  "nombre": "Universal Robots",
+  "pais": "DK",
+  "ciudad": "Odense",
+  "pais_fuente": "ur2",
+  "web": "https://www.universal-robots.com/",
+  "resumen": "Brazos colaborativos para la industria.",
+  "fuentes": {
+    "ur": {
+      "titulo": "UR Series · página oficial",
+      "url": "https://www.universal-robots.com/products/ur-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ur20": {
+      "titulo": "UR20 · página oficial",
+      "url": "https://www.universal-robots.com/products/ur20-robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ur2": {
+      "titulo": "Universal Robots · Our history",
+      "url": "https://www.universal-robots.com/about-universal-robots/our-history/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "ur15",
+      "nombre": "UR15",
+      "familia": "UR Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 15 kg para paletizado, soldadura y alimentación de máquinas.",
+      "url": "https://www.universal-robots.com/products/ur-series/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "ur"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, soldadura y carga de máquinas",
+          "fuente": "ur"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "fuente": "ur"
+        },
+        {
+          "clave": "carga",
+          "valor": "17.5 kg",
+          "condicion": "Extendida, herramienta hacia abajo",
+          "fuente": "ur"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1300 mm",
+          "fuente": "ur"
+        },
+        {
+          "clave": "peso",
+          "valor": "40.7 kg",
+          "fuente": "ur"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05 mm",
+          "fuente": "ur"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "ur"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "ur"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "ur"
+        }
+      ]
+    },
+    {
+      "id": "ur20",
+      "nombre": "UR20",
+      "familia": "UR Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 20 kg para paletizado, soldadura y alimentación de máquinas.",
+      "url": "https://www.universal-robots.com/products/ur20-robot/",
+      "imagen": "https://a.storyblok.com/f/169662/3000x3000/102883592a/ur20-2022-warm50-1x1-68pct-15.png/m/944x708",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "ur20"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, soldadura y carga de máquinas",
+          "fuente": "ur20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "carga",
+          "valor": "25 kg",
+          "condicion": "Extendida, herramienta hacia abajo",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1750 mm",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "peso",
+          "valor": "64 kg",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1 mm",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "ur20"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "ur"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "UR20 paletizando en Bob's Red Mill",
+          "url": "https://www.youtube.com/watch?v=EJXEPAf86tY",
+          "tipo": "terreno",
+          "lugar": "Planta de alimentos",
+          "autor": "Universal Robots",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "ur30",
+      "nombre": "UR30",
+      "familia": "UR Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 30 kg para paletizado, soldadura y alimentación de máquinas.",
+      "url": "https://www.universal-robots.com/products/ur-series/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "ur"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, soldadura y carga de máquinas",
+          "fuente": "ur"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "fuente": "ur"
+        },
+        {
+          "clave": "carga",
+          "valor": "35 kg",
+          "condicion": "Extendida, herramienta hacia abajo",
+          "fuente": "ur"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1300 mm",
+          "fuente": "ur"
+        },
+        {
+          "clave": "peso",
+          "valor": "63.5 kg",
+          "fuente": "ur"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1 mm",
+          "fuente": "ur"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4 m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "ur"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "ur"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "ur"
+        }
+      ]
+    }
+  ]
+}

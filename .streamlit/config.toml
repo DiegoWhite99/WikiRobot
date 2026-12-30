@@ -1,0 +1,13 @@
+[server]
+address = "localhost"
+port = 8502
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+primaryColor = "#3300ff"
+font = "Montserrat, sans-serif"

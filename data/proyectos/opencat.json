@@ -1,0 +1,28 @@
+{
+  "id": "opencat",
+  "nombre": "OpenCat",
+  "repo": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
+  "clase": "robot",
+  "resumen": "Marco abierto para mascotas de cuatro patas, con Arduino y conexión a Raspberry Pi.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Ejecuta habilidades programadas; la IA se agrega con una placa adicional."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-r4",
+      "papel": "NyBoard, compatible con Arduino"
+    },
+    {
+      "id": "raspberry-pi",
+      "papel": "Cerebro opcional"
+    }
+  ],
+  "licencia_software": "MIT",
+  "guia": "https://docs.petoi.com",
+  "estado": "activo",
+  "estrellas": 5695,
+  "ultimo_push": "2026-12-25",
+  "consultado": "2026-12-30"
+}

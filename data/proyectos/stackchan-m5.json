@@ -1,0 +1,23 @@
+{
+  "id": "stackchan-m5",
+  "nombre": "StackChan (M5Stack)",
+  "repo": "https://github.com/m5stack/StackChan",
+  "clase": "robot",
+  "resumen": "Robot de escritorio con cara, dos servos y agente de IA, creado con la comunidad.",
+  "pais": "CN",
+  "agentico": {
+    "nivel": 2,
+    "evidencia": "El firmware de fábrica incluye un agente de IA."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "M5Stack CoreS3"
+    }
+  ],
+  "guia": "https://docs.m5stack.com/en/StackChan",
+  "estado": "activo",
+  "estrellas": 1711,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

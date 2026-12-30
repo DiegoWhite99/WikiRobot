@@ -1,0 +1,154 @@
+{
+  "id": "camerabotics",
+  "nombre": "Camerabotics",
+  "web": "https://camerabotics.com/",
+  "resumen": "Robots de cámara portátiles que se pueden guiar con la mano.",
+  "fuentes": {
+    "cam1300": {
+      "titulo": "CRA1300 · página oficial",
+      "url": "https://camerabotics.com/cra1300/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "cam1700": {
+      "titulo": "CRA1700 · página oficial",
+      "url": "https://camerabotics.com/cra1700/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "camerabotics-cra1300",
+      "nombre": "CRA1300",
+      "tipo": "Cámara robótica",
+      "resumen": "Robot de cámara portátil que viaja en tres cajas y se guía a mano.",
+      "url": "https://camerabotics.com/cra1300/",
+      "imagen": "https://camerabotics.com/wp-content/uploads/2025/09/Untitled-1-03-3-1024x576.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Reproduce movimientos definidos a mano, con mandos o por fotogramas clave en Lensmaster.",
+        "fuente": "cam1300"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Macro y rodaje en locación",
+          "fuente": "cam1300"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "40kg",
+          "condicion": "Robot",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "peso",
+          "valor": "43kg",
+          "condicion": "Base",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "carga",
+          "valor": "10kg",
+          "condicion": "Cámara",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1300 mm",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "2.2 m/s",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.03 mm",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "altura",
+          "valor": "2.129m",
+          "condicion": "Alcance superior desde el piso",
+          "fuente": "cam1300"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "AC100V ~ 240V; 350W típico, 680W pico",
+          "fuente": "cam1300"
+        }
+      ]
+    },
+    {
+      "id": "camerabotics-cra1700",
+      "nombre": "CRA1700",
+      "tipo": "Cámara robótica",
+      "resumen": "Versión de mayor alcance y carga para equipos de cámara pesados.",
+      "url": "https://camerabotics.com/cra1700/",
+      "imagen": "https://camerabotics.com/wp-content/uploads/2025/09/Untitled-1-02-1024x576.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Reproduce movimientos definidos a mano, con mandos o por fotogramas clave en Lensmaster.",
+        "fuente": "cam1700"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Producciones con cámara pesada",
+          "fuente": "cam1700"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "70kg",
+          "condicion": "Robot",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "peso",
+          "valor": "67kg",
+          "condicion": "Base",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "carga",
+          "valor": "20kg",
+          "condicion": "Cámara",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1700 mm",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "velocidad_camara",
+          "valor": "2.4 m/s",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.05 mm",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "altura",
+          "valor": "2.6m",
+          "condicion": "Alcance superior desde el piso",
+          "fuente": "cam1700"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "AC100V ~ 240V",
+          "fuente": "cam1700"
+        }
+      ]
+    }
+  ]
+}

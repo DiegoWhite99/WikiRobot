@@ -1,0 +1,23 @@
+{
+  "id": "roboglot",
+  "nombre": "roboglot",
+  "repo": "https://github.com/rokbenko/roboglot",
+  "clase": "software",
+  "resumen": "Capa para hablarle a cualquier robot con palabras propias.",
+  "pais": "SI",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Traduce lenguaje natural a acciones del robot."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 304,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

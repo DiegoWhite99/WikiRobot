@@ -1,0 +1,170 @@
+{
+  "id": "robotnik",
+  "nombre": "Robotnik",
+  "pais": "ES",
+  "ciudad": "Paterna, Valencia",
+  "pais_fuente": "robotnikc",
+  "web": "https://robotnik.eu/",
+  "resumen": "Robots móviles y manipuladores para inspección, logística e investigación.",
+  "fuentes": {
+    "rbwatcher": {
+      "titulo": "RB-WATCHER · página oficial",
+      "url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rbrobout": {
+      "titulo": "RB-ROBOUT · página oficial",
+      "url": "https://robotnik.eu/products/mobile-robots/rb-robout/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robotnikc": {
+      "titulo": "Robotnik · Contact",
+      "url": "https://robotnik.eu/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "robotnik-rb-watcher",
+      "nombre": "RB-WATCHER",
+      "tipo": "Vigilancia",
+      "resumen": "Robot móvil de vigilancia e inspección con cámara térmica y zoom.",
+      "url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+      "imagen": "https://robotnik.eu/wp-content/uploads/2024/02/Featured-RB-WATCHER-230509-2.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrulla y vuelve a su estación de carga; detecta vehículos y objetos.",
+        "fuente": "rbwatcher"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia",
+          "fuente": "rbwatcher"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Instalaciones",
+          "fuente": "rbwatcher"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "2,5 m/s",
+          "condicion": "Hasta",
+          "fuente": "rbwatcher"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5 h",
+          "condicion": "Hasta",
+          "fuente": "rbwatcher"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "rbwatcher"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48VDC@15Ah",
+          "fuente": "rbwatcher"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámara biespectral con giro, inclinación y zoom",
+          "fuente": "rbwatcher"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "RB-WATCHER: inspección y seguridad",
+          "url": "https://www.youtube.com/watch?v=gilezX2y_po",
+          "tipo": "demostracion",
+          "lugar": "Aparcamiento e instalaciones",
+          "autor": "RobotnikAutomation",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "robotnik-rb-robout",
+      "nombre": "RB-ROBOUT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma omnidireccional para mover hasta una tonelada en interiores.",
+      "url": "https://robotnik.eu/products/mobile-robots/rb-robout/",
+      "imagen": "https://robotnik.eu/wp-content/uploads/2022/02/Featured-RB-ROBOUT_Robotnik-220223.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo para logística interna.",
+        "fuente": "rbrobout"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Cargas pesadas en interiores",
+          "fuente": "rbrobout"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "1,1 m/s",
+          "condicion": "Hasta",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 h",
+          "condicion": "Hasta",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "carga",
+          "valor": "1.000 kg",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "carga",
+          "valor": "2.000 kg",
+          "condicion": "Opcional, cambia las medidas",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP42",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48VDC@90Ah",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "computo",
+          "valor": "CPU i7",
+          "fuente": "rbrobout"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "Omnidireccional, ruedas Mecanum",
+          "fuente": "rbrobout"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "RB-ROBOUT moviendo cargas pesadas",
+          "url": "https://www.youtube.com/watch?v=07b3PGlVRX8",
+          "tipo": "terreno",
+          "lugar": "Planta industrial",
+          "autor": "RobotnikAutomation",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

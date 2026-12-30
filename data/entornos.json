@@ -1,0 +1,68 @@
+[
+  {
+    "id": "defensa",
+    "nombre": "Defensa",
+    "icono": "🛡️",
+    "descripcion": "Desactivación de explosivos y reconocimiento. Solo información pública de producto."
+  },
+  {
+    "id": "seguridad",
+    "nombre": "Seguridad y emergencias",
+    "icono": "🚨",
+    "descripcion": "Bomberos, rescate, patrullaje y materiales peligrosos."
+  },
+  {
+    "id": "cine",
+    "nombre": "Cine y publicidad",
+    "icono": "🎬",
+    "descripcion": "Brazos de cámara para tomas precisas, rápidas y repetibles."
+  },
+  {
+    "id": "agricultura",
+    "nombre": "Agricultura",
+    "icono": "🌾",
+    "descripcion": "Siembra, desherbado, pulverización y labores de campo."
+  },
+  {
+    "id": "marketing",
+    "nombre": "Marketing y retail",
+    "icono": "🛍️",
+    "descripcion": "Recepción, promoción, ventas y espectáculos."
+  },
+  {
+    "id": "hosteleria",
+    "nombre": "Hostelería",
+    "icono": "🍽️",
+    "descripcion": "Restaurantes, hoteles y tareas de servicio."
+  },
+  {
+    "id": "logistica",
+    "nombre": "Logística e industria",
+    "icono": "🏭",
+    "descripcion": "Transporte interno, manufactura y almacenes."
+  },
+  {
+    "id": "limpieza",
+    "nombre": "Limpieza",
+    "icono": "🧹",
+    "descripcion": "Fregado, barrido y aspirado de espacios comerciales."
+  },
+  {
+    "id": "salud",
+    "nombre": "Salud",
+    "icono": "🏥",
+    "descripcion": "Entregas, orientación y desinfección en hospitales."
+  },
+  {
+    "id": "inspeccion",
+    "nombre": "Inspección",
+    "icono": "🔎",
+    "descripcion": "Plantas, energía e instalaciones industriales."
+  },
+  {
+    "id": "educacion",
+    "nombre": "Educación e investigación",
+    "icono": "🎓",
+    "descripcion": "Plataformas para aprender, investigar y desarrollar."
+  }
+]

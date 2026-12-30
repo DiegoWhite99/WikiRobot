@@ -1,0 +1,130 @@
+[
+  {
+    "codigo": "CN",
+    "nombre": "China",
+    "bandera": "🇨🇳",
+    "iso_num": 156,
+    "lat": 35.9,
+    "lon": 104.2
+  },
+  {
+    "codigo": "US",
+    "nombre": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "iso_num": 840,
+    "lat": 39.8,
+    "lon": -98.6
+  },
+  {
+    "codigo": "CA",
+    "nombre": "Canadá",
+    "bandera": "🇨🇦",
+    "iso_num": 124,
+    "lat": 56.1,
+    "lon": -106.3
+  },
+  {
+    "codigo": "IL",
+    "nombre": "Israel",
+    "bandera": "🇮🇱",
+    "iso_num": 376,
+    "lat": 31.0,
+    "lon": 34.9
+  },
+  {
+    "codigo": "FR",
+    "nombre": "Francia",
+    "bandera": "🇫🇷",
+    "iso_num": 250,
+    "lat": 46.6,
+    "lon": 2.4
+  },
+  {
+    "codigo": "GB",
+    "nombre": "Reino Unido",
+    "bandera": "🇬🇧",
+    "iso_num": 826,
+    "lat": 54.0,
+    "lon": -2.5
+  },
+  {
+    "codigo": "NL",
+    "nombre": "Países Bajos",
+    "bandera": "🇳🇱",
+    "iso_num": 528,
+    "lat": 52.2,
+    "lon": 5.3
+  },
+  {
+    "codigo": "DE",
+    "nombre": "Alemania",
+    "bandera": "🇩🇪",
+    "iso_num": 276,
+    "lat": 51.2,
+    "lon": 10.4
+  },
+  {
+    "codigo": "ES",
+    "nombre": "España",
+    "bandera": "🇪🇸",
+    "iso_num": 724,
+    "lat": 40.2,
+    "lon": -3.6
+  },
+  {
+    "codigo": "DK",
+    "nombre": "Dinamarca",
+    "bandera": "🇩🇰",
+    "iso_num": 208,
+    "lat": 56.0,
+    "lon": 9.5
+  },
+  {
+    "codigo": "BR",
+    "nombre": "Brasil",
+    "bandera": "🇧🇷",
+    "iso_num": 76,
+    "lat": -10.3,
+    "lon": -53.2
+  },
+  {
+    "codigo": "AR",
+    "nombre": "Argentina",
+    "bandera": "🇦🇷",
+    "iso_num": 32,
+    "lat": -35.4,
+    "lon": -65.2
+  },
+  {
+    "codigo": "IN",
+    "nombre": "India",
+    "bandera": "🇮🇳",
+    "iso_num": 356,
+    "lat": 22.9,
+    "lon": 79.6
+  },
+  {
+    "codigo": "PL",
+    "nombre": "Polonia",
+    "bandera": "🇵🇱",
+    "iso_num": 616,
+    "lat": 52.1,
+    "lon": 19.4
+  },
+  {
+    "codigo": "SI",
+    "nombre": "Eslovenia",
+    "bandera": "🇸🇮",
+    "iso_num": 705,
+    "lat": 46.1,
+    "lon": 14.8
+  },
+  {
+    "codigo": "SG",
+    "nombre": "Singapur",
+    "bandera": "🇸🇬",
+    "iso_num": 702,
+    "lat": 1.35,
+    "lon": 103.8
+  }
+]

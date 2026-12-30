@@ -1,0 +1,1857 @@
+{
+  "id": "agibot",
+  "nombre": "AgiBot",
+  "pais": "CN",
+  "ciudad": "Shanghái",
+  "pais_fuente": "agibot-about",
+  "web": "https://agibot.com/",
+  "resumen": "Fabricante de robots de propósito general: humanoides, cuadrúpedos, manipuladores con ruedas y limpieza comercial.",
+  "contacto": "Formulario y chat en agibot.com",
+  "fuentes": {
+    "agibot-A2_Ultra": {
+      "titulo": "AGIBOT A2 Ultra · página oficial",
+      "url": "https://agibot.com/products/A2_Ultra",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-A2_W": {
+      "titulo": "AGIBOT G1 MAX · página oficial",
+      "url": "https://agibot.com/products/A2_W",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-A3": {
+      "titulo": "AGIBOT A3 · página oficial",
+      "url": "https://agibot.com/products/A3",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-A3Ultra": {
+      "titulo": "AGIBOT A3 Ultra · página oficial",
+      "url": "https://agibot.com/products/A3Ultra",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-X2": {
+      "titulo": "AGIBOT X2 · página oficial",
+      "url": "https://agibot.com/products/X2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-X1": {
+      "titulo": "AGIBOT X1 · página oficial",
+      "url": "https://agibot.com/products/X1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-G1": {
+      "titulo": "AGIBOT G1 · página oficial",
+      "url": "https://agibot.com/products/G1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-G2": {
+      "titulo": "AGIBOT G2 · página oficial",
+      "url": "https://agibot.com/products/G2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-C5": {
+      "titulo": "AGIBOT C5 · página oficial",
+      "url": "https://agibot.com/products/C5",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-D1_Pro": {
+      "titulo": "AGIBOT D1 Pro/Edu · página oficial",
+      "url": "https://agibot.com/products/D1_Pro",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-D1Ultra": {
+      "titulo": "AGIBOT D1 Ultra · página oficial",
+      "url": "https://agibot.com/products/D1Ultra",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-D1_Max": {
+      "titulo": "AGIBOT D1 Max · página oficial",
+      "url": "https://agibot.com/products/D1_Max",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-D1_MaxPro": {
+      "titulo": "AGIBOT D1 MaxPro · página oficial",
+      "url": "https://agibot.com/products/D1_MaxPro",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agibot-about": {
+      "titulo": "AgiBot · About Us",
+      "url": "https://agibot.com/about",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "País según la razón social del pie de página: AGIBOT Innovation (Shanghai) Technology Co., Ltd."
+    },
+    "img-a3u": {
+      "titulo": "AGIBOT A3 Ultra · lámina de componentes",
+      "url": "https://agibot.com/products/A3Ultra",
+      "tipo": "imagen",
+      "consultado": "2026-12-30",
+      "nota": "Transcrito a mano de la imagen que publica el fabricante."
+    },
+    "img-d1max": {
+      "titulo": "AGIBOT D1 Max · tabla de especificaciones",
+      "url": "https://agibot.com/products/D1_Max",
+      "tipo": "imagen",
+      "consultado": "2026-12-30",
+      "nota": "Transcrito a mano de la imagen que publica el fabricante."
+    },
+    "img-d1maxpro": {
+      "titulo": "AGIBOT D1 MaxPro · tabla de especificaciones",
+      "url": "https://agibot.com/products/D1_MaxPro",
+      "tipo": "imagen",
+      "consultado": "2026-12-30",
+      "nota": "Transcrito a mano de la imagen que publica el fabricante."
+    }
+  },
+  "robots": [
+    {
+      "id": "agibot-a2-ultra",
+      "nombre": "A2 Ultra",
+      "familia": "A2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de tamaño real para guiar en salas de exhibición, eventos y atención al público.",
+      "url": "https://agibot.com/products/A2_Ultra",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A2_Ultra/banner.jpg",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "La base de conocimiento, la palabra de activación, la personalidad y la voz se pueden personalizar; navega de forma autónoma.",
+        "fuente": "agibot-A2_Ultra"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Guía de salas de exhibición y espectáculos",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "id": "educacion",
+          "uso": "Desarrollo secundario",
+          "fuente": "agibot-A2_Ultra"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "169cm（H） 75cm（W） 30cm（L）",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "altura",
+          "valor": "169cm",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "peso",
+          "valor": "≈69kg",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "gdl",
+          "valor": "40",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "Max 1.2m/s",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "270N·m",
+          "condicion": "Rodilla, pico",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "≈2kg",
+          "condicion": "Carga máxima del brazo",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3h",
+          "condicion": "De pie",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "1.5h+",
+          "condicion": "Caminando",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "bateria",
+          "valor": "14.4Ah",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2h",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "110V-220V",
+          "condicion": "Entrada del cargador",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "computo",
+          "valor": "16-core high-performance CPU + NVIDIA Jetson Orin 64G",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi、4G/5G",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "manos",
+          "valor": "6-DOF Dexterous Hand",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR, cámara RGB-D, cámara RGB y cámara ojo de pez",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "audio",
+          "valor": "Array Microphone, altavoz",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "Facial screen with expression display",
+          "fuente": "agibot-A2_Ultra"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "A2 Ultra: presentación y pruebas de resistencia",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A2_Ultra/A2Ultra_Video-en.mp4",
+          "tipo": "terreno",
+          "lugar": "Oficina y pruebas de durabilidad en exterior, con calor y conos sobre asfalto",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-a2-lite",
+      "nombre": "A2 LITE",
+      "familia": "A2",
+      "tipo": "Humanoide",
+      "resumen": "Versión sencilla del A2 para coreografías y espectáculos, sin cámaras ni manos.",
+      "url": "https://agibot.com/products/A2_Ultra",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A2_Ultra/banner.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La tabla oficial no incluye cámaras, LiDAR ni micrófono; se maneja con control remoto y admite coreografías.",
+        "fuente": "agibot-A2_Ultra"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Espectáculos y coreografías",
+          "fuente": "agibot-A2_Ultra"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "169cm（H） 75cm（W） 30cm（L）",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "altura",
+          "valor": "169cm",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "peso",
+          "valor": "≈64kg",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "gdl",
+          "valor": "23",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "Max 0.8m/s",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "270N·m",
+          "condicion": "Rodilla, pico",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "≈2kg",
+          "condicion": "Carga máxima del brazo",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4.5h",
+          "condicion": "De pie",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "1.5h+",
+          "condicion": "Caminando",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "bateria",
+          "valor": "14.4Ah",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2h",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "110V-220V",
+          "condicion": "Entrada del cargador",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "computo",
+          "valor": "16-core high-performance CPU",
+          "fuente": "agibot-A2_Ultra"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi",
+          "fuente": "agibot-A2_Ultra"
+        }
+      ]
+    },
+    {
+      "id": "agibot-a3",
+      "nombre": "A3",
+      "familia": "A3",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide ligero pensado para el escenario: espectáculos, eventos y grupos sincronizados.",
+      "url": "https://agibot.com/products/A3",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A3/A3_One_img.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Combina voz, tacto en los hombros e interacción multimodal; las coreografías se crean con LinkCraft.",
+        "fuente": "agibot-A3"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Espectáculos comerciales y entretenimiento",
+          "fuente": "agibot-A3"
+        },
+        {
+          "id": "educacion",
+          "uso": "Investigación en IA corporal",
+          "fuente": "agibot-A3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "173 cm",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "peso",
+          "valor": "55 kg",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 h",
+          "condicion": "Máxima",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Dual battery packs · 1152 Wh · Full-tab cells",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "precision",
+          "valor": "＜±10 cm",
+          "condicion": "UWB, una unidad",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Dual-module 5G with dual-SIM support",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "material",
+          "valor": "Aleación de magnesio, aleación de titanio y TPU",
+          "fuente": "agibot-A3"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Interfaces abiertas para desarrollo secundario",
+          "fuente": "agibot-A3"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AGIBOT A3: presentación",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A3/video/20260209-101650.mp4",
+          "tipo": "demostracion",
+          "autor": "AgiBot",
+          "oficial": true
+        },
+        {
+          "titulo": "Cambio rápido de batería",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/A3/video/2026.03.3002.mp4",
+          "tipo": "demostracion",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-a3-ultra",
+      "nombre": "A3 Ultra",
+      "familia": "A3",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para operar todo el día en recepción, visitas guiadas y puntos de venta.",
+      "url": "https://agibot.com/products/A3Ultra",
+      "imagen": "https://cms-tos.agibot.com/image/2026/11/a3-ultra-hero-c5b8cc6b6ced5dff.jpg",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "El fabricante anuncia operación autónoma 24/7, fusión de percepción y control y autoaprendizaje con pocos ejemplos.",
+        "fuente": "agibot-A3Ultra"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción, visitas guiadas y venta",
+          "fuente": "agibot-A3Ultra"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "7 DoF",
+          "condicion": "Por brazo",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6 DoF",
+          "condicion": "Por pierna",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "gdl",
+          "valor": "3 DoF",
+          "condicion": "Cintura",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "manos",
+          "valor": "OmniHand (Up to 21 DoF)",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "tops",
+          "valor": "700TOPS",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, cámara binocular, RGB-D en pecho y cadera, y cámaras ojo de pez laterales y trasera",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Dual Battery Compartments",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "material",
+          "valor": "Hybrid Magnesium Alloy & Proprietary Carbon Fiber-Reinforced Nylon Structure",
+          "fuente": "img-a3u"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Global 5G Connectivity",
+          "fuente": "agibot-A3Ultra"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "A3 Ultra atendiendo en espacios comerciales",
+          "url": "https://cms-tos.agibot.com/editorial/en/a3-ultra-hero-20261106/d7625ccbf2e13571-hero-h264.mp4",
+          "tipo": "demostracion",
+          "lugar": "Tienda y concesionario, en una puesta en escena del fabricante",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-x2-neo",
+      "nombre": "X2 Neo",
+      "familia": "X2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide compacto para interacción y espectáculos, sin desarrollo secundario.",
+      "url": "https://agibot.com/products/X2",
+      "imagen": "https://cms-tos.agibot.com/content/x2-refresh-20261111/e2d4ac06c35d26b7d4267951.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "La página describe al X2 como expresivo al conversar y activado por voz.",
+        "fuente": "agibot-X2"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Interacción y espectáculos",
+          "fuente": "agibot-X2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1310 × 460 × 210 mm",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "altura",
+          "valor": "~1.31 m",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "peso",
+          "valor": "~35 kg",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "30",
+          "condicion": "Cuerpo",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima en laboratorio",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "≤0.8 m/s",
+          "condicion": "Habitual",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "120 N·m",
+          "condicion": "Rodilla, pico",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "alcance",
+          "valor": "558 mm",
+          "condicion": "Sin efector final",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "Up to 3 kg",
+          "condicion": "En posturas concretas",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "≤1 kg",
+          "condicion": "En todo el rango de movimiento",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "−10°C to 40°C",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "~2 h",
+          "condicion": "Caminando a 0,5 m/s",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "bateria",
+          "valor": "~500 Wh",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "≤1.5 h",
+          "condicion": "10%–100%",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "sensores",
+          "valor": "RGB camera for interaction",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi, Bluetooth, 4G/5G module",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "computo",
+          "valor": "RK3588 ×2",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "No disponible en esta versión",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "garantia",
+          "valor": "8 months",
+          "fuente": "agibot-X2"
+        }
+      ]
+    },
+    {
+      "id": "agibot-x2-ultra",
+      "nombre": "X2 Ultra",
+      "familia": "X2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide compacto con visión estéreo, LiDAR y módulo de IA para investigación y desarrollo.",
+      "url": "https://agibot.com/products/X2",
+      "imagen": "https://cms-tos.agibot.com/content/x2-refresh-20261111/e2d4ac06c35d26b7d4267951.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Usa pistas visuales y de voz para identificar quién habla, y la percepción guía el movimiento.",
+        "fuente": "agibot-X2"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y educación",
+          "fuente": "agibot-X2"
+        },
+        {
+          "id": "marketing",
+          "uso": "Interacción y espectáculos",
+          "fuente": "agibot-X2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1310 × 460 × 210 mm",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "altura",
+          "valor": "~1.31 m",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "peso",
+          "valor": "~39 kg",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "31",
+          "condicion": "Cuerpo",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima en laboratorio",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "≤0.8 m/s",
+          "condicion": "Habitual",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "120 N·m",
+          "condicion": "Rodilla, pico",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "alcance",
+          "valor": "558 mm",
+          "condicion": "Sin efector final",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "Up to 3 kg",
+          "condicion": "En posturas concretas",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "≤1 kg",
+          "condicion": "En todo el rango de movimiento",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "−10°C to 40°C",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "~2 h",
+          "condicion": "Caminando a 0,5 m/s",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "bateria",
+          "valor": "~500 Wh",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "≤1.5 h",
+          "condicion": "10%–100%",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "sensores",
+          "valor": "RGB, RGB estéreo, RGB-D, cámara trasera y LiDAR",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi, Bluetooth, 4G/5G module",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "computo",
+          "valor": "RK3588 ×2 + NVIDIA Jetson Orin NX 16GB",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Compatible; las interfaces dependen de la versión entregada",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "garantia",
+          "valor": "18 months",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "tops",
+          "valor": "157 TOPS",
+          "fuente": "agibot-X2"
+        },
+        {
+          "clave": "manos",
+          "valor": "Opcional: 10 active + 6 passive DOF",
+          "fuente": "agibot-X2"
+        }
+      ]
+    },
+    {
+      "id": "agibot-x1",
+      "nombre": "X1",
+      "familia": "X1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide modular con diseño abierto: el fabricante lo presenta como robot de código abierto.",
+      "url": "https://agibot.com/products/X1",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/prolx1-banner-img.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La página ofrece el robot como plataforma abierta de hardware y software; no describe autonomía de fábrica.",
+        "fuente": "agibot-X1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Plataforma abierta de desarrollo",
+          "fuente": "agibot-X1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "130 cm",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "peso",
+          "valor": "33kg",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "34DoF",
+          "condicion": "Activos",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1m/s",
+          "condicion": "Máxima caminando",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "0.5kg",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2h",
+          "fuente": "agibot-X1"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Full-Stack Open-Source Robot",
+          "fuente": "agibot-X1"
+        }
+      ]
+    },
+    {
+      "id": "agibot-g1",
+      "nombre": "G1",
+      "familia": "G",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot de dos brazos con ruedas para recoger datos y ejecutar modelos de IA.",
+      "url": "https://agibot.com/products/G1",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/pro-A2D/proA2DOne-img.png",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Diseñado para «data collection and model inference»: recoge datos por teleoperación y ejecuta modelos.",
+        "fuente": "agibot-G1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Recolección de datos y modelos",
+          "fuente": "agibot-G1"
+        },
+        {
+          "id": "logistica",
+          "uso": "Tareas industriales y comerciales",
+          "fuente": "agibot-G1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "130 ~ 180cm",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "peso",
+          "valor": "150kg",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "20 DoF",
+          "condicion": "Sin efector final",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg",
+          "condicion": "Operación continua con un brazo",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20 mm",
+          "condicion": "Obstáculo que supera la base",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "manos",
+          "valor": "6 DoF（Can Replaced with Two-finger Gripper）",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "sensores",
+          "valor": "RGBD Camera*3 & Fisheye*5",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "computo",
+          "valor": "Jetson AGX Orin 64GB",
+          "fuente": "agibot-G1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4h+",
+          "fuente": "agibot-G1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "G1 manipulando objetos en una mesa",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/pro-A2D/proA2DTwo-video1.mp4",
+          "tipo": "demostracion",
+          "lugar": "Entornos domésticos de prueba",
+          "autor": "AgiBot",
+          "oficial": true
+        },
+        {
+          "titulo": "Recolección de datos con G1",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/pro-A2D/proA2DTwo-video2.mp4",
+          "tipo": "demostracion",
+          "lugar": "Centro de recolección de datos",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-g1-max",
+      "nombre": "G1 MAX",
+      "familia": "G",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot industrial de dos brazos con ruedas para agarrar, colocar, transportar y conectar piezas.",
+      "url": "https://agibot.com/products/A2_W",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/proA2WTwo-img.png",
+      "nota": "La dirección oficial usa el código A2_W, pero la página presenta el robot como G1 MAX.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Sus algoritmos de inteligencia corporal hacen reconocimiento, estimación de postura y toma de decisiones en tiempo real.",
+        "fuente": "agibot-A2_W"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga y descarga, conexión de terminales y transporte",
+          "fuente": "agibot-A2_W"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "770(L)*620(W)*1630(H) mm",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "altura",
+          "valor": "1630 mm",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "peso",
+          "valor": "230kg",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "gdl",
+          "valor": "22",
+          "condicion": "Todo el cuerpo",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "5kg",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2m",
+          "condicion": "Altura de operación: 0-2m",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5h",
+          "condicion": "Con cambio de batería en caliente",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "bateria",
+          "valor": "2kWh",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2h",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-45℃",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "computo",
+          "valor": "275T",
+          "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR 360°, 4 sensores de visión con IA y 2 sensores de fuerza de seis ejes",
+          "fuente": "agibot-A2_W"
+        }
+      ]
+    },
+    {
+      "id": "agibot-g2",
+      "nombre": "G2",
+      "familia": "G",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot industrial interactivo para ensamblaje de precisión con control de fuerza.",
+      "url": "https://agibot.com/products/G2",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/G2/banner.jpg",
+      "nota": "La página oficial publica muy pocas cifras.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Se presenta como robot de operación con inteligencia corporal, con aprendizaje por refuerzo (Genie RL) y conversación con varias personas.",
+        "fuente": "agibot-G2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Ensamblaje de precisión",
+          "fuente": "agibot-G2"
+        },
+        {
+          "id": "marketing",
+          "uso": "Interacción con el público",
+          "fuente": "agibot-G2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "proteccion",
+          "valor": "IP42",
+          "fuente": "agibot-G2"
+        },
+        {
+          "clave": "precision",
+          "valor": "Sub-Millimeter Precision Assembly",
+          "fuente": "agibot-G2"
+        }
+      ]
+    },
+    {
+      "id": "agibot-c5",
+      "nombre": "C5",
+      "familia": "C",
+      "tipo": "Limpieza",
+      "resumen": "Robot que barre, friega y pasa la mopa en espacios medianos y grandes, con estación automática.",
+      "url": "https://agibot.com/products/C5",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/cleanbanner-img.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma con fusión de láser y visión, carga y recambio de agua automáticos.",
+        "fuente": "agibot-C5"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Centros comerciales, aeropuertos, fábricas, hoteles y hospitales",
+          "fuente": "agibot-C5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "550 mm",
+          "fuente": "agibot-C5"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1980 ㎡/h",
+          "condicion": "Máximo",
+          "fuente": "agibot-C5"
+        },
+        {
+          "clave": "depositos",
+          "valor": "90 L",
+          "fuente": "agibot-C5"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 h",
+          "condicion": "Fregado",
+          "fuente": "agibot-C5"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Estación de carga, llenado y drenaje: 520 (L) * 310 (W) * 1038 (H) mm",
+          "fuente": "agibot-C5"
+        }
+      ]
+    },
+    {
+      "id": "agibot-d1-pro",
+      "nombre": "D1 Pro",
+      "familia": "D1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo compacto para entretenimiento y demostraciones.",
+      "url": "https://agibot.com/products/D1_Pro",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/D1_Edu/banner.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja con control de mano; la tabla indica que no admite desarrollo secundario.",
+        "fuente": "agibot-D1_Pro"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Entretenimiento",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "id": "educacion",
+          "uso": "Demostraciones",
+          "fuente": "agibot-D1_Pro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "Approx. 635mm × 360mm × 420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "Approx. 675mm × 435mm × 145mm",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "altura",
+          "valor": "420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "peso",
+          "valor": "15.5kg",
+          "condicion": "Con batería",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0℃~40℃",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "Approx. 1 hour",
+          "condicion": "10% a 90%",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "1-2h",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "distancia",
+          "valor": "6km ± 1km",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.5m/s",
+          "condicion": "Máxima",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "carga",
+          "valor": "5kg",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "escalon",
+          "valor": "16cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40°",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "salto",
+          "valor": "35cm",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "48N·m",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Nominal 4.6Ah, Voltage 43.2V",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "computo",
+          "valor": "8-core high-performance CPU",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "garantia",
+          "valor": "1 year",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminum alloy + High-strength engineering plastic",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Not supported",
+          "fuente": "agibot-D1_Pro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "D1 Pro en exterior y escaleras",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/video/products/D1Pro/1.mp4",
+          "tipo": "terreno",
+          "lugar": "Parque con aviones y rampas de madera",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-d1-edu",
+      "nombre": "D1 Edu",
+      "familia": "D1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo compacto con puertos de expansión y desarrollo secundario para educación.",
+      "url": "https://agibot.com/products/D1_Pro",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/D1_Edu/D1Edu_One-bj2.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja con control de mano; la autonomía depende de lo que programe el usuario.",
+        "fuente": "agibot-D1_Pro"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y educación",
+          "fuente": "agibot-D1_Pro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "Approx. 635mm × 360mm × 420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "Approx. 675mm × 435mm × 145mm",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "altura",
+          "valor": "420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "peso",
+          "valor": "15.5kg",
+          "condicion": "Con batería",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0℃~40℃",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "Approx. 1 hour",
+          "condicion": "10% a 90%",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "1-2h",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "distancia",
+          "valor": "6km ± 1km",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.5m/s",
+          "condicion": "Máxima",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "carga",
+          "valor": "5kg",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "escalon",
+          "valor": "16cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40°",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "salto",
+          "valor": "35cm",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "48N·m",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Nominal 4.6Ah, Voltage 43.2V",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "computo",
+          "valor": "8-core high-performance CPU",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "garantia",
+          "valor": "1 year",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminum alloy + High-strength engineering plastic",
+          "fuente": "agibot-D1_Pro"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Supported: Ethernet, USB, Power Port, SBUS Port, UART Port",
+          "fuente": "agibot-D1_Pro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "D1 Pro en exterior y escaleras",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/video/products/D1Pro/1.mp4",
+          "tipo": "terreno",
+          "lugar": "Parque con aviones y rampas de madera",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-d1-ultra",
+      "nombre": "D1 Ultra",
+      "familia": "D1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo compacto de uso industrial para patrullaje, inspección y rescate.",
+      "url": "https://agibot.com/products/D1Ultra",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/D1Ultra/proD1-banner.jpg",
+      "nota": "El fabricante no publica peso, batería, tiempo de carga ni precio. También anuncia 200 h de operación estable en ambientes extremos.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El control de marcha usa aprendizaje por refuerzo, pero el seguimiento inteligente «requiere desarrollo secundario del usuario».",
+        "fuente": "agibot-D1Ultra"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Rescate y patrullaje",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Inspección industrial",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "id": "educacion",
+          "uso": "Investigación, educación y entretenimiento",
+          "fuente": "agibot-D1Ultra"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "630mm × 360mm × 420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "670mm × 435mm × 145mm",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "altura",
+          "valor": "420mm",
+          "condicion": "De pie",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.7m/s",
+          "condicion": "Máxima",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "carga",
+          "valor": "5kg",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "distancia",
+          "valor": "6 ± 1 km",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "About 48N·m",
+          "condicion": "Pico",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40°",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "escalon",
+          "valor": "16cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "salto",
+          "valor": "35cm",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "3D radar, depth camera, RTK, 4G module, image transmission module, follow-up module, application layer loading, etc.",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK abierto y modelo URDF para Isaac Sim y Mujoco",
+          "fuente": "agibot-D1Ultra"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Ethernet port, USB port, power port, SBUS port, UART port",
+          "fuente": "agibot-D1Ultra"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "D1 Ultra: cuadrúpedo industrial compacto para distintos escenarios",
+          "url": "https://www.youtube.com/watch?v=DzInhiBbpwo",
+          "tipo": "terreno",
+          "lugar": "Paseo costero y vía exterior",
+          "autor": "AGIBOT",
+          "oficial": true
+        },
+        {
+          "titulo": "D1 Ultra en terreno abierto (formato HEVC: algunos navegadores no lo muestran)",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/D1Ultra/D1Ultra-video.mp4",
+          "tipo": "terreno",
+          "lugar": "Pastizal, campo abierto y ruinas",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-d1-max",
+      "nombre": "D1 Max",
+      "familia": "D1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo con ruedas que cambia entre rodar y caminar, para inspección y carga.",
+      "url": "https://agibot.com/products/D1_Max",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/products/D1Max/proD1Max-banner.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La estación de carga autónoma es opcional y cambia de modo rueda a pata según el terreno.",
+        "fuente": "agibot-D1_Max"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Plantas de tratamiento de agua",
+          "fuente": "agibot-D1_Max"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Terreno complejo",
+          "fuente": "agibot-D1_Max"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "930mm × 480mm × 585mm",
+          "condicion": "De pie",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "930mm × 630mm × 200mm",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "altura",
+          "valor": "585mm",
+          "condicion": "De pie",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "peso",
+          "valor": "41kg",
+          "condicion": "Con batería",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "gdl",
+          "valor": "12+4dof",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20℃~55℃",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "bateria",
+          "valor": "54V, 504.9Wh × 2, dual batteries, supports hot swap",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "<1.5h",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5 ± 0.5h",
+          "condicion": "Sin carga",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.5 ± 0.5h",
+          "condicion": "Carga completa",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "distancia",
+          "valor": "29 ± 1km",
+          "condicion": "Sin carga",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "distancia",
+          "valor": "18 ± 1km",
+          "condicion": "Carga completa",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "tops",
+          "valor": "100–157 TOPS",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Orin NX 16GB",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6m/s",
+          "condicion": "Máxima",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "carga",
+          "valor": "25kg",
+          "condicion": "Nominal",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "escalon",
+          "valor": "25cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "escalon",
+          "valor": "80cm",
+          "condicion": "Obstáculo máximo",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45°",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "150N·m",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "sensores",
+          "valor": "2 LiDAR de 96 canales, 2 cámaras FPV de 8 MP, IMU, GNSS RTK y 2 ultrasonidos",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, CAD 3D y URDF",
+          "fuente": "img-d1max"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 5.0, Bluetooth 5.0",
+          "fuente": "img-d1max"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "D1 Max: obstáculos e inspección de planta de agua",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/video/products/D1Max/1.mp4",
+          "tipo": "terreno",
+          "lugar": "Planta de tratamiento de agua, bosque y pista de pruebas",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "agibot-d1-maxpro",
+      "nombre": "D1 MaxPro",
+      "familia": "D1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo de carga pesada para inspección, vigilancia y logística en exteriores.",
+      "url": "https://agibot.com/products/D1_MaxPro",
+      "imagen": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/images/products/D1MaxPro/D1MaxPro-banner.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "El fabricante anuncia navegación autónoma y planificación de rutas como opción.",
+        "fuente": "agibot-D1_MaxPro"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección en exteriores",
+          "fuente": "agibot-D1_MaxPro"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia",
+          "fuente": "agibot-D1_MaxPro"
+        },
+        {
+          "id": "logistica",
+          "uso": "Transporte de material",
+          "fuente": "agibot-D1_MaxPro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1270mm × 520mm × 730mm",
+          "condicion": "De pie",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "1360mm × 570mm × 300mm",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "altura",
+          "valor": "730mm",
+          "condicion": "De pie",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "peso",
+          "valor": "68kg",
+          "condicion": "Con batería",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "gdl",
+          "valor": "12 DoF",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20℃ to 55℃",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "tops",
+          "valor": "117 TOPS",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Rated capacity 45 ± 1 Ah",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "Approx. 4.5 hours",
+          "condicion": "10% a 90%",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5.5 hours",
+          "condicion": "Sin carga",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 hours or more",
+          "condicion": "Con 50 kg",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "distancia",
+          "valor": "21±1 km",
+          "condicion": "Sin carga",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "distancia",
+          "valor": "11±1 km",
+          "condicion": "Carga completa",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3m/s",
+          "condicion": "Laboratorio; el producto se limita a 2 m/s",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.2m/s",
+          "condicion": "Marcha continua",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "carga",
+          "valor": "50kg",
+          "condicion": "Nominal",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "escalon",
+          "valor": "30cm",
+          "condicion": "Escaleras continuas",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45°",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "300N•m",
+          "condicion": "Limitado por software a 180 N·m",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR de 96 canales, 2 cámaras gran angular de 2 MP e IMU",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK por TCP y ROS, para X86 y ARM",
+          "fuente": "img-d1maxpro"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6.0, Bluetooth 5.2; optional 4G module",
+          "fuente": "img-d1maxpro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "D1 MaxPro: carga y vigilancia",
+          "url": "https://cms-tos.agibot.com/legacy/agibot-en/en/public/static/index/en/video/products/D1MaxPro/1.mp4",
+          "tipo": "terreno",
+          "lugar": "Nave industrial, calle mojada y zona comercial de noche",
+          "autor": "AgiBot",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

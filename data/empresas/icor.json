@@ -1,0 +1,126 @@
+{
+  "id": "icor",
+  "nombre": "ICOR Technology",
+  "pais": "CA",
+  "ciudad": "Ottawa, Ontario",
+  "pais_fuente": "icorc",
+  "web": "https://icortechnology.com/",
+  "resumen": "Robots y equipos para desactivación de explosivos y equipos tácticos.",
+  "fuentes": {
+    "icor": {
+      "titulo": "CALIBER MK4 · página oficial",
+      "url": "https://icortechnology.com/robots/caliber-mk4/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "icorc": {
+      "titulo": "ICOR Technology · Contact",
+      "url": "https://icortechnology.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "icor-caliber-mk4",
+      "nombre": "CALIBER MK4",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot grande para explosivos, con garra de rotación continua y gran capacidad de arrastre.",
+      "url": "https://icortechnology.com/robots/caliber-mk4/",
+      "imagen": "https://icortechnology.com/wp-content/uploads/2016/09/icor_caliber-mk4-2016_6.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador desde una unidad de mando con dos pantallas.",
+        "fuente": "icor"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Desactivación de explosivos",
+          "fuente": "icor"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Vehículos y paquetes sospechosos",
+          "fuente": "icor"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "140cm x 75cm x 87 cm",
+          "condicion": "Largo, ancho y alto plegado",
+          "fuente": "icor"
+        },
+        {
+          "clave": "altura",
+          "valor": "87 cm",
+          "condicion": "Plegado",
+          "fuente": "icor"
+        },
+        {
+          "clave": "peso",
+          "valor": "770 lbs (350 kg)",
+          "condicion": "Con baterías",
+          "fuente": "icor"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2-5 hours",
+          "condicion": "Según la misión",
+          "fuente": "icor"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "40°",
+          "condicion": "Escaleras",
+          "fuente": "icor"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "200 lbs (90 kg)",
+          "condicion": "Brazo recogido",
+          "fuente": "icor"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "100 lbs (45 kg)",
+          "condicion": "Brazo extendido con estabilizadores",
+          "fuente": "icor"
+        },
+        {
+          "clave": "alcance",
+          "valor": "218 cm",
+          "condicion": "Horizontal desde el chasis",
+          "fuente": "icor"
+        },
+        {
+          "clave": "alcance",
+          "valor": "287 cm",
+          "condicion": "Vertical",
+          "fuente": "icor"
+        },
+        {
+          "clave": "bateria",
+          "valor": "26 Ah, 48V, plomo-ácido",
+          "fuente": "icor"
+        },
+        {
+          "clave": "manos",
+          "valor": "Apertura de garra: 30 cm",
+          "fuente": "icor"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "CALIBER MK4: capacidades",
+          "url": "https://www.youtube.com/watch?v=uee6HZOx2II",
+          "tipo": "demostracion",
+          "lugar": "Pruebas en exterior y en instalaciones",
+          "autor": "ICOR Technology Inc.",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

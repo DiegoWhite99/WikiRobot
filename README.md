@@ -1,0 +1,65 @@
+# WikiRobot
+
+Biblioteca de robots para consultar, comparar y ver en acción: fichas técnicas con la fuente de cada dato, videos en
+terreno real, clasificación por entorno de uso y un laboratorio de proyectos open source para ESP32, Arduino, Raspberry Pi
+y Jetson.
+
+## Usarla
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run app.py        # abre http://localhost:8502
+```
+
+La base se compila sola la primera vez y cada vez que cambian los datos.
+
+## Cómo funciona
+
+`data/*.json` (fuente de verdad) → `construir` valida → `wikirobot.db` (SQLite, no se sube) → `app.py`
+
+| Ruta | Qué hay |
+|---|---|
+| `data/empresas/<id>.json` | Empresa, sus robots, datos técnicos, entornos, videos y fuentes |
+| `data/proyectos/<id>.json` | Proyectos open source |
+| `data/{entornos,placas,paises}.json` | Listas de referencia |
+| `estado/` | Huella de cada página revisada y estado de los enlaces |
+| `wikirobot/` | Validación, consultas, exportación, guía con IA y actualizador |
+
+```bash
+python -m wikirobot construir                    # valida y compila
+python -m wikirobot estado                       # cuántos robots, datos y videos hay
+python -m wikirobot enlaces [--todos]            # revisa páginas, imágenes y videos
+python -m wikirobot actualizar --simular         # revisa las fuentes sin escribir nada
+python -m wikirobot exportar carpeta             # Markdown para NotebookLM
+python -m pytest -q                              # requiere requirements-dev.txt
+```
+
+## Reglas de los datos
+
+- El valor se copia **tal como lo publica el fabricante**; la conversión de unidades va aparte.
+- Cada dato lleva su fuente y fecha. Lo que falta se muestra como «No publicado»: no se estima.
+- Si dos fuentes se contradicen, se guardan las dos.
+- El país es el de la sede de la empresa, con fuente. Si su página no lo dice, queda «Sin confirmar».
+- **Nivel agéntico** (0 programado, 1 autónomo, 2 conversa con IA, 3 percibe, decide y actúa): se asigna con lo que declara
+  el fabricante, y se guarda la evidencia.
+- **Videos**: `terreno` solo si se ve el robot trabajando en un lugar real, y hay que decir cuál. Lo demás es `demostracion`
+  o `animacion`. Se indica si lo publicó un tercero.
+- En defensa solo hay información pública de producto.
+
+## Agregar un robot
+
+Edita el archivo de su empresa en `data/empresas/` (o crea uno con el mismo formato) y ejecuta `construir`. Si falta una
+fuente o un entorno no existe, dice exactamente qué corregir.
+
+## Actualización automática
+
+Cada lunes, GitHub Actions revisa las páginas y abre un Pull Request. La IA solo propone: un valor entra si aparece
+literalmente en la página y el anterior ya no está. Se respeta `robots.txt`, y los sitios que bloquean la lectura
+automática se revisan a mano. La configuración está al inicio de `.github/workflows/actualizar.yml`.
+
+## Claves (opcionales)
+
+Copia `.env.example` a `.env`. La app funciona sin ninguna.
+
+- `GROQ_API_KEY`: solo para el actualizador. En la guía con IA cada visitante usa la suya, que vive en su sesión.
+- `NOTEBOOKLM_URL`: enlace a un cuaderno público, para mostrar el botón «Preguntar en el cuaderno».

@@ -1,0 +1,27 @@
+{
+  "id": "om1",
+  "nombre": "OM1",
+  "repo": "https://github.com/OpenMind/OM1",
+  "clase": "software",
+  "resumen": "Entorno para agentes multimodales en robots. El equipo dejó de desarrollarlo en noviembre de 2026.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Une cámara, voz y modelo de lenguaje para decidir acciones."
+  },
+  "placas": [
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Compatible"
+    },
+    {
+      "id": "jetson-thor",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "MIT",
+  "estado": "archivado",
+  "estrellas": 2961,
+  "ultimo_push": "2026-11-14",
+  "consultado": "2026-12-30"
+}

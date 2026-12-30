@@ -1,0 +1,69 @@
+{
+  "id": "aethon",
+  "nombre": "ST Engineering Aethon",
+  "pais": "US",
+  "ciudad": "Pittsburgh, Pensilvania",
+  "pais_fuente": "aeth1",
+  "web": "https://aethon.com/",
+  "resumen": "Robots móviles de transporte para hospitales y hoteles.",
+  "fuentes": {
+    "aethon": {
+      "titulo": "Aethon · página oficial",
+      "url": "https://aethon.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "aeth1": {
+      "titulo": "Aethon · Contact",
+      "url": "https://aethon.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "aethon-tug",
+      "nombre": "TUG",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot que transporta medicinas, comida y ropa dentro del hospital.",
+      "url": "https://aethon.com/",
+      "imagen": "https://cdn.aethon.com/wp-content/uploads/2026/07/AethonT3andZenaRx-1024x529.png",
+      "nota": "El fabricante no publica cifras técnicas en su página.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo que recorre pasillos y ascensores.",
+        "fuente": "aethon"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Transporte interno en hospitales",
+          "fuente": "aethon"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Hoteles",
+          "fuente": "aethon"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Robots de Aethon en Mercy Hospital",
+          "url": "https://www.youtube.com/watch?v=AVv6TqbNApA",
+          "tipo": "terreno",
+          "lugar": "Hospital Mercy",
+          "autor": "ST Engineering, Aethon",
+          "oficial": true
+        },
+        {
+          "titulo": "TUG en Kwong Wai Shiu Hospital",
+          "url": "https://www.youtube.com/watch?v=9ODcaQn316M",
+          "tipo": "terreno",
+          "lugar": "Hospital en Singapur",
+          "autor": "ST Engineering",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

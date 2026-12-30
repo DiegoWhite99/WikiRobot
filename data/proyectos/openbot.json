@@ -1,0 +1,23 @@
+{
+  "id": "openbot",
+  "nombre": "OpenBot",
+  "repo": "https://github.com/ob-f/OpenBot",
+  "clase": "robot",
+  "resumen": "Convierte un teléfono Android en el cerebro de un carro robot de muy bajo costo.",
+  "agentico": {
+    "nivel": 1,
+    "evidencia": "Sigue personas y navega con redes neuronales que corren en el teléfono."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-r4",
+      "papel": "Control de motores (Arduino Nano)"
+    }
+  ],
+  "licencia_software": "MIT",
+  "costo": "Cerca de US$50 (cuerpo, según el proyecto)",
+  "estado": "activo",
+  "estrellas": 4013,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

@@ -1,0 +1,290 @@
+{
+  "id": "deep-robotics",
+  "nombre": "DEEP Robotics",
+  "pais": "CN",
+  "ciudad": "Hangzhou",
+  "pais_fuente": "deepabout",
+  "web": "https://www.deeprobotics.cn/en",
+  "resumen": "Cuadrúpedos industriales y humanoides para inspección y rescate.",
+  "fuentes": {
+    "deep": {
+      "titulo": "X30 · página oficial",
+      "url": "https://www.deeprobotics.cn/en/products/detail/6.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "deepabout": {
+      "titulo": "DEEP Robotics · About",
+      "url": "https://www.deeprobotics.cn/en/about",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Founded and headquartered at Zhejiang University’s Zijingang Campus»"
+    }
+  },
+  "robots": [
+    {
+      "id": "deep-x30",
+      "nombre": "X30",
+      "familia": "X30",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo industrial para inspección eléctrica, túneles y emergencias.",
+      "url": "https://www.deeprobotics.cn/en/products/detail/6.html",
+      "imagen": "https://www.deeprobotics.cn/en/bocupload/2026/10/08/17914628140685oqr6y.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La tabla oficial marca navegación autónoma y mapeo como no incluidos en esta versión.",
+        "fuente": "deep"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Energía y plantas industriales",
+          "fuente": "deep"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Emergencias",
+          "fuente": "deep"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1000mm×470mm×695mm",
+          "condicion": "De pie, aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "altura",
+          "valor": "695mm",
+          "condicion": "De pie",
+          "fuente": "deep"
+        },
+        {
+          "clave": "peso",
+          "valor": "56 kg",
+          "condicion": "Con batería, aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "condicion": "Continua",
+          "fuente": "deep"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4.5m/s",
+          "condicion": "Máxima en prueba",
+          "fuente": "deep"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.5m/s",
+          "condicion": "Máxima de operación",
+          "fuente": "deep"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4h",
+          "condicion": "Sin carga, aproximada",
+          "fuente": "deep"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2.5h",
+          "condicion": "Con carga, aproximada",
+          "fuente": "deep"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.5h",
+          "condicion": "Aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "fuente": "deep"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20cm",
+          "condicion": "Escaleras",
+          "fuente": "deep"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "deep"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C ~ 55°C",
+          "fuente": "deep"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR ×4, cámara gran angular ×1",
+          "fuente": "deep"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "72 V",
+          "condicion": "Salida para accesorios",
+          "fuente": "deep"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "X30 inspeccionando una planta de agua",
+          "url": "https://www.youtube.com/watch?v=PsBTzC7HgI8",
+          "tipo": "terreno",
+          "lugar": "Planta de tratamiento de agua",
+          "autor": "DEEP Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "X30 en Ningbo Iron & Steel",
+          "url": "https://www.youtube.com/watch?v=acFMzNp8r2s",
+          "tipo": "terreno",
+          "lugar": "Acería",
+          "autor": "DEEP Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "deep-x30-pro",
+      "nombre": "X30 Pro",
+      "familia": "X30",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo industrial para inspección eléctrica, túneles y emergencias.",
+      "url": "https://www.deeprobotics.cn/en/products/detail/6.html",
+      "imagen": "https://www.deeprobotics.cn/en/bocupload/2026/10/08/17914628140685oqr6y.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Es la versión con funciones de mapeo y navegación para inspección.",
+        "fuente": "deep"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Energía y plantas industriales",
+          "fuente": "deep"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Emergencias",
+          "fuente": "deep"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1000mm×470mm×715mm",
+          "condicion": "De pie, aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "altura",
+          "valor": "715mm",
+          "condicion": "De pie",
+          "fuente": "deep"
+        },
+        {
+          "clave": "peso",
+          "valor": "59 kg",
+          "condicion": "Con batería, aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "condicion": "Continua",
+          "fuente": "deep"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4.5m/s",
+          "condicion": "Máxima en prueba",
+          "fuente": "deep"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.5m/s",
+          "condicion": "Máxima de operación",
+          "fuente": "deep"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4h",
+          "condicion": "Sin carga, aproximada",
+          "fuente": "deep"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2.5h",
+          "condicion": "Con carga, aproximada",
+          "fuente": "deep"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.5h",
+          "condicion": "Aproximado",
+          "fuente": "deep"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "fuente": "deep"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20cm",
+          "condicion": "Escaleras",
+          "fuente": "deep"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "deep"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C ~ 55°C",
+          "fuente": "deep"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR ×4, cámara gran angular ×1",
+          "fuente": "deep"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "24 V / 12 V / 5 V(USB)",
+          "condicion": "Salida para accesorios",
+          "fuente": "deep"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "X30 inspeccionando una planta de agua",
+          "url": "https://www.youtube.com/watch?v=PsBTzC7HgI8",
+          "tipo": "terreno",
+          "lugar": "Planta de tratamiento de agua",
+          "autor": "DEEP Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "X30 en Ningbo Iron & Steel",
+          "url": "https://www.youtube.com/watch?v=acFMzNp8r2s",
+          "tipo": "terreno",
+          "lugar": "Acería",
+          "autor": "DEEP Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

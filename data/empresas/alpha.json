@@ -1,0 +1,1454 @@
+{
+  "id": "alpha",
+  "nombre": "Alpha Robotics",
+  "pais": "CN",
+  "pais_fuente": "alpha-home",
+  "web": "https://www.alpharobotics.ai/",
+  "resumen": "Robots de recepción, reparto, vigilancia y desinfección para interiores y exteriores.",
+  "fuentes": {
+    "alpha-timo": {
+      "titulo": "Timo · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/timo-ai-service-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-amy": {
+      "titulo": "Amy · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/amy-ai-service-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-alice": {
+      "titulo": "Alice · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/alice-ai-service-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-snow": {
+      "titulo": "Snow · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/snow-ai-service-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-fairy": {
+      "titulo": "Fairy · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/fairy-mobile-digital-service-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-speedypro": {
+      "titulo": "Speedybot Pro · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-speedymax": {
+      "titulo": "Speedybot Max · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-max.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-speedymaxe": {
+      "titulo": "Speedybot Max-E · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-e.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-pandaultra": {
+      "titulo": "Panda Ultra · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail2/panda-ultra.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-panda": {
+      "titulo": "Panda · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/panda-delivery-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-amydelivery": {
+      "titulo": "Amy Delivery · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-pandaamr": {
+      "titulo": "Panda AMR · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-pandahotel": {
+      "titulo": "Panda Hotel · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-delivery-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-specopsbot": {
+      "titulo": "Specopsbot · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail2/specopsbot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-catcop": {
+      "titulo": "CatCop · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail2/catcop-security-patrol-robot.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-jing": {
+      "titulo": "Jing · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail1/jingbao.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "alpha-home": {
+      "titulo": "Alpha Robotics · página principal",
+      "url": "https://www.alpharobotics.ai/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«headquartered in China, with branches in the USA, Japan, and Germany»"
+    },
+    "alpha-pandae": {
+      "titulo": "Hospital Intelligent Medical Robot Matrix · página oficial",
+      "url": "https://www.alpharobotics.ai/product-detail2/hospital-intelligent-medical-robot-matrix.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "img-hospital": {
+      "titulo": "Hospital Delivery Robot Specifications",
+      "url": "https://www.alpharobotics.ai/product-detail2/hospital-intelligent-medical-robot-matrix.html",
+      "tipo": "imagen",
+      "consultado": "2026-12-30",
+      "nota": "Transcrito a mano de la imagen que publica el fabricante."
+    }
+  },
+  "robots": [
+    {
+      "id": "alpha-alice",
+      "nombre": "Alice",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot humanoide de recepción que saluda, explica y acompaña al visitante.",
+      "url": "https://www.alpharobotics.ai/product-detail1/alice-ai-service-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/fed87261520929858bededd674a77ccc.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "El diálogo de voz se apoya en modelos de datos por sector y bases de conocimiento, y sigue aprendiendo.",
+        "fuente": "alpha-alice"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y guía",
+          "fuente": "alpha-alice"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Bienvenida",
+          "fuente": "alpha-alice"
+        },
+        {
+          "id": "salud",
+          "uso": "Orientación en hospitales",
+          "fuente": "alpha-alice"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L580*W550*H1500mm",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "altura",
+          "valor": "1500mm",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "peso",
+          "valor": "45kg",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0~1.2m/s",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤10h",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3~4h",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12.9Ah",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3inch",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "40m LiDAR Navigation",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "50W",
+          "condicion": "Potencia",
+          "fuente": "alpha-alice"
+        },
+        {
+          "clave": "gdl",
+          "valor": "3 DOF",
+          "fuente": "alpha-alice"
+        }
+      ]
+    },
+    {
+      "id": "alpha-amy",
+      "nombre": "Amy",
+      "tipo": "Servicio y recepción",
+      "resumen": "Recepcionista con pantalla grande para aeropuertos, bancos, hoteles y museos.",
+      "url": "https://www.alpharobotics.ai/product-detail1/amy-ai-service-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260408/7be8aee91950c42a585b8a4d4a465530.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "El diálogo de voz se apoya en modelos de datos por sector y bases de conocimiento, y sigue aprendiendo.",
+        "fuente": "alpha-amy"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y guía",
+          "fuente": "alpha-amy"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Bienvenida",
+          "fuente": "alpha-amy"
+        },
+        {
+          "id": "salud",
+          "uso": "Orientación en hospitales",
+          "fuente": "alpha-amy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L650*W560*H1500mm",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "altura",
+          "valor": "1500mm",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "peso",
+          "valor": "49kg",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.2m/s",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤10h",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3-4h",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12.9Ah",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "21.5inch",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "40m LiDAR Navigation",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "50W",
+          "condicion": "Potencia",
+          "fuente": "alpha-amy"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Amy para museos y centros de ciencia",
+          "url": "https://www.youtube.com/watch?v=WzOv7sSAESo",
+          "tipo": "demostracion",
+          "lugar": "Pasillos y sala de demostración",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-snow",
+      "nombre": "Snow",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de recepción pequeño y amable para escuelas, residencias y oficinas.",
+      "url": "https://www.alpharobotics.ai/product-detail1/snow-ai-service-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/1834daabdeef46938461d93862a9e4c0.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "El diálogo de voz se apoya en modelos de datos por sector y bases de conocimiento, y sigue aprendiendo.",
+        "fuente": "alpha-snow"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Recepción y explicación",
+          "fuente": "alpha-snow"
+        },
+        {
+          "id": "educacion",
+          "uso": "Escuelas",
+          "fuente": "alpha-snow"
+        },
+        {
+          "id": "salud",
+          "uso": "Residencias de mayores",
+          "fuente": "alpha-snow"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L550*W600*H1120mm",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "altura",
+          "valor": "1120mm",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "peso",
+          "valor": "30kg",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.2m/s",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤10h",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3-4h",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "bateria",
+          "valor": "8.9Ah",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3inch",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "40m LiDAR Navigation",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "50W",
+          "condicion": "Potencia",
+          "fuente": "alpha-snow"
+        },
+        {
+          "clave": "gdl",
+          "valor": "4 DOF",
+          "fuente": "alpha-snow"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Snow en un caso de uso real",
+          "url": "https://www.youtube.com/watch?v=RlU_n0w68eg",
+          "tipo": "terreno",
+          "lugar": "Sala de una institución",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-fairy",
+      "nombre": "Fairy",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot con pantalla vertical de 23,8 pulgadas para información y publicidad.",
+      "url": "https://www.alpharobotics.ai/product-detail1/fairy-mobile-digital-service-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/fc22b8708050a287fdeea25170e72011.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Dialoga según el sector, responde preguntas y presenta contenidos por iniciativa propia.",
+        "fuente": "alpha-fairy"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Información y publicidad",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Hoteles",
+          "fuente": "alpha-fairy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L540W470H1405mm",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "altura",
+          "valor": "1405mm",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "peso",
+          "valor": "40kg",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.2m/s",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤10h",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3-4h",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12.9Ah",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "23.8inch",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "40m LiDAR Navigation",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "50W",
+          "condicion": "Potencia",
+          "fuente": "alpha-fairy"
+        }
+      ]
+    },
+    {
+      "id": "alpha-timo",
+      "nombre": "Timo",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de servicio ligero para tiendas, hoteles y vestíbulos.",
+      "url": "https://www.alpharobotics.ai/product-detail1/timo-ai-service-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260413/e4ed15a285755e86c807c0e5ce2010f0.webp",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "El diálogo de voz se apoya en modelos de datos por sector y bases de conocimiento, y sigue aprendiendo.",
+        "fuente": "alpha-timo"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Tiendas y centros comerciales",
+          "fuente": "alpha-timo"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Hoteles",
+          "fuente": "alpha-timo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L460*W460*H1200mm",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "altura",
+          "valor": "1200mm",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "peso",
+          "valor": "19KG",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0~1.2m/s",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤8h",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3~4h",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "8.9Ah",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3inch",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "Laser navigation",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "40W",
+          "condicion": "Potencia",
+          "fuente": "alpha-timo"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6 DOF",
+          "fuente": "alpha-timo"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Timo guiando en varios idiomas en una tienda",
+          "url": "https://www.youtube.com/watch?v=pfI6eskMsZ4",
+          "tipo": "terreno",
+          "lugar": "Supermercado",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Timo en varios escenarios",
+          "url": "https://www.youtube.com/watch?v=x1RouGFp1ew",
+          "tipo": "demostracion",
+          "lugar": "Pasillos y vestíbulos",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-amy-delivery",
+      "nombre": "Amy Delivery",
+      "tipo": "Reparto",
+      "resumen": "Robot humanoide que lleva platos y recomienda el menú por voz.",
+      "url": "https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/70700a16181d70db7b4ec1d17a188d58.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma y recomendaciones de voz.",
+        "fuente": "alpha-amydelivery"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes y cafeterías",
+          "fuente": "alpha-amydelivery"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L780*W560*H1500mm",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "altura",
+          "valor": "1500mm",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "peso",
+          "valor": "45kg",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.5m/s",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥8h",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2-3h",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13 inch",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12.9Ah",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "carga",
+          "valor": "5kg",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "material",
+          "valor": "ABS",
+          "fuente": "alpha-amydelivery"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "40m LiDAR Navigation",
+          "fuente": "alpha-amydelivery"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Amy Delivery sirviendo en un restaurante",
+          "url": "https://www.youtube.com/watch?v=whCnsqJ44sw",
+          "tipo": "terreno",
+          "lugar": "Restaurante",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Amy Delivery en bibliotecas y restaurantes",
+          "url": "https://www.youtube.com/watch?v=3A-VdsLnjEo",
+          "tipo": "terreno",
+          "lugar": "Oficina y biblioteca",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda",
+      "nombre": "Panda",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero de varias bandejas con cara de panda.",
+      "url": "https://www.alpharobotics.ai/product-detail1/panda-delivery-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/838677682eda06463490f88b4dd9b5c9.webp",
+      "nota": "El fabricante publica dos autonomías distintas; se muestran ambas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación autónoma con LiDAR y cámara de profundidad.",
+        "fuente": "alpha-panda"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "alpha-panda"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L510*W430*H1200mm",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "altura",
+          "valor": "1200mm",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "peso",
+          "valor": "43kg",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-2m/s",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥8h",
+          "condicion": "Tabla de especificaciones",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 h",
+          "condicion": "Aproximada, texto de la misma página",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2-3h",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.1 inch, 1280x800",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "precision",
+          "valor": "±50mm",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "bateria",
+          "valor": "8.9Ah",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "carga",
+          "valor": "30kg",
+          "fuente": "alpha-panda"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "40W",
+          "condicion": "Potencia",
+          "fuente": "alpha-panda"
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda-hotel",
+      "nombre": "Panda Hotel",
+      "tipo": "Reparto",
+      "resumen": "Robot de compartimentos para entregas a habitaciones y áreas hospitalarias.",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-delivery-robot.html",
+      "nota": "La página oficial está titulada «Speedybot Delivery Robot», pero describe el Panda para hoteles. Publica dos cargas distintas según la página.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Entregas autónomas con recarga automática.",
+        "fuente": "alpha-pandahotel"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Entregas a habitaciones",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "id": "salud",
+          "uso": "Farmacia, laboratorio y pabellones",
+          "fuente": "img-hospital"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L510*W430*H1060mm",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "altura",
+          "valor": "1060mm",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "peso",
+          "valor": "59kg",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-2m/s",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≤10h",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2-3h",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "carga",
+          "valor": "100kg",
+          "condicion": "Página del producto",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "carga",
+          "valor": "40kg",
+          "condicion": "Tabla de robots para hospitales",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "bateria",
+          "valor": "15Ah",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.1 inch",
+          "fuente": "alpha-pandahotel"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "LiDAR 40m",
+          "fuente": "alpha-pandahotel"
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda-ultra",
+      "nombre": "Panda Ultra",
+      "tipo": "Reparto",
+      "resumen": "Robot mesero que además presenta platos y atrae clientes.",
+      "url": "https://www.alpharobotics.ai/product-detail2/panda-ultra.html",
+      "nota": "El fabricante no publica cifras técnicas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación inteligente y evasión autónoma de obstáculos.",
+        "fuente": "alpha-pandaultra"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Restaurantes",
+          "fuente": "alpha-pandaultra"
+        },
+        {
+          "id": "marketing",
+          "uso": "Atracción de clientes",
+          "fuente": "alpha-pandaultra"
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda-amr-f150",
+      "nombre": "Panda AMR F150",
+      "familia": "Panda AMR",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma de transporte interno para cargas de hasta 150 kg, con modo seguimiento.",
+      "url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/6c2cee181188cd0d9f44a08a354bd58c.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Modos automático, seguimiento y asistido; usa ascensores y puertas de forma autónoma.",
+        "fuente": "alpha-pandaamr"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fábricas y almacenes",
+          "fuente": "alpha-pandaamr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "600*430*1360mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "altura",
+          "valor": "1360mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "peso",
+          "valor": "45kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "carga",
+          "valor": "150kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24V15Ah",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3 inches,Full HD 1080P",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "sensores",
+          "valor": "40m LIDAR; 2 cámaras de profundidad",
+          "fuente": "alpha-pandaamr"
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda-amr-f300",
+      "nombre": "Panda AMR F300",
+      "familia": "Panda AMR",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma de transporte interno para cargas de hasta 300 kg, con modo seguimiento.",
+      "url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/6c2cee181188cd0d9f44a08a354bd58c.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Modos automático, seguimiento y asistido; usa ascensores y puertas de forma autónoma.",
+        "fuente": "alpha-pandaamr"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fábricas y almacenes",
+          "fuente": "alpha-pandaamr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "885*500*1350mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "altura",
+          "valor": "1350mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "peso",
+          "valor": "90kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "carga",
+          "valor": "300kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48V20Ah",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3 inches,Full HD 1080P",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "sensores",
+          "valor": "40m LIDAR; 2 cámaras de profundidad",
+          "fuente": "alpha-pandaamr"
+        }
+      ]
+    },
+    {
+      "id": "alpha-panda-amr-f600",
+      "nombre": "Panda AMR F600",
+      "familia": "Panda AMR",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma de transporte interno para cargas de hasta 600 kg, con modo seguimiento.",
+      "url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/6c2cee181188cd0d9f44a08a354bd58c.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Modos automático, seguimiento y asistido; usa ascensores y puertas de forma autónoma.",
+        "fuente": "alpha-pandaamr"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fábricas y almacenes",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "id": "salud",
+          "uso": "Bodegas y equipos de hospital",
+          "fuente": "img-hospital"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "985*600*1300mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "altura",
+          "valor": "1300mm",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "peso",
+          "valor": "100kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "carga",
+          "valor": "600kg",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48V20Ah",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "13.3 inches,Full HD 1080P",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "sensores",
+          "valor": "40m LIDAR; 2 cámaras de profundidad",
+          "fuente": "alpha-pandaamr"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-2m/s",
+          "condicion": "Edición médica",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥8h",
+          "condicion": "Edición médica",
+          "fuente": "img-hospital"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Panda AMR con 600 kg de carga",
+          "url": "https://www.youtube.com/watch?v=_aCEE9560jM",
+          "tipo": "demostracion",
+          "lugar": "Pasillo industrial",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-speedybot-pro",
+      "nombre": "Speedybot Pro",
+      "familia": "Speedybot",
+      "tipo": "Reparto",
+      "resumen": "Robot de reparto para vías internas, interior y exterior.",
+      "url": "https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260414/86a15306759c63e9cb3f1eba13656dcf.webp",
+      "nota": "El fabricante publica dos volúmenes distintos (80 L y 100 L).",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula de forma autónoma con LiDAR de 60 m.",
+        "fuente": "alpha-speedypro"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto de última milla",
+          "fuente": "alpha-speedypro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L700W560H715",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "altura",
+          "valor": "715 mm",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 65kg",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7.2km/h",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8H",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "distancia",
+          "valor": "40 km",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2~3 h",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "carga",
+          "valor": "100kg",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "volumen",
+          "valor": "80L",
+          "condicion": "Tabla de especificaciones",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "volumen",
+          "valor": "100L",
+          "condicion": "Texto de la misma página",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48V20Ah",
+          "fuente": "alpha-speedypro"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "LIDAR 60m",
+          "fuente": "alpha-speedypro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Speedybot en entregas de varios kilómetros",
+          "url": "https://www.youtube.com/watch?v=fCki8_xG1eQ",
+          "tipo": "terreno",
+          "lugar": "Vías internas y oficinas",
+          "autor": "Alpha Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "alpha-speedybot-max",
+      "nombre": "Speedybot Max",
+      "familia": "Speedybot",
+      "tipo": "Reparto",
+      "resumen": "Robot de seis ruedas con compartimentos para comunidades, campus y hospitales.",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-max.html",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Usa ascensores y evita obstáculos de forma autónoma.",
+        "fuente": "alpha-speedymax"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto en comunidades y campus",
+          "fuente": "alpha-speedymax"
+        },
+        {
+          "id": "salud",
+          "uso": "Farmacia y laboratorio",
+          "fuente": "img-hospital"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L800*W500*H1030mm",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "altura",
+          "valor": "1030mm",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "carga",
+          "valor": "100kg",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.5m/s",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥8h",
+          "fuente": "img-hospital"
+        }
+      ]
+    },
+    {
+      "id": "alpha-speedybot-max-e",
+      "nombre": "Speedybot Max-E",
+      "familia": "Speedybot",
+      "tipo": "Reparto",
+      "resumen": "Robot de reparto de comida con LiDAR 3D, puerta automática y desinfección UV.",
+      "url": "https://www.alpharobotics.ai/product-detail1/speedybot-e.html",
+      "nota": "El fabricante no publica medidas, carga ni autonomía.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "LiDAR 3D multilínea, ascensores autónomos y recarga automática.",
+        "fuente": "alpha-speedymaxe"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paquetería en comunidades y fábricas",
+          "fuente": "alpha-speedymaxe"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Reparto de comida",
+          "fuente": "alpha-speedymaxe"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Multi-line 3D LiDAR, 360° Panoramic Camera",
+          "fuente": "alpha-speedymaxe"
+        }
+      ]
+    },
+    {
+      "id": "alpha-catcop",
+      "nombre": "CatCop",
+      "tipo": "Vigilancia",
+      "resumen": "Robot de patrullaje con cámara térmica, intercomunicador y cabeza giratoria.",
+      "url": "https://www.alpharobotics.ai/product-detail2/catcop-security-patrol-robot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260409/fb0b450b80175a21e210b8fba62ffdba.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrullaje con ruta autónoma, LiDAR y cámara térmica.",
+        "fuente": "alpha-catcop"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrullaje y vigilancia",
+          "fuente": "alpha-catcop"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L750*W705*H1420mm",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "altura",
+          "valor": "1420mm",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "peso",
+          "valor": "About 75kg",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.0m/s",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "10°",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "escalon",
+          "valor": "55mm",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "precision",
+          "valor": "50mm",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48V20AH",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8H",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4H",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-10~60℃",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4G/5G/WIFI",
+          "fuente": "alpha-catcop"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminium alloy,sheet metal",
+          "fuente": "alpha-catcop"
+        }
+      ]
+    },
+    {
+      "id": "alpha-specopsbot",
+      "nombre": "Specopsbot",
+      "tipo": "Vigilancia",
+      "resumen": "Robot de patrullaje exterior con mástil telescópico y visión nocturna.",
+      "url": "https://www.alpharobotics.ai/product-detail2/specopsbot.html",
+      "imagen": "https://www.alpharobotics.ai/storage/watermark/f_imgs/20260508/22971a17fab8f8655fbd1f2451d7e82d.webp",
+      "nota": "El fabricante no publica medidas, peso ni autonomía.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Conducción autónoma de nivel L4 según el fabricante, con reconocimiento de imágenes.",
+        "fuente": "alpha-specopsbot"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrullaje exterior y nocturno",
+          "fuente": "alpha-specopsbot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "pantalla",
+          "valor": "13.3-inch",
+          "fuente": "alpha-specopsbot"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámaras HD de 360°, infrarroja y de baja luz",
+          "fuente": "alpha-specopsbot"
+        }
+      ]
+    },
+    {
+      "id": "alpha-jing",
+      "nombre": "Jing",
+      "tipo": "Desinfección",
+      "resumen": "Robot de desinfección por nebulización y luz ultravioleta para hospitales y espacios públicos.",
+      "url": "https://www.alpharobotics.ai/product-detail1/jingbao.html",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Planifica rutas y vuelve solo a cargar.",
+        "fuente": "alpha-jing"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Desinfección de quirófanos y pabellones",
+          "fuente": "img-hospital"
+        },
+        {
+          "id": "limpieza",
+          "uso": "Espacios públicos",
+          "fuente": "alpha-jing"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L510*W430*H1280mm",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "altura",
+          "valor": "1280mm",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-1.5m/s",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "≥8h",
+          "fuente": "img-hospital"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Nebulización con partículas <8um; el fabricante declara 99.99% de esterilización",
+          "fuente": "alpha-jing"
+        }
+      ]
+    }
+  ]
+}

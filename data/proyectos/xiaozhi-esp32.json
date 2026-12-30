@@ -1,0 +1,22 @@
+{
+  "id": "xiaozhi-esp32",
+  "nombre": "XiaoZhi AI",
+  "repo": "https://github.com/78/xiaozhi-esp32",
+  "clase": "software",
+  "resumen": "Asistente de voz y multimodal para placas ESP32; sirve de cerebro para mascotas y robots pequeños.",
+  "agentico": {
+    "nivel": 2,
+    "evidencia": "Conversa con ASR, LLM y voz sintética, y controla el dispositivo."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "Placa principal"
+    }
+  ],
+  "licencia_software": "MIT",
+  "estado": "activo",
+  "estrellas": 35440,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

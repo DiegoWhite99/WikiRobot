@@ -1,0 +1,25 @@
+{
+  "id": "xlerobot",
+  "nombre": "XLeRobot",
+  "repo": "https://github.com/Vector-Wangel/XLeRobot",
+  "clase": "robot",
+  "resumen": "Robot doméstico de dos brazos sobre un carrito, fácil de armar.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Construido sobre LeRobot para teleoperar, entrenar y ejecutar políticas."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Computador a bordo"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "guia": "https://xlerobot.readthedocs.io/en/latest/index.html",
+  "costo": "Desde US$660, según el proyecto",
+  "estado": "activo",
+  "estrellas": 6003,
+  "ultimo_push": "2026-12-08",
+  "consultado": "2026-12-30"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "diligent",
+  "nombre": "Diligent Robotics",
+  "web": "https://www.diligentrobots.com/",
+  "resumen": "Robots asistentes para hospitales.",
+  "fuentes": {
+    "diligent": {
+      "titulo": "Moxi · página oficial",
+      "url": "https://www.diligentrobots.com/moxi",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "diligent-moxi",
+      "nombre": "Moxi",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot hospitalario con brazo que lleva muestras, medicinas e insumos.",
+      "url": "https://www.diligentrobots.com/moxi",
+      "imagen": "http://static1.squarespace.com/static/606f1bb0f7e05e3329035ff8/t/6079b1b2212c1504000f6d88/1618588082450/moxi-hospital-robot-diligent.jpeg?format=1500w",
+      "nota": "El fabricante no publica cifras técnicas en su página.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recorre pasillos y hace entregas para liberar tiempo del personal.",
+        "fuente": "diligent"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Entregas dentro del hospital",
+          "fuente": "diligent"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Moxi en un hospital",
+          "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+          "tipo": "terreno",
+          "lugar": "Pasillos de hospital",
+          "autor": "Diligent Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Moxi llega al Mary Washington Hospital",
+          "url": "https://www.youtube.com/watch?v=poEKqGGWliA",
+          "tipo": "terreno",
+          "lugar": "Hospital Mary Washington",
+          "autor": "MWHCConnection",
+          "oficial": false
+        }
+      ]
+    }
+  ]
+}

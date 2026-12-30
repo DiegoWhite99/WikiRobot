@@ -1,0 +1,29 @@
+{
+  "id": "botbrain",
+  "nombre": "BotBrain",
+  "repo": "https://github.com/botbotrobotics/BotBrain",
+  "clase": "robot",
+  "resumen": "Cerebro modular para robots con patas: mapa, navegación, visión y panel web.",
+  "pais": "BR",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Incluye un agente que consulta y comanda el robot en lenguaje natural, además de navegación autónoma."
+  },
+  "placas": [
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Hardware de referencia"
+    },
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "AGPL-3.0",
+  "licencia_hardware": "CERN-OHL-S-2.0",
+  "uso_comercial": "Sí, con obligación de compartir cambios",
+  "estado": "activo",
+  "estrellas": 411,
+  "ultimo_push": "2026-12-10",
+  "consultado": "2026-12-30"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "motorized-precision",
+  "nombre": "Motorized Precision",
+  "pais": "US",
+  "ciudad": "Gladstone, Oregón",
+  "pais_fuente": "mpfaq",
+  "web": "https://www.motorizedprecision.com/",
+  "resumen": "Robots de cámara de seis ejes y software de control de movimiento para cine.",
+  "fuentes": {
+    "mpkira": {
+      "titulo": "KIRA · página oficial",
+      "url": "https://www.motorizedprecision.com/kira",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mpkino": {
+      "titulo": "KINO · página oficial",
+      "url": "https://www.motorizedprecision.com/kino",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mpcolossus": {
+      "titulo": "COLOSSUS · página oficial",
+      "url": "https://www.motorizedprecision.com/colossus",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mpfaq": {
+      "titulo": "Motorized Precision · FAQ",
+      "url": "https://www.motorizedprecision.com/faq",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "mp-kira",
+      "nombre": "KIRA",
+      "tipo": "Cámara robótica",
+      "resumen": "Robot de cámara de alta velocidad, equilibrado para estudio y publicidad.",
+      "url": "https://www.motorizedprecision.com/kira",
+      "imagen": "https://static.wixstatic.com/media/9b3a80_f7b91cb159704bbdbf1d5f9096321083~mv2.png/v1/fill/w_1200,h_630,al_c/9b3a80_f7b91cb159704bbdbf1d5f9096321083~mv2.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta movimientos de cámara programados con el software de la marca.",
+        "fuente": "mpkira"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Publicidad, video musical y estudio",
+          "fuente": "mpkira"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "35 lb",
+          "condicion": "Cámara",
+          "fuente": "mpkira"
+        },
+        {
+          "clave": "alcance",
+          "valor": "6ft 7in",
+          "fuente": "mpkira"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.04 mm",
+          "fuente": "mpkira"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6 DoF",
+          "fuente": "mpkira"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "Three-Phase (208/240V)",
+          "fuente": "mpkira"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Detrás de cámaras: anuncio de Hood con KIRA",
+          "url": "https://www.youtube.com/watch?v=W7vje3R4T5k",
+          "tipo": "terreno",
+          "lugar": "Rodaje publicitario",
+          "autor": "Motorized Precision",
+          "oficial": true
+        },
+        {
+          "titulo": "KIRA grabando skate a alta velocidad",
+          "url": "https://www.youtube.com/watch?v=6VB9bMymAao",
+          "tipo": "terreno",
+          "lugar": "Taller de Motorized Precision",
+          "autor": "Braille Skateboarding",
+          "oficial": false
+        }
+      ]
+    },
+    {
+      "id": "mp-kino",
+      "nombre": "KINO",
+      "tipo": "Cámara robótica",
+      "resumen": "Robot de cámara ligero y portátil para rodajes fuera del estudio.",
+      "url": "https://www.motorizedprecision.com/kino",
+      "imagen": "https://static.wixstatic.com/media/9b3a80_5771ab440b2f4c7ca5256c04dad23ecf~mv2.png/v1/fill/w_1200,h_630,al_c/9b3a80_5771ab440b2f4c7ca5256c04dad23ecf~mv2.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta movimientos de cámara programados con el software de la marca.",
+        "fuente": "mpkino"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Producción en locación",
+          "fuente": "mpkino"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "9’6”",
+          "condicion": "Altura máxima",
+          "fuente": "mpkino"
+        },
+        {
+          "clave": "carga",
+          "valor": "55 lbs / 25 kg",
+          "condicion": "Cámara",
+          "fuente": "mpkino"
+        },
+        {
+          "clave": "alcance",
+          "valor": "5'9\"",
+          "condicion": "Desde el centro",
+          "fuente": "mpkino"
+        }
+      ]
+    },
+    {
+      "id": "mp-colossus",
+      "nombre": "COLOSSUS",
+      "tipo": "Cámara robótica",
+      "resumen": "El robot de cámara más grande de la marca, para grandes producciones.",
+      "url": "https://www.motorizedprecision.com/colossus",
+      "imagen": "https://static.wixstatic.com/media/9b3a80_60da41c3eebe4dfcad6a5de9d368ffeb~mv2.png/v1/fill/w_1200,h_630,al_c/9b3a80_60da41c3eebe4dfcad6a5de9d368ffeb~mv2.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta movimientos de cámara programados con el software de la marca.",
+        "fuente": "mpcolossus"
+      },
+      "entornos": [
+        {
+          "id": "cine",
+          "uso": "Grandes producciones",
+          "fuente": "mpcolossus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "14 feet",
+          "condicion": "Altura máxima",
+          "fuente": "mpcolossus"
+        },
+        {
+          "clave": "carga",
+          "valor": "50 lb",
+          "condicion": "Cámara",
+          "fuente": "mpcolossus"
+        },
+        {
+          "clave": "alcance",
+          "valor": "10 ft 2 in",
+          "condicion": "Desde el centro",
+          "fuente": "mpcolossus"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": ".82 m",
+          "condicion": "Sin estabilizadores",
+          "fuente": "mpcolossus"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "Three-Phase (208/240V)",
+          "fuente": "mpcolossus"
+        }
+      ]
+    }
+  ]
+}

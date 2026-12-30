@@ -1,0 +1,22 @@
+{
+  "id": "micro-ros-esp32",
+  "nombre": "micro-ROS para ESP32",
+  "repo": "https://github.com/micro-ROS/micro_ros_espidf_component",
+  "clase": "software",
+  "resumen": "Conecta placas ESP32 con ROS 2.",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una capa de comunicación, sin decisiones propias."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "Placa compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 436,
+  "ultimo_push": "2026-11-09",
+  "consultado": "2026-12-30"
+}

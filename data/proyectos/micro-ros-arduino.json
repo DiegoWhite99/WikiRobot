@@ -1,0 +1,22 @@
+{
+  "id": "micro-ros-arduino",
+  "nombre": "micro-ROS para Arduino",
+  "repo": "https://github.com/micro-ROS/micro_ros_arduino",
+  "clase": "software",
+  "resumen": "Conecta placas Arduino con ROS 2.",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una capa de comunicación, sin decisiones propias."
+  },
+  "placas": [
+    {
+      "id": "arduino-uno-r4",
+      "papel": "Compatible por la comunidad"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 587,
+  "ultimo_push": "2026-01-28",
+  "consultado": "2026-12-30"
+}

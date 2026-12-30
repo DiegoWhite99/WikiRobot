@@ -1,0 +1,23 @@
+{
+  "id": "rai",
+  "nombre": "RAI",
+  "repo": "https://github.com/RobotecAI/rai",
+  "clase": "software",
+  "resumen": "Marco de agentes para robótica física sobre ROS 2.",
+  "pais": "PL",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Agentes que usan herramientas de ROS 2 para tareas complejas."
+  },
+  "placas": [
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 655,
+  "ultimo_push": "2026-12-29",
+  "consultado": "2026-12-30"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "agxeed",
+  "nombre": "AgXeed",
+  "pais": "NL",
+  "ciudad": "Grubbenvorst",
+  "pais_fuente": "agxeed.pdf",
+  "web": "https://www.agxeed.com/",
+  "resumen": "Tractores autónomos y plataforma para planear y supervisar labores.",
+  "fuentes": {
+    "agxeed": {
+      "titulo": "AgBot T2 5 Series · página oficial",
+      "url": "https://www.agxeed.com/solutions/agbots/agbot-t2-5-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "agxeed.pdf": {
+      "titulo": "AgBot T2 5 Series · ficha técnica (PDF)",
+      "url": "https://www.agxeed.com/wp-content/uploads/2025/11/Specsheet-T2-5series.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "agxeed-agbot-t2",
+      "nombre": "AgBot T2 serie 5",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Tractor autónomo de orugas para labores de campo en grandes extensiones.",
+      "url": "https://www.agxeed.com/solutions/agbots/agbot-t2-5-series/",
+      "imagen": "https://www.agxeed.com/wp-content/uploads/2025/09/agxeed_agbot-1024x664.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace labores de campo sin conductor, siguiendo un plan previo.",
+        "fuente": "agxeed"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Labranza, siembra y siega",
+          "fuente": "agxeed"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "2695mm (largo mínimo) × 2000mm (alto)",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "altura",
+          "valor": "2000mm",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "peso",
+          "valor": "7.8t",
+          "condicion": "Vacío",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-13.5 km/h",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "20 hours",
+          "condicion": "Hasta, por tanque",
+          "fuente": "agxeed"
+        },
+        {
+          "clave": "carga",
+          "valor": "8t",
+          "condicion": "Elevador trasero",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "precision",
+          "valor": "2.5cm",
+          "condicion": "RTK GNSS, ±",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "Diésel Deutz 4.1l, 115kW / 156hp",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, ultrasonido, radar y parachoques sensible",
+          "fuente": "agxeed.pdf"
+        },
+        {
+          "clave": "depositos",
+          "valor": "350l diésel, 30l AdBlue",
+          "fuente": "agxeed.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AgBot T2 en siega",
+          "url": "https://vimeo.com/1133238431",
+          "tipo": "terreno",
+          "lugar": "Campo de cultivo",
+          "autor": "AgXeed",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "franka",
+  "nombre": "Franka Robotics",
+  "pais": "DE",
+  "ciudad": "Múnich",
+  "pais_fuente": "frankac",
+  "web": "https://franka.de/",
+  "resumen": "Brazos robóticos sensibles al tacto para investigación e industria.",
+  "fuentes": {
+    "franka": {
+      "titulo": "Franka Research 3 · página oficial",
+      "url": "https://franka.de/franka-research-3",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "frankac": {
+      "titulo": "Franka Robotics · Contact",
+      "url": "https://franka.de/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "franka-research-3",
+      "nombre": "Franka Research 3",
+      "tipo": "Brazo",
+      "resumen": "Brazo de siete ejes con sensores de fuerza, muy usado en investigación de IA.",
+      "url": "https://franka.de/franka-research-3",
+      "imagen": "https://franka.de/hs-fs/hubfs/Screenshot%202026-10-22%20at%2013.19.16.png?width=1391&name=Screenshot%202026-10-22%20at%2013.19.16.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es una plataforma de investigación: la inteligencia la aporta quien la programa.",
+        "fuente": "franka"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en robótica e IA",
+          "fuente": "franka"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "3 kg",
+          "fuente": "franka"
+        },
+        {
+          "clave": "alcance",
+          "valor": "855 mm",
+          "fuente": "franka"
+        },
+        {
+          "clave": "gdl",
+          "valor": "7",
+          "fuente": "franka"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.1 mm",
+          "condicion": "Menos de ±",
+          "fuente": "franka"
+        },
+        {
+          "clave": "sdk",
+          "valor": "FCI a 1 kHz; ROS y MATLAB & Simulink",
+          "fuente": "franka"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Control de Franka Research 3 con FCI",
+          "url": "https://www.youtube.com/watch?v=91wFDNHVXI4",
+          "tipo": "demostracion",
+          "lugar": "Laboratorio",
+          "autor": "Franka Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Teleoperación con FR3 Duo",
+          "url": "https://www.youtube.com/watch?v=xDfgMwiu604",
+          "tipo": "demostracion",
+          "lugar": "Feria GRC 2026",
+          "autor": "Franka Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

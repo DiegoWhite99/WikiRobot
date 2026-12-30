@@ -1,0 +1,26 @@
+{
+  "id": "ros-mcp-server",
+  "nombre": "ROS MCP Server",
+  "repo": "https://github.com/robotmcp/ros-mcp-server",
+  "clase": "software",
+  "resumen": "Conecta asistentes como Claude o GPT con robots ROS por MCP.",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "El modelo lee sensores y envía comandos al robot mediante herramientas."
+  },
+  "placas": [
+    {
+      "id": "raspberry-pi",
+      "papel": "Compatible"
+    },
+    {
+      "id": "jetson-orin-nano",
+      "papel": "Compatible"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 1618,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

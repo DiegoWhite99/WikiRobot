@@ -1,0 +1,107 @@
+[
+  {
+    "id": "esp32",
+    "nombre": "ESP32",
+    "familia": "Microcontrolador",
+    "resumen": "Económica y con WiFi y Bluetooth. Mueve motores, escucha y habla, pero piensa en la nube. Datos del ESP32-S3.",
+    "ideal": "Mascotas de escritorio, robots con voz y carros pequeños que consultan una IA por internet.",
+    "url": "https://www.espressif.com/en/products/socs/esp32-s3",
+    "fuente_nota": "El sitio oficial bloquea la lectura automática; datos tomados de la página oficial en una consulta manual.",
+    "specs": {
+      "Procesador": "Dual-core LX7, 240 MHz",
+      "Memoria": "512 KB SRAM",
+      "Conexiones": "45 GPIO",
+      "IA a bordo": "Muy limitada: palabra de activación y visión sencilla"
+    }
+  },
+  {
+    "id": "arduino-uno-r4",
+    "nombre": "Arduino (UNO, Nano y compatibles)",
+    "familia": "Microcontrolador",
+    "resumen": "La clásica para aprender: controla sensores y motores en tiempo real. Datos del UNO R4 WiFi.",
+    "ideal": "Primeros robots, y como control de motores de un computador mayor.",
+    "url": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+    "fuente_nota": null,
+    "specs": {
+      "Procesador": "Renesas RA4M1, 48 MHz",
+      "Memoria": "32 kB SRAM, 256 kB flash",
+      "IA a bordo": "No"
+    }
+  },
+  {
+    "id": "arduino-uno-q",
+    "nombre": "Arduino UNO Q",
+    "familia": "Linux + microcontrolador",
+    "resumen": "Une un computador con Linux y un microcontrolador en una sola placa.",
+    "ideal": "Robots pequeños con cámara y un agente que decide, sin perder el control de motores en tiempo real.",
+    "url": "https://docs.arduino.cc/hardware/uno-q/",
+    "fuente_nota": null,
+    "specs": {
+      "Procesador": "Qualcomm QRB2210, 4 × Cortex-A53 a 2.0 GHz",
+      "Microcontrolador": "STM32U585, Cortex-M33 hasta 160 MHz",
+      "Memoria": "2 o 4 GB RAM",
+      "Sistema": "Debian Linux",
+      "IA a bordo": "Visión y modelos pequeños"
+    }
+  },
+  {
+    "id": "raspberry-pi",
+    "nombre": "Raspberry Pi",
+    "familia": "Computador",
+    "resumen": "Computador completo y con mucha comunidad; corre ROS 2 y Python. Datos de la Raspberry Pi 5; hay proyectos que usan la Zero 2 W o la CM4.",
+    "ideal": "Robots móviles con cámara y brazos de bajo costo.",
+    "url": "https://www.raspberrypi.com/products/raspberry-pi-5/",
+    "fuente_nota": "El sitio oficial bloquea la lectura automática; datos tomados de la página oficial en una consulta manual.",
+    "specs": {
+      "Procesador": "BCM2712, 4 × Cortex-A76 a 2.4GHz",
+      "Memoria": "1–16 GB",
+      "Expansión": "PCIe 2.0 x1",
+      "IA a bordo": "Visión ligera; mejora con un acelerador"
+    }
+  },
+  {
+    "id": "jetson-orin-nano",
+    "nombre": "Jetson Orin Nano Super",
+    "familia": "Computador con GPU",
+    "resumen": "La entrada a la IA a bordo: visión en tiempo real y modelos de lenguaje pequeños.",
+    "ideal": "Robots que ven, navegan y conversan sin depender de internet.",
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+    "fuente_nota": null,
+    "specs": {
+      "IA a bordo": "67 INT8 TOPS",
+      "Procesador": "6 × Cortex-A78AE",
+      "Memoria": "8GB LPDDR5, 102 GB/s",
+      "Consumo": "7W–25W"
+    }
+  },
+  {
+    "id": "jetson-agx-orin",
+    "nombre": "Jetson AGX Orin",
+    "familia": "Computador con GPU",
+    "resumen": "Mucho más cómputo para varias cámaras, LiDAR y modelos grandes.",
+    "ideal": "Cuadrúpedos, manipuladores móviles e investigación.",
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+    "fuente_nota": null,
+    "specs": {
+      "IA a bordo": "275 TOPS",
+      "Procesador": "12 × Cortex-A78AE a 2.2 GHz",
+      "Memoria": "64GB LPDDR5, 204.8GB/s",
+      "Consumo": "15W - 60W"
+    }
+  },
+  {
+    "id": "jetson-thor",
+    "nombre": "Jetson AGX Thor",
+    "familia": "Computador con GPU",
+    "resumen": "La más potente para robots: diseñada para modelos que ven, razonan y actúan.",
+    "ideal": "Humanoides y modelos VLA corriendo dentro del robot.",
+    "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+    "fuente_nota": null,
+    "specs": {
+      "IA a bordo": "2070 TFLOPS (FP4, sparse)",
+      "Procesador": "14 × Neoverse-V3AE a 2.6 GHz",
+      "Memoria": "128 GB LPDDR5X, 273 GB/s",
+      "Consumo": "40 W–130 W"
+    }
+  }
+]

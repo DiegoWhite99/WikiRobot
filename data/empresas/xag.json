@@ -1,0 +1,255 @@
+{
+  "id": "xag",
+  "nombre": "XAG",
+  "web": "https://www.xa.com/en",
+  "resumen": "Drones y vehículos agrícolas autónomos para pulverizar, esparcir y mapear.",
+  "fuentes": {
+    "xagp100": {
+      "titulo": "P100 Pro · página oficial",
+      "url": "https://www.xa.com/en/p100pro",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "xagp150": {
+      "titulo": "P150 · página oficial",
+      "url": "https://www.xa.com/en/p150",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "xagr": {
+      "titulo": "R200 · página oficial",
+      "url": "https://www.xa.com/en/r200",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "xag-p100-pro",
+      "nombre": "P100 Pro",
+      "tipo": "Dron",
+      "resumen": "Dron agrícola plegable de 50 kg de carga para pulverizar, esparcir y mapear.",
+      "url": "https://www.xa.com/en/p100pro",
+      "imagen": "https://static.xag.cn/img/product2022/p100-pro/en/head-photo-new.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Trabajo de campo «totalmente autónomo» desde el teléfono, con evasión de obstáculos.",
+        "fuente": "xagp100"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Pulverización, esparcido y mapeo",
+          "fuente": "xagp100"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "50 kg",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "13.8 m/s",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "caudal",
+          "valor": "22 L/min",
+          "condicion": "Máximo",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "5-10 m",
+          "condicion": "Pulverización",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "3-7 m",
+          "condicion": "Esparcido",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "volumen",
+          "valor": "50 L",
+          "condicion": "Tanque líquido",
+          "fuente": "xagp100"
+        },
+        {
+          "clave": "volumen",
+          "valor": "80 L",
+          "condicion": "Contenedor de granulado",
+          "fuente": "xagp100"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "P100 Pro: presentación",
+          "url": "https://static.xag.cn/img/product2022/p100-pro/p100pro-en-index.mp4",
+          "tipo": "animacion",
+          "autor": "XAG",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "xag-p150",
+      "nombre": "P150",
+      "tipo": "Dron",
+      "resumen": "Dron agrícola de 70 kg de carga con mapeo 3D del terreno en tiempo real.",
+      "url": "https://www.xa.com/en/p150",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuelo autónomo sin mapas previos y detección de obstáculos con radar 4D.",
+        "fuente": "xagp150"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Pulverización, esparcido y mapeo",
+          "fuente": "xagp150"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "70 kg",
+          "condicion": "Máxima",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "18 m/s",
+          "condicion": "Máxima",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "13.8 m/s",
+          "condicion": "Esparciendo",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "caudal",
+          "valor": "30 L/min",
+          "condicion": "Máximo",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "5-10 m",
+          "condicion": "Pulverización",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "volumen",
+          "valor": "70 L",
+          "condicion": "Tanque líquido",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "volumen",
+          "valor": "115 L",
+          "condicion": "Contenedor de granulado",
+          "fuente": "xagp150"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Radar 4D de 1.5 a 100 metros",
+          "fuente": "xagp150"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "P150 sobre cultivos",
+          "url": "https://static.xag.cn/img/products2024/p150/en/main-video.mp4",
+          "tipo": "terreno",
+          "lugar": "Campos de colza y arroz",
+          "autor": "XAG",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "xag-r200",
+      "nombre": "R200",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Vehículo de seis ruedas para pulverizar en huertos e invernaderos.",
+      "url": "https://www.xa.com/en/r200",
+      "nota": "También supera pendientes de hasta 20 % y tiene 270 mm de distancia al suelo.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navegación inteligente con varios modos de ruta y control remoto.",
+        "fuente": "xagr"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Huertos e invernaderos",
+          "fuente": "xagr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "130 kg",
+          "condicion": "En vacío",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máxima",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "volumen",
+          "valor": "240 L",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "caudal",
+          "valor": "16 L/min",
+          "condicion": "Máximo",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "15 minutes",
+          "condicion": "A plena carga",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "bateria",
+          "valor": "1050 Wh",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "12 minutes",
+          "condicion": "30% a 95%",
+          "fuente": "xagr"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "7 m",
+          "condicion": "Alcance horizontal por lado",
+          "fuente": "xagr"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "R200 pulverizando en un huerto",
+          "url": "https://static.xag.cn/img/products2025/r200/r200-ruipen.mp4",
+          "tipo": "terreno",
+          "lugar": "Huerto con vegetación densa",
+          "autor": "XAG",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+"""WikiRobot: interfaz web.  Ejecutar con:  .venv/bin/streamlit run app.py"""
+from __future__ import annotations
+
+import html
+import re
+from urllib.parse import quote
+
+import altair as alt
+import pandas as pd
+import streamlit as st
+
+from wikirobot import enlaces
+from wikirobot.chat import SALUDO, ClaveInvalida, ErrorChat, responder, separar_opciones, validar_clave
+from wikirobot.config import cargar_config
+from wikirobot.construir import DatosInvalidos, asegurar
+from wikirobot.consultas import NO_PUBLICADO, SIN_PAIS, Biblioteca, abrir
+from wikirobot.db import NIVELES, TIPOS_VIDEO
+from wikirobot.exportar import MAX_FUENTES, empresa_md, ficha_md, paquete, paquete_zip, robots_md
+from wikirobot.unidades import GRUPOS
+
+st.set_page_config(page_title="WikiRobot · Biblioteca de robots", page_icon="🤖", layout="wide")
+st.html(
+    """<script>(function(){var d=document;try{if(window.parent&&window.parent.document)d=window.parent.document}catch(e){}
+    d.documentElement.setAttribute("lang","es");d.documentElement.setAttribute("translate","no")})();</script>""",
+    unsafe_allow_javascript=True,
+)
+
+AZUL = "#3300ff"
+POR_PAGINA = 12
+VISTAS = {"explorar": "Explorar", "entornos": "Por entorno", "comparar": "Comparar", "paises": "Países",
+          "empresas": "Empresas", "lab": "Open source", "datos": "Estadísticas", "notebook": "NotebookLM"}
+ICONO_TIPO = {"Humanoide": "🧍", "Cuadrúpedo": "🐕", "Servicio y recepción": "🙋", "Reparto": "🍽️", "Limpieza": "🧹",
+              "Vigilancia": "👁️", "Desinfección": "🧴", "Móvil autónomo (AMR)": "📦", "Brazo": "🦾", "Manipulador móvil": "🤲",
+              "Terrestre táctico": "🚜", "Cámara robótica": "🎥", "Tractor o vehículo agrícola": "🌱", "Dron": "🚁"}
+CSS = """<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+.stApp, .stApp button, .stApp input, .stApp textarea { font-family: Montserrat, system-ui, sans-serif; }
+.block-container { padding-top: 3.2rem; padding-bottom: 6rem; max-width: 1280px; }
+.wr-cab { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 32px; }
+.wr-cab b { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.wr-cab b i { font-style: normal; color: #3300ff; }
+.wr-cab p { margin: 4px 0 0; opacity: .75; }
+.wr-cifras { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: .88rem; }
+.wr-cifras strong { font-size: 1.15rem; font-weight: 700; margin-right: 4px; }
+.wr-foto { position: relative; border-radius: 10px; background: #f3f3f8; display: grid; place-items: center; font-size: 46px; overflow: hidden; }
+.wr-foto span { position: absolute; inset: 8px; background-size: contain; background-position: center; background-repeat: no-repeat; }
+.wr-nombre { font-weight: 700; font-size: 1.05rem; line-height: 1.25; margin-top: 10px; }
+.wr-sub { font-size: .84rem; opacity: .72; margin-top: 2px; }
+.wr-res { font-size: .88rem; line-height: 1.45; margin-top: 8px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.85rem; }
+.wr-datos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 10px; font-size: .8rem; }
+.wr-datos div { min-width: 0; } .wr-datos small { display: block; opacity: .65; font-size: .72rem; }
+.wr-datos b { font-weight: 600; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wr-datos b.no { font-weight: 400; opacity: .6; }
+.wr-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.wr-chips span { font-size: .77rem; font-weight: 500; padding: 3px 9px; border-radius: 6px; background: rgba(51,0,255,.07); }
+.wr-chips span.ok { background: #0b7a4b; color: #fff; } .wr-chips span.ojo { background: #ffe9c7; color: #5c3a00; }
+.wr-tabla { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 2px 0 14px; }
+.wr-tabla th { text-align: left; font-size: .76rem; font-weight: 600; opacity: .65; padding: 4px 10px 6px 0; }
+.wr-tabla td { border-top: 1px solid rgba(120,120,150,.22); padding: 8px 10px 8px 0; vertical-align: top; overflow-wrap: anywhere; }
+.wr-tabla td:first-child { width: 26%; opacity: .8; } .wr-tabla td:nth-child(2) { font-weight: 600; width: 36%; }
+.wr-tabla td:last-child { font-size: .8rem; width: 26%; } .wr-tabla a { color: #3300ff; }
+.wr-comp td:nth-child(n) { width: auto; font-size: .87rem; font-weight: 400; } .wr-comp td:first-child { min-width: 130px; }
+.wr-comp tr.dif td:not(:first-child) { background: rgba(0,229,255,.13); } .wr-comp td, .wr-comp th { padding-left: 10px; }
+.wr-comp .no { opacity: .55; } .wr-rueda { overflow-x: auto; }
+.st-key-guia { position: fixed !important; right: 24px; bottom: 76px; z-index: 999990; width: auto !important; }
+.st-key-guia button { border-radius: 999px !important; background: #3300ff !important; color: #fff !important; border: 0 !important;
+  padding: 12px 20px !important; font-weight: 600; box-shadow: 0 10px 24px -8px rgba(51,0,255,.65); }
+[data-testid="stPopoverBody"]:has(.st-key-ventana_guia) { width: min(420px, calc(100vw - 32px)) !important; max-width: calc(100vw - 32px) !important; }
+@media (max-width: 640px) {
+  .wr-tabla:not(.wr-comp) thead { display: none; }
+  .wr-tabla:not(.wr-comp) tr { display: block; border-top: 1px solid rgba(120,120,150,.22); padding: 8px 0; }
+  .wr-tabla:not(.wr-comp) td { display: block; width: auto !important; border: 0; padding: 1px 0; }
+  .st-key-guia { right: 14px; bottom: 66px; } }
+</style>"""
+
+
+# ───────────────────────────── datos ─────────────────────────────
+@st.cache_resource(show_spinner="Preparando la biblioteca…", max_entries=1)
+def _biblioteca(huella: str) -> Biblioteca:  # la huella cambia cuando cambian los datos → recarga automática
+    return abrir()
+
+
+@st.cache_data(show_spinner=False, max_entries=1)
+def _paquete(huella: str) -> tuple[bytes, dict[str, int]]:
+    b = _biblioteca(huella)
+    return paquete_zip(b), {n: len(t.encode()) for n, t in paquete(b).items()}
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def _rotos() -> frozenset[str]:
+    return enlaces.rotos()
+
+
+try:
+    HUELLA = asegurar()
+except DatosInvalidos as error:
+    st.error("Los datos no pasaron la validación. Corrige estos puntos en `data/`:")
+    st.code(str(error))
+    st.stop()
+B, ROTOS, CFG = _biblioteca(HUELLA), _rotos(), cargar_config()
+E = html.escape
+EMPRESA = B.empresas.set_index("id", drop=False)
+ENTORNO = B.entornos.set_index("id", drop=False)
+
+
+# ───────────────────────────── navegación ─────────────────────────────
+def abrir_robot(robot: str) -> None:
+    st.query_params["robot"] = robot
+
+
+def cerrar_robot() -> None:
+    st.query_params.pop("robot", None)
+
+
+def alternar_comparar(robot: str) -> None:
+    elegidos = list(st.session_state.get("comparar", []))
+    if robot in elegidos:
+        elegidos.remove(robot)
+    elif len(elegidos) < 4:
+        elegidos.append(robot)
+    else:
+        st.toast("Ya hay 4 robots para comparar. Quita uno primero.", icon="⚖️")
+    st.session_state["comparar"] = elegidos
+
+
+def cambiar_vista() -> None:
+    cerrar_robot()
+    st.query_params["vista"] = st.session_state["vista"]  # para compartir el enlace a una sección
+
+
+def limpiar_filtros() -> None:
+    for k in ("f_texto", "f_entorno", "f_nivel", "f_tipo", "f_empresa", "f_pais", "f_carga", "f_autonomia", "f_terreno"):
+        st.session_state.pop(k, None)
+
+
+# ───────────────────────────── piezas ─────────────────────────────
+def foto(r, alto: int) -> str:
+    """El icono queda detrás: si el sitio del fabricante no entrega la imagen, se ve el icono."""
+    capa = ""
+    if r["imagen"] and r["imagen"] not in ROTOS:
+        capa = f"<span style=\"background-image:url('{E(quote(r['imagen'], safe=':/?&=%~+,@!*;#'))}')\"></span>"
+    return f'<div class="wr-foto" style="height:{alto}px">{capa or ICONO_TIPO.get(r["tipo"], "🤖")}</div>'
+
+
+def tarjeta(r, donde: str) -> None:
+    with st.container(border=True, height="stretch"):
+        chips = [f'<span>{r["nivel_icono"]} {E(r["nivel_txt"])}</span>']
+        if r["en_terreno"]:
+            chips.append("<span>🌍 Video en terreno real</span>")
+        celdas = ""
+        for claves, nombre in ((("peso",), "Peso"), (("carga", "carga_brazo"), "Carga"), (("autonomia",), "Autonomía")):
+            valor = next((v for c in claves if (v := B.corto(r["id"], c))), "")
+            celdas += f'<div><small>{nombre}</small><b class="{"" if valor else "no"}" title="{E(valor)}">{E(valor or "Sin publicar")}</b></div>'
+        st.html(f'{foto(r, 170)}<div class="wr-nombre">{E(r["nombre"])}</div>'
+                f'<div class="wr-sub">{r["bandera"]} {E(r["empresa_nombre"])} · {E(r["tipo"])}</div>'
+                f'<div class="wr-res">{E(r["resumen"])}</div><div class="wr-datos">{celdas}</div>'
+                f'<div class="wr-chips">{"".join(chips)}</div>')
+        a, c = st.columns(2, gap="small")
+        a.button("Ver ficha", key=f"ver_{donde}_{r['id']}", on_click=abrir_robot, args=(r["id"],), type="primary", width="stretch")
+        puesto = r["id"] in st.session_state.get("comparar", [])
+        c.button("✓ Elegido" if puesto else "Comparar", key=f"cmp_{donde}_{r['id']}", on_click=alternar_comparar, args=(r["id"],), width="stretch")
+
+
+def cuadricula(robots: pd.DataFrame, donde: str, por_pagina: int = POR_PAGINA) -> None:
+    paginas = max(1, -(-len(robots) // por_pagina))
+    clave = f"pag_{donde}"
+    pagina = min(st.session_state.get(clave, 1), paginas)
+    visibles = [f for _, f in robots.iloc[(pagina - 1) * por_pagina: pagina * por_pagina].iterrows()]
+    for i in range(0, len(visibles), 3):
+        for col, r in zip(st.columns(3), visibles[i:i + 3]):
+            with col:
+                tarjeta(r, donde)
+    if paginas > 1:
+        if st.session_state.get(clave, 1) > paginas:
+            st.session_state[clave] = paginas
+        st.pagination(paginas, key=clave, persist_state="session")
+
+
+def enlace_fuente(fuente: str) -> str:
+    f = B.fuentes.loc[fuente]
+    titulo = E(f["titulo"]) + (" (imagen)" if f["tipo"] == "imagen" else "")
+    cuerpo = f'<a href="{E(f["url"])}" target="_blank" rel="noopener">{titulo}</a>' if f["url"] else titulo
+    nota = f'<br><span style="opacity:.7">{E(f["nota"])}</span>' if f["nota"] else ""
+    return f'{cuerpo}<br><span style="opacity:.7">Consultado: {f["consultado"]}</span>{nota}'
+
+
+def seccion_videos(videos: pd.DataFrame, clave: str) -> None:
+    """Un solo reproductor: el video se carga cuando se elige."""
+    videos = videos[~videos["url"].isin(ROTOS)]
+    if videos.empty:
+        st.info("Aún no hay un video verificado de este robot.", icon="🎥")
+        return
+    filas = {f["id"]: f for _, f in videos.iterrows()}
+    izquierda, derecha = st.columns([5, 3], gap="large")
+    with derecha:
+        elegido = st.radio("Elige un video", list(filas), key=f"video_{clave}",
+                           format_func=lambda i: f"{TIPOS_VIDEO[filas[i]['tipo']][0]} {filas[i]['titulo']}")
+        v = filas[elegido]
+        st.markdown(f"**{TIPOS_VIDEO[v['tipo']][1]}**" + (f"  \nLugar: {v['lugar']}" if v["lugar"] else ""))
+        st.caption(f"Publicado por {v['autor']}" + (" (canal o página oficial)" if v["oficial"] else " (tercero, no es el fabricante)")
+                   + f" · [Abrir en su sitio]({v['url']})")
+        if not (videos["tipo"] == "terreno").any():
+            st.caption("No encontramos grabaciones en terreno real; estos videos son promocionales o de prueba.")
+    with izquierda:
+        if "vimeo.com" in v["url"]:
+            st.iframe(f"https://player.vimeo.com/video/{v['url'].rstrip('/').split('/')[-1]}", height=380)
+        else:
+            st.video(v["url"])
+
+
+# ───────────────────────────── ficha ─────────────────────────────
+def mostrar_ficha(robot: str) -> None:
+    r = B.por_id[robot]
+    st.button("← Volver", on_click=cerrar_robot, key="volver")
+    izq, der = st.columns([2, 3], gap="large")
+    izq.html(foto(r, 340))
+    if r["imagen"]:
+        izq.caption(f"Imagen: {r['empresa_nombre']}")
+    with der:
+        st.header(r["nombre"], anchor=False)
+        st.html(f'<div class="wr-sub" style="font-size:.95rem">{r["bandera"]} {E(r["empresa_nombre"])} · {E(r["pais_nombre"])} · {E(r["tipo"])}</div>')
+        st.write(r["resumen"])
+        st.markdown(f"**{r['nivel_icono']} Nivel agéntico: {r['nivel_txt']}.** {r['agentico_evidencia']}")
+        usos = B.robot_entornos[B.robot_entornos["robot"] == robot]
+        st.markdown("**Dónde se usa**\n" + "\n".join(f"- {u['icono']} {u['nombre']}" + (f": {u['uso']}" if u["uso"] else "") for _, u in usos.iterrows()))
+        if r["nota"]:
+            st.warning(r["nota"], icon="⚠️")
+        a, b, c = st.columns(3)
+        a.link_button("Página oficial", r["url"], width="stretch", type="primary")
+        puesto = robot in st.session_state.get("comparar", [])
+        b.button("✓ En comparación" if puesto else "Comparar", key="cmp_ficha", on_click=alternar_comparar, args=(robot,), width="stretch")
+        c.download_button("Descargar ficha", ficha_md(B, robot), f"{robot}.md", "text/markdown", width="stretch")
+
+    st.subheader("En acción", anchor=False)
+    seccion_videos(B.videos[B.videos["robot"] == robot], robot)
+
+    st.subheader("Ficha técnica", anchor=False)
+    specs = B.specs_de(robot)
+    if specs.empty:
+        st.info("El fabricante no publica cifras técnicas de este robot.")
+    else:
+        st.caption("Los valores se copian tal como los publica el fabricante. Si dos fuentes no coinciden, se muestran ambas.")
+        for g in GRUPOS:
+            d = specs[specs["grupo"] == g]
+            if d.empty:
+                continue
+            filas = "".join(f'<tr><td>{E(s["etiqueta"])}</td><td>{E(s["valor"])}</td><td>{E(s["condicion"] or "")}</td>'
+                            f'<td>{enlace_fuente(s["fuente"])}</td></tr>' for _, s in d.iterrows())
+            st.html(f'<b>{g}</b><table class="wr-tabla"><thead><tr><th>Dato</th><th>Valor publicado</th><th>Condición</th><th>Fuente</th></tr></thead><tbody>{filas}</tbody></table>')
+    if falta := B.faltantes(robot):
+        st.markdown(f"**{NO_PUBLICADO} por el fabricante:** {', '.join(falta).lower()}.")
+    parecidos = B.robots[(B.robots["tipo"] == r["tipo"]) & (B.robots["id"] != robot)].head(3)
+    if len(parecidos):
+        st.subheader("Robots parecidos", anchor=False)
+        cuadricula(parecidos, "parecidos")
+
+
+# ───────────────────────────── vistas ─────────────────────────────
+def aviso_sin_dato(faltan: pd.DataFrame) -> None:
+    if len(faltan):
+        with st.expander(f"{len(faltan)} robots más podrían servir, pero el fabricante no publica la cifra que pides"):
+            st.write(", ".join(f"{f['nombre']} ({f['empresa_nombre']})" for _, f in faltan.iterrows()) + ".")
+
+
+def vista_explorar(res) -> None:
+    d = res.robots
+    a, b = st.columns([4, 1], vertical_alignment="bottom")
+    a.markdown(f"**{len(d)} {'robot' if len(d) == 1 else 'robots'}**")
+    modo = b.segmented_control("Ver como", ["Tarjetas", "Tabla"], default="Tarjetas", key="modo", persist_state="session", label_visibility="collapsed")
+    if d.empty:
+        st.info("Ningún robot cumple todos los filtros. Quita alguno o escribe menos palabras.")
+        st.button("Quitar filtros", on_click=limpiar_filtros)
+    elif modo == "Tabla":
+        t = pd.DataFrame({"Robot": d["nombre"], "Empresa": d["empresa_nombre"], "País": d["bandera"] + " " + d["pais_nombre"], "Tipo": d["tipo"],
+                          "Nivel agéntico": d["nivel_txt"], "Entornos": d["entornos_txt"],
+                          **{n: d["id"].map(lambda i, c=c: B.valor(i, c) or NO_PUBLICADO) for n, c in
+                             (("Peso", "peso"), ("Carga", "carga"), ("Autonomía", "autonomia"), ("Velocidad", "velocidad"))}})
+        ev = st.dataframe(t, hide_index=True, on_select="rerun", selection_mode="single-row", key="tabla_robots", height=560)
+        filas = ev.selection.rows
+        if filas and filas[0] < len(d):
+            r = d.iloc[filas[0]]
+            st.button(f"Ver ficha de {r['nombre']}", type="primary", on_click=abrir_robot, args=(r["id"],))
+        else:
+            st.caption("Marca una fila para abrir su ficha.")
+    else:
+        cuadricula(d, "explorar")
+    aviso_sin_dato(res.sin_dato)
+
+
+def vista_entornos(res) -> None:
+    d = res.robots
+    conteo = d["entornos"].explode().value_counts()
+    ids = list(B.entornos["id"])
+    elegido = st.pills("Elige un entorno", ids, default=ids[0], key="entorno_elegido", persist_state="session", required=True,
+                       format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']} ({conteo.get(i, 0)})")
+    st.write(ENTORNO.loc[elegido, "descripcion"])
+    del_entorno = d[d["entornos"].map(lambda e: elegido in e)]
+    if del_entorno.empty:
+        st.info("Con los filtros de la barra lateral no queda ningún robot en este entorno.")
+        st.button("Quitar filtros", on_click=limpiar_filtros)
+        return
+    usos = B.robot_entornos[(B.robot_entornos["entorno"] == elegido) & B.robot_entornos["robot"].isin(del_entorno["id"]) & B.robot_entornos["uso"].notna()]
+    with st.expander("Para qué se usa cada uno"):
+        st.markdown("\n".join(f"- **{B.por_id[u['robot']]['nombre']}** ({B.por_id[u['robot']]['empresa_nombre']}): {u['uso']}" for _, u in usos.iterrows()))
+    cuadricula(del_entorno, f"ent_{elegido}")
+
+
+def vista_comparar() -> None:
+    st.session_state.setdefault("comparar", [])
+    st.multiselect("Elige de 2 a 4 robots", sorted(B.por_id, key=lambda i: B.por_id[i]["nombre"].lower()), max_selections=4, key="comparar",
+                   format_func=lambda i: f"{B.por_id[i]['nombre']} · {B.por_id[i]['empresa_nombre']}", placeholder="Escribe un nombre o una empresa")
+    ids = st.session_state["comparar"]
+    if len(ids) < 2:
+        st.info("Agrega robots aquí o con el botón «Comparar» de cada tarjeta.", icon="⚖️")
+        return
+    t = B.comparar(ids)
+    columnas = [c for c in t.columns if c not in ("Grupo", "Dato", "distinto")]
+    for col, i in zip(st.columns(4), ids):
+        with col:
+            st.html(foto(B.por_id[i], 130))
+            st.button(B.por_id[i]["nombre"], key=f"abrir_cmp_{i}", on_click=abrir_robot, args=(i,), width="stretch")
+    if st.toggle("Mostrar solo las diferencias", key="solo_dif", persist_state="session"):
+        t = t[t["distinto"]]
+    filas, grupo = "", None
+    for _, f in t.iterrows():
+        if f["Grupo"] != grupo:
+            grupo = f["Grupo"]
+            filas += f'<tr><td colspan="{len(columnas) + 1}" style="padding-top:18px"><b>{grupo}</b></td></tr>'
+        celdas = "".join(f'<td class="{"no" if f[c] == NO_PUBLICADO else ""}">{E(str(f[c]))}</td>' for c in columnas)
+        filas += f'<tr class="{"dif" if f["distinto"] else ""}"><td>{E(f["Dato"])}</td>{celdas}</tr>'
+    st.html(f'<div class="wr-rueda"><table class="wr-tabla wr-comp"><thead><tr><th>Dato</th>{"".join(f"<th>{E(c)}</th>" for c in columnas)}</tr></thead><tbody>{filas}</tbody></table></div>')
+    st.caption("Las filas con color tienen valores distintos. Las cifras se convierten a las mismas unidades; el texto original y su fuente están en cada ficha.")
+    a, b, _ = st.columns([1, 1, 2])
+    a.download_button("Descargar CSV", t.drop(columns="distinto").to_csv(index=False).encode("utf-8-sig"), "comparacion-robots.csv", "text/csv", width="stretch")
+    b.download_button("Descargar para NotebookLM", robots_md(B, ids, "Comparación de robots"), "comparacion-robots.md", "text/markdown", width="stretch")
+
+
+def barras(serie: pd.Series, nombre: str, unidad: str = "Robots", formato: str = "d", maximo: float | None = None):
+    """Barras horizontales de un solo tono: una magnitud, sin leyenda, con la cifra al final."""
+    d = serie.rename_axis(nombre).reset_index(name=unidad)
+    base = alt.Chart(d).encode(y=alt.Y(f"{nombre}:N", sort=None, title=None, axis=alt.Axis(labelLimit=230, ticks=False, domain=False, labelPadding=8)),
+                               x=alt.X(f"{unidad}:Q", title=None, axis=None, scale=alt.Scale(domain=[0, (maximo or max(d[unidad].max(), 1)) * 1.12])),
+                               tooltip=[nombre, alt.Tooltip(f"{unidad}:Q", format=formato)])
+    return (base.mark_bar(color=AZUL, height=16, cornerRadiusEnd=4) + base.mark_text(align="left", dx=6, fontSize=12).encode(text=alt.Text(f"{unidad}:Q", format=formato))
+            ).properties(height=30 * len(d) + 10).configure_view(stroke=None)
+
+
+def vista_paises() -> None:
+    st.caption("Los conteos son de esta biblioteca, no de la producción total de cada país. El país es el de la sede de la empresa, según su propia página.")
+    robots = B.robots["pais_nombre"].value_counts()
+    empresas = B.empresas["pais_nombre"].value_counts()
+    proyectos = B.proyectos["pais_nombre"].value_counts()
+    p = B.paises.assign(Robots=B.paises["nombre"].map(robots).fillna(0).astype(int), Empresas=B.paises["nombre"].map(empresas).fillna(0).astype(int),
+                        Proyectos=B.paises["nombre"].map(proyectos).fillna(0).astype(int)).rename(columns={"nombre": "País"})
+    mundo = alt.topo_feature("https://cdn.jsdelivr.net/npm/vega-datasets@2/data/world-110m.json", "countries")
+    fondo = alt.Chart(mundo).mark_geoshape(fill="#e3e3ec", stroke="#ffffff", strokeWidth=.6)
+    puntos = alt.Chart(p[["País", "Robots", "Empresas", "Proyectos", "lat", "lon"]].astype({"lat": float, "lon": float})).mark_circle(color=AZUL, opacity=.8, stroke="#ffffff", strokeWidth=2).encode(
+        longitude="lon:Q", latitude="lat:Q", size=alt.Size("Robots:Q", scale=alt.Scale(domain=[0, max(int(p["Robots"].max()), 1)], range=[70, 1500]), legend=None),
+        tooltip=["País", "Robots", "Empresas", alt.Tooltip("Proyectos:Q", title="Proyectos open source")])
+    st.altair_chart((fondo + puntos).project("equalEarth").properties(height=380).configure_view(stroke=None), width="stretch")
+    nombres = sorted(set(robots.index) | set(proyectos.index), key=lambda n: (n == SIN_PAIS, -int(robots.get(n, 0)), n))
+    banderas = {**dict(zip(B.paises["nombre"], B.paises["bandera"])), SIN_PAIS: "🏳️"}
+    elegido = st.pills("Elige un país", nombres, default=nombres[0], key="pais_elegido", persist_state="session", required=True,
+                       format_func=lambda n: f"{banderas[n]} {n} ({robots.get(n, 0)})")
+    st.subheader(f"{banderas[elegido]} {elegido}", anchor=False)
+    if elegido == SIN_PAIS:
+        st.write("Las páginas oficiales consultadas de estas empresas no indican el país de su sede.")
+    suyos = B.robots[B.robots["pais_nombre"] == elegido]
+    for _, e in B.empresas[B.empresas["pais_nombre"] == elegido].iterrows():
+        with st.container(border=True):
+            lista = suyos[suyos["empresa"] == e["id"]]
+            st.markdown(f"**{e['nombre']}**" + (f" · {e['ciudad']}" if e["ciudad"] else "") + f"  \n{e['resumen']}")
+            with st.container(horizontal=True):
+                for _, r in lista.iterrows():
+                    st.button(f"{ICONO_TIPO.get(r['tipo'], '🤖')} {r['nombre']}", key=f"pais_{r['id']}", on_click=abrir_robot, args=(r["id"],))
+    if len(suyos):
+        a, b = st.columns(2, gap="large")
+        a.markdown("**Entornos que cubre**")
+        a.altair_chart(barras(suyos["entornos"].explode().map(ENTORNO["nombre"]).value_counts(), "Entorno"), width="stretch")
+        b.markdown("**Nivel agéntico**")
+        b.altair_chart(barras(suyos["nivel_txt"].value_counts(), "Nivel"), width="stretch")
+    locales = B.proyectos[B.proyectos["pais_nombre"] == elegido]
+    if len(locales):
+        st.markdown("**Proyectos open source**\n" + "\n".join(f"- [{x['nombre']}]({x['repo']}): {x['resumen']}" for _, x in locales.iterrows()))
+
+
+def vista_empresas() -> None:
+    ids = list(EMPRESA.index)
+    e = EMPRESA.loc[st.selectbox("Elige una empresa", ids, index=ids.index("agibot") if "agibot" in ids else 0, key="empresa_elegida", persist_state="session",
+                                 format_func=lambda i: f"{EMPRESA.loc[i, 'bandera']} {EMPRESA.loc[i, 'nombre']} ({(B.robots['empresa'] == i).sum()})")]
+    st.subheader(e["nombre"], anchor=False)
+    st.write(e["resumen"])
+    pais = e["pais_nombre"] + (f", {e['ciudad']}" if e["ciudad"] else "")
+    if e["pais_fuente"]:
+        f = B.fuentes.loc[e["pais_fuente"]]
+        pais += f" ([fuente]({f['url']}))"
+    st.markdown(f"**País:** {pais}" + (f"  \n**Contacto comercial:** {e['contacto']}" if e["contacto"] else ""))
+    a, b, _ = st.columns([1, 1, 2])
+    a.link_button("Sitio oficial", e["web"], type="primary", width="stretch")
+    b.download_button("Descargar sus fichas", empresa_md(B, e["id"]), f"{e['id']}.md", "text/markdown", width="stretch")
+    cuadricula(B.robots[B.robots["empresa"] == e["id"]], f"emp_{e['id']}")
+    with st.expander("Fuentes consultadas"):
+        for _, f in B.fuentes[B.fuentes["id"].str.startswith(e["id"] + ":")].iterrows():
+            titulo = f"[{f['titulo']}]({f['url']})" if f["url"] else f["titulo"]
+            st.markdown(f"- {titulo} · {f['consultado']}" + (f" · {f['nota']}" if f["nota"] else ""))
+
+
+def vista_lab() -> None:
+    st.write("Proyectos abiertos para construir robots que perciben, conversan o deciden, según la placa que tengas.")
+    PL = B.placas.set_index("id", drop=False)
+    placa = st.pills("¿Qué placa tienes?", list(PL.index), key="lab_placa", persist_state="session", format_func=lambda i: PL.loc[i, "nombre"])
+    if placa:
+        p = PL.loc[placa]
+        with st.container(border=True):
+            a, b = st.columns([3, 2], gap="large")
+            a.markdown(f"**{p['nombre']}** · {p['familia']}\n\n{p['resumen']}\n\n**Ideal para:** {p['ideal']}")
+            a.caption(f"[Página oficial]({p['url']})" + (f" · {p['fuente_nota']}" if p["fuente_nota"] else ""))
+            b.markdown("\n".join(f"- **{s['clave']}:** {s['valor']}" for _, s in B.placa_specs[B.placa_specs["placa"] == placa].iterrows()))
+            if placa == "jetson-thor":
+                st.info("Todavía hay muy pocos robots abiertos construidos con Thor. El único diseño de la lista aún no se ha construido.", icon="ℹ️")
+    else:
+        with st.expander("¿Qué placa elegir?"):
+            st.dataframe(pd.DataFrame({"Placa": B.placas["nombre"], "Tipo": B.placas["familia"], "Ideal para": B.placas["ideal"]}), hide_index=True)
+    a, b, c = st.columns(3, vertical_alignment="bottom")
+    texto = a.text_input("Buscar proyecto", key="lab_texto", persist_state="session", placeholder="brazo, voz, ROS…")
+    niveles = b.multiselect("Nivel agéntico", list(NIVELES), key="lab_nivel", persist_state="session", format_func=lambda n: " ".join(NIVELES[n]), placeholder="Todos")
+    comercial = c.toggle("Sin prohibición comercial", key="lab_comercial", persist_state="session")
+    d = B.filtrar_proyectos(texto, [placa] if placa else None, niveles, solo_comercial=comercial)
+    st.markdown(f"**{len(d)} {'proyecto' if len(d) == 1 else 'proyectos'}**")
+    for clase, titulo in (("robot", "Robots completos"), ("brazo", "Brazos"), ("software", "Cerebros y software")):
+        g = d[d["clase"] == clase]
+        if g.empty:
+            continue
+        st.subheader(titulo, anchor=False)
+        for _, p in g.iterrows():
+            aviso = {"archivado": " · 🗄️ Archivado", "en diseño": " · 📐 En diseño, sin construir"}.get(p["estado"], "")
+            with st.expander(f"**{p['nombre']}** · {p['nivel_icono']} {p['nivel_txt']} · {p['placas_txt']}{aviso}"):
+                st.write(p["resumen"])
+                papeles = B.proyecto_placas[B.proyecto_placas["proyecto"] == p["id"]]
+                lineas = [f"**Nivel agéntico:** {p['agentico_evidencia']}",
+                          "**Placas:** " + "; ".join(f"{x['nombre']} ({x['papel']})" for _, x in papeles.iterrows()),
+                          f"**Licencia del software:** {p['licencia_software'] or 'no detectada, revisa el repositorio'}",
+                          f"**Licencia del hardware:** {p['licencia_hardware'] or 'no indicada por separado'}"]
+                if p["costo"]:
+                    lineas.append(f"**Costo:** {p['costo']}")
+                lineas.append(f"**Actividad:** ⭐ {p['estrellas']:,} · último cambio {p['ultimo_push']}".replace(",", " "))
+                st.markdown("\n".join(f"- {x}" for x in lineas))
+                if p["uso_comercial"]:
+                    (st.warning if p["prohibe_comercial"] else st.info)(f"Uso comercial: {p['uso_comercial']}.")
+                with st.container(horizontal=True):
+                    st.link_button("Repositorio", p["repo"], type="primary")
+                    if p["materiales"]:
+                        st.link_button("Lista de materiales", p["materiales"])
+                    if p["guia"]:
+                        st.link_button("Guía de armado", p["guia"])
+                videos = B.videos[B.videos["proyecto"] == p["id"]]
+                if len(videos):
+                    seccion_videos(videos, p["id"])
+
+
+def vista_datos() -> None:
+    r = B.robots
+    for col, (n, t) in zip(st.columns(4), ((len(r), "robots"), (len(B.specs), "datos con fuente"), (int((r["en_terreno"] > 0).sum()), "robots con video en terreno real"),
+                                           (int((r["agentico"] >= 2).sum()), "conversan o deciden con IA"))):
+        col.metric(t, n)
+    a, b = st.columns(2, gap="large")
+    a.markdown("**Robots por entorno**")
+    a.altair_chart(barras(r["entornos"].explode().map(ENTORNO["nombre"]).value_counts(), "Entorno"), width="stretch")
+    b.markdown("**Robots por tipo**")
+    b.altair_chart(barras(r["tipo"].value_counts(), "Tipo"), width="stretch")
+    a.markdown("**Robots por país de la empresa**")
+    a.altair_chart(barras(r["pais_nombre"].value_counts(), "País"), width="stretch")
+    b.markdown("**Nivel agéntico**")
+    b.altair_chart(barras(r["nivel_txt"].value_counts(), "Nivel"), width="stretch")
+    st.markdown("**Qué tanto publica cada fabricante**")
+    st.caption("Promedio de nueve datos esenciales publicados: altura, peso, velocidad, carga, autonomía, tiempo de carga, protección IP, sensores y precio. "
+               "Mide la información disponible, no la calidad del robot.")
+    st.altair_chart(barras(r.groupby("empresa_nombre")["cobertura"].mean().sort_values(ascending=False), "Empresa", "Cobertura", ".0%", 1), width="stretch")
+
+
+def vista_notebook() -> None:
+    st.write("Lleva la biblioteca a NotebookLM para hacerle preguntas, crear resúmenes o generar un audio. Cada dato viaja con su fuente.")
+    if CFG.notebooklm_url.startswith("https://"):
+        st.link_button("Preguntar en el cuaderno de WikiRobot", CFG.notebooklm_url, type="primary")
+        st.caption("Necesitas una cuenta de Google.")
+    contenido, archivos = _paquete(HUELLA)
+    st.markdown(f"1. Descarga el paquete y descomprímelo: son {len(archivos)} archivos y el plan gratuito admite {MAX_FUENTES} fuentes por cuaderno.\n"
+                "2. Abre NotebookLM y crea un cuaderno.\n3. En «Agregar fuentes», sube los archivos `.md`.")
+    with st.container(horizontal=True):
+        st.download_button(f"Descargar paquete completo ({len(contenido) / 1024:.0f} KB)", contenido, "wikirobot-notebooklm.zip", "application/zip", type="primary")
+        st.link_button("Abrir NotebookLM", "https://notebooklm.google.com/")
+    ids = [i for i in FILTRO.robots["id"]]
+    if len(ids) < len(B.robots):
+        st.download_button(f"Descargar solo los {len(ids)} robots filtrados", robots_md(B, ids), "robots-filtrados.md", "text/markdown", disabled=not ids)
+    st.caption(f"Datos del {B.meta['construida'][:10]}. NotebookLM no se actualiza solo: si la biblioteca cambia, vuelve a subir los archivos.")
+    with st.expander("Archivos del paquete"):
+        st.dataframe(pd.DataFrame({"Archivo": archivos.keys(), "KB": [round(t / 1024, 1) for t in archivos.values()]}), hide_index=True)
+
+
+# ───────────────────────────── guía con IA ─────────────────────────────
+def _nueva_charla() -> None:
+    st.session_state["charla"] = [{"role": "assistant", "content": SALUDO}]
+
+
+def _olvidar_clave() -> None:
+    st.session_state.pop("clave_groq", None)
+    _nueva_charla()
+
+
+def _sin_imagenes(md: str) -> str:
+    """Una respuesta no debe cargar imágenes externas: podrían filtrar lo que escribió la persona."""
+    return re.sub(r"!\[([^\]]*)\]\([^)]*\)", r"\1", md)
+
+
+@st.fragment
+def guia() -> None:
+    clave = st.session_state.get("clave_groq")
+    if not clave:
+        st.markdown("**Guía con IA**  \nTe hace unas preguntas y busca en la biblioteca el robot o proyecto que encaja.")
+        with st.form("form_clave", border=False):
+            nueva = st.text_input("Tu clave gratuita de Groq", type="password", placeholder="gsk_…")
+            if st.form_submit_button("Empezar", type="primary", width="stretch"):
+                bien, mensaje = validar_clave(nueva.strip(), CFG.groq_modelo_guia)
+                if bien:
+                    st.session_state["clave_groq"] = nueva.strip()
+                    _nueva_charla()
+                    st.rerun(scope="fragment")
+                st.error(mensaje)
+        st.caption("Se crea en [console.groq.com/keys](https://console.groq.com/keys). Solo se usa en esta sesión: no se guarda y se borra al cerrar la página.")
+        return
+    charla = st.session_state.setdefault("charla", [{"role": "assistant", "content": SALUDO}])
+    pregunta = None
+    with st.container(height=380, border=False):
+        for i, m in enumerate(charla):
+            cuerpo, opciones = separar_opciones(m["content"]) if m["role"] == "assistant" else (m["content"], [])
+            with st.chat_message(m["role"], avatar="🤖" if m["role"] == "assistant" else "🙂"):
+                st.markdown(_sin_imagenes(cuerpo))
+                if opciones and i == len(charla) - 1:
+                    for n, o in enumerate(opciones):
+                        if st.button(o, key=f"op_{i}_{n}"):
+                            pregunta = o
+        espacio = st.container()
+    pregunta = st.chat_input("Escribe tu respuesta…", key="entrada_guia") or pregunta
+    a, b = st.columns(2)
+    a.button("Empezar de nuevo", on_click=_nueva_charla, width="stretch", key="nueva_charla")
+    b.button("Olvidar mi clave", on_click=_olvidar_clave, width="stretch", key="olvidar_clave")
+    if pregunta:
+        charla.append({"role": "user", "content": pregunta})
+        with espacio:
+            st.chat_message("user", avatar="🙂").markdown(pregunta)
+            estado = st.empty()
+            estado.caption("Buscando en la biblioteca…")
+            try:
+                charla.append({"role": "assistant", "content": responder(clave, CFG.groq_modelo_guia, charla, B, estado.caption)})
+            except ClaveInvalida as error:
+                st.session_state.pop("clave_groq", None)
+                charla.append({"role": "assistant", "content": str(error)})
+            except ErrorChat as error:
+                charla.append({"role": "assistant", "content": str(error)})
+        st.rerun(scope="fragment")
+
+
+# ───────────────────────────── página ─────────────────────────────
+st.html(CSS)
+st.html(f'<div class="wr-cab"><div><b>Wiki<i>Robot</i></b><p>Encuentra, compara y mira trabajar robots de todo el mundo.</p></div><div class="wr-cifras">'
+        + "".join(f"<span><strong>{n}</strong>{t}</span>" for n, t in ((len(B.robots), "robots"), (len(B.empresas), "empresas"),
+                                                                       (B.robots.loc[B.robots["pais_nombre"] != SIN_PAIS, "pais_nombre"].nunique(), "países"), (len(B.proyectos), "proyectos open source"))) + "</div></div>")
+
+with st.sidebar:
+    st.markdown("### Filtros")
+    f_texto = st.text_input("Buscar", key="f_texto", placeholder="nombre, empresa o uso")
+    f_entorno = st.multiselect("Entorno", list(ENTORNO.index), key="f_entorno", placeholder="Todos", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
+    f_nivel = st.multiselect("Nivel agéntico", list(NIVELES), key="f_nivel", placeholder="Todos", format_func=lambda n: " ".join(NIVELES[n]),
+                             help="Qué tanto decide el robot por sí mismo. Se asigna solo con lo que declara el fabricante, y cada ficha muestra la evidencia.")
+    f_terreno = st.toggle("Con video en terreno real", key="f_terreno")
+    f_tipo = st.multiselect("Tipo", sorted(B.robots["tipo"].unique()), key="f_tipo", placeholder="Todos", format_func=lambda t: f"{ICONO_TIPO.get(t, '🤖')} {t}")
+    f_empresa = st.multiselect("Empresa", list(EMPRESA.index), key="f_empresa", placeholder="Todas", format_func=lambda i: EMPRESA.loc[i, "nombre"])
+    f_pais = st.multiselect("País", sorted(B.robots["pais_nombre"].unique()), key="f_pais", placeholder="Todos")
+    f_carga = st.number_input("Carga mínima (kg)", 0, 10000, key="f_carga", step=5, help="Usa la carga máxima publicada; en brazos y humanoides, la carga por brazo.")
+    f_autonomia = st.number_input("Autonomía mínima (horas)", 0, 48, key="f_autonomia")
+    st.button("Quitar filtros", on_click=limpiar_filtros, width="stretch", key="quitar_lateral")
+    st.caption("Se aplican en Explorar y en Por entorno.")
+FILTRO = B.filtrar(f_texto, f_entorno, f_tipo, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno)
+
+n_cmp = len(st.session_state.get("comparar", []))
+st.session_state["comparar"] = list(st.session_state.get("comparar", []))  # se conserva aunque el selector no esté en pantalla
+if "vista" not in st.session_state:
+    pedida = st.query_params.get("vista")
+    st.session_state["vista"] = pedida if pedida in VISTAS else "explorar"
+vista = st.segmented_control("Sección", list(VISTAS), key="vista", required=True, label_visibility="collapsed", on_change=cambiar_vista,
+                             format_func=lambda v: VISTAS[v] + (f" ({n_cmp})" if v == "comparar" and n_cmp else ""))
+
+robot = st.query_params.get("robot")
+if robot in B.por_id:
+    mostrar_ficha(robot)
+else:
+    if robot:
+        st.warning("Ese robot no está en la biblioteca. Búscalo aquí por nombre o empresa.")
+    if vista == "explorar":
+        vista_explorar(FILTRO)
+    elif vista == "entornos":
+        vista_entornos(FILTRO)
+    else:
+        {"comparar": vista_comparar, "paises": vista_paises, "empresas": vista_empresas, "lab": vista_lab, "datos": vista_datos,
+         "notebook": vista_notebook}[vista]()
+
+with st.container(key="guia"):
+    with st.popover("💬 ¿Te ayudo a elegir?"):
+        with st.container(key="ventana_guia"):
+            guia()
+st.divider()
+st.caption("Los datos vienen de páginas y documentos públicos de cada fabricante, con su fecha de consulta. Confirma siempre con el fabricante antes de comprar. "
+           "Las marcas, imágenes y videos pertenecen a sus dueños.")

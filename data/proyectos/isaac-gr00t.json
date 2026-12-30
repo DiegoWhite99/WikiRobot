@@ -1,0 +1,27 @@
+{
+  "id": "isaac-gr00t",
+  "nombre": "Isaac GR00T N1.7",
+  "repo": "https://github.com/NVIDIA/Isaac-GR00T",
+  "clase": "software",
+  "resumen": "Modelo VLA abierto de NVIDIA para habilidades de humanoides.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Recibe lenguaje e imágenes y genera acciones; corre a unos 28 Hz en Jetson AGX Thor."
+  },
+  "placas": [
+    {
+      "id": "jetson-thor",
+      "papel": "Inferencia a bordo"
+    },
+    {
+      "id": "jetson-agx-orin",
+      "papel": "Inferencia a bordo"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 8552,
+  "ultimo_push": "2026-12-08",
+  "consultado": "2026-12-30"
+}

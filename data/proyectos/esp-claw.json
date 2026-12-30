@@ -1,0 +1,23 @@
+{
+  "id": "esp-claw",
+  "nombre": "ESP-Claw",
+  "repo": "https://github.com/espressif/esp-claw",
+  "clase": "software",
+  "resumen": "Agente de IA para dispositivos ESP32: se programa conversando.",
+  "pais": "CN",
+  "agentico": {
+    "nivel": 3,
+    "evidencia": "Completa el ciclo de percibir, decidir y ejecutar en el dispositivo."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "ESP32-S3, P4, C5 y S31"
+    }
+  ],
+  "licencia_software": "Apache-2.0",
+  "estado": "activo",
+  "estrellas": 2490,
+  "ultimo_push": "2026-12-30",
+  "consultado": "2026-12-30"
+}

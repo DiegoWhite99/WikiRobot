@@ -1,0 +1,94 @@
+{
+  "id": "naio",
+  "nombre": "Naïo Technologies",
+  "pais": "FR",
+  "ciudad": "Cerca de Toulouse",
+  "pais_fuente": "naio",
+  "web": "https://www.naio-technologies.com/",
+  "resumen": "Robots agrícolas eléctricos para sembrar, desherbar y transportar.",
+  "fuentes": {
+    "naio": {
+      "titulo": "Oz · página oficial",
+      "url": "https://www.naio-technologies.com/oz/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "«Conçus près de Toulouse, nos robots sont fabriqués en France»"
+    },
+    "naio.pdf": {
+      "titulo": "Oz · folleto oficial (PDF)",
+      "url": "https://www.naio-technologies.com/wp-content/uploads/2026/06/oz-fr_numerique.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "naio-oz",
+      "nombre": "Oz",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot eléctrico pequeño para huertas: abre surcos, siembra y desherba.",
+      "url": "https://www.naio-technologies.com/oz/",
+      "imagen": "https://www.naio-technologies.com/wp-content/uploads/2025/06/oz-outils-planteuse-bulbille_8_11zon.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega solo con GNSS RTK sobre un mapa creado por el agricultor.",
+        "fuente": "naio"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Hortalizas, viveros y plantas aromáticas",
+          "fuente": "naio"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "8h",
+          "condicion": "Hasta",
+          "fuente": "naio"
+        },
+        {
+          "clave": "carga",
+          "valor": "60 kg",
+          "condicion": "Capacidad de elevación",
+          "fuente": "naio"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "100 cm",
+          "condicion": "Máximo, según la herramienta",
+          "fuente": "naio"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "GNSS RTK",
+          "fuente": "naio"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Más de 35 herramientas",
+          "fuente": "naio.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Oz siembra y desherba con Bastien Danneels",
+          "url": "https://www.youtube.com/watch?v=jSSLJ9ib064",
+          "tipo": "terreno",
+          "lugar": "Huerta de un productor",
+          "autor": "Naïo",
+          "oficial": true
+        },
+        {
+          "titulo": "Oz en plantas aromáticas en La Soleïade",
+          "url": "https://www.youtube.com/watch?v=ZeAF9DBG8_A",
+          "tipo": "terreno",
+          "lugar": "Invernadero y cultivo de aromáticas",
+          "autor": "Naïo",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

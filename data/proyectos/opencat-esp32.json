@@ -1,0 +1,24 @@
+{
+  "id": "opencat-esp32",
+  "nombre": "OpenCat ESP32",
+  "repo": "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+  "clase": "robot",
+  "resumen": "Perro o gato robot de cuatro patas programable, sobre ESP32.",
+  "pais": "US",
+  "agentico": {
+    "nivel": 0,
+    "evidencia": "Ejecuta movimientos y habilidades programadas."
+  },
+  "placas": [
+    {
+      "id": "esp32",
+      "papel": "BiBoard"
+    }
+  ],
+  "licencia_software": "MIT",
+  "guia": "https://docs.petoi.com",
+  "estado": "activo",
+  "estrellas": 613,
+  "ultimo_push": "2026-12-06",
+  "consultado": "2026-12-30"
+}
