@@ -20,6 +20,7 @@ from wikirobot.consultas import NO_PUBLICADO, SIN_PAIS, Biblioteca, abrir
 from wikirobot.db import NIVELES, TIPOS_VIDEO
 from wikirobot.excel import MIME as EXCEL, directorio_excel, libro_excel
 from wikirobot.informe import MIME as WORD, informe_docx, informe_md
+from wikirobot.oportunidades import costo, dolares, oferta_local, oportunidad_docx, rango, vacios
 from wikirobot.perfil import CRITERIOS, DESTACADA, SECTORES, dibujar
 from wikirobot.exportar import MAX_FUENTES, empresa_md, ficha_md, paquete, paquete_zip, robots_md
 from wikirobot.unidades import GRUPOS
@@ -37,9 +38,10 @@ st.html(
 )
 
 AZUL = "#3300ff"
+AUTOR = "Diego Fernando Castelblanco Jimenez"
 POR_PAGINA = 12
 VISTAS = {"explorar": "Explorar", "entornos": "Por entorno", "comparar": "Comparar", "paises": "Países",
-          "empresas": "Empresas", "lab": "Open source", "datos": "Estadísticas", "notebook": "NotebookLM"}
+          "empresas": "Empresas", "oportunidades": "Oportunidades", "lab": "Open source", "datos": "Estadísticas", "notebook": "NotebookLM"}
 CSS = """<style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 @font-face { font-family: "Banderas"; src: url("app/static/TwemojiCountryFlags.woff2") format("woff2"); unicode-range: U+1F1E6-1F1FF; }
@@ -80,7 +82,10 @@ CSS = """<style>
 .st-key-guia button { border-radius: 999px !important; background: #3300ff !important; color: #fff !important; border: 0 !important;
   padding: 12px 20px !important; font-weight: 600; box-shadow: 0 10px 24px -8px rgba(51,0,255,.65); }
 [data-testid="stPopoverBody"]:has(.st-key-ventana_guia) { width: min(420px, calc(100vw - 32px)) !important; max-width: calc(100vw - 32px) !important; }
+.wr-marca { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 99990; pointer-events: none; white-space: nowrap;
+  font-size: .74rem; font-weight: 500; color: rgba(60,60,85,.72); background: rgba(255,255,255,.72); padding: 3px 10px; border-radius: 6px; }
 @media (max-width: 640px) {
+  .wr-marca { left: 8px; transform: none; font-size: .64rem; padding: 2px 7px; }
   .wr-tabla:not(.wr-comp) thead { display: none; }
   .wr-tabla:not(.wr-comp) tr { display: block; border-top: 1px solid rgba(120,120,150,.22); padding: 8px 0; }
   .wr-tabla:not(.wr-comp) td { display: block; width: auto !important; border: 0; padding: 1px 0; }
@@ -113,6 +118,12 @@ def _excel_directorio(huella: str, texto: str, paises: tuple[str, ...], sectores
 @st.cache_data(show_spinner=False, max_entries=60)
 def _informe(huella: str, ids: tuple[str, ...], titulo: str, entorno: str | None) -> bytes:
     return informe_docx(_biblioteca(huella), list(ids), titulo, entorno)
+
+
+@st.cache_data(show_spinner=False, max_entries=5)
+def _oportunidad(huella: str, n: int) -> bytes:
+    b = _biblioteca(huella)
+    return oportunidad_docx(b, b.oportunidades[n])
 
 
 @st.cache_data(ttl=600, show_spinner=False)
@@ -603,6 +614,74 @@ def vista_empresas() -> None:
             st.markdown(f"- {titulo} · {f['consultado']}" + (f" · {f['nota']}" if f["nota"] else ""))
 
 
+def vista_oportunidades() -> None:
+    n = 0
+    if len(B.oportunidades) > 1:
+        n = st.selectbox("Oportunidad", range(len(B.oportunidades)), key="op_elegida", persist_state="session", format_func=lambda i: B.oportunidades[i]["titulo"])
+    o = B.oportunidades[n]
+
+    def fuente(k: str) -> str:
+        return f"[{o['fuentes'][k]['titulo']}]({o['fuentes'][k]['url']})".replace("$", "\\$")
+
+    a, x = st.columns([3, 1.2], vertical_alignment="center")
+    a.header(o["titulo"], anchor=False)
+    x.download_button("Hoja de ruta en Word", _oportunidad(HUELLA, n), f"oportunidad-{o['id']}.docx", WORD, key="op_word", type="primary",
+                      icon=":material/description:", on_click="ignore", width="stretch")
+    st.success(o["respuesta"], icon="🎯")
+    st.caption(o["aviso"])
+
+    st.subheader("Dónde empezar", anchor=False)
+    for i, d in enumerate(o["nichos"]):
+        with st.expander(f"**{i + 1}. {d['nombre']}** · {d['lectura']}", expanded=i == 0):
+            st.write(d["por_que"])
+            st.markdown("\n".join(f"- {t} {fuente(k)}" for t, k in d["hechos"]) + f"\n\n**Qué lo frena:** {d['barrera']}")
+
+    st.subheader("El robot base", anchor=False)
+    cols = st.columns(len(o["bases"]))
+    for col, d in zip(cols, o["bases"]):
+        r = B.por_id[d["robot"]]
+        with col.container(border=True, height="stretch"):
+            st.html(f'{foto(r, 120)}<div class="wr-nombre">{E(r["nombre"])}</div><div class="wr-sub">{E(r["empresa_nombre"])}</div>'
+                    f'<div style="margin-top:8px"><b>{E(d["papel"])}</b></div><div class="wr-sub">{E(d["nota"])}</div><div style="margin-top:8px"><b>{E(rango(d))}</b></div>')
+            if d["fuentes"]:
+                st.caption("Precio: " + " · ".join(fuente(k) for k in d["fuentes"]))
+            st.button("Ver ficha", key=f"op_ver_{d['robot']}", on_click=abrir_robot, args=(d["robot"],), width="stretch")
+
+    st.subheader("El módulo que montarías encima", anchor=False)
+    filas = "".join(f'<tr><td>{E(d["pieza"])}</td><td style="font-weight:400">{E(d["para"])}</td><td>{E(dolares(d["precio"]))}</td><td>'
+                    + (f'<a href="{E(o["fuentes"][d["fuente"]]["url"])}" target="_blank" rel="noopener">{E(o["fuentes"][d["fuente"]]["titulo"])}</a>' if d["fuente"] else "") + "</td></tr>"
+                    for d in o["kit"])
+    st.html(f'<table class="wr-tabla"><thead><tr><th>Pieza</th><th>Para qué</th><th>Precio publicado</th><th>Fuente</th></tr></thead><tbody>{filas}</tbody></table>')
+    if c := costo(o, o["bases"][0]["robot"]):
+        st.markdown(f"**Base recomendada más piezas con precio: {dolares(c[0])} a {dolares(c[1])}.** No incluye {', '.join(p[0].lower() + p[1:] for p in c[2])}; "
+                    "tampoco envío, impuestos, la versión IP64, trabajo ni certificaciones.".replace("$", "\\$"))
+    a, b = st.columns(2, gap="large")
+    a.markdown("**Lo que desarrollarías tú**\n" + "\n".join(f"- {t}" for t in o["propio"]))
+    b.markdown("**Software abierto para arrancar**\n" + "\n".join(f"- {t}: {fuente(k)}" for t, k in o["software"])
+               + "\n" + "\n".join(f"- {p['nombre']}: [{p['resumen']}]({p['repo']})" for _, p in B.proyectos[B.proyectos["id"].isin(o["proyectos"])].iterrows()))
+
+    st.subheader("Hoja de ruta", anchor=False)
+    for col, p in zip(st.columns(len(o["pasos"])), o["pasos"]):
+        with col.container(border=True, height="stretch"):
+            st.markdown(f"**{p['nombre']}**\n\n{p['hacer']}\n\n**Seguir solo si:** {p['seguir_si'][0].lower() + p['seguir_si'][1:]}")
+    a, b = st.columns(2, gap="large")
+    a.markdown("**Con quién hablar**\n" + "\n".join(f"- [{d['nombre']}]({d['url']}): {d['papel']}. Según {fuente(d['fuente'])}" for d in o["actores"]))
+    b.markdown("**Qué preguntarles**\n" + "\n".join(f"- {p}" for p in o["preguntas"]))
+    with st.expander("Seguridad y normas"):
+        st.markdown("\n".join(f"- {t} {' · '.join(fuente(k) for k in ks)}" for t, ks in o["normas"]))
+        st.caption("Confirma los requisitos vigentes con cada autoridad antes de operar.")
+
+    st.subheader("Vacíos por sector", anchor=False)
+    st.caption("Robots de esta biblioteca, de todo el mundo. Poca oferta con IA es una pista, no una prueba de que haya compradores.")
+    st.dataframe(vacios(B), hide_index=True, key="op_vacios", column_config={"% con IA": st.column_config.ProgressColumn(format="%.1f %%", min_value=0, max_value=100)})
+    st.subheader("Quién ofrece robots en el país", anchor=False)
+    codigos = dict(zip(B.paises["codigo"], B.paises["nombre"]))
+    con_empresas = sorted({*B.empresas["pais"].dropna(), *B.directorio["pais"]}, key=codigos.get)
+    pais = st.selectbox("País", con_empresas, index=con_empresas.index(o["pais"]), key="op_pais", persist_state="session", format_func=lambda c: pais_con_bandera(codigos[c]))
+    st.dataframe(oferta_local(B, pais), hide_index=True, key="op_local", column_config={
+        "Qué hace": st.column_config.TextColumn(width="large"), "Sitio web": st.column_config.LinkColumn(display_text=r"https?://(?:www\.)?([^/]+)")})
+
+
 def vista_lab() -> None:
     st.write("Proyectos abiertos para construir robots que perciben, conversan o deciden, según la placa que tengas.")
     PL = B.placas.set_index("id", drop=False)
@@ -850,7 +929,7 @@ else:
     elif vista == "entornos":
         vista_entornos(FILTRO)
     else:
-        {"comparar": vista_comparar, "paises": vista_paises, "empresas": vista_empresas, "lab": vista_lab, "datos": vista_datos,
+        {"comparar": vista_comparar, "paises": vista_paises, "empresas": vista_empresas, "oportunidades": vista_oportunidades, "lab": vista_lab, "datos": vista_datos,
          "notebook": vista_notebook}[vista]()
 
 with st.container(key="guia"):
@@ -860,3 +939,4 @@ with st.container(key="guia"):
 st.divider()
 st.caption("Los datos vienen de páginas y documentos públicos de cada fabricante, con su fecha de consulta. Confirma siempre con el fabricante antes de comprar. "
            "Las marcas, imágenes y videos pertenecen a sus dueños.")
+st.html(f'<div class="wr-marca">Desarrollado por {AUTOR}</div>')

@@ -1,0 +1,385 @@
+[
+ {
+  "id": "inspeccion-colombia",
+  "titulo": "Inspección con robots en Colombia",
+  "pais": "CO",
+  "entorno": "inspeccion",
+  "consultado": "2026-12-31",
+  "respuesta": "Empieza por las subestaciones eléctricas: una ruta de inspección con cámara térmica, visual y LiDAR sobre un robot terrestre que ya se puede programar. Hay muchas instalaciones parecidas entre sí, EPM e ISA ya inspeccionan con drones e IA, y no encontramos un caso público de robot terrestre en subestaciones colombianas.",
+  "aviso": "Esto es un análisis de fuentes públicas, no un estudio de demanda. Que no hayamos encontrado un caso no prueba que no exista. Falta confirmar con empresas si pagarían, cuánto y por qué.",
+  "nichos": [
+   {
+    "nombre": "Subestaciones eléctricas",
+    "lectura": "Empezar aquí",
+    "por_que": "Sitios repetibles, con suelo transitable y rondas periódicas. Un mismo producto sirve para muchos clientes.",
+    "hechos": [
+     [
+      "El sistema de transmisión tiene 133 subestaciones de 220 kV o más, y el regional otras 367.",
+      "sei"
+     ],
+     [
+      "EPM opera 22 drones con 56 pilotos y nombra las subestaciones entre los activos que inspeccionará.",
+      "epm"
+     ],
+     [
+      "ISA INTERCOLOMBIA ya usa IA para revisar fotos de torres: algunos análisis pasaron de hasta 2 meses a un día.",
+      "isa"
+     ],
+     [
+      "En Estados Unidos, National Grid probó el robot Spot en una estación convertidora.",
+      "grid"
+     ]
+    ],
+    "barrera": "Interferencia electromagnética, distancias a partes energizadas y permisos de acceso. El piloto debe hacerse con el operador de la subestación."
+   },
+   {
+    "nombre": "Estaciones de gas",
+    "lectura": "Ya hay un caso real, y un proveedor fuerte",
+    "por_que": "Es la mejor prueba de que una empresa colombiana adopta robots de inspección.",
+    "hechos": [
+     [
+      "Promigas anunció en 2025 un robot con apoyo de Boston Dynamics, con rondas horarias, que empezaría en la Estación Heroica de Cartagena.",
+      "promigas"
+     ],
+     [
+      "El robot lleva cámara termográfica, cámara acústica y computador a bordo.",
+      "elnorte"
+     ]
+    ],
+    "barrera": "Donde puede haber gas inflamable, el equipo debe estar certificado para atmósferas explosivas. El kit propuesto no lo está."
+   },
+   {
+    "nombre": "Túneles e hidroeléctricas",
+    "lectura": "Segundo paso",
+    "por_que": "Evita que entren personas a espacios confinados, pero exige un robot con patas, mucho más caro.",
+    "hechos": [
+     [
+      "Enel recorrió tres kilómetros de túneles de la central Fortuna, en Panamá, con un Unitree B2.",
+      "dpl"
+     ],
+     [
+      "En Colombia hay que evaluar la atmósfera antes del ingreso a un espacio confinado y durante el trabajo.",
+      "confinados"
+     ]
+    ],
+    "barrera": "Comunicación bajo tierra, agua y terreno irregular."
+   },
+   {
+    "nombre": "Puentes",
+    "lectura": "Mejor con drones",
+    "por_que": "La necesidad es grande, pero el cliente es sobre todo público y lo que hay que mirar está en altura o bajo el tablero.",
+    "hechos": [
+     [
+      "En 2023 el ministro de Transporte habló de cerca de 580 puentes en estado crítico, de unos 1.900 a cargo del Invías.",
+      "puentes"
+     ],
+     [
+      "En 2024 la Contraloría identificó 40 en situación crítica. Es otro conteo, con otro criterio.",
+      "contraloria"
+     ]
+    ],
+    "barrera": "Contratación pública, y piloto certificado y dron registrado para volar con fines comerciales."
+   },
+   {
+    "nombre": "Minas subterráneas",
+    "lectura": "Alto impacto, no para empezar",
+    "por_que": "Es donde más vidas están en juego, pero también el entorno más exigente.",
+    "hechos": [
+     [
+      "En 2025 la Agencia Nacional de Minería registró 119 emergencias con 121 fallecidos.",
+      "minas"
+     ]
+    ],
+    "barrera": "Metano: se necesita equipo certificado para atmósferas explosivas, sin conexión y en terreno roto."
+   }
+  ],
+  "bases": [
+   {
+    "robot": "agilex-scout-2",
+    "papel": "Recomendada para el piloto",
+    "nota": "Ruedas, 50 kg de carga y ROS 2. Pide la versión IP64: la de serie es IP22 y no aguanta lluvia.",
+    "precio_min": 14190,
+    "precio_max": 16900,
+    "fuentes": [
+     "scout",
+     "scout2"
+    ]
+   },
+   {
+    "robot": "agilex-ranger-mini-3",
+    "papel": "Alternativa con ruedas",
+    "nota": "Ya viene con IP54 y carga más. No encontramos precio publicado: hay que cotizar.",
+    "precio_min": null,
+    "precio_max": null,
+    "fuentes": []
+   },
+   {
+    "robot": "unitree-b2",
+    "papel": "Para escaleras, túneles y terreno roto",
+    "nota": "IP67 y mucha más capacidad. En la única tienda en dólares que consultamos aparece rebajado desde US$85.900.",
+    "precio_min": 76900,
+    "precio_max": 76900,
+    "fuentes": [
+     "b2"
+    ]
+   },
+   {
+    "robot": "boston-dynamics-spot",
+    "papel": "Referencia del mercado",
+    "nota": "Es de Boston Dynamics, el proveedor que respalda el robot de Promigas. Precio por cotización.",
+    "precio_min": null,
+    "precio_max": null,
+    "fuentes": []
+   }
+  ],
+  "kit": [
+   {
+    "pieza": "Jetson Orin Nano Super (kit de desarrollo)",
+    "para": "Cerebro: procesa las cámaras y la IA en el robot, sin internet.",
+    "precio": 399,
+    "fuente": "jetson"
+   },
+   {
+    "pieza": "Livox Mid-360",
+    "para": "LiDAR 3D para ubicarse y hacer el mapa. IP67, 265 g, hasta 40 m con objetos oscuros.",
+    "precio": 979,
+    "fuente": "livoxp"
+   },
+   {
+    "pieza": "PureThermal Mini Pro con FLIR Lepton 3.5",
+    "para": "Cámara térmica de 160 × 120 para detectar puntos calientes de cerca. Sirve para demostrar, no para un informe termográfico formal.",
+    "precio": 369.95,
+    "fuente": "termica"
+   },
+   {
+    "pieza": "Cámara visual con zoom",
+    "para": "Leer manómetros, niveles y placas.",
+    "precio": null,
+    "fuente": null
+   },
+   {
+    "pieza": "Caja sellada, fuente regulada, soportes y cableado",
+    "para": "Proteger el módulo del agua, el calor y la vibración. Es el hardware propio que diseñarías.",
+    "precio": null,
+    "fuente": null
+   },
+   {
+    "pieza": "Router industrial 4G o Wi-Fi",
+    "para": "Enviar resultados y supervisar la ronda.",
+    "precio": null,
+    "fuente": null
+   }
+  ],
+  "software": [
+   [
+    "Control del robot",
+    "scoutros"
+   ],
+   [
+    "Controlador del LiDAR",
+    "livoxros"
+   ],
+   [
+    "Mapa del sitio",
+    "slam"
+   ],
+   [
+    "Navegación entre puntos",
+    "nav2"
+   ]
+  ],
+  "proyectos": [
+   "linorobot2",
+   "rosa",
+   "ros-mcp-server"
+  ],
+  "propio": [
+   "El módulo físico: caja, alimentación y soporte que se pueda montar en más de un robot.",
+   "La IA entrenada con fotos de equipos eléctricos colombianos: puntos calientes, fugas de aceite, aisladores rotos y lectura de medidores.",
+   "El informe automático en español, con historial por equipo, alertas y evidencia."
+  ],
+  "pasos": [
+   {
+    "nombre": "1. Hablar con el mercado",
+    "hacer": "Entrevistar de 5 a 10 responsables de mantenimiento de subestaciones.",
+    "seguir_si": "Al menos 3 describen el mismo problema y una empresa ofrece un sitio para probar."
+   },
+   {
+    "nombre": "2. Probar sin robot",
+    "hacer": "Llevar las cámaras y la IA en un carro empujado a mano por la ruta real.",
+    "seguir_si": "El sistema encuentra lo mismo que la inspección habitual y el informe le sirve al cliente."
+   },
+   {
+    "nombre": "3. Montarlo en el robot",
+    "hacer": "Alquilar o comprar la base y repetir la ruta de forma autónoma, siempre con un operador.",
+    "seguir_si": "Repite la ronda completa varios días seguidos sin intervención."
+   },
+   {
+    "nombre": "4. Piloto pagado",
+    "hacer": "Contrato corto con una empresa: rondas, informes y soporte.",
+    "seguir_si": "El cliente renueva o pide otra subestación."
+   }
+  ],
+  "preguntas": [
+   "¿Qué inspecciones hacen hoy en una subestación, cada cuánto y quién las hace?",
+   "¿Cuánto cuesta una ronda, con desplazamiento y personal?",
+   "¿Qué falla reciente se habría evitado con una revisión más frecuente?",
+   "¿Ya usan drones o cámaras fijas? ¿Qué les falta?",
+   "¿Quién aprueba la entrada de un robot y qué requisitos de seguridad exige?",
+   "¿Preferirían comprarlo, alquilarlo o pagar por informe?"
+  ],
+  "actores": [
+   {
+    "nombre": "EPM",
+    "papel": "Posible cliente: ya inspecciona con drones",
+    "url": "https://www.epm.com.co",
+    "fuente": "epm"
+   },
+   {
+    "nombre": "ISA INTERCOLOMBIA",
+    "papel": "Posible cliente: ya usa IA en sus inspecciones",
+    "url": "https://www.isaintercolombia.com",
+    "fuente": "isa"
+   },
+   {
+    "nombre": "Promigas",
+    "papel": "Referente: preguntarles qué aprendieron",
+    "url": "https://www.promigas.com",
+    "fuente": "promigas"
+   },
+   {
+    "nombre": "RobotFlow",
+    "papel": "Posible aliado o competidor: distribuye Unitree en Colombia y apunta a la inspección",
+    "url": "https://robotflow.co/",
+    "fuente": "semana"
+   }
+  ],
+  "normas": [
+   [
+    "Áreas con gases o vapores inflamables: el RETIE las trata como lugares clasificados peligrosos. No entres con equipo sin certificar; existen robots hechos para eso, como ANYmal X.",
+    [
+     "retie",
+     "anymalx"
+    ]
+   ],
+   [
+    "Espacios confinados: la Resolución 0491 exige evaluar la atmósfera antes y durante el trabajo.",
+    [
+     "confinados"
+    ]
+   ],
+   [
+    "Drones con fin comercial: piloto certificado y equipo registrado según el RAC 100.",
+    [
+     "rac"
+    ]
+   ]
+  ],
+  "fuentes": {
+   "sei": {
+    "titulo": "Transmisión eléctrica en Colombia: panorama 2025 (SEI)",
+    "url": "https://www.sei.org/wp-content/uploads/2026/03/transmision-electrica-colombia-sei2026-009.pdf"
+   },
+   "epm": {
+    "titulo": "Drones en las operaciones de EPM (La República, 2026)",
+    "url": "https://www.larepublica.co/empresas/drones-en-las-operaciones-de-epm-4479250"
+   },
+   "isa": {
+    "titulo": "ISA INTERCOLOMBIA y la IA para detectar fallas en torres (Microsoft)",
+    "url": "https://news.microsoft.com/es-xl/?p=123582"
+   },
+   "promigas": {
+    "titulo": "CornFlake en la Estación Heroica (Promigas)",
+    "url": "https://www.promigas.com/Paginas/NoticiasESP/CornFlake.aspx"
+   },
+   "elnorte": {
+    "titulo": "Cornflake, el robot de Promigas (El Norte, 2025)",
+    "url": "https://elnorte.com.co/cornflake-el-robot-de-promigas-para-la-inspeccion-de-infraestructura-de-gas-sobre-superficie/"
+   },
+   "dpl": {
+    "titulo": "Enel usa un cuadrúpedo en los túneles de Fortuna, Panamá (DPL News)",
+    "url": "https://dplnews.com/panama-enel-innova-con-el-uso-de-un-robot-cuadrupedo-para-mantenimiento-en-tuneles/"
+   },
+   "grid": {
+    "titulo": "Spot en la estación Sandy Pond de National Grid (Transformer Magazine, 2021)",
+    "url": "https://transformer-magazine.com/news/boston-dynamics-robots-bring-safety-to-national-grid-converter-station/"
+   },
+   "minas": {
+    "titulo": "Emergencias mineras según la ANM (El Tiempo, 2026)",
+    "url": "https://www.eltiempo.com/datos/con-los-muertos-de-sutatausa-victimas-fatales-por-accidentes-en-minas-son-mas-de-900-en-seis-anos-3553330"
+   },
+   "puentes": {
+    "titulo": "Más de 500 puentes en estado crítico (Cambio, 2023)",
+    "url": "https://cambiocolombia.com/pais/el-gobierno-requiere-millonarios-recursos-para-rescatar-mas-de-500-puentes-en-estado-critico"
+   },
+   "contraloria": {
+    "titulo": "La Contraloría identificó 40 puentes en situación crítica (Asuntos Legales, 2024)",
+    "url": "https://www.asuntoslegales.com.co/actualidad/la-contraloria-general-identifico-40-puentes-que-se-encuentran-en-situacion-critica-3833721"
+   },
+   "semana": {
+    "titulo": "Los robots empiezan a buscar trabajo en Colombia (Semana, 2026)",
+    "url": "https://www.semana.com/economia/empresas/articulo/del-espectaculo-a-la-vigilancia-los-robots-empiezan-a-buscar-trabajo-en-colombia/202606/"
+   },
+   "confinados": {
+    "titulo": "Resolución 0491 de 2020, espacios confinados (Mintrabajo)",
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=90906"
+   },
+   "rac": {
+    "titulo": "Regulación de drones en Colombia, RAC 100 (Asuntos Legales, 2025)",
+    "url": "https://www.asuntoslegales.com.co/analisis/gerardo-chadid-santamaria-4169557/regulacion-de-drones-en-colombia-4223365"
+   },
+   "retie": {
+    "titulo": "Resolución 40117 de 2024, RETIE (Minenergía)",
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minminas_40117_2024.htm"
+   },
+   "anymalx": {
+    "titulo": "ANYmal X, cuadrúpedo para atmósferas explosivas (infoPLC)",
+    "url": "https://www.infoplc.net/noticias/anymal-x-cuadrupedo-atmosferas-explosivas"
+   },
+   "scout": {
+    "titulo": "Scout 2.0 (RobotLAB, distribuidor en EE. UU.)",
+    "url": "https://www.robotlab.com/store/scout-2-0/"
+   },
+   "scout2": {
+    "titulo": "Scout 2.0 (Robotics Center)",
+    "url": "https://www.roboticscenter.ai/store/product/agilex-scout-2-0"
+   },
+   "b2": {
+    "titulo": "Unitree B2 (Top 3D Shop)",
+    "url": "https://top3dshop.com/product/unitree-robotics-b2"
+   },
+   "jetson": {
+    "titulo": "Precios de Jetson (NVIDIA)",
+    "url": "https://developer.nvidia.com/embedded/faq"
+   },
+   "livox": {
+    "titulo": "Livox Mid-360, especificaciones",
+    "url": "https://www.livoxtech.com/mid-360/specs"
+   },
+   "livoxp": {
+    "titulo": "Precio de lista del Mid-360 (DroneXL, 2026)",
+    "url": "https://dronexl.co/2026/09/21/livox-mid-360l-lidar-half-point-rate-robots/"
+   },
+   "termica": {
+    "titulo": "PureThermal Mini Pro con FLIR Lepton 3.5 (SparkFun)",
+    "url": "https://www.sparkfun.com/purethermal-mini-pro-jst-sr-with-flir-lepton-3-5.html"
+   },
+   "scoutros": {
+    "titulo": "scout_ros2, control por ROS 2 (Apache-2.0)",
+    "url": "https://github.com/agilexrobotics/scout_ros2"
+   },
+   "livoxros": {
+    "titulo": "livox_ros_driver2, controlador del LiDAR",
+    "url": "https://github.com/Livox-SDK/livox_ros_driver2"
+   },
+   "nav2": {
+    "titulo": "Nav2, navegación autónoma en ROS 2",
+    "url": "https://github.com/ros-navigation/navigation2"
+   },
+   "slam": {
+    "titulo": "SLAM Toolbox, mapas (LGPL-2.1)",
+    "url": "https://github.com/SteveMacenski/slam_toolbox"
+   }
+  }
+ }
+]

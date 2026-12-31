@@ -7,6 +7,7 @@ from datetime import date
 
 from .consultas import Biblioteca
 from .db import TIPOS_VIDEO
+from .oportunidades import oportunidad_md
 from .unidades import GRUPOS
 
 MAX_FUENTES = 50  # límite por cuaderno de NotebookLM en el plan gratuito
@@ -131,6 +132,8 @@ def laboratorio_md(b: Biblioteca) -> str:
 def paquete(b: Biblioteca) -> dict[str, str]:
     """{nombre de archivo: Markdown}. Un archivo por empresa más tres temáticos: cabe en un cuaderno gratuito."""
     archivos = {"00-entornos.md": entornos_md(b), "01-paises.md": paises_md(b), "02-laboratorio-open-source.md": laboratorio_md(b)}
+    if b.oportunidades:
+        archivos["03-oportunidades.md"] = "\n\n".join(oportunidad_md(b, o) for o in b.oportunidades)
     con_robots = [e for e in b.empresas["id"] if (b.robots["empresa"] == e).any()]
     libres = MAX_FUENTES - len(archivos)
     if len(con_robots) <= libres:

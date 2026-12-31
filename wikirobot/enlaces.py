@@ -40,6 +40,8 @@ def recolectar(datos=DATOS) -> set[str]:
             urls |= {r["url"], r.get("imagen")} | {v["url"] for v in r.get("videos", [])}
     for _, p in d["proyectos"]:
         urls |= {p["repo"], p.get("guia"), p.get("materiales")} | {v["url"] for v in p.get("videos", [])}
+    for o in d["oportunidades"]:
+        urls |= {f["url"] for f in o["fuentes"].values()} | {a["url"] for a in o.get("actores", [])}
     return (urls | {p["url"] for p in d["placas"]}) - {None}
 
 

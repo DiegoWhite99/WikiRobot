@@ -10,6 +10,7 @@ from pathlib import Path
 
 from . import db
 from .config import DATOS, DB_RUTA
+from . import oportunidades
 from .unidades import CLAVES, normalizar
 
 RE_ID = re.compile(r"[a-z0-9][a-z0-9-]*")
@@ -51,7 +52,7 @@ def leer(datos: Path = DATOS) -> dict:
     return {
         "paises": j(datos / "paises.json"), "entornos": j(datos / "entornos.json"), "placas": j(datos / "placas.json"),
         "directorio": j(datos / "directorio.json"), "reconocimiento": j(datos / "reconocimiento.json"),
-        "tecnologias": j(datos / "tecnologias.json"),
+        "tecnologias": j(datos / "tecnologias.json"), "oportunidades": j(datos / "oportunidades.json"),
         "empresas": [(r.stem, j(r)) for r in sorted((datos / "empresas").glob("*.json"))],
         "proyectos": [(r.stem, j(r)) for r in sorted((datos / "proyectos").glob("*.json"))],
     }
@@ -181,7 +182,8 @@ def validar(d: dict) -> list[str]:
             if pl.get("id") not in placas:
                 err.append(f"{archivo}: placa desconocida «{pl.get('id')}»")
         _validar_videos(p.get("videos", []), archivo, err)
-    return err
+    return err + oportunidades.validar(d["oportunidades"], paises, entornos, {r.get("id") for _, e in d["empresas"] for r in e["robots"]},
+                                       {p.get("id") for _, p in d["proyectos"]})
 
 
 def _insertar(con, tabla: str, **campos) -> None:
@@ -202,6 +204,8 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
             _insertar(con, "paises", **p)
         for x in d["directorio"]:
             _insertar(con, "directorio", **{k: x.get(k) for k in ("nombre", "pais", "ciudad", "web", "categoria", "productos", "fuente")})
+        for o in d["oportunidades"]:
+            _insertar(con, "oportunidades", id=o["id"], contenido=json.dumps(o, ensure_ascii=False))
         for i, e in enumerate(d["entornos"]):
             _insertar(con, "entornos", **e, orden=i)
         for i, p in enumerate(d["placas"]):

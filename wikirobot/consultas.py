@@ -1,6 +1,7 @@
 """Lectura de la biblioteca: filtros, fichas y comparador. No depende de Streamlit."""
 from __future__ import annotations
 
+import json
 import re
 import sqlite3
 import unicodedata
@@ -88,6 +89,7 @@ class Biblioteca:
         r["cobertura"] = r["id"].map(lambda i: sum(
             any(c in publicadas.get(i, ()) for c in EQUIVALENTES.get(k, (k,))) for k in ESENCIALES) / len(ESENCIALES))
         r["sector"] = r["tipo"].map(SECTOR_DE_TIPO)
+        self.oportunidades = [json.loads(x) for x in t("SELECT contenido FROM oportunidades")["contenido"]]
         self.tecnologias = t("SELECT * FROM tecnologias")
         halladas = self.tecnologias.groupby("robot")["nombre"].agg(set).to_dict()
         por_robot = dict(iter(self.specs.groupby("robot")))

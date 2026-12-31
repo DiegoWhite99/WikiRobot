@@ -11,7 +11,7 @@ def abrir_app(**consulta):
     return at
 
 
-@pytest.mark.parametrize("vista", ["explorar", "entornos", "comparar", "paises", "empresas", "lab", "datos", "notebook"])
+@pytest.mark.parametrize("vista", ["explorar", "entornos", "comparar", "paises", "empresas", "oportunidades", "lab", "datos", "notebook"])
 def test_vistas(vista):
     at = abrir_app()
     at.session_state["vista"] = vista
@@ -75,3 +75,9 @@ def test_excel_grande_en_dos_pasos():
     at = abrir_app().run()
     at.button(key="prep_xls_explorar").click().run()
     assert not at.exception and "prep_xls_explorar" not in {b.key for b in at.button}
+
+
+@pytest.mark.parametrize("consulta", [{}, {"robot": "agibot-d1-ultra"}, {"vista": "oportunidades"}])
+def test_marca_de_agua(consulta):
+    at = abrir_app(**consulta).run()
+    assert any("Desarrollado por Diego Fernando Castelblanco Jimenez" in h.proto.body for h in at.get("html"))

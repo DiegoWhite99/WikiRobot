@@ -22,6 +22,7 @@ La base se compila sola la primera vez y cada vez que cambian los datos.
 | `data/empresas/<id>.json` | Empresa, sus robots, datos técnicos, entornos, videos y fuentes |
 | `data/directorio.json` | Directorio mundial: otras empresas, con país, categoría, web y fuente |
 | `data/reconocimiento.json` | Idiomas en que cada empresa tiene artículo en Wikipedia (fuente: Wikidata) |
+| `data/oportunidades.json` | Oportunidades de negocio: nichos, hechos con fuente, robot base, kit y hoja de ruta |
 | `data/tecnologias.json` | Tecnologías que nombra la página oficial de cada robot, con su fuente |
 | `static/` | Banderas ([flag-icons](https://github.com/lipis/flag-icons), MIT) y su fuente para las listas |
 | `data/proyectos/<id>.json` | Proyectos open source |

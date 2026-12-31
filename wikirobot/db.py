@@ -24,6 +24,7 @@ CREATE TABLE robot_entornos(robot TEXT NOT NULL REFERENCES robots(id), entorno T
   uso TEXT, fuente TEXT NOT NULL REFERENCES fuentes(id), PRIMARY KEY(robot, entorno));
 CREATE TABLE tecnologias(robot TEXT NOT NULL REFERENCES robots(id), nombre TEXT NOT NULL,
   fuente TEXT NOT NULL REFERENCES fuentes(id), PRIMARY KEY(robot, nombre));
+CREATE TABLE oportunidades(id TEXT PRIMARY KEY, contenido TEXT NOT NULL);
 CREATE TABLE videos(id INTEGER PRIMARY KEY, robot TEXT REFERENCES robots(id), proyecto TEXT REFERENCES proyectos(id),
   titulo TEXT NOT NULL, url TEXT NOT NULL, tipo TEXT NOT NULL, lugar TEXT, autor TEXT NOT NULL, oficial INTEGER NOT NULL);
 CREATE TABLE placas(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, familia TEXT, resumen TEXT, ideal TEXT, url TEXT, fuente_nota TEXT, orden INTEGER);
