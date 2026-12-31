@@ -97,4 +97,12 @@ def test_todo_pais_muestra_algo_en_explorar():
 
 def test_etiqueta_de_version():
     at = abrir_app().run()
-    assert any("Versión 1.0.5" in h.proto.body for h in at.get("html"))
+    assert any("Versión 1.0.6" in h.proto.body for h in at.get("html"))
+
+
+def test_filtro_y_ficha_de_terreno():
+    at = abrir_app().run()
+    at.multiselect(key="f_medio").set_value(["dulce"]).run()
+    assert not at.exception and "ver_explorar_blueye-x7" in {b.key for b in at.button}
+    at = abrir_app(robot="saildrone-surveyor").run()
+    assert not at.exception and any("Ríos y lagos: sin confirmar" in m.value for m in at.markdown)

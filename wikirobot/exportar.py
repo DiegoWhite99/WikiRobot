@@ -26,7 +26,7 @@ def ficha_md(b: Biblioteca, robot: str, nivel: int = 1) -> str:
     r, h = b.por_id[robot], "#" * nivel
     l = [f"{h} {r['nombre']} · {r['empresa_nombre']}", "", r["resumen"], "",
          f"- **Sector:** {r['sector']}", f"- **¿Se programa?** {r['programable']}. {r['programable_txt']}",
-         f"- **Tecnologías:** {r['tecnologias_txt']}", f"- **Calificación de la empresa en WikiRobot:** {r['estrellas']:g} de 5", f"- **País de la empresa:** {r['pais_nombre']}",
+         f"- **Tecnologías:** {r['tecnologias_txt']}", f"- **Terreno:** {r['medios_txt']}", f"- **Calificación de la empresa en WikiRobot:** {r['estrellas']:g} de 5", f"- **País de la empresa:** {r['pais_nombre']}",
          f"- **Nivel agéntico:** {r['nivel_txt']}. {r['agentico_evidencia']} Fuente: {_fuente(b.fuentes.loc[r['agentico_fuente']])}",
          f"- **Página oficial:** {r['url']}"]
     if r["nota"]:

@@ -1,0 +1,138 @@
+{
+ "advanced-navigation-hydrus": {
+  "mar": {
+   "evidencia": "El manual da su flotación en agua salada (+225 g).",
+   "url": "https://docs.advancednavigation.com/hydrus/Hydrus/HardwareSpecifications.htm"
+  }
+ },
+ "blueye-x3-ultra": {
+  "mar": {
+   "evidencia": "El fabricante dice que sus robots sirven en agua salada.",
+   "url": "https://www.blueyerobotics.com/blog/underwater-drone-guide",
+   "cuidado": "Después de usarlo en el mar hay que enjuagarlo con agua dulce para evitar corrosión y sal acumulada."
+  },
+  "dulce": {
+   "evidencia": "El fabricante dice que sus robots sirven en agua dulce y salobre.",
+   "url": "https://www.blueyerobotics.com/blog/underwater-drone-guide"
+  }
+ },
+ "blueye-x7": {
+  "mar": {
+   "evidencia": "El fabricante dice que sus robots sirven en agua salada.",
+   "url": "https://www.blueyerobotics.com/blog/underwater-drone-guide",
+   "cuidado": "Después de usarlo en el mar hay que enjuagarlo con agua dulce para evitar corrosión y sal acumulada."
+  },
+  "dulce": {
+   "evidencia": "El fabricante dice que sus robots sirven en agua dulce y salobre.",
+   "url": "https://www.blueyerobotics.com/blog/underwater-drone-guide"
+  }
+ },
+ "boxfish-auv": {
+  "mar": {
+   "evidencia": "Su ficha da el peso con lastre para agua salada.",
+   "url": "https://www.boxfishrobotics.com/products/boxfish-auv/"
+  }
+ },
+ "boxfish-rov": {
+  "mar": {
+   "evidencia": "Su ficha da el peso con lastre para agua salada.",
+   "url": "https://www.boxfishrobotics.com/products/boxfish-rov/"
+  }
+ },
+ "eelume-s3": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para mapear el fondo marino.",
+   "url": "https://eelume.com/products"
+  }
+ },
+ "exail-a6k": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para exploración del mar profundo.",
+   "url": "https://www.exail.com/product/a6k-ultra-deep-autonomous-underwater-vehicles"
+  }
+ },
+ "exail-drix-h-8": {
+  "mar": {
+   "evidencia": "El fabricante declara que trabaja con mar agitado, hasta estado 5.",
+   "url": "https://www.exail.com/product/drix-h8-medium-range-usv"
+  }
+ },
+ "exail-r7": {
+  "mar": {
+   "evidencia": "El fabricante lo ofrece para seguridad marítima y ecosistemas marinos.",
+   "url": "https://www.exail.com/product/r7-remotely-operated-vehicle"
+  },
+  "dulce": {
+   "evidencia": "El fabricante lo ofrece para inspeccionar puentes y represas.",
+   "url": "https://www.exail.com/product/r7-remotely-operated-vehicle"
+  }
+ },
+ "eyerov-iboat-alpha": {
+  "mar": {
+   "evidencia": "El fabricante lo ofrece para inspección costa afuera y arrecifes.",
+   "url": "https://eyerov.com/products/i-boat-alpha/"
+  }
+ },
+ "eyerov-trout": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para misiones en mar profundo.",
+   "url": "https://eyerov.com/products/sagara/"
+  }
+ },
+ "eyerov-tuna": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para operaciones en mar profundo.",
+   "url": "https://eyerov.com/products/tuna/"
+  },
+  "dulce": {
+   "evidencia": "El fabricante lo ofrece para inspeccionar represas y puentes.",
+   "url": "https://eyerov.com/products/tuna/"
+  }
+ },
+ "freedom-auv": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para inspeccionar tuberías submarinas costa afuera.",
+   "url": "https://www.oceaneering.com/rov-services/next-generation-subsea-vehicles/freedom-autonomous-underwater-vehicle/"
+  }
+ },
+ "iqua-girona-500": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para mapear e inspeccionar el fondo marino.",
+   "url": "https://iquarobotics.com/girona-500/"
+  }
+ },
+ "iqua-sparus-ii": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para mapear el fondo marino.",
+   "url": "https://iquarobotics.com/sparus-ii/"
+  }
+ },
+ "momentum-rov": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para operaciones submarinas de energía costa afuera.",
+   "url": "https://www.oceaneering.com/rov-services/rov-systems/momentum-electric-rov/"
+  }
+ },
+ "saildrone-explorer": {
+  "mar": {
+   "evidencia": "El fabricante relata misiones de meses en el océano.",
+   "url": "https://www.saildrone.com/platform/explorer"
+  },
+  "dulce": {
+   "evidencia": "El fabricante relata una misión en cuatro de los Grandes Lagos.",
+   "url": "https://www.saildrone.com/platform/explorer"
+  }
+ },
+ "saildrone-surveyor": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para cartografía del océano.",
+   "url": "https://www.saildrone.com/platform/surveyor"
+  }
+ },
+ "saildrone-voyager": {
+  "mar": {
+   "evidencia": "El fabricante lo presenta para larga permanencia en el mar.",
+   "url": "https://www.saildrone.com/platform/voyager"
+  }
+ }
+}

@@ -53,6 +53,7 @@ def leer(datos: Path = DATOS) -> dict:
         "paises": j(datos / "paises.json"), "entornos": j(datos / "entornos.json"), "placas": j(datos / "placas.json"),
         "directorio": j(datos / "directorio.json"), "reconocimiento": j(datos / "reconocimiento.json"),
         "tecnologias": j(datos / "tecnologias.json"), "oportunidades": j(datos / "oportunidades.json"),
+        "aguas": j(datos / "aguas.json"),
         "empresas": [(r.stem, j(r)) for r in sorted((datos / "empresas").glob("*.json"))],
         "proyectos": [(r.stem, j(r)) for r in sorted((datos / "proyectos").glob("*.json"))],
     }
@@ -182,6 +183,13 @@ def validar(d: dict) -> list[str]:
             if pl.get("id") not in placas:
                 err.append(f"{archivo}: placa desconocida «{pl.get('id')}»")
         _validar_videos(p.get("videos", []), archivo, err)
+    acuaticos = {r.get("id") for _, e in d["empresas"] for r in e["robots"] if r.get("tipo") == "Submarino o acuático"}
+    for robot, aguas in d["aguas"].items():
+        if robot not in acuaticos:
+            err.append(f"aguas/{robot}: no es un robot acuático de la biblioteca")
+        for medio, a in aguas.items():
+            if medio not in ("mar", "dulce") or not a.get("evidencia") or not _url(a.get("url")):
+                err.append(f"aguas/{robot}: «{medio}» necesita evidencia y una URL")
     return err + oportunidades.validar(d["oportunidades"], paises, entornos, {r.get("id") for _, e in d["empresas"] for r in e["robots"]},
                                        {p.get("id") for _, p in d["proyectos"]})
 
@@ -236,6 +244,8 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
                     _insertar(con, "robot_entornos", robot=r["id"], entorno=en["id"], uso=en.get("uso"), fuente=pref + en["fuente"])
                 for nombre, fuente in d["tecnologias"].get(r["id"], {}).items():
                     _insertar(con, "tecnologias", robot=r["id"], nombre=nombre, fuente=pref + fuente)
+                for medio, a in d["aguas"].get(r["id"], {}).items():
+                    _insertar(con, "aguas", robot=r["id"], medio=medio, evidencia=a["evidencia"], url=a["url"], cuidado=a.get("cuidado"))
                 for v in r.get("videos", []):
                     _insertar(con, "videos", robot=r["id"], titulo=v["titulo"], url=v["url"], tipo=v["tipo"],
                               lugar=v.get("lugar"), autor=v["autor"], oficial=int(v["oficial"]))

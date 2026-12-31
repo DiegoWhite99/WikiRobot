@@ -22,7 +22,7 @@ from wikirobot.db import NIVELES, TIPOS_VIDEO
 from wikirobot.excel import MIME as EXCEL, directorio_excel, libro_excel
 from wikirobot.informe import MIME as WORD, informe_docx, informe_md
 from wikirobot.oportunidades import costo, dolares, oferta_local, oportunidad_docx, rango, vacios
-from wikirobot.perfil import CRITERIOS, DESTACADA, SECTORES, dibujar
+from wikirobot.perfil import CRITERIOS, DESTACADA, MEDIOS, SECTORES, dibujar
 from wikirobot.exportar import MAX_FUENTES, empresa_md, ficha_md, paquete, paquete_zip, robots_md
 from wikirobot.unidades import GRUPOS
 
@@ -171,7 +171,7 @@ def cambiar_vista() -> None:
 
 
 def limpiar_filtros() -> None:
-    for k in ("f_texto", "f_entorno", "f_nivel", "f_sector", "f_empresa", "f_pais", "f_carga", "f_autonomia", "f_terreno", "f_programa"):
+    for k in ("f_texto", "f_entorno", "f_nivel", "f_sector", "f_empresa", "f_pais", "f_carga", "f_autonomia", "f_terreno", "f_programa", "f_medio"):
         st.session_state.pop(k, None)
 
 
@@ -232,6 +232,7 @@ def tarjeta(r, donde: str) -> None:
         for claves, nombre in ((("peso",), "Peso"), (("carga", "carga_brazo"), "Carga"), (("autonomia",), "Autonomía")):
             valor = next((v for c in claves if (v := B.corto(r["id"], c))), "")
             celdas += f'<div><small>{nombre}</small><b class="{"" if valor else "no"}" title="{E(valor)}">{E(valor or "Sin publicar")}</b></div>'
+        chips += [f"<span>{MEDIOS[m][0]} {MEDIOS[m][1]}</span>" for m in r["medios"] if m in ("aire", "mar", "dulce")]
         if r["programable"] == "Sí":
             chips.append("<span>⌨️ Programable</span>")
         st.html(f'{foto(r, 170)}<div class="wr-nombre">{E(r["nombre"])}</div>'
@@ -318,6 +319,7 @@ def mostrar_ficha(robot: str) -> None:
                 f'<div class="wr-sub">Calificación de la empresa: {estrellas_html(r["estrellas"])} {coma(r["estrellas"])} de 5</div>')
         st.write(r["resumen"])
         st.markdown(f"**{r['nivel_icono']} Nivel agéntico: {r['nivel_txt']}.** {r['agentico_evidencia']}")
+        st.markdown("**Terreno:** " + (" · ".join(" ".join(MEDIOS[m]) for m in r["medios"]) or NO_PUBLICADO))
         if r["nota"]:
             st.warning(r["nota"], icon="⚠️")
         k, a, b = st.columns(3)
@@ -339,6 +341,15 @@ def mostrar_ficha(robot: str) -> None:
             st.markdown(f"##### {titulo}\n{cuerpo}")
             if titulo.startswith("Tec") and r["tecnologias"]:
                 st.caption("Nombradas en la página o la ficha del fabricante. Algunas pueden ser opcionales.")
+
+    aguas = B.aguas[B.aguas["robot"] == robot].set_index("medio")
+    if len(aguas):
+        with st.container(border=True):
+            st.markdown("##### ¿Sirve en el mar y en ríos?\n" + "\n".join(
+                f"- {MEDIOS[m][0]} **{MEDIOS[m][1]}: sí.** {aguas.loc[m, 'evidencia']} [Ver fuente]({aguas.loc[m, 'url']})" if m in aguas.index else
+                f"- {MEDIOS[m][0]} **{MEDIOS[m][1]}: sin confirmar.** No lo encontramos en las fuentes consultadas; pregúntale al fabricante antes de usarlo ahí." for m in ("mar", "dulce")))
+            if cuidado := next((x for x in aguas["cuidado"] if x), None):
+                st.warning(cuidado, icon="🧂")
 
     st.subheader("En acción", anchor=False)
     seccion_videos(B.videos[B.videos["robot"] == robot], robot)
@@ -392,7 +403,7 @@ def vista_explorar(res) -> None:
         st.button("Quitar filtros", on_click=limpiar_filtros)
     elif modo == "Tabla":
         t = pd.DataFrame({"Robot": d["nombre"], "Empresa": d["empresa_nombre"], " ": d["pais"].map(url_bandera), "País": d["pais_nombre"], "Estrellas": d["estrellas"], "Sector": d["sector"],
-                          "¿Se programa?": d["programable"], "Tecnologías": d["tecnologias_txt"], "Nivel agéntico": d["nivel_txt"], "Entornos": d["entornos_txt"],
+                          "¿Se programa?": d["programable"], "Tecnologías": d["tecnologias_txt"], "Nivel agéntico": d["nivel_txt"], "Terreno": d["medios_txt"], "Entornos": d["entornos_txt"],
                           **{n: d["id"].map(lambda i, c=c: B.valor(i, c) or NO_PUBLICADO) for n, c in
                              (("Peso", "peso"), ("Carga", "carga"), ("Autonomía", "autonomia"), ("Velocidad", "velocidad"))}})
         ev = st.dataframe(t, hide_index=True, on_select="rerun", selection_mode="single-row", key="tabla_robots", height=560,
@@ -1028,6 +1039,9 @@ with st.sidebar:
     f_texto = st.text_input("Buscar", key="f_texto", placeholder="nombre, empresa o uso")
     f_destacadas = st.toggle("Solo empresas destacadas", key="f_destacadas", help="Las mejor calificadas del ranking de Empresas. No se aplica si buscas por texto, empresa o país: ahí ves todo.")
     f_sector = st.multiselect("Sector", [s for s in SECTORES if s in set(B.robots["sector"])], key="f_sector", placeholder="Todos", format_func=lambda s: f"{SECTORES[s][0]} {s}")
+    f_medio = st.multiselect("Terreno", list(MEDIOS), key="f_medio", placeholder="Todos", format_func=lambda m: " ".join(MEDIOS[m]),
+                             help="Por dónde se mueve. «Mar» y «Ríos y lagos» van aparte porque la sal corroe: solo aparecen si el fabricante lo respalda. "
+                                  "«Fijo» son brazos, cámaras y equipos que no se desplazan solos.")
     f_entorno = st.multiselect("Entorno", list(ENTORNO.index), key="f_entorno", placeholder="Todos", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
     f_nivel = st.multiselect("Nivel agéntico", list(NIVELES), key="f_nivel", placeholder="Todos", format_func=lambda n: " ".join(NIVELES[n]),
                              help="Qué tanto decide el robot por sí mismo. Se asigna solo con lo que declara el fabricante, y cada ficha muestra la evidencia.")
@@ -1039,7 +1053,7 @@ with st.sidebar:
     f_autonomia = st.number_input("Autonomía mínima (horas)", 0, 48, key="f_autonomia")
     st.button("Quitar filtros", on_click=limpiar_filtros, width="stretch", key="quitar_lateral")
     st.caption("Se aplican en Explorar y en Por entorno.")
-COMPLETO = B.filtrar(f_texto, f_entorno, None, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno, sectores=f_sector, solo_programables=f_programa)
+COMPLETO = B.filtrar(f_texto, f_entorno, None, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno, sectores=f_sector, solo_programables=f_programa, terrenos=f_medio)
 FILTRO = COMPLETO
 # «Solo destacadas» acorta la lista al explorar. Si la persona busca algo concreto (texto, empresa o país) lo ve todo.
 if f_destacadas and not (f_empresa or f_pais or f_texto.strip()) and (COMPLETO.robots["estrellas"] >= DESTACADA).any():
@@ -1047,7 +1061,7 @@ if f_destacadas and not (f_empresa or f_pais or f_texto.strip()) and (COMPLETO.r
 RESTO = len(COMPLETO.robots) - len(FILTRO.robots)
 # Empresas sin ficha que también responden a la búsqueda; los demás filtros son de robots y no aplican a una empresa.
 OTRAS = (B.filtrar_directorio(f_texto, f_pais, f_sector) if (f_texto.strip() or f_pais)
-         and not (f_entorno or f_nivel or f_empresa or f_carga or f_autonomia or f_terreno or f_programa) else B.directorio.iloc[:0])
+         and not (f_medio or f_entorno or f_nivel or f_empresa or f_carga or f_autonomia or f_terreno or f_programa) else B.directorio.iloc[:0])
 
 n_cmp = len(st.session_state.get("comparar", []))
 st.session_state["comparar"] = list(st.session_state.get("comparar", []))  # se conserva aunque el selector no esté en pantalla

@@ -128,7 +128,7 @@ class _MuyLargo(Exception):
 def _robot(f, b: Biblioteca) -> dict:
     d = {"id": f["id"], "nombre": f["nombre"], "empresa": f["empresa_nombre"], "pais": f["pais_nombre"], "sector": f["sector"],
          "estrellas_empresa": f["estrellas"], "se_programa": f["programable"], "tecnologias": f["tecnologias_txt"],
-         "agentico": f["nivel_txt"], "resumen": f["resumen"], "entornos": f["entornos_txt"], "enlace": f["url"],
+         "agentico": f["nivel_txt"], "resumen": f["resumen"], "terreno": f["medios_txt"], "entornos": f["entornos_txt"], "enlace": f["url"],
          **{k: b.valor(f["id"], k) for k in ("altura", "peso", "velocidad", "carga", "carga_brazo", "autonomia", "paso_minimo")}}
     return {k: v for k, v in d.items() if v}
 

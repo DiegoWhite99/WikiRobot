@@ -19,6 +19,20 @@ SECTORES = {
 SECTOR_DE_TIPO = {t: s for s, (_, tipos, _) in SECTORES.items() for t in tipos}
 SECTOR_DE_CATEGORIA = {c: s for s, (_, _, categorias) in SECTORES.items() for c in categorias}
 
+# Por dónde se mueve. Tierra, aire y fijo salen del tipo de robot; mar y agua dulce, solo de lo que dice el fabricante (data/aguas.json).
+MEDIOS = {"tierra": ("🛞", "Tierra"), "aire": ("🪽", "Aire"), "mar": ("🌊", "Mar"), "dulce": ("🏞️", "Ríos y lagos"), "fijo": ("📍", "Fijo")}
+_FIJOS = {"Brazo", "Cámara robótica", "Médico o quirúrgico"}
+_MEDIOS_PROPIOS = {"robotican-rooster": ["tierra", "aire"], "lely-astronaut-a5-next": ["fijo"], "delaval-vms-v300": ["fijo"]}
+
+
+def medios(robot, aguas: dict) -> list[str]:
+    if robot["id"] in _MEDIOS_PROPIOS:
+        return _MEDIOS_PROPIOS[robot["id"]]
+    if robot["tipo"] == "Submarino o acuático":
+        return [m for m in ("mar", "dulce") if m in aguas]
+    return ["aire"] if robot["tipo"] == "Dron" else ["fijo"] if robot["tipo"] in _FIJOS else ["tierra"]
+
+
 _TECNOLOGIAS = [(n, re.compile(p, re.I)) for n, p in (
     ("LiDAR o escáner láser", r"\bli-?dar|láser 2d|laser (scanner|radar)"), ("Visión 3D", r"3d (vision|camera|sensor)|cámaras? 3d|depth[- ](camera|sensor|vision|sensing)|c[aá]maras? de profundidad|stereo (camera|vision)|estéreo|rgb-?d|realsense"),
     ("Cámaras", r"c[aá]mera|cámara|\brgb\b"), ("SLAM", r"\bv?slam\b"), ("GPS o RTK", r"(?<!no )\bg(ps|nss)\b|\brtk\b|beidou"), ("Radar", r"(?<!laser )\bradar"),

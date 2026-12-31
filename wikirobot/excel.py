@@ -89,7 +89,7 @@ def _ficha(libro: Workbook, b: Biblioteca, robot: str) -> None:
     for dato, valor, enlace in (("Sector", r["sector"], None), ("Calificación de la empresa", f"{r['estrellas']:g} de 5", None),
                                 ("¿Se programa?", f"{r['programable']}. {r['programable_txt']}", None), ("Tecnologías", r["tecnologias_txt"], None),
                                 ("País de la empresa", r["pais_nombre"], None),
-                                ("Nivel agéntico", f"{r['nivel_txt']}. {r['agentico_evidencia']}", None), ("Entornos", r["entornos_txt"], None),
+                                ("Nivel agéntico", f"{r['nivel_txt']}. {r['agentico_evidencia']}", None), ("Terreno", r["medios_txt"], None), ("Entornos", r["entornos_txt"], None),
                                 ("Página oficial", r["url"], r["url"]), ("Nota", r["nota"], None)):
         if valor:
             _poner(h, n, 1, dato, Font(bold=True))
@@ -166,10 +166,10 @@ def _resumen(libro: Workbook, b: Biblioteca, ids: list[str]) -> None:
     filas = []
     for i in ids:
         r = b.por_id[i]
-        filas.append([r["nombre"], r["empresa_nombre"], r["pais_nombre"], r["estrellas"], r["sector"], r["programable"], r["tecnologias_txt"], r["nivel_txt"], r["entornos_txt"],
+        filas.append([r["nombre"], r["empresa_nombre"], r["pais_nombre"], r["estrellas"], r["sector"], r["programable"], r["tecnologias_txt"], r["nivel_txt"], r["medios_txt"], r["entornos_txt"],
                       *[b.valor(i, k) or NO_PUBLICADO for k in claves], int(r["en_terreno"]), (r["url"], r["url"])])
-    _tabla(libro, "Robots", ["Robot", "Empresa", "País", "Estrellas", "Sector", "¿Se programa?", "Tecnologías", "Nivel agéntico", "Entornos", *[CLAVES[k][1] for k in claves],
-                             "Videos en terreno real", "Página oficial"], filas, [24, 22, 16, 10, 26, 14, 40, 24, 36, *[24] * len(claves), 13, 46])
+    _tabla(libro, "Robots", ["Robot", "Empresa", "País", "Estrellas", "Sector", "¿Se programa?", "Tecnologías", "Nivel agéntico", "Terreno", "Entornos", *[CLAVES[k][1] for k in claves],
+                             "Videos en terreno real", "Página oficial"], filas, [24, 22, 16, 10, 26, 14, 40, 24, 18, 36, *[24] * len(claves), 13, 46])
 
 
 def _datos(libro: Workbook, b: Biblioteca, ids: list[str]) -> None:

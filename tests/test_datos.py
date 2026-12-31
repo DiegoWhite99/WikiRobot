@@ -99,3 +99,19 @@ def test_busqueda_en_plural_y_con_palabras_comunes(b):
     assert dron and dron <= set(b.filtrar("drones").robots["id"])
     assert set(b.filtrar("robots de Colombia").robots["pais"]) == {"CO"} and len(b.filtrar("drones Colombia").robots)
     assert len(b.filtrar("robots").robots)
+
+
+def test_terreno(b, datos, tmp_path):
+    r = b.robots.set_index("id")
+    acuaticos = r[r["tipo"] == "Submarino o acuático"]
+    assert set(b.aguas["robot"]) == set(acuaticos.index) and r["medios"].map(len).min() > 0
+    assert r.loc["blueye-x7", "medios"] == ["mar", "dulce"] and r.loc["saildrone-surveyor", "medios"] == ["mar"]
+    assert r.loc["ciac-quimbaya", "medios"] == ["aire"] and r.loc["ur20", "medios"] == ["fijo"] and r.loc["robotican-rooster", "medios"] == ["tierra", "aire"]
+    dulce = b.filtrar(terrenos=["dulce"]).robots
+    assert 0 < len(dulce) < len(b.filtrar(terrenos=["mar"]).robots) == len(acuaticos)
+    ruta = datos / "aguas.json"
+    malo = json.loads(ruta.read_text())
+    malo["blueye-x7"]["mar"]["evidencia"] = ""
+    ruta.write_text(json.dumps(malo))
+    with pytest.raises(DatosInvalidos):
+        construir(datos, tmp_path / "x.db")

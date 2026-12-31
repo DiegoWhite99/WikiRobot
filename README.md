@@ -22,6 +22,7 @@ La base se compila sola la primera vez y cada vez que cambian los datos.
 | `data/empresas/<id>.json` | Empresa, sus robots, datos técnicos, entornos, videos y fuentes |
 | `data/directorio.json` | Directorio mundial: otras empresas, con país, categoría, web y fuente |
 | `data/reconocimiento.json` | Idiomas en que cada empresa tiene artículo en Wikipedia (fuente: Wikidata) |
+| `data/aguas.json` | Robots acuáticos: si el fabricante declara mar, agua dulce o ambos, con su evidencia |
 | `data/oportunidades.json` | Oportunidades de negocio: nichos, hechos con fuente, robot base, kit y hoja de ruta |
 | `wikirobot/nichos.py` | Evaluador de nichos: puntaje con la oferta de la biblioteca y las entrevistas de cada equipo (no se guardan en el servidor) |
 | `data/tecnologias.json` | Tecnologías que nombra la página oficial de cada robot, con su fuente |
