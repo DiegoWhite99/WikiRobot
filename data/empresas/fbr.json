@@ -1,0 +1,128 @@
+{
+  "id": "fbr",
+  "nombre": "FBR",
+  "pais": "AU",
+  "ciudad": "High Wycombe",
+  "pais_fuente": "about",
+  "web": "https://www.fbr.com.au/",
+  "resumen": "Robots para construcción y soldadura.",
+  "fuentes": {
+    "about": {
+      "titulo": "FBR · empresa y sede",
+      "url": "https://www.fbr.com.au/about/about-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hadrian": {
+      "titulo": "FBR · Hadrian",
+      "url": "https://www.fbr.com.au/products/hadrian",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mantis": {
+      "titulo": "FBR · Mantis",
+      "url": "https://www.fbr.com.au/products/mantis",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "fbr-hadrian",
+      "nombre": "Hadrian",
+      "tipo": "Construcción",
+      "resumen": "Robot montado en camión que coloca bloques para levantar muros.",
+      "url": "https://www.fbr.com.au/products/hadrian",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Un programa convierte el plano en posiciones y la máquina coloca los bloques.",
+        "fuente": "hadrian"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Construcción de muros",
+          "fuente": "hadrian"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "32 m",
+          "fuente": "hadrian"
+        },
+        {
+          "clave": "carga",
+          "valor": "45 kg",
+          "condicion": "Bloque más pesado",
+          "fuente": "hadrian"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 to 45°C",
+          "fuente": "hadrian"
+        },
+        {
+          "clave": "precio",
+          "valor": "$7,800,000 AUD",
+          "condicion": "Precio base",
+          "fuente": "hadrian"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Presentación de Hadrian",
+          "url": "https://www.youtube.com/watch?v=eMIDJB3Pd-M",
+          "tipo": "demostracion",
+          "autor": "FBR",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "fbr-mantis",
+      "nombre": "Mantis",
+      "tipo": "Brazo",
+      "resumen": "Robot de soldadura para piezas grandes.",
+      "url": "https://www.fbr.com.au/products/mantis",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "mantis"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Soldadura de grandes estructuras",
+          "fuente": "mantis"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "8 m",
+          "fuente": "mantis"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP53",
+          "fuente": "mantis"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-45°C",
+          "fuente": "mantis"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Recorrido completo de Mantis",
+          "url": "https://www.youtube.com/watch?v=tIrEk9TTBao",
+          "tipo": "demostracion",
+          "autor": "FBR",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

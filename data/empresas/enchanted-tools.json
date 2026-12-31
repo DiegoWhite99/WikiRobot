@@ -1,0 +1,66 @@
+{
+  "id": "enchanted-tools",
+  "nombre": "Enchanted Tools",
+  "pais": "FR",
+  "ciudad": "París",
+  "pais_fuente": "cgu",
+  "web": "https://enchanted.tools/",
+  "resumen": "Robots de servicio con aspecto de personaje.",
+  "fuentes": {
+    "cgu": {
+      "titulo": "Enchanted Tools · condiciones de uso",
+      "url": "https://enchanted.tools/cgu",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robot": {
+      "titulo": "Mirokaï · página oficial",
+      "url": "https://enchanted.tools/robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "enchanted-tools-mirokai",
+      "nombre": "Mirokaï",
+      "tipo": "Humanoide",
+      "resumen": "Robot de servicio con aspecto de personaje que conversa.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa de forma natural y navega y se recarga solo.",
+        "fuente": "robot"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Ayuda y acompañamiento al público",
+          "fuente": "robot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6E y red móvil",
+          "fuente": "robot"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Base de carga con acoplamiento autónomo",
+          "fuente": "robot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Enchanted Tools Vivatech 2024",
+          "url": "https://www.youtube.com/watch?v=xznaYPHn_2U",
+          "tipo": "demostracion",
+          "autor": "Enchanted Tools",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://images.prismic.io/enchanted-tools/KgH5as6wolUBfiM9_Miroka_Newdesign_buy.png?auto=format%2Ccompress&rect=352%2C360%2C3098%2C2065&w=3872&h=2581",
+      "url": "https://enchanted.tools/robot"
+    }
+  ]
+}

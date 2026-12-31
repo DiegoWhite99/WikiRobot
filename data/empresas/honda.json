@@ -1,0 +1,143 @@
+{
+  "id": "honda",
+  "nombre": "Honda",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "corp",
+  "web": "https://global.honda/en/robotics/",
+  "resumen": "Fabricante de vehículos que investiga robots de ayuda y vehículos de trabajo autónomos.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Company Overview | Corporate Profile | Honda Global Corporate Website",
+      "url": "https://global.honda/en/about/overview.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "awv": {
+      "titulo": "Honda Reveals New Prototype Autonomous Work Vehicle at CONEXPO 2023 | Honda Global Corporate Website",
+      "url": "https://global.honda/newsroom/news/2023/c230307eng.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "avatar": {
+      "titulo": "Honda Avatar Robot｜Honda Technology｜Honda",
+      "url": "https://global.honda/en/tech/Avatar_robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "honda-awv",
+      "nombre": "Autonomous Work Vehicle (3.ª generación)",
+      "tipo": "Construcción",
+      "resumen": "Plataforma eléctrica todoterreno que transporta material en obras. Es un prototipo.",
+      "url": "https://global.honda/newsroom/news/2023/c230307eng.html",
+      "imagen": "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2023/03/dl/c230307_001H.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula sola por una ruta fijada con GPS, radar y lidar; una persona vigila a distancia",
+        "fuente": "awv"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de materiales en obras",
+          "fuente": "awv"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "W 1300mm × L 3025mm × H 2052mm",
+          "fuente": "awv"
+        },
+        {
+          "clave": "peso",
+          "valor": "1765 lbs.",
+          "condicion": "Sin carga",
+          "fuente": "awv"
+        },
+        {
+          "clave": "carga",
+          "valor": "2000 lbs.",
+          "fuente": "awv"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "10mph",
+          "condicion": "En modo autónomo",
+          "fuente": "awv"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.5mph",
+          "condicion": "Por control remoto",
+          "fuente": "awv"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 hours",
+          "condicion": "Hasta",
+          "fuente": "awv"
+        },
+        {
+          "clave": "bateria",
+          "valor": "18.6kWh",
+          "fuente": "awv"
+        },
+        {
+          "clave": "sensores",
+          "valor": "GPS, radar and lidar",
+          "fuente": "awv"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Honda Autonomous Work Vehicle: Construction Use Case",
+          "url": "https://www.youtube.com/watch?v=BRtGYnBNG7U",
+          "tipo": "demostracion",
+          "autor": "Honda",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "honda-avatar-robot",
+      "nombre": "Honda Avatar Robot",
+      "tipo": "Humanoide",
+      "resumen": "Robot con manos de varios dedos que una persona maneja a distancia. Está en investigación.",
+      "url": "https://global.honda/en/tech/Avatar_robot/",
+      "imagen": "https://global.honda/en/robotics/img2/avatar_bn.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja a distancia; la IA ayuda a controlar la mano según lo que quiere el operador",
+        "fuente": "avatar"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Ayuda a distancia en lugares donde la persona no puede estar",
+          "fuente": "avatar"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "manos",
+          "valor": "multi-fingered hand",
+          "condicion": "Mano de varios dedos",
+          "fuente": "avatar"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "“Honda Avatar Robot” which will always be there for people and help people",
+          "url": "https://www.youtube.com/watch?v=1wVIzW_rHE4",
+          "tipo": "demostracion",
+          "autor": "Honda Global",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

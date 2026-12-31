@@ -1,0 +1,204 @@
+{
+  "id": "booster",
+  "nombre": "Booster Robotics",
+  "web": "https://www.booster.tech",
+  "resumen": "Hace humanoides pequeños y medianos para aprender, competir e investigar.",
+  "fuentes": {
+    "t2": {
+      "titulo": "Booster T2 (página oficial)",
+      "url": "https://www.booster.tech/booster-t2?target=en",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "k1": {
+      "titulo": "Booster K1 (página oficial)",
+      "url": "https://www.booster.tech/booster-k1?target=en",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Booster Robotics: sede",
+      "url": "https://www.thewirechina.com/wp-content/uploads/2025/09/Whos-Who-in-Chinas-Robotics-Industry.pdf",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "booster-t2",
+      "nombre": "Booster T2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para desarrollar aplicaciones, con brazos fuertes.",
+      "url": "https://www.booster.tech/booster-t2?target=en",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Percibe, entiende y responde de forma natural, según el fabricante.",
+        "fuente": "t2"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Edición educativa abierta a programación propia.",
+          "fuente": "t2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "140 cm",
+          "condicion": "De pie, aproximada",
+          "fuente": "t2"
+        },
+        {
+          "clave": "peso",
+          "valor": "42 kg",
+          "condicion": "Aproximado",
+          "fuente": "t2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "31",
+          "fuente": "t2"
+        },
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "condicion": "Entre los dos brazos, máxima",
+          "fuente": "t2"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "140 N·m",
+          "fuente": "t2"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3 m/s",
+          "condicion": "Caminando",
+          "fuente": "t2"
+        },
+        {
+          "clave": "tops",
+          "valor": "375 TOPS",
+          "condicion": "Edición educativa",
+          "fuente": "t2"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48 V, 10 Ah",
+          "fuente": "t2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 hours",
+          "condicion": "Caminando sin parar",
+          "fuente": "t2"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6, Bluetooth 5.2",
+          "fuente": "t2"
+        },
+        {
+          "clave": "garantia",
+          "valor": "1 year",
+          "fuente": "t2"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Booster T2 Is Taking Over The Housework",
+          "url": "https://www.youtube.com/watch?v=exX7gsj8QNo",
+          "tipo": "demostracion",
+          "autor": "Booster Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.34/_astro/detail-head.C_xo2NqC.jpg"
+    },
+    {
+      "id": "booster-k1",
+      "nombre": "Booster K1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide pequeño para clase, laboratorio y competiciones de fútbol robótico.",
+      "url": "https://www.booster.tech/booster-k1?target=en",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa en chino e inglés y obedece órdenes de voz.",
+        "fuente": "k1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Clases, laboratorio y competiciones.",
+          "fuente": "k1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "95 cm",
+          "condicion": "De pie, aproximada",
+          "fuente": "k1"
+        },
+        {
+          "clave": "peso",
+          "valor": "19.5 kg",
+          "condicion": "Aproximado",
+          "fuente": "k1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "22",
+          "fuente": "k1"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "60 N·m",
+          "fuente": "k1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Caminando",
+          "fuente": "k1"
+        },
+        {
+          "clave": "tops",
+          "valor": "48 TOPS",
+          "condicion": "Edición Geek; 117 en Education y 200 en Professional",
+          "fuente": "k1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "20 min",
+          "condicion": "Edición Geek, a 1.1 m/s; 1 h 10 min en Education",
+          "fuente": "k1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6, Bluetooth 5.2",
+          "fuente": "k1"
+        },
+        {
+          "clave": "garantia",
+          "valor": "3 months",
+          "condicion": "Edición Geek; 1 año en Education",
+          "fuente": "k1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Booster T2 & K1 Football Skills Level Up",
+          "url": "https://www.youtube.com/watch?v=Ak-Qj5mnzvE",
+          "tipo": "demostracion",
+          "autor": "Booster Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://fe-cdn.booster.tech/booster-official-website/release-0.1.34/_astro/compact-body-poster.CPMLHZKh.webp"
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede"
+}

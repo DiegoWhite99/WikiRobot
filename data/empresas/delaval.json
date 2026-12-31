@@ -1,0 +1,118 @@
+{
+  "id": "delaval",
+  "nombre": "DeLaval",
+  "pais": "SE",
+  "ciudad": "Tumba",
+  "pais_fuente": "corp",
+  "web": "https://www.delaval.com/",
+  "resumen": "Robots de ordeño y alimentación.",
+  "fuentes": {
+    "corp": {
+      "titulo": "DeLaval · web corporativa",
+      "url": "https://corporate.delaval.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "optiduo": {
+      "titulo": "OptiDuo · página oficial",
+      "url": "https://www.delaval.com/en-gb/farm-solutions/feeding/delaval-optiduo/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vms": {
+      "titulo": "VMS · página oficial",
+      "url": "https://www.delaval.com/en-gb/farm-solutions/milking/delaval-vms-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "delaval-vms-v300",
+      "nombre": "VMS V300",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot de ordeño automático.",
+      "nota": "Es una estación fija de ordeño.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce a cada vaca y la ordeña sin operario.",
+        "fuente": "vms"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Ordeño de vacas",
+          "fuente": "vms"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Etiqueta RFID y cuatro medidores de leche",
+          "fuente": "vms"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Why Northern Ireland Farmer Jack Wilson Chose DeLaval VMS™",
+          "url": "https://www.youtube.com/watch?v=F02bTm_2FSo",
+          "tipo": "demostracion",
+          "autor": "DeLaval",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.delaval.com/globalassets/en-master/bettle/vms-emea/2025/kc-combined-delaval-vms-4ch-rgb.jpg?w=616&h=462",
+      "url": "https://www.delaval.com/en-gb/farm-solutions/milking/delaval-vms-series/"
+    },
+    {
+      "id": "delaval-optiduo",
+      "nombre": "OptiDuo",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot que remueve y acerca el alimento a las vacas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se adapta solo al tipo y cantidad de alimento.",
+        "fuente": "optiduo"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Alimentación del ganado",
+          "fuente": "optiduo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "10 m/min",
+          "condicion": "Máxima",
+          "fuente": "optiduo"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "1,05m",
+          "fuente": "optiduo"
+        },
+        {
+          "clave": "peso",
+          "valor": "565 kg",
+          "condicion": "Sin dosificador",
+          "fuente": "optiduo"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5%",
+          "fuente": "optiduo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "2 x 12V, VRLA 100Ah",
+          "fuente": "optiduo"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.delaval.com/globalassets/inriverresources/images/d/optiduo-keybenefit6.jpg?w=395&h=296",
+      "url": "https://www.delaval.com/en-gb/farm-solutions/feeding/delaval-optiduo/"
+    }
+  ]
+}

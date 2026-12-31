@@ -1,0 +1,128 @@
+{
+  "id": "locus",
+  "nombre": "Locus Robotics",
+  "web": "https://locusrobotics.com/",
+  "resumen": "Fabrica robots móviles autónomos para preparar pedidos en almacenes.",
+  "fuentes": {
+    "origin": {
+      "titulo": "Locus Origin - Locus Robotics",
+      "url": "https://locusrobotics.com/products/locus-origin",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "priv": {
+      "titulo": "Privacy Policy - Locus Robotics",
+      "url": "https://locusrobotics.com/privacy-policy/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vector": {
+      "titulo": "Locus Vector - Locus Robotics",
+      "url": "https://locusrobotics.com/platform/locus-vector/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "locus-origin",
+      "nombre": "Locus Origin",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot que acompaña a los operarios en la preparación de pedidos.",
+      "imagen": "http://locusrobotics.com/wp-content/uploads/2026/09/locus-origin-hero-v2.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con varios sensores y cámaras.",
+        "fuente": "origin"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación y reposición de pedidos",
+          "fuente": "origin"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "51.8 x 57.9 x 157.5 cm",
+          "fuente": "origin"
+        },
+        {
+          "clave": "carga",
+          "valor": "36 kg",
+          "fuente": "origin"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Up to 14 Hours",
+          "fuente": "origin"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "50 Minutes",
+          "fuente": "origin",
+          "condicion": "aproximado"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "40+ Languages",
+          "fuente": "origin"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Locus Robotics Exceeds Expectations at DHL Life Science Facility with Warehouse Automation",
+          "url": "https://www.youtube.com/watch?v=yekGh0Hw_iw",
+          "tipo": "terreno",
+          "autor": "Locus Robotics",
+          "oficial": true,
+          "lugar": "Centro de DHL para ciencias de la vida"
+        }
+      ],
+      "url": "https://locusrobotics.com/products/locus-origin"
+    },
+    {
+      "id": "locus-vector",
+      "nombre": "Locus Vector",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas pesadas en almacén.",
+      "imagen": "http://locusrobotics.com/wp-content/uploads/2026/09/locus-vector-hero-v2-scaled.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma entre personas y obstáculos.",
+        "fuente": "vector"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de cargas pesadas en almacén",
+          "fuente": "vector"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "272 kg",
+          "fuente": "vector"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Up to 14 Hours",
+          "fuente": "vector"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "50 Minutes",
+          "fuente": "vector",
+          "condicion": "aproximado"
+        }
+      ],
+      "videos": [],
+      "url": "https://locusrobotics.com/platform/locus-vector/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "priv",
+  "ciudad": "Wilmington, Massachusetts"
+}

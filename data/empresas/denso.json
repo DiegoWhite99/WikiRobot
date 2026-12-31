@@ -1,0 +1,262 @@
+{
+  "id": "denso",
+  "nombre": "DENSO Robotics (DENSO WAVE)",
+  "pais": "JP",
+  "ciudad": "Agui, Aichi",
+  "pais_fuente": "outlineen",
+  "web": "https://www.denso-wave.com/en/",
+  "resumen": "Fabricante de robots industriales compactos y colaborativos.",
+  "fuentes": {
+    "outlineen": {
+      "titulo": "Corporate Outline｜about us｜DENSO WAVE",
+      "url": "https://www.denso-wave.com/en/about/outline/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "cobotta": {
+      "titulo": "COBOTTA Collaborative Robots | DENSO Robotics",
+      "url": "https://www.densorobotics.com/products/cobotta",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "cobottapro": {
+      "titulo": "COBOTTA Collaborative Robots | DENSO Robotics",
+      "url": "https://www.densorobotics.com/products/collaborative/cobotta-pro/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "denso-cobotta",
+      "nombre": "COBOTTA",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 4 kg, portátil y con pinza integrada.",
+      "url": "https://www.densorobotics.com/products/cobotta",
+      "imagen": "https://www.densorobotics.com/wp-content/uploads/2024/12/COBOTTA_frontview_no_gripper.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas; lleva sensores en los ejes para trabajar sin vallas",
+        "fuente": "cobotta"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Tareas ligeras junto a personas",
+          "fuente": "cobotta"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "0.5kg",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "alcance",
+          "valor": "342.5mm",
+          "condicion": "Longitud del brazo",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "peso",
+          "valor": "4kg",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes, más 1 de la pinza",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "ruido",
+          "valor": "55 dB(A)",
+          "condicion": "Menos de este valor",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP30",
+          "fuente": "cobotta"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "AC100 - 240 V",
+          "fuente": "cobotta"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "DENSO COBOTTA features",
+          "url": "https://www.youtube.com/watch?v=tcea2SLCYmU",
+          "tipo": "demostracion",
+          "autor": "DENSO Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "denso-cobotta-pro-900",
+      "nombre": "COBOTTA PRO 900",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 6 kg que baja la velocidad cuando comparte espacio con personas.",
+      "url": "https://www.densorobotics.com/products/collaborative/cobotta-pro/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "cobottapro"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación junto a personas",
+          "fuente": "cobottapro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "6kg",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,066mm",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.03mm",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2,100 mm/s",
+          "condicion": "Máxima en la punta",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1,800mm/s",
+          "condicion": "En modo colaborativo",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "peso",
+          "valor": "29kg",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "ruido",
+          "valor": "65 dB(A)",
+          "condicion": "Menos de este valor",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 to 50° C",
+          "fuente": "cobottapro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "COBOTTA PRO Product Features - DENSO Robotics",
+          "url": "https://www.youtube.com/watch?v=hMNivNp5i3E",
+          "tipo": "demostracion",
+          "autor": "DENSO Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "denso-cobotta-pro-1300",
+      "nombre": "COBOTTA PRO 1300",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 12 kg que baja la velocidad cuando comparte espacio con personas.",
+      "url": "https://www.densorobotics.com/products/collaborative/cobotta-pro/",
+      "imagen": "https://www.densorobotics.com/wp-content/uploads/2023/02/COBOTTA-PRO1300_gray_kageari_06-web2-e1684764893571.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "cobottapro"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación junto a personas",
+          "fuente": "cobottapro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "12kg",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,463mm",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.04mm",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2,500 mm/s",
+          "condicion": "Máxima en la punta",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1,800mm/s",
+          "condicion": "En modo colaborativo",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "peso",
+          "valor": "41kg",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "ruido",
+          "valor": "65 dB(A)",
+          "condicion": "Menos de este valor",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "cobottapro"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 to 50° C",
+          "fuente": "cobottapro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "COBOTTA PRO Product Features - DENSO Robotics",
+          "url": "https://www.youtube.com/watch?v=hMNivNp5i3E",
+          "tipo": "demostracion",
+          "autor": "DENSO Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

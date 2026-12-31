@@ -1,0 +1,131 @@
+{
+  "id": "genrobotics",
+  "nombre": "Genrobotics",
+  "pais": "IN",
+  "ciudad": "Thiruvananthapuram",
+  "pais_fuente": "contact",
+  "web": "https://www.genrobotics.com/",
+  "resumen": "Robots de saneamiento y de rehabilitación.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Genrobotics · empresa y sede",
+      "url": "https://www.genrobotics.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "bandicoot": {
+      "titulo": "Genrobotics · Bandicoot",
+      "url": "https://www.sanitation.genrobotics.com/bandicoot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "wilboar": {
+      "titulo": "Genrobotics · Wilboar",
+      "url": "https://www.sanitation.genrobotics.com/wilboar",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ggaiter": {
+      "titulo": "Genrobotics · G Gaiter",
+      "url": "https://medical.genrobotics.com/g-gaiter/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "genrobotics-bandicoot",
+      "nombre": "Bandicoot",
+      "tipo": "Limpieza",
+      "resumen": "Robot que limpia pozos de alcantarillado sin que entren personas.",
+      "url": "https://www.sanitation.genrobotics.com/bandicoot",
+      "imagen": "https://www.sanitation.genrobotics.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbandicoot.27b92sldgxk2m.webp&w=1920&q=75",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja a distancia desde la superficie.",
+        "fuente": "bandicoot"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de pozos de alcantarillado",
+          "fuente": "bandicoot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "proteccion",
+          "valor": "IP68",
+          "fuente": "bandicoot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Bandicoot limpiando pozos",
+          "url": "https://www.youtube.com/watch?v=1WGHd92axqE",
+          "tipo": "demostracion",
+          "autor": "Genrobotic Innovations",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "genrobotics-wilboar",
+      "nombre": "Wilboar",
+      "tipo": "Limpieza",
+      "resumen": "Robot de orugas para limpiar tanques, canales y desagües grandes.",
+      "url": "https://www.sanitation.genrobotics.com/wilboar",
+      "imagen": "https://www.sanitation.genrobotics.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwhy-wilboar-lg.1gj-7jq5mqwjv.webp&w=3840&q=75",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja a distancia.",
+        "fuente": "wilboar"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de tanques, canales y desagües",
+          "fuente": "wilboar"
+        }
+      ]
+    },
+    {
+      "id": "genrobotics-g-gaiter",
+      "nombre": "G Gaiter",
+      "tipo": "Médico o quirúrgico",
+      "resumen": "Entrenador robótico de la marcha para rehabilitación.",
+      "url": "https://medical.genrobotics.com/g-gaiter/",
+      "imagen": "https://medical.genrobotics.com/_next/image/?url=%2Fhome%2Fsolutions%2Fg-gaiter-adult.webp&w=828&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Un algoritmo de IA ajusta la ayuda al esfuerzo del paciente.",
+        "fuente": "ggaiter"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Rehabilitación de la marcha",
+          "fuente": "ggaiter"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "G Gaiter en KIMSHEALTH",
+          "url": "https://www.youtube.com/watch?v=f_IIIGoFlvE",
+          "tipo": "terreno",
+          "lugar": "Hospital KIMSHEALTH, India",
+          "autor": "Genrobotics Medical and Mobility",
+          "oficial": true
+        },
+        {
+          "titulo": "Paciente con G Gaiter en Aster Mother Hospital",
+          "url": "https://www.youtube.com/watch?v=UWKPnVgx72U",
+          "tipo": "terreno",
+          "lugar": "Aster Mother Hospital, Areekode, India",
+          "autor": "Genrobotics Medical and Mobility",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

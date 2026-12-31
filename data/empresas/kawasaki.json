@@ -1,0 +1,264 @@
+{
+  "id": "kawasaki",
+  "nombre": "Kawasaki Robotics",
+  "pais": "JP",
+  "ciudad": "Kobe",
+  "pais_fuente": "prof",
+  "web": "https://kawasakirobotics.com/",
+  "resumen": "División de robots de Kawasaki Heavy Industries: brazos industriales, robot de dos brazos y humanoide.",
+  "fuentes": {
+    "prof": {
+      "titulo": "Company Profile | Kawasaki Heavy Industries, Ltd.",
+      "url": "https://global.kawasaki.com/en/corp/profile/outline.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "magazine": {
+      "titulo": "PDF: Technical Description",
+      "url": "https://global.kawasaki.com/en/corp/rd/magazine/181/pdf/n181en07.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "lineup": {
+      "titulo": "PDF: ˔ For any persons involved with the operation /",
+      "url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "kawasaki-kaleido",
+      "nombre": "Kaleido",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de tamaño humano en desarrollo, movido por motores eléctricos.",
+      "url": "https://global.kawasaki.com/en/corp/rd/magazine/181/pdf/n181en07.pdf",
+      "nota": "Robot en investigación. Datos de la revista técnica de Kawasaki; pueden no coincidir con la versión más nueva.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El artículo describe el cuerpo y sus actuadores; no atribuye al robot decisiones propias",
+        "fuente": "magazine"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Trabajo en lugares de desastre",
+          "fuente": "magazine"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1.75 m",
+          "fuente": "magazine"
+        },
+        {
+          "clave": "peso",
+          "valor": "84 kg",
+          "fuente": "magazine"
+        },
+        {
+          "clave": "gdl",
+          "valor": "32 degrees of freedom",
+          "condicion": "Total",
+          "fuente": "magazine"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Kaleido Training gym",
+          "url": "https://www.youtube.com/watch?v=6kp3A_8v0Z8",
+          "tipo": "demostracion",
+          "autor": "Kawasaki Robotics JP",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-duaro2",
+      "nombre": "duAro2",
+      "tipo": "Brazo",
+      "resumen": "Robot colaborativo con dos brazos sobre un mismo eje, para tareas pensadas para una persona.",
+      "url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "lineup"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y empaquetado junto a personas",
+          "fuente": "lineup"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "4×2 arms",
+          "condicion": "Ejes",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3×2 arms",
+          "condicion": "En kg: 3 por cada uno de los 2 brazos",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "alcance",
+          "valor": "785 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "2.0kVA",
+          "fuente": "lineup"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Jisso Protec 2018 Product Packing Kawasaki duAro2 Robot",
+          "url": "https://www.youtube.com/watch?v=Pb8MAqIbtfY",
+          "tipo": "demostracion",
+          "autor": "Kawasaki Robotics CEE HUB",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-rs007n",
+      "nombre": "RS007N",
+      "tipo": "Brazo",
+      "resumen": "Brazo pequeño y rápido de 7 kg para montaje y manipulación.",
+      "url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "lineup"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, manipulación y carga de máquinas",
+          "fuente": "lineup"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "7 kg",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "alcance",
+          "valor": "730 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.02 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "peso",
+          "valor": "35 kg",
+          "fuente": "lineup"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Overview & Capabilities: Kawasaki RS007N/L - High Speed, Low Payload Robot",
+          "url": "https://www.youtube.com/watch?v=ecG23gsElyA",
+          "tipo": "demostracion",
+          "autor": "Kawasaki Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "kawasaki-bx100n",
+      "nombre": "BX100N",
+      "tipo": "Brazo",
+      "resumen": "Brazo industrial de 100 kg de la serie BX.",
+      "url": "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "lineup"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Soldadura por puntos y manipulación en fábrica",
+          "fuente": "lineup"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "100 kg",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2,200 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.06 mm",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "peso",
+          "valor": "740 kg",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "condicion": "Muñeca (o equivalente)",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "condicion": "Ejes de la base (o equivalente)",
+          "fuente": "lineup"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "7.5kVA",
+          "fuente": "lineup"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Assembling Wooden Pallets - Kawasaki BX100N robot",
+          "url": "https://www.youtube.com/watch?v=TWz6FTO7Ntw",
+          "tipo": "demostracion",
+          "autor": "Kawasaki Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "avidbots",
+  "nombre": "Avidbots",
+  "web": "https://avidbots.com/",
+  "resumen": "Fabrica fregadoras de suelo autónomas para almacenes y comercios.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact us — We want to hear from you",
+      "url": "https://avidbots.com/company/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kas": {
+      "titulo": "Meet Kas, your team’s favorite new coworker",
+      "url": "https://avidbots.com/robots/meet-kas/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kasds": {
+      "titulo": "Kas",
+      "url": "https://avidbots.com/assets/Uploads/KAS_TECHSPECS_1page_v8_0811.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "neo2w": {
+      "titulo": "Worlds leading autonomous floor scrubbing robot",
+      "url": "https://avidbots.com/robots/meet-neo-2w/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "neo2wds": {
+      "titulo": "Cylindrical cleaning head",
+      "url": "https://avidbots.com/assets/Uploads/Neo_2W_Cylindrical_Cleaning_Head_Technical_Specs_2024.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "neo-2w",
+      "nombre": "Neo 2W",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma grande para almacenes y fábricas.",
+      "familia": "Neo",
+      "imagen": "https://avidbots.com/assets/Uploads/Conquer_Debris.png",
+      "nota": "El vídeo muestra el robot Neo con DHL; no indica que sea la versión 2W.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia de forma autónoma y replanifica su ruta ante obstáculos.",
+        "fuente": "neo2w"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Fregado de suelos industriales",
+          "fuente": "neo2w"
+        },
+        {
+          "id": "logistica",
+          "uso": "Limpieza en almacenes con operación en marcha",
+          "fuente": "neo2w"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1,374 mm",
+          "fuente": "neo2wds"
+        },
+        {
+          "clave": "peso",
+          "valor": "285 kg",
+          "fuente": "neo2wds",
+          "condicion": "vacío, cabezal cilíndrico de 24 pulgadas"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "588 mm",
+          "fuente": "neo2wds",
+          "condicion": "cabezal de 24 pulgadas"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "790 mm",
+          "fuente": "neo2wds",
+          "condicion": "cabezal de 32 pulgadas"
+        },
+        {
+          "clave": "depositos",
+          "valor": "109 L",
+          "fuente": "neo2wds",
+          "condicion": "solución"
+        },
+        {
+          "clave": "depositos",
+          "valor": "135 L",
+          "fuente": "neo2wds",
+          "condicion": "recuperación"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "2,950 m2/hr",
+          "fuente": "neo2wds",
+          "condicion": "teórico, cabezal de 24 pulgadas"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "3,941 m2/hr",
+          "fuente": "neo2wds",
+          "condicion": "teórico, cabezal de 32 pulgadas"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4.9 km/h",
+          "fuente": "neo2wds"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "3%",
+          "fuente": "neo2wds"
+        },
+        {
+          "clave": "ruido",
+          "valor": "75 dB(A)",
+          "fuente": "neo2wds"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 – 6 hours",
+          "fuente": "neo2wds"
+        },
+        {
+          "clave": "bateria",
+          "valor": "250 Ah",
+          "fuente": "neo2wds",
+          "condicion": "AGM, 36 V"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Avidbots and DHL | Global Partnership",
+          "url": "https://www.youtube.com/watch?v=Ngbh3FX9dTQ",
+          "tipo": "demostracion",
+          "autor": "Avidbots Corp.",
+          "oficial": true
+        }
+      ],
+      "url": "https://avidbots.com/robots/meet-neo-2w/"
+    },
+    {
+      "id": "kas",
+      "nombre": "Kas",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma compacta para comercios y pasillos.",
+      "imagen": "https://avidbots.com/assets/Uploads/Kas-3_4-View_600x600.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Friega sola y se orienta con lídar 2D y 3D y cámaras.",
+        "fuente": "kasds"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Fregado de suelos en espacios comerciales estrechos",
+          "fuente": "kas"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "927 mm / 36.5 in",
+          "fuente": "kasds",
+          "condicion": "largo; ancho 674 mm y alto 1230 mm"
+        },
+        {
+          "clave": "peso",
+          "valor": "172 kg",
+          "fuente": "kasds",
+          "condicion": "vacío"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "552 mm",
+          "fuente": "kasds"
+        },
+        {
+          "clave": "depositos",
+          "valor": "45 L",
+          "fuente": "kasds",
+          "condicion": "solución"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "500-1,000 m2 /hr",
+          "fuente": "kasds",
+          "condicion": "práctico"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4 km/h",
+          "fuente": "kasds"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "3%",
+          "fuente": "kasds"
+        },
+        {
+          "clave": "bateria",
+          "valor": "200Ah",
+          "fuente": "kasds",
+          "condicion": "LFP, 25,6 V"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Up to 4 hours",
+          "fuente": "kasds"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "1.05m",
+          "fuente": "kasds"
+        }
+      ],
+      "videos": [],
+      "url": "https://avidbots.com/robots/meet-kas/"
+    }
+  ],
+  "pais": "CA",
+  "pais_fuente": "contact",
+  "ciudad": "Kitchener, Ontario"
+}

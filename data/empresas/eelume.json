@@ -1,0 +1,71 @@
+{
+  "id": "eelume",
+  "nombre": "Eelume",
+  "pais": "NO",
+  "ciudad": "Trondheim",
+  "pais_fuente": "about",
+  "web": "https://eelume.com/",
+  "resumen": "Submarinos autónomos articulados.",
+  "fuentes": {
+    "about": {
+      "titulo": "Eelume · quiénes somos",
+      "url": "https://eelume.com/about-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "productos": {
+      "titulo": "Serie S · página oficial",
+      "url": "https://eelume.com/products",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "eelume-s3",
+      "nombre": "Eelume S3",
+      "tipo": "Submarino o acuático",
+      "resumen": "Submarino autónomo de la serie S.",
+      "familia": "Serie S",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace misiones submarinas autónomas.",
+        "fuente": "productos"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía e inspección del fondo marino",
+          "fuente": "productos"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "62 km",
+          "condicion": "Recorrido máximo",
+          "fuente": "productos"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "11 hrs",
+          "condicion": "Máxima",
+          "fuente": "productos"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4.0 knots",
+          "condicion": "Supera esta velocidad",
+          "fuente": "productos"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Sonar MAS y cámara 4K",
+          "fuente": "productos"
+        }
+      ],
+      "videos": [],
+      "url": "https://eelume.com/products"
+    }
+  ]
+}

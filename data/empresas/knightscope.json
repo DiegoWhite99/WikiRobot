@@ -1,0 +1,72 @@
+{
+  "id": "knightscope",
+  "nombre": "Knightscope",
+  "web": "https://www.knightscope.com/",
+  "resumen": "Fabrica robots de vigilancia y equipos de aviso para seguridad.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact Knightscope | Autonomous Security Force",
+      "url": "https://knightscope.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "k5": {
+      "titulo": "The Force",
+      "url": "https://knightscope.com/products/k5",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "k5b": {
+      "titulo": "How the K5 Robot Patrols Without Human Help",
+      "url": "https://knightscope.com/blog/how-the-k5-robot-patrols-without-human-help",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "knightscope-k5",
+      "nombre": "K5",
+      "tipo": "Vigilancia",
+      "resumen": "Robot que patrulla aparcamientos, campus y accesos al aire libre.",
+      "imagen": "https://knightscope.com/hubfs/KSCP%20Website%20Images/The-Arsenal-k5.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrulla de forma autónoma y gestiona su recarga sin intervención humana.",
+        "fuente": "k5b"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrulla y disuasión en exteriores",
+          "fuente": "k5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "360° high-definition video with thermal imaging",
+          "fuente": "k5",
+          "condicion": "también lee matrículas"
+        },
+        {
+          "clave": "audio",
+          "valor": "two-way audio",
+          "fuente": "k5",
+          "condicion": "audio en los dos sentidos"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "pedestrian speeds",
+          "fuente": "k5",
+          "condicion": "velocidad de peatón; no se publica la cifra"
+        }
+      ],
+      "videos": [],
+      "url": "https://knightscope.com/products/k5"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "contact",
+  "ciudad": "Sunnyvale, California"
+}

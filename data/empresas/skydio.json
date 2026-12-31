@@ -1,0 +1,173 @@
+{
+  "id": "skydio",
+  "nombre": "Skydio",
+  "web": "https://www.skydio.com/",
+  "resumen": "Fabrica drones autónomos para seguridad pública, inspección y defensa.",
+  "fuentes": {
+    "legal": {
+      "titulo": "Skydio Legal | Skydio",
+      "url": "https://www.skydio.com/legal",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "r10": {
+      "titulo": "Skydio R10: Indoor drone for tight quarters and total confidence. | Skydio",
+      "url": "https://www.skydio.com/r10",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "specs": {
+      "titulo": "Skydio X10 Technical Specs | Skydio",
+      "url": "https://www.skydio.com/x10/technical-specs",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "x10": {
+      "titulo": "Skydio X10 | Skydio",
+      "url": "https://www.skydio.com/x10",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "skydio-x10",
+      "nombre": "Skydio X10",
+      "tipo": "Dron",
+      "resumen": "Dron plegable con cámaras visibles y térmicas, que evita obstáculos en todas direcciones.",
+      "imagen": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/0cf3b969bd19b5db01a58570273e9b8273adcd7b-2832x1416.png?w=1600&fit=max&auto=format",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela con autonomía a bordo y evita obstáculos en 360 grados.",
+        "fuente": "specs"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Apoyo a policía y emergencias",
+          "fuente": "x10"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Inspección de infraestructuras",
+          "fuente": "x10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "79.0 cm × 65.0 cm × 14.5 cm",
+          "fuente": "specs",
+          "condicion": "desplegado, con hélices"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "35.05 cm x 16.51 cm x 11.94 cm",
+          "fuente": "specs"
+        },
+        {
+          "clave": "peso",
+          "valor": "2.11 kg",
+          "fuente": "specs"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "20 m/s",
+          "fuente": "specs",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "40 minutes",
+          "fuente": "specs",
+          "condicion": "vuelo máximo"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "35 minutes",
+          "fuente": "specs",
+          "condicion": "vuelo estático"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP55",
+          "fuente": "specs"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to +45°C",
+          "fuente": "specs"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin SoC",
+          "fuente": "specs"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "12 km",
+          "fuente": "specs",
+          "condicion": "alcance máximo del enlace de radio"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Skydio X10 - Drone as First Responder",
+          "url": "https://www.youtube.com/watch?v=njFccpQEzro",
+          "tipo": "demostracion",
+          "autor": "Skydio",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.skydio.com/x10"
+    },
+    {
+      "id": "skydio-r10",
+      "nombre": "Skydio R10",
+      "tipo": "Dron",
+      "resumen": "Dron pequeño para volar dentro de edificios y en espacios estrechos.",
+      "imagen": "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/4e2794d6637a48e43ac555f20942b975e6505bcd-1200x650.png?w=1600&fit=max&auto=format",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Usa la autonomía de Skydio para volar en interiores y espacios reducidos.",
+        "fuente": "r10"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Reconocimiento de interiores para policía",
+          "fuente": "r10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "785 g",
+          "fuente": "r10"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 hours",
+          "fuente": "r10",
+          "condicion": "transmitiendo vídeo posado, no en vuelo"
+        },
+        {
+          "clave": "audio",
+          "valor": "82 dB",
+          "fuente": "r10",
+          "condicion": "altavoz"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "5G/LTE",
+          "fuente": "r10"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.skydio.com/r10"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "legal",
+  "ciudad": "San Mateo, California"
+}

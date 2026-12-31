@@ -1,0 +1,219 @@
+{
+  "id": "husqvarna",
+  "nombre": "Husqvarna",
+  "web": "https://www.husqvarna.com/",
+  "resumen": "Robots cortacésped para jardín y uso profesional.",
+  "fuentes": {
+    "312v": {
+      "titulo": "Automower 312V · página oficial",
+      "url": "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-312v/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "430v": {
+      "titulo": "Automower 430V NERA · página oficial",
+      "url": "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-430v-nera/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ceora": {
+      "titulo": "CEORA · página oficial",
+      "url": "https://www.husqvarna.com/uk/learn-and-discover/ceora/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "husqvarna-automower-430v-nera",
+      "nombre": "Automower 430V NERA",
+      "tipo": "Compañía y hogar",
+      "resumen": "Cortacésped sin cable para jardines grandes.",
+      "familia": "Automower",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Siega solo y evita objetos y animales con visión por IA.",
+        "fuente": "430v"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Césped de jardines",
+          "fuente": "430v"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "15 kg",
+          "fuente": "430v"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "75 cm × 54 cm × 28 cm",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "430v"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "4,800 m²",
+          "condicion": "Superficie máxima",
+          "fuente": "430v"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "95 min",
+          "fuente": "430v"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "50 min",
+          "fuente": "430v"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "24 cm",
+          "fuente": "430v"
+        },
+        {
+          "clave": "ruido",
+          "valor": "56 dB(A)",
+          "fuente": "430v"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IPX5",
+          "fuente": "430v"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámara con IA",
+          "fuente": "430v"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Husqvarna Automower® 430V NERA vs 450V NERA – wire-free robotic lawn mowers for a large garden",
+          "url": "https://www.youtube.com/watch?v=qdkbY1ReayE",
+          "tipo": "demostracion",
+          "autor": "Husqvarna",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-430v-nera/"
+    },
+    {
+      "id": "husqvarna-automower-312v",
+      "nombre": "Automower 312V",
+      "tipo": "Compañía y hogar",
+      "resumen": "Cortacésped sin cable para jardines medianos.",
+      "familia": "Automower",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Siega solo y sin cable perimetral.",
+        "fuente": "312v"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Césped de jardines",
+          "fuente": "312v"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "9.9 kg",
+          "fuente": "312v"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "59 cm × 45 cm × 25 cm",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "312v"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1,200 m²",
+          "condicion": "Superficie máxima",
+          "fuente": "312v"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "100 min",
+          "fuente": "312v"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "22 cm",
+          "fuente": "312v"
+        },
+        {
+          "clave": "ruido",
+          "valor": "63 dB(A)",
+          "fuente": "312v"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IPX6",
+          "fuente": "312v"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Husqvarna Automower® 308V vs 312V | Wire-Free Mowing & AI Vision",
+          "url": "https://www.youtube.com/watch?v=6w-SdLYoL7c",
+          "tipo": "demostracion",
+          "autor": "Husqvarna",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-312v/"
+    },
+    {
+      "id": "husqvarna-ceora",
+      "nombre": "CEORA",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Cortacésped autónomo para campos de golf y deporte.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Siega grandes superficies sin operario.",
+        "fuente": "ceora"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Campos de golf y deportivos",
+          "fuente": "ceora"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "accesorios",
+          "valor": "Tres discos de corte flotantes",
+          "fuente": "ceora"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Husqvarna CEORA robotic mower tested at Ullna Golf & Country Club – hear about the results",
+          "url": "https://www.youtube.com/watch?v=7jYCvi2D9wU",
+          "tipo": "terreno",
+          "autor": "Husqvarna",
+          "oficial": true,
+          "lugar": "Ullna Golf & Country Club"
+        },
+        {
+          "titulo": "Trollhättan BoIS experience the benefits of autonomous mowing with Husqvarna CEORA™ robotic mower",
+          "url": "https://www.youtube.com/watch?v=BR5lhgjDLos",
+          "tipo": "terreno",
+          "autor": "Husqvarna",
+          "oficial": true,
+          "lugar": "Trollhättan BoIS"
+        }
+      ],
+      "imagen": "https://www.husqvarna.com/-/images/aprimo/husqvarna/robotic-mowers/photos/action/e/et/et-659710.jpg?v=86e1529b2f8f9fdf&format=JPG_LANDSCAPE_COVER_LG",
+      "url": "https://www.husqvarna.com/uk/learn-and-discover/ceora/"
+    }
+  ]
+}

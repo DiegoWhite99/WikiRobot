@@ -1,0 +1,64 @@
+{
+  "id": "miso",
+  "nombre": "Miso Robotics",
+  "web": "https://misorobotics.com/",
+  "resumen": "Fabrica Flippy, un robot para la freidora de restaurantes.",
+  "fuentes": {
+    "flippy": {
+      "titulo": "Restaurant Automation Products | Miso AI",
+      "url": "https://misorobotics.com/flippy/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Dirección que figura en la web."
+    }
+  },
+  "robots": [
+    {
+      "id": "flippy",
+      "nombre": "Flippy",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de cocina que maneja la freidora: patatas, aros y otros fritos.",
+      "imagen": "https://www.misorobotics.com/hubfs/flippy-Misso-img%20(1).png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace solo el trabajo de la estación de fritura, según la página.",
+        "fuente": "flippy"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Fritura en cocinas de comida rápida",
+          "fuente": "flippy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "rendimiento",
+          "valor": "100 baskets per hour",
+          "fuente": "flippy",
+          "condicion": "cestas por hora"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "9.5 feet",
+          "fuente": "flippy",
+          "condicion": "de pared"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Miso Robotics Flippy at White Castle",
+          "url": "https://www.youtube.com/watch?v=5vjf13h2f6o",
+          "tipo": "terreno",
+          "autor": "The Robot Report",
+          "oficial": false,
+          "lugar": "Restaurante White Castle"
+        }
+      ],
+      "url": "https://misorobotics.com/flippy/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "flippy",
+  "ciudad": "Pasadena, California"
+}

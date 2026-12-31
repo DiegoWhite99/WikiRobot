@@ -9,6 +9,12 @@
       "url": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
       "tipo": "web",
       "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "UBTECH: sede",
+      "url": "https://www.ubtrobot.com/en/about/company-profile",
+      "tipo": "web",
+      "consultado": "2026-12-31"
     }
   },
   "robots": [
@@ -67,5 +73,8 @@
         }
       ]
     }
-  ]
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Shenzhen"
 }

@@ -1,0 +1,224 @@
+{
+  "id": "preferred",
+  "nombre": "Preferred Robotics",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "home2",
+  "web": "https://kachaka.life/",
+  "resumen": "Fabricante de los robots de transporte Kachaka.",
+  "fuentes": {
+    "home2": {
+      "titulo": "カチャカプロのPreferred Robotics、AMR国内台数シェア1位を獲得 | Kachaka(カチャカ)",
+      "url": "https://kachaka.life/posts/press-amr-share-no1/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kpro": {
+      "titulo": "「カチャカ（Kachaka）」法人向け公式サイト｜小型・簡単・低価格な自律搬送ロボット（AMR）",
+      "url": "https://kachaka.life/business/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kachaka": {
+      "titulo": "「カチャカ（Kachaka）」法人向け公式サイト｜小型・簡単・低価格な自律搬送ロボット（AMR）",
+      "url": "https://kachaka.life/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "evo": {
+      "titulo": "自律搬送ロボット \"カチャカEvo\" ｜ 小型で100kgまで可搬できるAMRで搬送業務を自動化",
+      "url": "https://kachaka.life/evo/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "kachaka-pro",
+      "nombre": "Kachaka Pro",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot pequeño que arrastra estanterías con ruedas en oficinas, clínicas y fábricas.",
+      "url": "https://kachaka.life/business/",
+      "imagen": "https://kachaka.life/_next/static/chunks/images/_next/static/media/main-visual-4.507c185f_2048.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se ubica solo con SLAM, sin marcas en el suelo, y lleva estanterías",
+        "fuente": "kachaka"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de objetos ligeros",
+          "fuente": "kpro"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "240 × 奥行387 × 高さ124 (mm)",
+          "condicion": "Ancho × fondo × alto",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "peso",
+          "valor": "12.2kg",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.8m/s",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "30kg",
+          "condicion": "Suelo duro",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "20kg",
+          "condicion": "Alfombra",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "550mm",
+          "condicion": "Con base",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "650mm",
+          "condicion": "Con estantería",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "escalon",
+          "valor": "5mm",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "2度",
+          "condicion": "Grados",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2時間",
+          "condicion": "Horas",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2時間",
+          "condicion": "Horas",
+          "fuente": "kpro"
+        },
+        {
+          "clave": "bateria",
+          "valor": "86.94Wh",
+          "fuente": "kpro"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "カチャカ導入事例【オフィス：戸田建設株式会社 様】",
+          "url": "https://www.youtube.com/watch?v=ZCShALqw2Iw",
+          "tipo": "terreno",
+          "autor": "カチャカ | 自動で動く搬送ロボット",
+          "oficial": true,
+          "lugar": "Oficina de Toda Corporation (Japón)"
+        }
+      ]
+    },
+    {
+      "id": "kachaka-evo",
+      "nombre": "Kachaka Evo",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot bajo que se mete debajo de las estanterías y lleva hasta 100 kg.",
+      "url": "https://kachaka.life/evo/",
+      "imagen": "https://kachaka.life/img/evo/ogimage2.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Lleva estanterías solo, sin cinta magnética, con LiDAR y cámaras",
+        "fuente": "evo"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas, almacenes y hospitales",
+          "fuente": "evo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "380 × D:722 × H:191 (mm)",
+          "condicion": "Ancho × fondo × alto",
+          "fuente": "evo"
+        },
+        {
+          "clave": "peso",
+          "valor": "63kg",
+          "fuente": "evo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "evo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.8 m/s",
+          "condicion": "Con carga máxima",
+          "fuente": "evo"
+        },
+        {
+          "clave": "carga",
+          "valor": "100kg",
+          "fuente": "evo"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "500mm",
+          "condicion": "Solo el robot",
+          "fuente": "evo"
+        },
+        {
+          "clave": "escalon",
+          "valor": "10mm",
+          "condicion": "Con carga máxima",
+          "fuente": "evo"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5度",
+          "condicion": "Grados, con carga máxima",
+          "fuente": "evo"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3h",
+          "fuente": "evo"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "7h",
+          "condicion": "Con carga máxima",
+          "fuente": "evo"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "カチャカ Evo｜100kg可搬の小型AMR",
+          "url": "https://www.youtube.com/watch?v=HthVo0Fw3zk",
+          "tipo": "demostracion",
+          "autor": "カチャカ | 自動で動く搬送ロボット",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

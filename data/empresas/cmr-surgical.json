@@ -1,0 +1,107 @@
+{
+  "id": "cmr-surgical",
+  "nombre": "CMR Surgical",
+  "pais": "GB",
+  "ciudad": "Cambridge",
+  "pais_fuente": "contacto",
+  "web": "https://cmrsurgical.com/",
+  "resumen": "Robots para cirugía mínimamente invasiva.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "CMR Surgical · contacto",
+      "url": "https://cmrsurgical.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "versius": {
+      "titulo": "Versius · página oficial",
+      "url": "https://cmrsurgical.com/versius",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "versiusplus": {
+      "titulo": "Versius Plus · página oficial",
+      "url": "https://cmrsurgical.com/versius-plus",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "cmr-surgical-versius",
+      "nombre": "Versius",
+      "tipo": "Médico o quirúrgico",
+      "resumen": "Robot quirúrgico modular y portátil.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo controla el cirujano desde una consola.",
+        "fuente": "versius"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Cirugía laparoscópica",
+          "fuente": "versius"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "pantalla",
+          "valor": "Visión 3D HD",
+          "fuente": "versius"
+        },
+        {
+          "clave": "manos",
+          "valor": "Muñeca V-wrist con giro de 360°",
+          "fuente": "versius"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Versius 360 Robotic Cholecystectomy at Manchester Royal Infirmary",
+          "url": "https://www.youtube.com/watch?v=IxwuZVBQj8E",
+          "tipo": "terreno",
+          "autor": "CMR Surgical",
+          "oficial": true,
+          "lugar": "Manchester Royal Infirmary"
+        }
+      ],
+      "url": "https://cmrsurgical.com/versius"
+    },
+    {
+      "id": "cmr-surgical-versius-plus",
+      "nombre": "Versius Plus",
+      "tipo": "Médico o quirúrgico",
+      "resumen": "Versión de Versius con imagen por fluorescencia y datos.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo controla el cirujano desde una consola.",
+        "fuente": "versiusplus"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Cirugía mínimamente invasiva",
+          "fuente": "versiusplus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Imagen por fluorescencia vLimeLite",
+          "fuente": "versiusplus"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Dr Paul Stanciu for VersiusPlus™ at AAGL Boston 2026",
+          "url": "https://www.youtube.com/watch?v=wlAWdRjV1ck",
+          "tipo": "demostracion",
+          "autor": "CMR Surgical",
+          "oficial": true
+        }
+      ],
+      "url": "https://cmrsurgical.com/versius-plus"
+    }
+  ]
+}

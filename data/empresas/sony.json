@@ -1,0 +1,98 @@
+{
+  "id": "sony",
+  "nombre": "Sony (aibo)",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "about",
+  "web": "https://us.aibo.com/",
+  "resumen": "Fabricante del perro robot aibo.",
+  "fuentes": {
+    "about": {
+      "titulo": "ソニー株式会社 | 会社概要",
+      "url": "https://www.sony.co.jp/corporate/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "spec": {
+      "titulo": "ERS-1000 | Help Guide | Specifications",
+      "url": "https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970140.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ai": {
+      "titulo": "aibo - aibo AI Cloud Plan",
+      "url": "https://us.aibo.com/feature/ai.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "sony-aibo-ers-1000",
+      "nombre": "aibo (ERS-1000)",
+      "tipo": "Compañía y hogar",
+      "resumen": "Perro robot que reconoce caras y aprende del trato con las personas.",
+      "url": "https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970140.html",
+      "imagen": "https://us.aibo.com/images/intro-mv-pc-0.jpg",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Recuerda caras y experiencias, adapta su conducta al lugar y se carga solo",
+        "fuente": "ai"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Compañía en casa",
+          "fuente": "spec"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "180 x 293 x 305 mm",
+          "condicion": "Ancho × alto × fondo, aproximado",
+          "fuente": "spec"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 2.2 kg",
+          "fuente": "spec"
+        },
+        {
+          "clave": "gdl",
+          "valor": "22 degrees of freedom",
+          "fuente": "spec"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Approx. 120 minutes",
+          "fuente": "spec"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "Approx. 3 hours",
+          "fuente": "spec"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5 °C - 35 °C",
+          "fuente": "spec"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "LTE, Wi-Fi: IEEE 802.11b/g/n",
+          "fuente": "spec"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Living with aibo",
+          "url": "https://www.youtube.com/watch?v=CdQnfga65W0",
+          "tipo": "demostracion",
+          "autor": "aibo",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

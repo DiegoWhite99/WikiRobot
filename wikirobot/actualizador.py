@@ -13,7 +13,7 @@ import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 
 import requests
@@ -27,6 +27,7 @@ from .unidades import CLAVES
 
 HUELLAS = RAIZ / "estado" / "paginas.json"
 INFORME = RAIZ / "informe-actualizacion.md"
+ULTIMA = RAIZ / "estado" / "ultima.json"
 MAX_TEXTO = 14000
 
 SISTEMA = """Comparas la ficha guardada de unos robots con el texto actual de la página del fabricante.
@@ -46,6 +47,10 @@ class Informe:
     proyectos: list[str] = field(default_factory=list)
     revisadas: int = 0
 
+    @property
+    def hay_movimiento(self) -> bool:
+        return bool(self.aceptados or self.proyectos or self.cambiaron)
+
     def markdown(self) -> str:
         l = ["## 🤖 Actualización de WikiRobot", "", f"Páginas revisadas: {self.revisadas}.",
              "Revisa cada cambio contra su fuente antes de aceptar.", ""]
@@ -55,6 +60,18 @@ class Informe:
             if filas:
                 l += [f"### {titulo} ({len(filas)})", ""] + [f"- {f}" for f in filas] + [""]
         return "\n".join(l)
+
+
+def ultima_revision() -> str | None:
+    try:
+        return json.loads(ULTIMA.read_text(encoding="utf-8"))["cuando"]
+    except (OSError, ValueError, KeyError):
+        return None
+
+
+def anotar_revision() -> None:
+    ULTIMA.parent.mkdir(exist_ok=True)
+    ULTIMA.write_text(json.dumps({"cuando": datetime.now().strftime("%Y-%m-%d %H:%M")}), encoding="utf-8")
 
 
 def _plano(texto: str) -> str:

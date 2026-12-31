@@ -1,0 +1,173 @@
+{
+  "id": "onrobot",
+  "nombre": "OnRobot",
+  "pais": "DK",
+  "ciudad": "Odense",
+  "pais_fuente": "contacto",
+  "web": "https://onrobot.com/",
+  "resumen": "Pinzas y accesorios para cobots.",
+  "fuentes": {
+    "3fg25": {
+      "titulo": "3FG25 · página oficial",
+      "url": "https://onrobot.com/en/products/3fg25",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "OnRobot · contacto",
+      "url": "https://onrobot.com/en/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lift": {
+      "titulo": "LIFT100 · página oficial",
+      "url": "https://onrobot.com/en/products/lift100-robot-elevator",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vgp30": {
+      "titulo": "VGP30 · página oficial",
+      "url": "https://onrobot.com/en/products/vgp30-vacuum-gripper",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "onrobot-lift100",
+      "nombre": "LIFT100",
+      "tipo": "Brazo",
+      "resumen": "Columna elevadora que añade un séptimo eje.",
+      "nota": "Accesorio para un brazo, no un robot completo.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La mueve el programa del robot.",
+        "fuente": "lift"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado",
+          "fuente": "lift"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "lift"
+        },
+        {
+          "clave": "alcance",
+          "valor": "900 mm",
+          "condicion": "Recorrido vertical",
+          "fuente": "lift"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "100 mm/s",
+          "fuente": "lift"
+        },
+        {
+          "clave": "precision",
+          "valor": "±0.5 mm",
+          "fuente": "lift"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://onrobot.com/img/paths/storage/products/109000-lift100-1000x1000px.png/c80e0732acf8a9f740c0bde9b4f98c89/109000-lift100-1000x1000px.png",
+      "url": "https://onrobot.com/en/products/lift100-robot-elevator"
+    },
+    {
+      "id": "onrobot-3fg25",
+      "nombre": "3FG25",
+      "tipo": "Brazo",
+      "resumen": "Pinza de tres dedos para piezas pesadas.",
+      "nota": "Accesorio para un brazo, no un robot completo.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La mueve el programa del robot.",
+        "fuente": "3fg25"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga y descarga de máquinas",
+          "fuente": "3fg25"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "25 kg",
+          "fuente": "3fg25"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "3fg25"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing the OnRobot 3FG25 Heavy Duty Gripper for higher payloads",
+          "url": "https://www.youtube.com/watch?v=yIVBoI5oz4Y",
+          "tipo": "demostracion",
+          "autor": "OnRobot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://onrobot.com/img/paths/storage/products/3fg25-bottom.png/9b906888c29a2d02e89106a0bc0f6c3b/3fg25-bottom.png",
+      "url": "https://onrobot.com/en/products/3fg25"
+    },
+    {
+      "id": "onrobot-vgp30",
+      "nombre": "VGP30",
+      "tipo": "Brazo",
+      "resumen": "Pinza de vacío para cajas.",
+      "nota": "Accesorio para un brazo, no un robot completo.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La mueve el programa del robot.",
+        "fuente": "vgp30"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado de cajas",
+          "fuente": "vgp30"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "condicion": "En cajas de cartón",
+          "fuente": "vgp30"
+        },
+        {
+          "clave": "peso",
+          "valor": "3.1 kg",
+          "fuente": "vgp30"
+        },
+        {
+          "clave": "caudal",
+          "valor": "440 L/min",
+          "condicion": "Aire",
+          "fuente": "vgp30"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "VGP30 Release ENG",
+          "url": "https://www.youtube.com/watch?v=GQ8Tjg_kRP8",
+          "tipo": "demostracion",
+          "autor": "OnRobot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://onrobot.com/img/paths/storage/products/vgp30-bottom.png/82142b5355e62e1f2a66218283f54d9d/vgp30-bottom.png",
+      "url": "https://onrobot.com/en/products/vgp30-vacuum-gripper"
+    }
+  ]
+}

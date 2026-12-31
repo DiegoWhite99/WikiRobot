@@ -1,0 +1,163 @@
+{
+  "id": "humanoid",
+  "nombre": "Humanoid",
+  "pais": "GB",
+  "pais_fuente": "home",
+  "web": "https://thehumanoid.ai/",
+  "resumen": "Humanoides industriales HMND.",
+  "fuentes": {
+    "bipedal": {
+      "titulo": "HMND 01 Alpha Bipedal · página oficial",
+      "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "home": {
+      "titulo": "Humanoid · página principal",
+      "url": "https://thehumanoid.ai/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "wheeled": {
+      "titulo": "HMND 01 Alpha Wheeled · página oficial",
+      "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "humanoid-hmnd-01-wheeled",
+      "nombre": "HMND 01 Alpha Wheeled",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide sobre ruedas para fábricas y almacenes.",
+      "familia": "HMND 01",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Realiza tareas industriales de forma autónoma.",
+        "fuente": "wheeled"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Logística de fabricación de automóviles",
+          "fuente": "wheeled"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "300 kg",
+          "fuente": "wheeled"
+        },
+        {
+          "clave": "altura",
+          "valor": "220 cm",
+          "fuente": "wheeled"
+        },
+        {
+          "clave": "gdl",
+          "valor": "29",
+          "fuente": "wheeled"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima",
+          "fuente": "wheeled"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hr",
+          "fuente": "wheeled"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "fuente": "wheeled"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "HMND 01 Humanoid Robot Performs Bin Picking for 7 Hours",
+          "url": "https://www.youtube.com/watch?v=JEUwst7JK5M",
+          "tipo": "demostracion",
+          "autor": "Humanoid",
+          "oficial": true
+        },
+        {
+          "titulo": "Inside Hannover Messe 2026: Humanoid Alpha Working in Real Factory Workflows",
+          "url": "https://www.youtube.com/watch?v=I1KdmuAtp9g",
+          "tipo": "demostracion",
+          "autor": "Humanoid",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/BTS-97-crop.png",
+      "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/"
+    },
+    {
+      "id": "humanoid-hmnd-01-bipedal",
+      "nombre": "HMND 01 Alpha Bipedal",
+      "tipo": "Humanoide",
+      "resumen": "Versión con piernas del HMND 01.",
+      "familia": "HMND 01",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página lo describe como autónomo y adaptable.",
+        "fuente": "bipedal"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Tareas industriales",
+          "fuente": "bipedal"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "90 kg",
+          "fuente": "bipedal"
+        },
+        {
+          "clave": "altura",
+          "valor": "179 cm",
+          "fuente": "bipedal"
+        },
+        {
+          "clave": "gdl",
+          "valor": "29",
+          "fuente": "bipedal"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima",
+          "fuente": "bipedal"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hr",
+          "fuente": "bipedal"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "fuente": "bipedal"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Meet HMND 01 Alpha Bipedal",
+          "url": "https://www.youtube.com/watch?v=44WPYlAvIK0",
+          "tipo": "demostracion",
+          "autor": "Humanoid",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/product/bipedal/Copy%20of%20Bipedal_Naked_Grey%201.png",
+      "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "ciac",
+ "nombre": "CIAC",
+ "pais": "CO",
+ "ciudad": "Bogotá",
+ "pais_fuente": "home",
+ "web": "https://ciac.gov.co",
+ "resumen": "Corporación de la Industria Aeronáutica Colombiana: empresa estatal que fabrica y mantiene aeronaves, entre ellas drones de diseño nacional.",
+ "fuentes": {
+  "home": {
+   "titulo": "CIAC · página oficial",
+   "url": "https://ciac.gov.co/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "quimbaya": {
+   "titulo": "CIAC · página oficial",
+   "url": "https://ciac.gov.co/fabricacion-art-quimbaya/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "fichaq": {
+   "titulo": "CIAC · ficha técnica Quimbaya (imagen)",
+   "url": "https://ciac.gov.co/wp-content/uploads/2024/12/FICHA-TECNICA-QUIMBAYA-scaled.jpg",
+   "tipo": "imagen",
+   "consultado": "2026-12-30",
+   "nota": "Cifras transcritas a mano de la ficha publicada como imagen"
+  },
+  "dragom": {
+   "titulo": "CIAC · página oficial",
+   "url": "https://ciac.gov.co/fabricacion-dragom/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "fichad": {
+   "titulo": "CIAC · ficha D.R.A.G.O.M. (imagen)",
+   "url": "https://ciac.gov.co/wp-content/uploads/2025/07/FLYER-DRAGOM-4_Pagina_1-scaled.jpg",
+   "tipo": "imagen",
+   "consultado": "2026-12-30",
+   "nota": "Cifras transcritas a mano de la ficha publicada como imagen"
+  }
+ },
+ "robots": [
+  {
+   "id": "ciac-quimbaya",
+   "nombre": "ART Quimbaya",
+   "tipo": "Dron",
+   "resumen": "Avión no tripulado colombiano de mediano alcance para reconocer y vigilar desde el aire, de día y de noche.",
+   "url": "https://ciac.gov.co/fabricacion-art-quimbaya/",
+   "imagen": "https://ciac.gov.co/wp-content/uploads/2023/07/Quimbaya-2-1024x768.jpg",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Tiene navegación, guiado y control autónomos, y despegue y aterrizaje automáticos.",
+    "fuente": "quimbaya"
+   },
+   "entornos": [
+    {
+     "id": "defensa",
+     "uso": "Reconocimiento y vigilancia aérea.",
+     "fuente": "quimbaya"
+    },
+    {
+     "id": "seguridad",
+     "uso": "Vigilancia de infraestructura crítica.",
+     "fuente": "quimbaya"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "carga",
+     "valor": "7 Kg",
+     "condicion": "4 Kg de cámara y 3 Kg de electrónica",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "100 Km / h",
+     "condicion": "Crucero",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "distancia",
+     "valor": "100km",
+     "condicion": "Máximo con línea de vista; 70 km probados",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "8 horas",
+     "condicion": "Máximo; 5 horas probadas",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "5,2 m x 4,11 m",
+     "condicion": "Envergadura y longitud",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "peso",
+     "valor": "74 Kg",
+     "condicion": "Máximo al despegue",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "material",
+     "valor": "Fibra de Carbono",
+     "condicion": "Estructura",
+     "fuente": "fichaq"
+    },
+    {
+     "clave": "sensores",
+     "valor": "Cámara EO / IR",
+     "fuente": "fichaq"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "ciac-dragom",
+   "nombre": "D.R.A.G.O.M.",
+   "tipo": "Dron",
+   "resumen": "Dron militar de cuatro hélices desarrollado y fabricado en Colombia para apoyar la seguridad táctica.",
+   "url": "https://ciac.gov.co/fabricacion-dragom/",
+   "imagen": "https://ciac.gov.co/wp-content/uploads/2025/07/1000070665-e1752166716850-1024x904.jpg",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Hace misiones automáticas, sigue rutas y despega y aterriza solo; también tiene modo manual.",
+    "fuente": "fichad"
+   },
+   "entornos": [
+    {
+     "id": "defensa",
+     "uso": "Operaciones tácticas multipropósito.",
+     "fuente": "dragom"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "carga",
+     "valor": "7,5 Kg",
+     "fuente": "fichad"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "94 minutos",
+     "condicion": "Con cámara estándar",
+     "fuente": "fichad"
+    },
+    {
+     "clave": "distancia",
+     "valor": "9 km - 20 km",
+     "condicion": "Alcance",
+     "fuente": "fichad"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "15 m / s",
+     "fuente": "fichad"
+    },
+    {
+     "clave": "navegacion",
+     "valor": "BeiDou, Galileo, GLONASS, GPS, QZSS; RTK y NTRIP",
+     "fuente": "fichad"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

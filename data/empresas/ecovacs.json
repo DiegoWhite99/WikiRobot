@@ -1,0 +1,141 @@
+{
+  "id": "ecovacs",
+  "nombre": "Ecovacs",
+  "web": "https://www.ecovacs.com",
+  "resumen": "Hace robots domésticos que limpian suelos y ventanas y cortan el césped.",
+  "fuentes": {
+    "x12tienda": {
+      "titulo": "DEEBOT X12 OmniCyclone (tienda oficial)",
+      "url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x12-omnicyclone",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "goat": {
+      "titulo": "GOAT A3000 LiDAR PRO (página oficial)",
+      "url": "https://www.ecovacs.com/us/goat-robotic-lawn-mower",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Ecovacs: sede",
+      "url": "https://www.ecovacs.com/global/about-ecovacs",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "deebot-x12-omnicyclone",
+      "nombre": "DEEBOT X12 OmniCyclone",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot aspirador y friegasuelos con estación propia.",
+      "url": "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x12-omnicyclone",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Su agente YIKO crea planes de limpieza por sí solo según la casa y los hábitos.",
+        "fuente": "x12tienda"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspira y friega suelos de casa.",
+          "fuente": "x12tienda"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "353*351*98 mm",
+          "fuente": "x12tienda"
+        },
+        {
+          "clave": "peso",
+          "valor": "5.5 KG",
+          "fuente": "x12tienda"
+        },
+        {
+          "clave": "bateria",
+          "valor": "4000mAh",
+          "fuente": "x12tienda"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2h25min",
+          "fuente": "x12tienda"
+        },
+        {
+          "clave": "ruido",
+          "valor": "61.1 dB",
+          "condicion": "dB(A), barriendo en modo normal",
+          "fuente": "x12tienda"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "DEEBOT X12: Zone Stains Cleaning Challenge",
+          "url": "https://www.youtube.com/watch?v=KoyyV74R_18",
+          "tipo": "demostracion",
+          "autor": "ECOVACS ROBOTICS",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://site-static.ecovacs.com/upload/image/product/2026/03/23/031017_6177$X12-OC_listingpage_01.jpg?x-oss-process=image/format,webp"
+    },
+    {
+      "id": "goat-a3000-lidar-pro",
+      "nombre": "GOAT A3000 LiDAR PRO",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot cortacésped para jardines grandes.",
+      "url": "https://www.ecovacs.com/us/goat-robotic-lawn-mower",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se orienta con láser y esquiva obstáculos con cámara e IA.",
+        "fuente": "goat"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Corta el césped de jardines de hasta 3,000 m2.",
+          "fuente": "goat"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "rendimiento",
+          "valor": "400 m2/h",
+          "condicion": "Máximo",
+          "fuente": "goat"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.7 m/s",
+          "fuente": "goat"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "27°",
+          "condicion": "Máxima (50%)",
+          "fuente": "goat"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "HoloScope 360 Dual-LiDAR",
+          "fuente": "goat"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "GOAT A3000 LiDAR PRO – Redefining effortless, hands-free lawn care.",
+          "url": "https://www.youtube.com/watch?v=CLPN-vGudu0",
+          "tipo": "demostracion",
+          "autor": "ECOVACS ROBOTICS",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://site-static.ecovacs.com/upload/image/official_model/2026/05/11/084659_6624$_8_compressed1.jpeg?x-oss-process=image/format,webp"
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Suzhou"
+}

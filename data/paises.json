@@ -1,91 +1,59 @@
 [
   {
-    "codigo": "CN",
-    "nombre": "China",
-    "bandera": "🇨🇳",
-    "iso_num": 156,
-    "lat": 35.9,
-    "lon": 104.2
+    "codigo": "AD",
+    "nombre": "Andorra",
+    "bandera": "🇦🇩",
+    "iso_num": 20,
+    "lat": 42.5,
+    "lon": 1.6
   },
   {
-    "codigo": "US",
-    "nombre": "Estados Unidos",
-    "bandera": "🇺🇸",
-    "iso_num": 840,
-    "lat": 39.8,
-    "lon": -98.6
+    "codigo": "AE",
+    "nombre": "Emiratos Árabes Unidos",
+    "bandera": "🇦🇪",
+    "iso_num": 784,
+    "lat": 24.4,
+    "lon": 54.3
   },
   {
-    "codigo": "CA",
-    "nombre": "Canadá",
-    "bandera": "🇨🇦",
-    "iso_num": 124,
-    "lat": 56.1,
-    "lon": -106.3
+    "codigo": "AF",
+    "nombre": "Afganistán",
+    "bandera": "🇦🇫",
+    "iso_num": 4,
+    "lat": 33.0,
+    "lon": 66.0
   },
   {
-    "codigo": "IL",
-    "nombre": "Israel",
-    "bandera": "🇮🇱",
-    "iso_num": 376,
-    "lat": 31.0,
-    "lon": 34.9
+    "codigo": "AG",
+    "nombre": "Antigua y Barbuda",
+    "bandera": "🇦🇬",
+    "iso_num": 28,
+    "lat": 17.1,
+    "lon": -61.9
   },
   {
-    "codigo": "FR",
-    "nombre": "Francia",
-    "bandera": "🇫🇷",
-    "iso_num": 250,
-    "lat": 46.6,
-    "lon": 2.4
+    "codigo": "AL",
+    "nombre": "Albania",
+    "bandera": "🇦🇱",
+    "iso_num": 8,
+    "lat": 41.0,
+    "lon": 20.0
   },
   {
-    "codigo": "GB",
-    "nombre": "Reino Unido",
-    "bandera": "🇬🇧",
-    "iso_num": 826,
-    "lat": 54.0,
-    "lon": -2.5
+    "codigo": "AM",
+    "nombre": "Armenia",
+    "bandera": "🇦🇲",
+    "iso_num": 51,
+    "lat": 40.4,
+    "lon": 45.0
   },
   {
-    "codigo": "NL",
-    "nombre": "Países Bajos",
-    "bandera": "🇳🇱",
-    "iso_num": 528,
-    "lat": 52.2,
-    "lon": 5.3
-  },
-  {
-    "codigo": "DE",
-    "nombre": "Alemania",
-    "bandera": "🇩🇪",
-    "iso_num": 276,
-    "lat": 51.2,
-    "lon": 10.4
-  },
-  {
-    "codigo": "ES",
-    "nombre": "España",
-    "bandera": "🇪🇸",
-    "iso_num": 724,
-    "lat": 40.2,
-    "lon": -3.6
-  },
-  {
-    "codigo": "DK",
-    "nombre": "Dinamarca",
-    "bandera": "🇩🇰",
-    "iso_num": 208,
-    "lat": 56.0,
-    "lon": 9.5
-  },
-  {
-    "codigo": "BR",
-    "nombre": "Brasil",
-    "bandera": "🇧🇷",
-    "iso_num": 76,
-    "lat": -10.3,
-    "lon": -53.2
+    "codigo": "AO",
+    "nombre": "Angola",
+    "bandera": "🇦🇴",
+    "iso_num": 24,
+    "lat": -12.3,
+    "lon": 17.4
   },
   {
     "codigo": "AR",
@@ -96,12 +64,1108 @@
     "lon": -65.2
   },
   {
+    "codigo": "AT",
+    "nombre": "Austria",
+    "bandera": "🇦🇹",
+    "iso_num": 40,
+    "lat": 48.0,
+    "lon": 14.0
+  },
+  {
+    "codigo": "AU",
+    "nombre": "Australia",
+    "bandera": "🇦🇺",
+    "iso_num": 36,
+    "lat": -25.0,
+    "lon": 133.0
+  },
+  {
+    "codigo": "AW",
+    "nombre": "Aruba",
+    "bandera": "🇦🇼",
+    "iso_num": 533,
+    "lat": 12.5,
+    "lon": -70.0
+  },
+  {
+    "codigo": "AZ",
+    "nombre": "Azerbaiyán",
+    "bandera": "🇦🇿",
+    "iso_num": 31,
+    "lat": 40.3,
+    "lon": 47.7
+  },
+  {
+    "codigo": "BA",
+    "nombre": "Bosnia y Herzegovina",
+    "bandera": "🇧🇦",
+    "iso_num": 70,
+    "lat": 44.0,
+    "lon": 18.0
+  },
+  {
+    "codigo": "BB",
+    "nombre": "Barbados",
+    "bandera": "🇧🇧",
+    "iso_num": 52,
+    "lat": 13.2,
+    "lon": -59.6
+  },
+  {
+    "codigo": "BD",
+    "nombre": "Bangladés",
+    "bandera": "🇧🇩",
+    "iso_num": 50,
+    "lat": 24.0,
+    "lon": 89.9
+  },
+  {
+    "codigo": "BE",
+    "nombre": "Bélgica",
+    "bandera": "🇧🇪",
+    "iso_num": 56,
+    "lat": 50.6,
+    "lon": 4.7
+  },
+  {
+    "codigo": "BF",
+    "nombre": "Burkina Faso",
+    "bandera": "🇧🇫",
+    "iso_num": 854,
+    "lat": 12.3,
+    "lon": -2.1
+  },
+  {
+    "codigo": "BG",
+    "nombre": "Bulgaria",
+    "bandera": "🇧🇬",
+    "iso_num": 100,
+    "lat": 42.8,
+    "lon": 25.5
+  },
+  {
+    "codigo": "BH",
+    "nombre": "Baréin",
+    "bandera": "🇧🇭",
+    "iso_num": 48,
+    "lat": 26.1,
+    "lon": 50.6
+  },
+  {
+    "codigo": "BI",
+    "nombre": "Burundi",
+    "bandera": "🇧🇮",
+    "iso_num": 108,
+    "lat": -3.7,
+    "lon": 29.8
+  },
+  {
+    "codigo": "BJ",
+    "nombre": "Benín",
+    "bandera": "🇧🇯",
+    "iso_num": 204,
+    "lat": 8.8,
+    "lon": 2.2
+  },
+  {
+    "codigo": "BN",
+    "nombre": "Brunéi",
+    "bandera": "🇧🇳",
+    "iso_num": 96,
+    "lat": 4.4,
+    "lon": 114.6
+  },
+  {
+    "codigo": "BO",
+    "nombre": "Bolivia",
+    "bandera": "🇧🇴",
+    "iso_num": 68,
+    "lat": -17.1,
+    "lon": -65.0
+  },
+  {
+    "codigo": "BR",
+    "nombre": "Brasil",
+    "bandera": "🇧🇷",
+    "iso_num": 76,
+    "lat": -10.3,
+    "lon": -53.2
+  },
+  {
+    "codigo": "BS",
+    "nombre": "Bahamas",
+    "bandera": "🇧🇸",
+    "iso_num": 44,
+    "lat": 25.0,
+    "lon": -77.4
+  },
+  {
+    "codigo": "BT",
+    "nombre": "Bután",
+    "bandera": "🇧🇹",
+    "iso_num": 64,
+    "lat": 27.4,
+    "lon": 90.5
+  },
+  {
+    "codigo": "BW",
+    "nombre": "Botsuana",
+    "bandera": "🇧🇼",
+    "iso_num": 72,
+    "lat": -22.2,
+    "lon": 23.7
+  },
+  {
+    "codigo": "BY",
+    "nombre": "Bielorrusia",
+    "bandera": "🇧🇾",
+    "iso_num": 112,
+    "lat": 53.5,
+    "lon": 28.0
+  },
+  {
+    "codigo": "BZ",
+    "nombre": "Belice",
+    "bandera": "🇧🇿",
+    "iso_num": 84,
+    "lat": 17.1,
+    "lon": -88.7
+  },
+  {
+    "codigo": "CA",
+    "nombre": "Canadá",
+    "bandera": "🇨🇦",
+    "iso_num": 124,
+    "lat": 56.1,
+    "lon": -106.3
+  },
+  {
+    "codigo": "CD",
+    "nombre": "República Democrática del Congo",
+    "bandera": "🇨🇩",
+    "iso_num": 180,
+    "lat": -2.9,
+    "lon": 23.7
+  },
+  {
+    "codigo": "CF",
+    "nombre": "República Centroafricana",
+    "bandera": "🇨🇫",
+    "iso_num": 140,
+    "lat": 6.7,
+    "lon": 20.9
+  },
+  {
+    "codigo": "CG",
+    "nombre": "Congo",
+    "bandera": "🇨🇬",
+    "iso_num": 178,
+    "lat": -0.8,
+    "lon": 15.4
+  },
+  {
+    "codigo": "CH",
+    "nombre": "Suiza",
+    "bandera": "🇨🇭",
+    "iso_num": 756,
+    "lat": 46.8,
+    "lon": 8.2
+  },
+  {
+    "codigo": "CI",
+    "nombre": "Côte d’Ivoire",
+    "bandera": "🇨🇮",
+    "iso_num": 384,
+    "lat": 8.0,
+    "lon": -6.0
+  },
+  {
+    "codigo": "CK",
+    "nombre": "Islas Cook",
+    "bandera": "🇨🇰",
+    "iso_num": 184,
+    "lat": -21.2,
+    "lon": -159.8
+  },
+  {
+    "codigo": "CL",
+    "nombre": "Chile",
+    "bandera": "🇨🇱",
+    "iso_num": 152,
+    "lat": -33.0,
+    "lon": -71.0
+  },
+  {
+    "codigo": "CM",
+    "nombre": "Camerún",
+    "bandera": "🇨🇲",
+    "iso_num": 120,
+    "lat": 5.1,
+    "lon": 12.7
+  },
+  {
+    "codigo": "CN",
+    "nombre": "China",
+    "bandera": "🇨🇳",
+    "iso_num": 156,
+    "lat": 35.9,
+    "lon": 104.2
+  },
+  {
+    "codigo": "CO",
+    "nombre": "Colombia",
+    "bandera": "🇨🇴",
+    "iso_num": 170,
+    "lat": 4.0,
+    "lon": -73.2
+  },
+  {
+    "codigo": "CR",
+    "nombre": "Costa Rica",
+    "bandera": "🇨🇷",
+    "iso_num": 188,
+    "lat": 10.0,
+    "lon": -84.0
+  },
+  {
+    "codigo": "CU",
+    "nombre": "Cuba",
+    "bandera": "🇨🇺",
+    "iso_num": 192,
+    "lat": 22.0,
+    "lon": -79.5
+  },
+  {
+    "codigo": "CV",
+    "nombre": "Cabo Verde",
+    "bandera": "🇨🇻",
+    "iso_num": 132,
+    "lat": 15.3,
+    "lon": -23.7
+  },
+  {
+    "codigo": "CW",
+    "nombre": "Curazao",
+    "bandera": "🇨🇼",
+    "iso_num": 531,
+    "lat": 12.2,
+    "lon": -69.0
+  },
+  {
+    "codigo": "CY",
+    "nombre": "Chipre",
+    "bandera": "🇨🇾",
+    "iso_num": 196,
+    "lat": 35.0,
+    "lon": 33.0
+  },
+  {
+    "codigo": "CZ",
+    "nombre": "Chequia",
+    "bandera": "🇨🇿",
+    "iso_num": 203,
+    "lat": 50.0,
+    "lon": 15.0
+  },
+  {
+    "codigo": "DE",
+    "nombre": "Alemania",
+    "bandera": "🇩🇪",
+    "iso_num": 276,
+    "lat": 51.2,
+    "lon": 10.4
+  },
+  {
+    "codigo": "DJ",
+    "nombre": "Yibuti",
+    "bandera": "🇩🇯",
+    "iso_num": 262,
+    "lat": 11.8,
+    "lon": 42.4
+  },
+  {
+    "codigo": "DK",
+    "nombre": "Dinamarca",
+    "bandera": "🇩🇰",
+    "iso_num": 208,
+    "lat": 56.0,
+    "lon": 9.5
+  },
+  {
+    "codigo": "DM",
+    "nombre": "Dominica",
+    "bandera": "🇩🇲",
+    "iso_num": 212,
+    "lat": 15.4,
+    "lon": -61.3
+  },
+  {
+    "codigo": "DO",
+    "nombre": "República Dominicana",
+    "bandera": "🇩🇴",
+    "iso_num": 214,
+    "lat": 18.8,
+    "lon": -70.2
+  },
+  {
+    "codigo": "DZ",
+    "nombre": "Argelia",
+    "bandera": "🇩🇿",
+    "iso_num": 12,
+    "lat": 28.0,
+    "lon": 1.0
+  },
+  {
+    "codigo": "EC",
+    "nombre": "Ecuador",
+    "bandera": "🇪🇨",
+    "iso_num": 218,
+    "lat": -1.0,
+    "lon": -78.0
+  },
+  {
+    "codigo": "EE",
+    "nombre": "Estonia",
+    "bandera": "🇪🇪",
+    "iso_num": 233,
+    "lat": 59.0,
+    "lon": 26.0
+  },
+  {
+    "codigo": "EG",
+    "nombre": "Egipto",
+    "bandera": "🇪🇬",
+    "iso_num": 818,
+    "lat": 27.0,
+    "lon": 29.0
+  },
+  {
+    "codigo": "ER",
+    "nombre": "Eritrea",
+    "bandera": "🇪🇷",
+    "iso_num": 232,
+    "lat": 15.5,
+    "lon": 38.2
+  },
+  {
+    "codigo": "ES",
+    "nombre": "España",
+    "bandera": "🇪🇸",
+    "iso_num": 724,
+    "lat": 40.2,
+    "lon": -3.6
+  },
+  {
+    "codigo": "ET",
+    "nombre": "Etiopía",
+    "bandera": "🇪🇹",
+    "iso_num": 231,
+    "lat": 9.0,
+    "lon": 40.0
+  },
+  {
+    "codigo": "FI",
+    "nombre": "Finlandia",
+    "bandera": "🇫🇮",
+    "iso_num": 246,
+    "lat": 65.0,
+    "lon": 27.0
+  },
+  {
+    "codigo": "FJ",
+    "nombre": "Fiyi",
+    "bandera": "🇫🇯",
+    "iso_num": 242,
+    "lat": -18.0,
+    "lon": 178.0
+  },
+  {
+    "codigo": "FM",
+    "nombre": "Micronesia",
+    "bandera": "🇫🇲",
+    "iso_num": 583,
+    "lat": 6.9,
+    "lon": 158.2
+  },
+  {
+    "codigo": "FR",
+    "nombre": "Francia",
+    "bandera": "🇫🇷",
+    "iso_num": 250,
+    "lat": 46.6,
+    "lon": 2.4
+  },
+  {
+    "codigo": "GA",
+    "nombre": "Gabón",
+    "bandera": "🇬🇦",
+    "iso_num": 266,
+    "lat": -0.7,
+    "lon": 11.5
+  },
+  {
+    "codigo": "GB",
+    "nombre": "Reino Unido",
+    "bandera": "🇬🇧",
+    "iso_num": 826,
+    "lat": 54.0,
+    "lon": -2.5
+  },
+  {
+    "codigo": "GD",
+    "nombre": "Granada",
+    "bandera": "🇬🇩",
+    "iso_num": 308,
+    "lat": 12.1,
+    "lon": -61.7
+  },
+  {
+    "codigo": "GE",
+    "nombre": "Georgia",
+    "bandera": "🇬🇪",
+    "iso_num": 268,
+    "lat": 42.0,
+    "lon": 44.0
+  },
+  {
+    "codigo": "GH",
+    "nombre": "Ghana",
+    "bandera": "🇬🇭",
+    "iso_num": 288,
+    "lat": 7.9,
+    "lon": -1.0
+  },
+  {
+    "codigo": "GM",
+    "nombre": "Gambia",
+    "bandera": "🇬🇲",
+    "iso_num": 270,
+    "lat": 13.5,
+    "lon": -15.5
+  },
+  {
+    "codigo": "GN",
+    "nombre": "Guinea",
+    "bandera": "🇬🇳",
+    "iso_num": 324,
+    "lat": 10.0,
+    "lon": -11.0
+  },
+  {
+    "codigo": "GQ",
+    "nombre": "Guinea Ecuatorial",
+    "bandera": "🇬🇶",
+    "iso_num": 226,
+    "lat": 1.5,
+    "lon": 10.0
+  },
+  {
+    "codigo": "GR",
+    "nombre": "Grecia",
+    "bandera": "🇬🇷",
+    "iso_num": 300,
+    "lat": 38.5,
+    "lon": 23.0
+  },
+  {
+    "codigo": "GT",
+    "nombre": "Guatemala",
+    "bandera": "🇬🇹",
+    "iso_num": 320,
+    "lat": 15.5,
+    "lon": -90.2
+  },
+  {
+    "codigo": "GW",
+    "nombre": "Guinea-Bisáu",
+    "bandera": "🇬🇼",
+    "iso_num": 624,
+    "lat": 12.0,
+    "lon": -15.0
+  },
+  {
+    "codigo": "GY",
+    "nombre": "Guyana",
+    "bandera": "🇬🇾",
+    "iso_num": 328,
+    "lat": 5.7,
+    "lon": -59.3
+  },
+  {
+    "codigo": "HK",
+    "nombre": "Hong Kong",
+    "bandera": "🇭🇰",
+    "iso_num": 344,
+    "lat": 22.3,
+    "lon": 114.2
+  },
+  {
+    "codigo": "HN",
+    "nombre": "Honduras",
+    "bandera": "🇭🇳",
+    "iso_num": 340,
+    "lat": 14.6,
+    "lon": -86.8
+  },
+  {
+    "codigo": "HR",
+    "nombre": "Croacia",
+    "bandera": "🇭🇷",
+    "iso_num": 191,
+    "lat": 45.2,
+    "lon": 15.5
+  },
+  {
+    "codigo": "HT",
+    "nombre": "Haití",
+    "bandera": "🇭🇹",
+    "iso_num": 332,
+    "lat": 19.0,
+    "lon": -72.8
+  },
+  {
+    "codigo": "HU",
+    "nombre": "Hungría",
+    "bandera": "🇭🇺",
+    "iso_num": 348,
+    "lat": 47.0,
+    "lon": 19.0
+  },
+  {
+    "codigo": "ID",
+    "nombre": "Indonesia",
+    "bandera": "🇮🇩",
+    "iso_num": 360,
+    "lat": -2.0,
+    "lon": 118.0
+  },
+  {
+    "codigo": "IE",
+    "nombre": "Irlanda",
+    "bandera": "🇮🇪",
+    "iso_num": 372,
+    "lat": 53.0,
+    "lon": -8.0
+  },
+  {
+    "codigo": "IL",
+    "nombre": "Israel",
+    "bandera": "🇮🇱",
+    "iso_num": 376,
+    "lat": 31.0,
+    "lon": 34.9
+  },
+  {
     "codigo": "IN",
     "nombre": "India",
     "bandera": "🇮🇳",
     "iso_num": 356,
     "lat": 22.9,
     "lon": 79.6
+  },
+  {
+    "codigo": "IQ",
+    "nombre": "Irak",
+    "bandera": "🇮🇶",
+    "iso_num": 368,
+    "lat": 33.0,
+    "lon": 43.0
+  },
+  {
+    "codigo": "IR",
+    "nombre": "Irán",
+    "bandera": "🇮🇷",
+    "iso_num": 364,
+    "lat": 32.0,
+    "lon": 53.0
+  },
+  {
+    "codigo": "IS",
+    "nombre": "Islandia",
+    "bandera": "🇮🇸",
+    "iso_num": 352,
+    "lat": 65.0,
+    "lon": -19.0
+  },
+  {
+    "codigo": "IT",
+    "nombre": "Italia",
+    "bandera": "🇮🇹",
+    "iso_num": 380,
+    "lat": 42.5,
+    "lon": 12.5
+  },
+  {
+    "codigo": "JM",
+    "nombre": "Jamaica",
+    "bandera": "🇯🇲",
+    "iso_num": 388,
+    "lat": 18.2,
+    "lon": -77.4
+  },
+  {
+    "codigo": "JO",
+    "nombre": "Jordania",
+    "bandera": "🇯🇴",
+    "iso_num": 400,
+    "lat": 31.2,
+    "lon": 36.5
+  },
+  {
+    "codigo": "JP",
+    "nombre": "Japón",
+    "bandera": "🇯🇵",
+    "iso_num": 392,
+    "lat": 35.0,
+    "lon": 136.0
+  },
+  {
+    "codigo": "KE",
+    "nombre": "Kenia",
+    "bandera": "🇰🇪",
+    "iso_num": 404,
+    "lat": 0.1,
+    "lon": 38.0
+  },
+  {
+    "codigo": "KG",
+    "nombre": "Kirguistán",
+    "bandera": "🇰🇬",
+    "iso_num": 417,
+    "lat": 41.0,
+    "lon": 75.0
+  },
+  {
+    "codigo": "KH",
+    "nombre": "Camboya",
+    "bandera": "🇰🇭",
+    "iso_num": 116,
+    "lat": 12.5,
+    "lon": 105.0
+  },
+  {
+    "codigo": "KI",
+    "nombre": "Kiribati",
+    "bandera": "🇰🇮",
+    "iso_num": 296,
+    "lat": 1.5,
+    "lon": 173.0
+  },
+  {
+    "codigo": "KM",
+    "nombre": "Comoras",
+    "bandera": "🇰🇲",
+    "iso_num": 174,
+    "lat": -12.3,
+    "lon": 43.7
+  },
+  {
+    "codigo": "KN",
+    "nombre": "San Cristóbal y Nieves",
+    "bandera": "🇰🇳",
+    "iso_num": 659,
+    "lat": 17.3,
+    "lon": -62.7
+  },
+  {
+    "codigo": "KP",
+    "nombre": "Corea del Norte",
+    "bandera": "🇰🇵",
+    "iso_num": 408,
+    "lat": 40.0,
+    "lon": 127.0
+  },
+  {
+    "codigo": "KR",
+    "nombre": "Corea del Sur",
+    "bandera": "🇰🇷",
+    "iso_num": 410,
+    "lat": 36.0,
+    "lon": 128.0
+  },
+  {
+    "codigo": "KW",
+    "nombre": "Kuwait",
+    "bandera": "🇰🇼",
+    "iso_num": 414,
+    "lat": 29.2,
+    "lon": 47.6
+  },
+  {
+    "codigo": "KZ",
+    "nombre": "Kazajistán",
+    "bandera": "🇰🇿",
+    "iso_num": 398,
+    "lat": 48.0,
+    "lon": 68.0
+  },
+  {
+    "codigo": "LA",
+    "nombre": "Laos",
+    "bandera": "🇱🇦",
+    "iso_num": 418,
+    "lat": 18.2,
+    "lon": 104.1
+  },
+  {
+    "codigo": "LB",
+    "nombre": "Líbano",
+    "bandera": "🇱🇧",
+    "iso_num": 422,
+    "lat": 33.8,
+    "lon": 35.8
+  },
+  {
+    "codigo": "LC",
+    "nombre": "Santa Lucía",
+    "bandera": "🇱🇨",
+    "iso_num": 662,
+    "lat": 13.9,
+    "lon": -61.0
+  },
+  {
+    "codigo": "LI",
+    "nombre": "Liechtenstein",
+    "bandera": "🇱🇮",
+    "iso_num": 438,
+    "lat": 47.1,
+    "lon": 9.6
+  },
+  {
+    "codigo": "LK",
+    "nombre": "Sri Lanka",
+    "bandera": "🇱🇰",
+    "iso_num": 144,
+    "lat": 7.0,
+    "lon": 81.0
+  },
+  {
+    "codigo": "LR",
+    "nombre": "Liberia",
+    "bandera": "🇱🇷",
+    "iso_num": 430,
+    "lat": 6.5,
+    "lon": -9.8
+  },
+  {
+    "codigo": "LS",
+    "nombre": "Lesoto",
+    "bandera": "🇱🇸",
+    "iso_num": 426,
+    "lat": -29.6,
+    "lon": 28.2
+  },
+  {
+    "codigo": "LT",
+    "nombre": "Lituania",
+    "bandera": "🇱🇹",
+    "iso_num": 440,
+    "lat": 55.2,
+    "lon": 24.0
+  },
+  {
+    "codigo": "LU",
+    "nombre": "Luxemburgo",
+    "bandera": "🇱🇺",
+    "iso_num": 442,
+    "lat": 49.8,
+    "lon": 6.1
+  },
+  {
+    "codigo": "LV",
+    "nombre": "Letonia",
+    "bandera": "🇱🇻",
+    "iso_num": 428,
+    "lat": 57.0,
+    "lon": 25.0
+  },
+  {
+    "codigo": "LY",
+    "nombre": "Libia",
+    "bandera": "🇱🇾",
+    "iso_num": 434,
+    "lat": 27.0,
+    "lon": 17.0
+  },
+  {
+    "codigo": "MA",
+    "nombre": "Marruecos",
+    "bandera": "🇲🇦",
+    "iso_num": 504,
+    "lat": 32.0,
+    "lon": -6.0
+  },
+  {
+    "codigo": "MC",
+    "nombre": "Mónaco",
+    "bandera": "🇲🇨",
+    "iso_num": 492,
+    "lat": 43.7,
+    "lon": 7.4
+  },
+  {
+    "codigo": "MD",
+    "nombre": "Moldavia",
+    "bandera": "🇲🇩",
+    "iso_num": 498,
+    "lat": 47.2,
+    "lon": 28.5
+  },
+  {
+    "codigo": "ME",
+    "nombre": "Montenegro",
+    "bandera": "🇲🇪",
+    "iso_num": 499,
+    "lat": 42.8,
+    "lon": 19.2
+  },
+  {
+    "codigo": "MG",
+    "nombre": "Madagascar",
+    "bandera": "🇲🇬",
+    "iso_num": 450,
+    "lat": -20.0,
+    "lon": 47.0
+  },
+  {
+    "codigo": "MH",
+    "nombre": "Islas Marshall",
+    "bandera": "🇲🇭",
+    "iso_num": 584,
+    "lat": 9.8,
+    "lon": 169.3
+  },
+  {
+    "codigo": "MK",
+    "nombre": "Macedonia del Norte",
+    "bandera": "🇲🇰",
+    "iso_num": 807,
+    "lat": 41.6,
+    "lon": 21.7
+  },
+  {
+    "codigo": "ML",
+    "nombre": "Mali",
+    "bandera": "🇲🇱",
+    "iso_num": 466,
+    "lat": 17.0,
+    "lon": -4.0
+  },
+  {
+    "codigo": "MM",
+    "nombre": "Myanmar (Birmania)",
+    "bandera": "🇲🇲",
+    "iso_num": 104,
+    "lat": 22.0,
+    "lon": 96.0
+  },
+  {
+    "codigo": "MN",
+    "nombre": "Mongolia",
+    "bandera": "🇲🇳",
+    "iso_num": 496,
+    "lat": 46.0,
+    "lon": 105.0
+  },
+  {
+    "codigo": "MO",
+    "nombre": "Macao",
+    "bandera": "🇲🇴",
+    "iso_num": 446,
+    "lat": 22.2,
+    "lon": 113.5
+  },
+  {
+    "codigo": "MR",
+    "nombre": "Mauritania",
+    "bandera": "🇲🇷",
+    "iso_num": 478,
+    "lat": 21.0,
+    "lon": -11.0
+  },
+  {
+    "codigo": "MT",
+    "nombre": "Malta",
+    "bandera": "🇲🇹",
+    "iso_num": 470,
+    "lat": 35.9,
+    "lon": 14.4
+  },
+  {
+    "codigo": "MU",
+    "nombre": "Mauricio",
+    "bandera": "🇲🇺",
+    "iso_num": 480,
+    "lat": -20.2,
+    "lon": 57.5
+  },
+  {
+    "codigo": "MV",
+    "nombre": "Maldivas",
+    "bandera": "🇲🇻",
+    "iso_num": 462,
+    "lat": 4.2,
+    "lon": 73.5
+  },
+  {
+    "codigo": "MW",
+    "nombre": "Malaui",
+    "bandera": "🇲🇼",
+    "iso_num": 454,
+    "lat": -13.0,
+    "lon": 34.0
+  },
+  {
+    "codigo": "MX",
+    "nombre": "México",
+    "bandera": "🇲🇽",
+    "iso_num": 484,
+    "lat": 23.0,
+    "lon": -102.0
+  },
+  {
+    "codigo": "MY",
+    "nombre": "Malasia",
+    "bandera": "🇲🇾",
+    "iso_num": 458,
+    "lat": 3.8,
+    "lon": 102.3
+  },
+  {
+    "codigo": "MZ",
+    "nombre": "Mozambique",
+    "bandera": "🇲🇿",
+    "iso_num": 508,
+    "lat": -19.0,
+    "lon": 35.0
+  },
+  {
+    "codigo": "NA",
+    "nombre": "Namibia",
+    "bandera": "🇳🇦",
+    "iso_num": 516,
+    "lat": -23.0,
+    "lon": 17.0
+  },
+  {
+    "codigo": "NE",
+    "nombre": "Níger",
+    "bandera": "🇳🇪",
+    "iso_num": 562,
+    "lat": 17.0,
+    "lon": 10.0
+  },
+  {
+    "codigo": "NG",
+    "nombre": "Nigeria",
+    "bandera": "🇳🇬",
+    "iso_num": 566,
+    "lat": 9.0,
+    "lon": 8.0
+  },
+  {
+    "codigo": "NI",
+    "nombre": "Nicaragua",
+    "bandera": "🇳🇮",
+    "iso_num": 558,
+    "lat": 13.0,
+    "lon": -85.0
+  },
+  {
+    "codigo": "NL",
+    "nombre": "Países Bajos",
+    "bandera": "🇳🇱",
+    "iso_num": 528,
+    "lat": 52.2,
+    "lon": 5.3
+  },
+  {
+    "codigo": "NO",
+    "nombre": "Noruega",
+    "bandera": "🇳🇴",
+    "iso_num": 578,
+    "lat": 59.9,
+    "lon": 10.7
+  },
+  {
+    "codigo": "NP",
+    "nombre": "Nepal",
+    "bandera": "🇳🇵",
+    "iso_num": 524,
+    "lat": 28.0,
+    "lon": 84.0
+  },
+  {
+    "codigo": "NR",
+    "nombre": "Nauru",
+    "bandera": "🇳🇷",
+    "iso_num": 520,
+    "lat": -0.5,
+    "lon": 166.9
+  },
+  {
+    "codigo": "NU",
+    "nombre": "Niue",
+    "bandera": "🇳🇺",
+    "iso_num": 570,
+    "lat": -19.1,
+    "lon": -169.9
+  },
+  {
+    "codigo": "NZ",
+    "nombre": "Nueva Zelanda",
+    "bandera": "🇳🇿",
+    "iso_num": 554,
+    "lat": -41.2,
+    "lon": 174.0
+  },
+  {
+    "codigo": "OM",
+    "nombre": "Omán",
+    "bandera": "🇴🇲",
+    "iso_num": 512,
+    "lat": 21.0,
+    "lon": 57.0
+  },
+  {
+    "codigo": "PA",
+    "nombre": "Panamá",
+    "bandera": "🇵🇦",
+    "iso_num": 591,
+    "lat": 8.6,
+    "lon": -80.4
+  },
+  {
+    "codigo": "PE",
+    "nombre": "Perú",
+    "bandera": "🇵🇪",
+    "iso_num": 604,
+    "lat": -9.4,
+    "lon": -76.0
+  },
+  {
+    "codigo": "PG",
+    "nombre": "Papúa Nueva Guinea",
+    "bandera": "🇵🇬",
+    "iso_num": 598,
+    "lat": -6.3,
+    "lon": 147.0
+  },
+  {
+    "codigo": "PH",
+    "nombre": "Filipinas",
+    "bandera": "🇵🇭",
+    "iso_num": 608,
+    "lat": 12.0,
+    "lon": 123.0
+  },
+  {
+    "codigo": "PK",
+    "nombre": "Pakistán",
+    "bandera": "🇵🇰",
+    "iso_num": 586,
+    "lat": 30.0,
+    "lon": 71.0
   },
   {
     "codigo": "PL",
@@ -112,12 +1176,124 @@
     "lon": 19.4
   },
   {
-    "codigo": "SI",
-    "nombre": "Eslovenia",
-    "bandera": "🇸🇮",
-    "iso_num": 705,
-    "lat": 46.1,
-    "lon": 14.8
+    "codigo": "PR",
+    "nombre": "Puerto Rico",
+    "bandera": "🇵🇷",
+    "iso_num": 630,
+    "lat": 18.2,
+    "lon": -66.5
+  },
+  {
+    "codigo": "PS",
+    "nombre": "Territorios Palestinos",
+    "bandera": "🇵🇸",
+    "iso_num": 275,
+    "lat": 32.0,
+    "lon": 35.2
+  },
+  {
+    "codigo": "PT",
+    "nombre": "Portugal",
+    "bandera": "🇵🇹",
+    "iso_num": 620,
+    "lat": 38.7,
+    "lon": -9.2
+  },
+  {
+    "codigo": "PW",
+    "nombre": "Palaos",
+    "bandera": "🇵🇼",
+    "iso_num": 585,
+    "lat": 7.5,
+    "lon": 134.6
+  },
+  {
+    "codigo": "PY",
+    "nombre": "Paraguay",
+    "bandera": "🇵🇾",
+    "iso_num": 600,
+    "lat": -23.5,
+    "lon": -58.0
+  },
+  {
+    "codigo": "QA",
+    "nombre": "Catar",
+    "bandera": "🇶🇦",
+    "iso_num": 634,
+    "lat": 25.3,
+    "lon": 51.2
+  },
+  {
+    "codigo": "RO",
+    "nombre": "Rumanía",
+    "bandera": "🇷🇴",
+    "iso_num": 642,
+    "lat": 46.0,
+    "lon": 25.0
+  },
+  {
+    "codigo": "RS",
+    "nombre": "Serbia",
+    "bandera": "🇷🇸",
+    "iso_num": 688,
+    "lat": 44.0,
+    "lon": 20.9
+  },
+  {
+    "codigo": "RU",
+    "nombre": "Rusia",
+    "bandera": "🇷🇺",
+    "iso_num": 643,
+    "lat": 66.4,
+    "lon": 94.2
+  },
+  {
+    "codigo": "RW",
+    "nombre": "Ruanda",
+    "bandera": "🇷🇼",
+    "iso_num": 646,
+    "lat": -2.0,
+    "lon": 30.0
+  },
+  {
+    "codigo": "SA",
+    "nombre": "Arabia Saudí",
+    "bandera": "🇸🇦",
+    "iso_num": 682,
+    "lat": 23.7,
+    "lon": 44.1
+  },
+  {
+    "codigo": "SB",
+    "nombre": "Islas Salomón",
+    "bandera": "🇸🇧",
+    "iso_num": 90,
+    "lat": -9.5,
+    "lon": 159.8
+  },
+  {
+    "codigo": "SC",
+    "nombre": "Seychelles",
+    "bandera": "🇸🇨",
+    "iso_num": 690,
+    "lat": -7.1,
+    "lon": 52.8
+  },
+  {
+    "codigo": "SD",
+    "nombre": "Sudán",
+    "bandera": "🇸🇩",
+    "iso_num": 729,
+    "lat": 15.0,
+    "lon": 32.0
+  },
+  {
+    "codigo": "SE",
+    "nombre": "Suecia",
+    "bandera": "🇸🇪",
+    "iso_num": 752,
+    "lat": 61.0,
+    "lon": 15.0
   },
   {
     "codigo": "SG",
@@ -126,5 +1302,333 @@
     "iso_num": 702,
     "lat": 1.35,
     "lon": 103.8
+  },
+  {
+    "codigo": "SI",
+    "nombre": "Eslovenia",
+    "bandera": "🇸🇮",
+    "iso_num": 705,
+    "lat": 46.1,
+    "lon": 14.8
+  },
+  {
+    "codigo": "SK",
+    "nombre": "Eslovaquia",
+    "bandera": "🇸🇰",
+    "iso_num": 703,
+    "lat": 48.7,
+    "lon": 19.7
+  },
+  {
+    "codigo": "SL",
+    "nombre": "Sierra Leona",
+    "bandera": "🇸🇱",
+    "iso_num": 694,
+    "lat": 8.5,
+    "lon": -12.1
+  },
+  {
+    "codigo": "SM",
+    "nombre": "San Marino",
+    "bandera": "🇸🇲",
+    "iso_num": 674,
+    "lat": 43.9,
+    "lon": 12.5
+  },
+  {
+    "codigo": "SN",
+    "nombre": "Senegal",
+    "bandera": "🇸🇳",
+    "iso_num": 686,
+    "lat": 14.4,
+    "lon": -14.3
+  },
+  {
+    "codigo": "SO",
+    "nombre": "Somalia",
+    "bandera": "🇸🇴",
+    "iso_num": 706,
+    "lat": 6.0,
+    "lon": 47.0
+  },
+  {
+    "codigo": "SR",
+    "nombre": "Surinam",
+    "bandera": "🇸🇷",
+    "iso_num": 740,
+    "lat": 4.0,
+    "lon": -56.0
+  },
+  {
+    "codigo": "SS",
+    "nombre": "Sudán del Sur",
+    "bandera": "🇸🇸",
+    "iso_num": 728,
+    "lat": 7.0,
+    "lon": 30.0
+  },
+  {
+    "codigo": "ST",
+    "nombre": "Santo Tomé y Príncipe",
+    "bandera": "🇸🇹",
+    "iso_num": 678,
+    "lat": 0.3,
+    "lon": 6.6
+  },
+  {
+    "codigo": "SV",
+    "nombre": "El Salvador",
+    "bandera": "🇸🇻",
+    "iso_num": 222,
+    "lat": 13.7,
+    "lon": -88.9
+  },
+  {
+    "codigo": "SX",
+    "nombre": "Sint Maarten",
+    "bandera": "🇸🇽",
+    "iso_num": 534,
+    "lat": 18.0,
+    "lon": -63.1
+  },
+  {
+    "codigo": "SY",
+    "nombre": "Siria",
+    "bandera": "🇸🇾",
+    "iso_num": 760,
+    "lat": 35.2,
+    "lon": 38.6
+  },
+  {
+    "codigo": "SZ",
+    "nombre": "Esuatini",
+    "bandera": "🇸🇿",
+    "iso_num": 748,
+    "lat": -26.5,
+    "lon": 31.4
+  },
+  {
+    "codigo": "TD",
+    "nombre": "Chad",
+    "bandera": "🇹🇩",
+    "iso_num": 148,
+    "lat": 15.5,
+    "lon": 19.4
+  },
+  {
+    "codigo": "TG",
+    "nombre": "Togo",
+    "bandera": "🇹🇬",
+    "iso_num": 768,
+    "lat": 8.2,
+    "lon": 1.2
+  },
+  {
+    "codigo": "TH",
+    "nombre": "Tailandia",
+    "bandera": "🇹🇭",
+    "iso_num": 764,
+    "lat": 14.0,
+    "lon": 101.0
+  },
+  {
+    "codigo": "TJ",
+    "nombre": "Tayikistán",
+    "bandera": "🇹🇯",
+    "iso_num": 762,
+    "lat": 38.6,
+    "lon": 71.4
+  },
+  {
+    "codigo": "TL",
+    "nombre": "Timor-Leste",
+    "bandera": "🇹🇱",
+    "iso_num": 626,
+    "lat": -9.0,
+    "lon": 125.8
+  },
+  {
+    "codigo": "TM",
+    "nombre": "Turkmenistán",
+    "bandera": "🇹🇲",
+    "iso_num": 795,
+    "lat": 39.0,
+    "lon": 60.0
+  },
+  {
+    "codigo": "TN",
+    "nombre": "Túnez",
+    "bandera": "🇹🇳",
+    "iso_num": 788,
+    "lat": 34.0,
+    "lon": 10.0
+  },
+  {
+    "codigo": "TO",
+    "nombre": "Tonga",
+    "bandera": "🇹🇴",
+    "iso_num": 776,
+    "lat": -20.6,
+    "lon": -174.8
+  },
+  {
+    "codigo": "TR",
+    "nombre": "Turquía",
+    "bandera": "🇹🇷",
+    "iso_num": 792,
+    "lat": 39.0,
+    "lon": 36.0
+  },
+  {
+    "codigo": "TT",
+    "nombre": "Trinidad y Tobago",
+    "bandera": "🇹🇹",
+    "iso_num": 780,
+    "lat": 10.7,
+    "lon": -61.5
+  },
+  {
+    "codigo": "TV",
+    "nombre": "Tuvalu",
+    "bandera": "🇹🇻",
+    "iso_num": 798,
+    "lat": -7.5,
+    "lon": 178.0
+  },
+  {
+    "codigo": "TW",
+    "nombre": "Taiwán",
+    "bandera": "🇹🇼",
+    "iso_num": 158,
+    "lat": 23.7,
+    "lon": 121.0
+  },
+  {
+    "codigo": "TZ",
+    "nombre": "Tanzania",
+    "bandera": "🇹🇿",
+    "iso_num": 834,
+    "lat": -6.3,
+    "lon": 34.9
+  },
+  {
+    "codigo": "UA",
+    "nombre": "Ucrania",
+    "bandera": "🇺🇦",
+    "iso_num": 804,
+    "lat": 49.0,
+    "lon": 32.0
+  },
+  {
+    "codigo": "UG",
+    "nombre": "Uganda",
+    "bandera": "🇺🇬",
+    "iso_num": 800,
+    "lat": 1.3,
+    "lon": 32.4
+  },
+  {
+    "codigo": "US",
+    "nombre": "Estados Unidos",
+    "bandera": "🇺🇸",
+    "iso_num": 840,
+    "lat": 39.8,
+    "lon": -98.6
+  },
+  {
+    "codigo": "UY",
+    "nombre": "Uruguay",
+    "bandera": "🇺🇾",
+    "iso_num": 858,
+    "lat": -33.0,
+    "lon": -56.0
+  },
+  {
+    "codigo": "UZ",
+    "nombre": "Uzbekistán",
+    "bandera": "🇺🇿",
+    "iso_num": 860,
+    "lat": 41.0,
+    "lon": 66.0
+  },
+  {
+    "codigo": "VA",
+    "nombre": "Ciudad del Vaticano",
+    "bandera": "🇻🇦",
+    "iso_num": 336,
+    "lat": 41.9,
+    "lon": 12.5
+  },
+  {
+    "codigo": "VC",
+    "nombre": "San Vicente y las Granadinas",
+    "bandera": "🇻🇨",
+    "iso_num": 670,
+    "lat": 13.2,
+    "lon": -61.2
+  },
+  {
+    "codigo": "VE",
+    "nombre": "Venezuela",
+    "bandera": "🇻🇪",
+    "iso_num": 862,
+    "lat": 8.0,
+    "lon": -67.0
+  },
+  {
+    "codigo": "VN",
+    "nombre": "Vietnam",
+    "bandera": "🇻🇳",
+    "iso_num": 704,
+    "lat": 16.0,
+    "lon": 108.0
+  },
+  {
+    "codigo": "VU",
+    "nombre": "Vanuatu",
+    "bandera": "🇻🇺",
+    "iso_num": 548,
+    "lat": -16.6,
+    "lon": 168.0
+  },
+  {
+    "codigo": "WS",
+    "nombre": "Samoa",
+    "bandera": "🇼🇸",
+    "iso_num": 882,
+    "lat": -13.7,
+    "lon": -172.2
+  },
+  {
+    "codigo": "YE",
+    "nombre": "Yemen",
+    "bandera": "🇾🇪",
+    "iso_num": 887,
+    "lat": 15.5,
+    "lon": 48.0
+  },
+  {
+    "codigo": "ZA",
+    "nombre": "Sudáfrica",
+    "bandera": "🇿🇦",
+    "iso_num": 710,
+    "lat": -29.0,
+    "lon": 24.0
+  },
+  {
+    "codigo": "ZM",
+    "nombre": "Zambia",
+    "bandera": "🇿🇲",
+    "iso_num": 894,
+    "lat": -14.0,
+    "lon": 28.0
+  },
+  {
+    "codigo": "ZW",
+    "nombre": "Zimbabue",
+    "bandera": "🇿🇼",
+    "iso_num": 716,
+    "lat": -19.0,
+    "lon": 30.0
   }
 ]

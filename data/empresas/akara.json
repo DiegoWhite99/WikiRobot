@@ -1,0 +1,52 @@
+{
+  "id": "akara",
+  "nombre": "Akara",
+  "pais": "IE",
+  "ciudad": "Dublín",
+  "pais_fuente": "contacto",
+  "web": "https://www.akara.ai/",
+  "resumen": "IA y robots para hospitales.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Akara · contacto",
+      "url": "https://www.akara.ai/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tecnologia": {
+      "titulo": "Tecnología · página oficial",
+      "url": "https://www.akara.ai/technology",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "akara-uvc",
+      "nombre": "Robot UV-C de Akara",
+      "tipo": "Desinfección",
+      "resumen": "Robot que desinfecta con luz UV-C.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Desinfecta de forma autónoma con personal en la sala.",
+        "fuente": "tecnologia"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Desinfección de salas de hospital",
+          "fuente": "tecnologia"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Sensores térmicos en la sala",
+          "fuente": "tecnologia"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.akara.ai/technology"
+    }
+  ]
+}

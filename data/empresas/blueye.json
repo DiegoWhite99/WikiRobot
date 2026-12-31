@@ -1,0 +1,146 @@
+{
+  "id": "blueye",
+  "nombre": "Blueye Robotics",
+  "pais": "NO",
+  "ciudad": "Trondheim",
+  "pais_fuente": "contacto",
+  "web": "https://www.blueyerobotics.com/",
+  "resumen": "Drones submarinos de inspección.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Blueye · contacto",
+      "url": "https://www.blueyerobotics.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "x3": {
+      "titulo": "X3 Ultra · página oficial",
+      "url": "https://www.blueyerobotics.com/rov/x3-ultra",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "x7": {
+      "titulo": "X7 · página oficial",
+      "url": "https://www.blueyerobotics.com/rov/x7",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "blueye-x7",
+      "nombre": "Blueye X7",
+      "tipo": "Submarino o acuático",
+      "resumen": "Robot submarino teledirigido de clase inspección.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador desde la superficie.",
+        "fuente": "x7"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Operaciones e inspecciones submarinas",
+          "fuente": "x7"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "68 x 43 x 25 cm",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "x7"
+        },
+        {
+          "clave": "peso",
+          "valor": "20 kg",
+          "fuente": "x7"
+        },
+        {
+          "clave": "distancia",
+          "valor": "500 m",
+          "condicion": "Profundidad",
+          "fuente": "x7"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "x7"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-10 to +50 °C",
+          "fuente": "x7"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin NX",
+          "fuente": "x7"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "X7 with Reach Alpha 5 Manipulator |  Blueye Video",
+          "url": "https://www.youtube.com/watch?v=_IjTICm4zmk",
+          "tipo": "demostracion",
+          "autor": "Blueye Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://images.ctfassets.net/qpo1z0ycuc50/5IFZhvqye4djbBiKFFAkuJ/09a7ee131c7f40543bd47818eff2cedf/X7-render-30-persp-mirror-01_-_cropped.png",
+      "url": "https://www.blueyerobotics.com/rov/x7"
+    },
+    {
+      "id": "blueye-x3-ultra",
+      "nombre": "Blueye X3 Ultra",
+      "tipo": "Submarino o acuático",
+      "resumen": "Dron submarino portátil.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador desde la superficie.",
+        "fuente": "x3"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección y recogida de muestras",
+          "fuente": "x3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "305 m",
+          "condicion": "Profundidad",
+          "fuente": "x3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5 hrs",
+          "fuente": "x3"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "fuente": "x3"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin NX",
+          "fuente": "x3"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "The Next Generation of Blueye: X7, X3 Ultra, SLAM and Blueye Cloud | Blueye Video",
+          "url": "https://www.youtube.com/watch?v=FLMHm_3vrFE",
+          "tipo": "demostracion",
+          "autor": "Blueye Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://images.ctfassets.net/qpo1z0ycuc50/4fl6WFCEJ6jlU1Kp75IhIS/e49a7398c14235b623f775d872def70a/X3-Ultra_tether_transparent__2100x_2100px.png",
+      "url": "https://www.blueyerobotics.com/rov/x3-ultra"
+    }
+  ]
+}

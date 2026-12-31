@@ -17,7 +17,11 @@ RE_FECHA = re.compile(r"\d{4}-\d{2}-\d{2}")
 TIPOS_FUENTE = {"web", "pdf", "imagen", "documento", "github"}
 TIPOS_ROBOT = {"Humanoide", "Cuadrúpedo", "Servicio y recepción", "Reparto", "Limpieza", "Vigilancia", "Desinfección",
                "Móvil autónomo (AMR)", "Brazo", "Manipulador móvil", "Terrestre táctico", "Cámara robótica",
-               "Tractor o vehículo agrícola", "Dron"}
+               "Tractor o vehículo agrícola", "Dron", "Médico o quirúrgico", "Exoesqueleto", "Submarino o acuático",
+               "Compañía y hogar", "Construcción", "Reparto exterior", "Almacén automatizado"}
+CATEGORIAS = {"Industrial", "Móvil y logística", "Servicio", "Humanoide", "Médico", "Agrícola", "Defensa y seguridad", "Dron", "Submarino",
+              "Limpieza", "Construcción", "Educación", "Exoesqueleto", "Componentes", "Software", "Maquinaria",
+              "Distribuidor o integrador", "Otro"}
 CLASES = {"robot", "brazo", "software"}
 
 
@@ -46,6 +50,7 @@ def leer(datos: Path = DATOS) -> dict:
 
     return {
         "paises": j(datos / "paises.json"), "entornos": j(datos / "entornos.json"), "placas": j(datos / "placas.json"),
+        "directorio": j(datos / "directorio.json"),
         "empresas": [(r.stem, j(r)) for r in sorted((datos / "empresas").glob("*.json"))],
         "proyectos": [(r.stem, j(r)) for r in sorted((datos / "proyectos").glob("*.json"))],
     }
@@ -53,6 +58,11 @@ def leer(datos: Path = DATOS) -> dict:
 
 def _url(u) -> bool:
     return isinstance(u, str) and re.match(r"https?://[^\s\"'<>]+$", u) is not None
+
+
+def _sitio(u) -> str:
+    """Dominio y ruta, para detectar la misma empresa escrita de dos formas."""
+    return re.sub(r"^https?://(www\.)?", "", str(u or "").lower()).rstrip("/")
 
 
 def _validar_videos(videos, donde: str, err: list[str]) -> None:
@@ -133,6 +143,19 @@ def validar(d: dict) -> list[str]:
                 if s.get("fuente") not in fuentes:
                     err.append(f"{donde}: «{s.get('clave')}» sin fuente")
             _validar_videos(r.get("videos", []), donde, err)
+    conocidas = {_sitio(e.get("web")): a for a, e in d["empresas"]}
+    for x in d.get("directorio", []):
+        donde, sitio = f"directorio/{x.get('nombre')}", _sitio(x.get("web"))
+        if not x.get("nombre") or x.get("categoria") not in CATEGORIAS:
+            err.append(f"{donde}: sin nombre o con categoría desconocida «{x.get('categoria')}»")
+        if x.get("pais") not in paises:
+            err.append(f"{donde}: país desconocido «{x.get('pais')}»")
+        if not _url(x.get("web")) or not _url(x.get("fuente")):
+            err.append(f"{donde}: necesita web y fuente válidas")
+        elif sitio in conocidas:
+            err.append(f"{donde}: repetida con «{conocidas[sitio]}» ({sitio})")
+        else:
+            conocidas[sitio] = x.get("nombre")
     for archivo, p in d["proyectos"]:
         unico("proyecto", p.get("id"))
         if p.get("id") != archivo:
@@ -174,6 +197,8 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
         con.executescript(db.ESQUEMA)
         for p in d["paises"]:
             _insertar(con, "paises", **p)
+        for x in d["directorio"]:
+            _insertar(con, "directorio", **{k: x.get(k) for k in ("nombre", "pais", "ciudad", "web", "categoria", "productos", "fuente")})
         for i, e in enumerate(d["entornos"]):
             _insertar(con, "entornos", **e, orden=i)
         for i, p in enumerate(d["placas"]):
@@ -218,7 +243,7 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
         _insertar(con, "meta", clave="construida", valor=db.ahora())
         con.commit()
         conteo = {t: con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
-                  for t in ("empresas", "robots", "specs", "videos", "proyectos", "placas", "fuentes")}
+                  for t in ("empresas", "directorio", "robots", "specs", "videos", "proyectos", "placas", "fuentes")}
         con.close()
         os.replace(temporal, ruta)
         return conteo

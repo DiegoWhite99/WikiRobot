@@ -1,0 +1,304 @@
+{
+  "id": "omron",
+  "nombre": "OMRON Robotics",
+  "pais": "JP",
+  "ciudad": "Kioto",
+  "pais_fuente": "about",
+  "web": "https://robotics.omron.com/",
+  "resumen": "Robots móviles para fábricas y almacenes, brazos industriales y colaborativos.",
+  "fuentes": {
+    "about": {
+      "titulo": "About OMRON Robotics | Shaping Manufacturing’s Future",
+      "url": "https://robotics.omron.com/about-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ld": {
+      "titulo": "LD Series | AMRs for Flexible Material Transport",
+      "url": "https://robotics.omron.com/products/mobile-robots/ld-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "md": {
+      "titulo": "MD Series | AMRs for High-Capacity Material Transport",
+      "url": "https://robotics.omron.com/products/mobile-robots/md-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hd": {
+      "titulo": "HD Series | Heavy-Duty AMRs with 1,500 kg Payload",
+      "url": "https://robotics.omron.com/products/mobile-robots/hd-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "omron-ld-90",
+      "nombre": "LD-90",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil pequeño para llevar hasta 90 kg.",
+      "url": "https://robotics.omron.com/products/mobile-robots/ld-series/",
+      "imagen": "https://robotics.omron.com/wp-content/uploads/LD-6090-Omron-web_optimized.png?w=577",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con escáneres láser y lleva la carga entre puntos",
+        "fuente": "ld"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de materiales",
+          "fuente": "ld"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "90 kg",
+          "fuente": "ld"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.35 m/s",
+          "fuente": "ld"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "15 h",
+          "condicion": "Sin carga",
+          "fuente": "ld"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 h",
+          "condicion": "Con carga completa",
+          "fuente": "ld"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "500 × 698 × 383 mm",
+          "fuente": "ld"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "ld"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "omron-ld-300",
+      "nombre": "LD-300",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para llevar hasta 300 kg, con carga de batería sin contacto.",
+      "url": "https://robotics.omron.com/products/mobile-robots/ld-series/",
+      "imagen": "https://robotics.omron.com/wp-content/uploads/2026/10/LD-300-AMR-Front-View-Transparent-Background.png?w=577",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con escáneres láser y lleva la carga entre puntos",
+        "fuente": "ld"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de materiales",
+          "fuente": "ld"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "300 kg",
+          "fuente": "ld"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.1 m/s",
+          "fuente": "ld"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "7.25 h",
+          "condicion": "Sin carga",
+          "fuente": "ld"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "6.5 h",
+          "condicion": "Con carga completa",
+          "fuente": "ld"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "18 min",
+          "condicion": "Sin contacto",
+          "fuente": "ld"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "580 × 800 × 320 mm",
+          "fuente": "ld"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "ld"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP22",
+          "fuente": "ld"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "omron-md-650",
+      "nombre": "MD-650",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para palés y carros de hasta 650 kg.",
+      "url": "https://robotics.omron.com/products/mobile-robots/md-series/",
+      "imagen": "https://robotics.omron.com/wp-content/uploads/2026/03/Omron-MD-650-9158.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con escáneres láser y lleva la carga entre puntos",
+        "fuente": "md"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de palés entre almacén y producción",
+          "fuente": "md"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "650 kg",
+          "fuente": "md"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.2 m/s",
+          "fuente": "md"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 h",
+          "condicion": "Sin carga",
+          "fuente": "md"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Con carga completa",
+          "fuente": "md"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "19.6 min",
+          "fuente": "md"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "944 × 1,194 × 320 mm",
+          "fuente": "md"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "md"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP22",
+          "fuente": "md"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "OMRON MD Series Mobile Robots: For Medium-Duty Automated Materials Transportation",
+          "url": "https://www.youtube.com/watch?v=3Z7nEx39Ctc",
+          "tipo": "demostracion",
+          "autor": "OMRON Asia Pacific",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "omron-hd-1500",
+      "nombre": "HD-1500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas grandes, de hasta 1500 kg.",
+      "url": "https://robotics.omron.com/products/mobile-robots/hd-series/",
+      "imagen": "https://robotics.omron.com/wp-content/uploads/2026/03/Omron-HD-1500-9488.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con escáneres láser y lleva la carga entre puntos",
+        "fuente": "hd"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de palés pesados y piezas grandes",
+          "fuente": "hd"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,500 kg",
+          "fuente": "hd"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.8 m/s",
+          "fuente": "hd"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12.5 h",
+          "condicion": "Sin carga",
+          "fuente": "hd"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 h",
+          "condicion": "Con carga completa",
+          "fuente": "hd"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "24 min",
+          "fuente": "hd"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,195 × 1,696 × 370 mm",
+          "fuente": "hd"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "hd"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "hd"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "OMRON HD-1500 — Our Most Powerful Mobile Robot",
+          "url": "https://www.youtube.com/watch?v=vH1_AfeooAk",
+          "tipo": "demostracion",
+          "autor": "OMRON Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

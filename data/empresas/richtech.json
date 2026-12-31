@@ -1,0 +1,412 @@
+{
+  "id": "richtech",
+  "nombre": "Richtech Robotics",
+  "web": "https://www.richtechrobotics.com/",
+  "resumen": "Fabrica robots de servicio, transporte y limpieza para hostelería e industria.",
+  "fuentes": {
+    "adam": {
+      "titulo": "ADAM robot barista and bartender — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/adam",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dex": {
+      "titulo": "Dex industrial humanoid robot — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/solutions/dex",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hq": {
+      "titulo": "Richtech Robotics Expands HQ with New Las Vegas Facility",
+      "url": "https://www.richtechrobotics.com/resources/new-headquarters",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "matradee": {
+      "titulo": "Matradee Plus robot server — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/solutions/matradee-plus",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mx": {
+      "titulo": "DUST-E MX industrial floor-cleaning robot — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/solutions/dust-e-mx",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "scorpion": {
+      "titulo": "Scorpion robot bartender — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/solutions/scorpion",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "titan": {
+      "titulo": "Titan heavy-duty parts delivery robot — Richtech Robotics",
+      "url": "https://www.richtechrobotics.com/solutions/titan",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "adam",
+      "nombre": "ADAM",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de dos brazos que prepara café, cócteles y té.",
+      "imagen": "https://www.richtechrobotics.com/hs-fs/hubfs/richtech/pages/why-media/adam-vgk-arena.jpg?width=2000&height=1333&name=adam-vgk-arena.jpg",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "La página dice que atiende y conversa con los clientes mediante IA mientras prepara bebidas.",
+        "fuente": "adam"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Preparación de bebidas",
+          "fuente": "adam"
+        },
+        {
+          "id": "marketing",
+          "uso": "Eventos y presentaciones de marca",
+          "fuente": "adam"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "11 lb",
+          "fuente": "adam",
+          "condicion": "por brazo"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "adam",
+          "condicion": "por brazo"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "19.6 × 32.6 in",
+          "fuente": "adam"
+        },
+        {
+          "clave": "peso",
+          "valor": "110 lb",
+          "fuente": "adam"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "540 W",
+          "fuente": "adam"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Looking for coffee? Meet ADAM, the robot barista",
+          "url": "https://www.youtube.com/watch?v=iaJN3AaVHJs",
+          "tipo": "demostracion",
+          "autor": "Reuters",
+          "oficial": false
+        }
+      ],
+      "url": "https://www.richtechrobotics.com/adam"
+    },
+    {
+      "id": "scorpion",
+      "nombre": "Scorpion",
+      "tipo": "Servicio y recepción",
+      "resumen": "Brazo robótico que sirve cócteles y catas en una barra compacta.",
+      "imagen": "https://www.richtechrobotics.com/hs-fs/hubfs/richtech/pages/why-media/scorpion-wine-pouring.jpg?width=1334&height=2000&name=scorpion-wine-pouring.jpg",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "La página dice que prepara cócteles y habla con los clientes.",
+        "fuente": "scorpion"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Cócteles y catas",
+          "fuente": "scorpion"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "11 lb",
+          "fuente": "scorpion"
+        },
+        {
+          "clave": "alcance",
+          "valor": "27.6 in",
+          "fuente": "scorpion",
+          "condicion": "envergadura del brazo"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "scorpion"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "380 W",
+          "fuente": "scorpion"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.richtechrobotics.com/solutions/scorpion"
+    },
+    {
+      "id": "dex-m",
+      "nombre": "Dex (DEX-M)",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot de dos brazos sobre base con ruedas para tareas industriales.",
+      "familia": "Dex",
+      "imagen": "https://www.richtechrobotics.com/hubfs/richtech/pages/71457295e3aeda22ab8fc1c73d358b4035449d6c-1350x1364.jpg",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Reconoce objetos y obstáculos, decide en tiempo real y manipula con dos brazos.",
+        "fuente": "dex"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación en fábrica y almacén",
+          "fuente": "dex"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "30.1 × 28.1 × 54.3 in",
+          "fuente": "dex"
+        },
+        {
+          "clave": "peso",
+          "valor": "198 lb",
+          "fuente": "dex"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "11 lb",
+          "fuente": "dex",
+          "condicion": "por brazo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "dex",
+          "condicion": "ajustable"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 hrs",
+          "fuente": "dex"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24 V 30 Ah",
+          "fuente": "dex"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, depth camera, RGB camera, IMU, wheel speed sensor",
+          "fuente": "dex"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.richtechrobotics.com/solutions/dex"
+    },
+    {
+      "id": "titan-l1300",
+      "nombre": "Titan L1300",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para transportar piezas, palés y ruedas.",
+      "familia": "Titan",
+      "nota": "El vídeo muestra un robot de la familia Titan; no identifica el modelo exacto.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporta material de forma autónoma.",
+        "fuente": "titan"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de piezas en talleres, fábricas y almacenes",
+          "fuente": "titan"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,320 lb",
+          "fuente": "titan"
+        },
+        {
+          "clave": "peso",
+          "valor": "386 lb",
+          "fuente": "titan"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hrs",
+          "fuente": "titan"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.1 hrs",
+          "fuente": "titan"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.9 ft/s",
+          "fuente": "titan"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "31.5\"",
+          "fuente": "titan"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP43",
+          "fuente": "titan"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "titan"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Mercedes-Benz Revolutionizes Auto Shops with Cutting-Edge Robot Parts Delivery!",
+          "url": "https://www.youtube.com/watch?v=UAXUBeOjlKo",
+          "tipo": "terreno",
+          "autor": "Richtech Robotics",
+          "oficial": true,
+          "lugar": "Mercedes-Benz of Plano"
+        }
+      ],
+      "url": "https://www.richtechrobotics.com/solutions/titan"
+    },
+    {
+      "id": "matradee-plus",
+      "nombre": "Matradee Plus",
+      "tipo": "Reparto",
+      "resumen": "Robot camarero con cuatro bandejas.",
+      "imagen": "https://www.richtechrobotics.com/hubfs/richtech/pages/aeef4a893dbe4a9be7f4eb0933e4458ffd6b98d2-1820x920.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Planifica la ruta sobre un mapa y esquiva personas con lídar y cámaras 3D.",
+        "fuente": "matradee"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Llevar platos y recoger mesas",
+          "fuente": "matradee"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "88 lb",
+          "fuente": "matradee"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "4 trays",
+          "fuente": "matradee",
+          "condicion": "bandejas"
+        },
+        {
+          "clave": "peso",
+          "valor": "145 lb",
+          "fuente": "matradee"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "22.8 × 19.2 × 50.7 in",
+          "fuente": "matradee"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 hrs",
+          "fuente": "matradee"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4 hrs",
+          "fuente": "matradee"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.9 ft/s",
+          "fuente": "matradee",
+          "condicion": "máxima"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.richtechrobotics.com/solutions/matradee-plus"
+    },
+    {
+      "id": "dust-e-mx",
+      "nombre": "DUST-E MX",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora robótica para superficies grandes.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Friega suelos de forma autónoma.",
+        "fuente": "mx"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Fregado de grandes superficies",
+          "fuente": "mx"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "116 × 58 × 121 cm",
+          "fuente": "mx"
+        },
+        {
+          "clave": "peso",
+          "valor": "199 kg",
+          "fuente": "mx",
+          "condicion": "peso bruto"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "2,040 m²/h",
+          "fuente": "mx"
+        },
+        {
+          "clave": "depositos",
+          "valor": "18.5-gallon",
+          "fuente": "mx",
+          "condicion": "agua limpia"
+        },
+        {
+          "clave": "depositos",
+          "valor": "13.2-gallon",
+          "fuente": "mx",
+          "condicion": "recuperación"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.6 h",
+          "fuente": "mx",
+          "condicion": "fregando"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.richtechrobotics.com/solutions/dust-e-mx"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "hq",
+  "ciudad": "Las Vegas, Nevada"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "hd-hyundai-robotics",
+  "nombre": "HD Hyundai Robotics",
+  "pais": "KR",
+  "ciudad": "Daegu",
+  "pais_fuente": "cobot",
+  "web": "https://www.hd-hyundairobotics.com/",
+  "resumen": "Robots industriales y colaborativos.",
+  "fuentes": {
+    "cobot": {
+      "titulo": "HD Hyundai Robotics · HDC Series",
+      "url": "https://www.hd-hyundairobotics.com/biz/hdc",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "hd-hyundai-hdc25-18",
+      "nombre": "HDC25-18",
+      "familia": "HDC Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 25 kg para paletizado y manejo de cargas pesadas.",
+      "url": "https://www.hd-hyundairobotics.com/biz/hdc",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "cobot"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, manejo de cargas y alimentación de máquinas",
+          "fuente": "cobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "25kg",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,880mm",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6.89m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "cobot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Brazos colaborativos HDC",
+          "url": "https://www.youtube.com/watch?v=Cbf1M3o3tg0",
+          "tipo": "demostracion",
+          "autor": "HD현대로보틱스",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "hd-hyundai-hdc35-18",
+      "nombre": "HDC35-18",
+      "familia": "HDC Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 35 kg para paletizado y manejo de cargas pesadas.",
+      "url": "https://www.hd-hyundairobotics.com/biz/hdc",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "cobot"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, manejo de cargas y alimentación de máquinas",
+          "fuente": "cobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "35kg",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,880mm",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5.91m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "cobot"
+        }
+      ]
+    },
+    {
+      "id": "hd-hyundai-hdc50-17",
+      "nombre": "HDC50-17",
+      "familia": "HDC Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 50 kg para paletizado y manejo de cargas pesadas.",
+      "url": "https://www.hd-hyundairobotics.com/biz/hdc",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "cobot"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado, manejo de cargas y alimentación de máquinas",
+          "fuente": "cobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "50kg",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,700mm",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5.49m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "cobot"
+        }
+      ]
+    }
+  ]
+}

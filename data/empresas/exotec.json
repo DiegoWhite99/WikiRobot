@@ -1,0 +1,67 @@
+{
+  "id": "exotec",
+  "nombre": "Exotec",
+  "pais": "FR",
+  "pais_fuente": "legal",
+  "web": "https://www.exotec.com/",
+  "resumen": "Sistemas de almacén automatizado con robots.",
+  "fuentes": {
+    "legal": {
+      "titulo": "Exotec · aviso legal",
+      "url": "https://www.exotec.com/legal-notice/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robots": {
+      "titulo": "Skypod · página oficial",
+      "url": "https://www.exotec.com/system/automated-warehouse-robots/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "exotec-skypod",
+      "nombre": "Skypod",
+      "tipo": "Almacén automatizado",
+      "resumen": "Robot que sube por las estanterías y trae cajas al operario.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporta cajas solo entre estanterías y puestos de trabajo.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación de pedidos en almacén",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "fuente": "robots"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4 m/s",
+          "fuente": "robots"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0°C to +40°C",
+          "fuente": "robots"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "Trepa por las estanterías hasta 14 metros",
+          "fuente": "robots"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.exotec.com/app/uploads/2022/09/Gray_Skypod_SoftShadow_3_Transparent.png",
+      "url": "https://www.exotec.com/system/automated-warehouse-robots/"
+    }
+  ]
+}

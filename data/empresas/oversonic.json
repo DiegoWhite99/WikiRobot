@@ -1,0 +1,276 @@
+{
+  "id": "oversonic",
+  "nombre": "Oversonic Robotics",
+  "pais": "IT",
+  "ciudad": "Carate Brianza",
+  "pais_fuente": "robee-f",
+  "web": "https://oversonicrobotics.com/",
+  "resumen": "Humanoides cognitivos RoBee para industria y salud.",
+  "fuentes": {
+    "robee-f": {
+      "titulo": "RoBee F · página oficial",
+      "url": "https://oversonicrobotics.com/robee-f/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robee-m": {
+      "titulo": "RoBee M · página oficial",
+      "url": "https://oversonicrobotics.com/robee-m/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robee-r": {
+      "titulo": "RoBee R · página oficial",
+      "url": "https://oversonicrobotics.com/robee-r/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "oversonic-robee-r",
+      "nombre": "RoBee R",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide sobre ruedas para la industria.",
+      "familia": "RoBee",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Se mueve solo, manipula objetos y decide con IA.",
+        "fuente": "robee-r"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Trabajo industrial en espacios hechos para personas",
+          "fuente": "robee-r"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "293 kg",
+          "condicion": "Máximo",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "altura",
+          "valor": "165 — 199 cm",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "alcance",
+          "valor": "95 cm",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.8 mm",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "7.5 kg",
+          "condicion": "Por brazo",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "condicion": "Máxima con dos brazos",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5 — 50 °C",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "Máxima",
+          "fuente": "robee-r"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IPX4",
+          "fuente": "robee-r"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "RoBee R 2026",
+          "url": "https://www.youtube.com/watch?v=eOawHPJVOUE",
+          "tipo": "demostracion",
+          "autor": "Oversonic",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://oversonicrobotics.com/images/robee-r20-parts.png",
+      "url": "https://oversonicrobotics.com/robee-r/"
+    },
+    {
+      "id": "oversonic-robee-m",
+      "nombre": "RoBee M",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para hospitales y rehabilitación.",
+      "familia": "RoBee",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa con pacientes y se mueve solo por las salas.",
+        "fuente": "robee-m"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Guía de ejercicios motores y cognitivos",
+          "fuente": "robee-m"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "150 kg",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "altura",
+          "valor": "180 cm",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "alcance",
+          "valor": "70 cm",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.8 mm",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "5 kg",
+          "condicion": "Un brazo",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "condicion": "Dos brazos",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hours",
+          "condicion": "Máxima",
+          "fuente": "robee-m"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5 — 35 °C",
+          "fuente": "robee-m"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "RoBee M in Fondazione Santa Lucia",
+          "url": "https://www.youtube.com/watch?v=UR37T7KTiWo",
+          "tipo": "terreno",
+          "autor": "Oversonic",
+          "oficial": true,
+          "lugar": "Fondazione Santa Lucia"
+        }
+      ],
+      "imagen": "https://oversonicrobotics.com/images/robee-m4-parts.png",
+      "url": "https://oversonicrobotics.com/robee-m/"
+    },
+    {
+      "id": "oversonic-robee-f",
+      "nombre": "RoBee F",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide con módulo trasero de carga para intralogística.",
+      "familia": "RoBee",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Combina base autónoma, dos brazos y automatización cognitiva.",
+        "fuente": "robee-f"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Movimiento de palés y contenedores",
+          "fuente": "robee-f"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "850 kg",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "altura",
+          "valor": "200 cm",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "alcance",
+          "valor": "120 cm",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.6 m/s",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "10 kg",
+          "condicion": "Un brazo",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "condicion": "Dos brazos",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "500 kg",
+          "condicion": "Módulo trasero",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "Máxima",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 — 45 °C",
+          "fuente": "robee-f"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IPX4",
+          "fuente": "robee-f"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://oversonicrobotics.com/images/robee-f-011.jpg",
+      "url": "https://oversonicrobotics.com/robee-f/"
+    }
+  ]
+}

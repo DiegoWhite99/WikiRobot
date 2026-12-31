@@ -1,0 +1,62 @@
+{
+  "id": "kawada",
+  "nombre": "Kawada Robotics",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "company",
+  "web": "https://www.kawadarobot.co.jp/",
+  "resumen": "Fabricante del robot de dos brazos NEXTAGE.",
+  "fuentes": {
+    "company": {
+      "titulo": "会社概要｜人と一緒に働くヒト型ロボット 「NEXTAGE」",
+      "url": "https://nextage.kawadarobot.co.jp/company",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "en": {
+      "titulo": "NEXTAGE - Collaborative Humanoid Robot",
+      "url": "https://nextage.kawadarobot.co.jp/en",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "kawada-nextage-nxa",
+      "nombre": "NEXTAGE (NXA)",
+      "tipo": "Humanoide",
+      "resumen": "Robot con torso, cabeza y dos brazos que trabaja junto a personas en fábricas.",
+      "url": "https://nextage.kawadarobot.co.jp/en",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce con visión su entorno y las piezas para trabajar",
+        "fuente": "en"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje junto a personas en fábricas",
+          "fuente": "en"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "2.5kg/arm",
+          "condicion": "Por brazo",
+          "fuente": "en"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "NEXTAGE導入事例（株式会社牧野技術サービス様）",
+          "url": "https://www.youtube.com/watch?v=VqKwf0_4qlM",
+          "tipo": "terreno",
+          "autor": "Kawada Robotics",
+          "oficial": true,
+          "lugar": "Makino Gijutsu Service (Japón)"
+        }
+      ]
+    }
+  ]
+}

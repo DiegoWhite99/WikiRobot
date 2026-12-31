@@ -1,4 +1,28 @@
 {
+ "http://locusrobotics.com/wp-content/uploads/2026/09/locus-origin-hero-v2.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "http://locusrobotics.com/wp-content/uploads/2026/09/locus-vector-hero-v2-scaled.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "http://primech.ai/wp-content/uploads/2026/11/Hytron_Silver_Front-Edited.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "http://static1.squarespace.com/static/606b788e71df0270bd2616de/t/6780807c1d7fe058bd2d97a0/1736474757342/LaserWeeder+Blue+Skies++-++1+-+Europe.jpg?format=1500w": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "http://static1.squarespace.com/static/606f1bb0f7e05e3329035ff8/t/6079b1b2212c1504000f6d88/1618588082450/moxi-hospital-robot-diligent.jpeg?format=1500w": {
   "ok": true,
   "codigo": 200,
@@ -17,6 +41,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "http://www.dreametech.com/cdn/shop/files/X50-B_1_1200x1200.webp?v=1767170679": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://a.storyblok.com/f/169662/3000x3000/102883592a/ur20-2022-warm50-1x1-68pct-15.png/m/944x708": {
   "ok": true,
   "codigo": 200,
@@ -24,6 +54,42 @@
   "revisado": "2026-12-30"
  },
  "https://a.storyblok.com/f/230581/2000x1248/71f728b230/mir250-transparent.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-forklift/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/contact-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/wp-content/uploads/2023/03/dynamo-100-autonomous-mobile-robots-amrs-addverb.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://addverb.com/wp-content/uploads/2026/01/autonomous-pallet-truck-flowt-1000-autonomous-forklift-side-scaled.webp": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -149,6 +215,138 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://ai.robotis.com/ai_sapiens/introduction_ai_sapiens.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ai.robotis.com/ai_sapiens/k0_no_background.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ai.robotis.com/ai_worker/hardware_ai_worker.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ai.robotis.com/contact.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ai.robotis.com/omy/introduction_omy.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ai.robotis.com/overview/omy_product.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://apptronik.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://apptronik.com/apollo/apollo-2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://apptronik.com/news-collection/apptronik-unveils-apollo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://assets-transform.builtrobotics.com/production/shared/built_robotics_rpd_35.png?w=2560&h=1600&auto=compress%2Cformat&fit=crop&dm=1738613551&s=5c8ceb5c7371e8854eb2e96d3e8eda75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://assets-transform.builtrobotics.com/production/shared/built_robotics_rps_25.png?w=2560&h=1600&auto=compress%2Cformat&fit=crop&dm=1738613553&s=e6828486dd04a4536a3a632a98cb4c45": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://assets.aboutamazon.com/7d/cd/6a93fd19462f96deb2f9231d1888/about-amazon-inline-inline-004-amazon-titan-eisen-amazon111323-027.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://assets.aboutamazon.com/c9/10/1db3cf344ecd942ac75062035b77/amazon-robotics-hercules-fulfillment-center-robot.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://assets.aboutamazon.com/dims4/default/4db44c3/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ff3%2Fc1%2Fcfcea1784fbdbecaa361808c37b1%2Fabout-amazon-hero-aa-102024-proteusworkday-featured-hero-v1-600kb-2550x1125.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/assets/Uploads/Conquer_Debris.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/assets/Uploads/KAS_TECHSPECS_1page_v8_0811.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/assets/Uploads/Kas-3_4-View_600x600.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/assets/Uploads/Neo_2W_Cylindrical_Cleaning_Head_Technical_Specs_2024.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/company/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/robots/meet-kas/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://avidbots.com/robots/meet-neo-2w/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://bostondynamics.com/": {
   "ok": true,
   "codigo": 200,
@@ -203,7 +401,79 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://capra.ooo/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://capra.ooo/robots/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://caprarobotics.com/wp-content/themes/capra/assets/scroll-story/spin/poster.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://carbonrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://carbonrobotics.com/about": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://carbonrobotics.com/laserweeder": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://carbonrobotics.com/laserweeder-g2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://cdn.aethon.com/wp-content/uploads/2026/07/AethonT3andZenaRx-1024x529.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6813d4d52fe18437fc73b836_ghost-robotics-commercial.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575%2F6aa924e961e5de5145b7623f_Digit-5_Hero_Cover_poster.0000000.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2a9f73afcf8e76aa2494f7_654b988bb73c83b3eeadb232_6185e85857b4023d25d9732b_SD%2525201021%252520atlantic%252520crossing_0955.jpeg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2aa05d01703f1cc53c2edc_6792d42de38dded734969678_mission-4flt-ows-hero.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2aa05d01703f1cc53c2edf_688b961dae7fb206bf208978_Meta%2520mission%2520header_2.webp": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -215,7 +485,97 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://cdn.sanity.io/files/armc7p5y/production/09a9a89cb03ecf15c4a6621d9a1b387b49a9ae4b.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/files/armc7p5y/production/173d1e47001b7a119cec1905e589104412e96d8c.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/files/armc7p5y/production/f129af51892f18ec0d8e62a1d6c1b196cae487f9.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/armc7p5y/production/292f450b6ee52787392e0752eaf9b40a158d2fe4-3000x2000.png?w=3000&h=2000&auto=format": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/armc7p5y/production/79b467968bea5bf037e248908bb32934ed297754-3000x2000.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/armc7p5y/production/9427e46cb16b70a83caf6a55a10a293b410b8f49-3000x2000.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/armc7p5y/production/c6e6dcefc2859b346b664492e65cda8ed6f916a6-3000x2000.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/dh33lj7y/production/0de18583da3ffc2c736461a4ed0be76a8a7d5b5f-3600x2571.jpg?rect=0,86,3600,2400&w=600&h=400&max-h=3840&max-w=3840&q=85&fit=crop&auto=format": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/0cf3b969bd19b5db01a58570273e9b8273adcd7b-2832x1416.png?w=1600&fit=max&auto=format": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/4e2794d6637a48e43ac555f20942b975e6505bcd-1200x650.png?w=1600&fit=max&auto=format": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://cdn.sanity.io/images/qka6yvsc/production/fdda789a2e7c6caa9a798dd920b8a0acb254ea9d-1200x630.jpg?fit=max&auto=format": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cmrsurgical.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cmrsurgical.com/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cmrsurgical.com/versius": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://cmrsurgical.com/versius-plus": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -371,6 +731,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://corporate.delaval.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://defense.flir.com/": {
   "ok": true,
   "codigo": 200,
@@ -432,6 +798,240 @@
   "revisado": "2026-12-30"
  },
  "https://docs.petoi.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/en/type-ride/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/en/type-transport/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/garoo/garoo-cutout-side.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/thouzer/giant-fallback.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/thouzer/mini-fallback.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ecorobotix.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ecorobotix.com/contact-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ecorobotix.com/crop-care/ara-620-uhp-sprayer/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ecorobotix.com/wp-content/uploads/2025/10/ECOROBOTIX_14.05.25-27_LD-1-e1761823623321.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eelume.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eelume.com/about-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eelume.com/products": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/ekso-indego-personal/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/eksonr/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/static/3e12154ffbe2818ceb462ce64f43ea9b/8ba7e/eksonr-feature.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eksobionics.com/static/4c72c9a647cd70608df3299b972aa436/e756c/new-indego-personal.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.engineai.com.cn": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.engineai.com.cn/contact-us.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.engineai.com.cn/product-pm01.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.engineai.com.cn/product-t800.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.neuromeka.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.neuromeka.com/contactus": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://en.neuromeka.com/indy": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enchanted.tools/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enchanted.tools/cgu": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enchanted.tools/robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/dock-3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/dock-3/specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/matrice-4-series": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/matrice-4-series/specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/matrice-400": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://enterprise.dji.com/matrice-400/specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://epson.com/For-Work/Robots/SCARA/T6-B-All-in-One-SCARA-Robot/p/RT6B-602SS": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://epson.com/p/RG6-553ST13": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://epson.com/robots-scara": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -593,6 +1193,78 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://eu-assets.contentstack.com/v3/assets/blt5412ff9af9aef77f/bltb3afc20e75e76ffa/[ENG]-Assista--Cobot-Mitsubishi-Electric.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/_astro/i-boat-alpha-bg-removed.DdWKnmNw_Z2dHgCw.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/_astro/trout.Co75SOJ0_5yrIU.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/_astro/tuna.DUTfVC7R_21Uqbl.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/contact-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/products/i-boat-alpha/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/products/sagara/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://eyerov.com/products/tuna/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://fe-cdn.booster.tech/booster-official-website/release-0.1.34/_astro/compact-body-poster.CPMLHZKh.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://fe-cdn.booster.tech/booster-official-website/release-0.1.34/_astro/detail-head.C_xo2NqC.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://framerusercontent.com/images/3IkXW72crD0M957ivhPoA17E2Y.png?width=1067&height=1600": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://franka.de/": {
   "ok": true,
   "codigo": 200,
@@ -612,6 +1284,72 @@
   "revisado": "2026-12-30"
  },
  "https://franka.de/hs-fs/hubfs/Screenshot%202026-10-22%20at%2013.19.16.png?width=1391&name=Screenshot%202026-10-22%20at%2013.19.16.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/products/beetle/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/products/omnie/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/products/phantas/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/specs/beetle/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/specs/omnie/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/specs/phantas/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/wp-content/uploads/2022/04/phantas-v1.3-card.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/wp-content/uploads/2024/11/Beetle-2.0-card-1-1024x637.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://gausium.com/wp-content/uploads/2024/12/omnie-roller-card.png": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -863,6 +1601,282 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://global.agilex.ai": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/cdn/shop/files/Hunter-SE-_45.jpg?v=1792139190&width=1200": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/cdn/shop/files/RM3_45_6710d725-0c21-4cb1-8b35-d45da1dec065.jpg?v=1792576074&width=1200": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/cdn/shop/files/Scout-2.0-_45_fa120060-427f-4c0a-b979-a733e027b742.jpg?v=1792647822&width=1200": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/pages/about-agilex-robotics": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/products/hunter-se-high-speed-ackermann-mobile-robot": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/products/piper-6-dof-robotic-arm": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/products/ranger-mini-3-omnidirectional-field-robotics": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://global.agilex.ai/products/scout-2-0-off-road-ugv": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2023/03/dl/c230307_001H.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/en/about/overview.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/en/robotics/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/en/robotics/img2/avatar_bn.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/en/tech/Avatar_robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.honda/newsroom/news/2023/c230307eng.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.kawasaki.com/en/corp/profile/outline.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.kawasaki.com/en/corp/rd/magazine/181/pdf/n181en07.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.roborock.com/pages/about-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.toyota/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.toyota/en/company/profile/overview/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.toyota/en/detail/8709541": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.toyota/pages/news/images/2015/07/16/1330/001.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/about/overview/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/business/robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/business/robot/lineup/cobot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/business/robot/lineup/cobot/img/main.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/business/robot/lineup/ykxg/large/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://global.yamaha-motor.com/business/robot/lineup/ykxg/large/img/index/bnr_YK1200XG.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://golifeward.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://golifeward.com/company/meet-lifeward/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://golifeward.com/products/rewalkpersonal-exoskeleton/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://golifeward.com/wp-content/uploads/2025/04/ReWalk7_Hero_Alt-2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://groove-x.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hello-robot.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hello-robot.com/careers/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hello-robot.com/stretch-4/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hello-robot.com/wp-content/uploads/2026/05/bould2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://helpguide.sony.net/aibo/ers1000/v1/en/contents/TP0001970140.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/products/robots/ra605-gc/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/products/robots/ra610-gc/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/products/robots/rs410/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/wp-content/uploads/2026/08/hiwin-rs410.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/wp-content/uploads/2026/08/robots-ra605-909-gc.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://hiwin.com/wp-content/uploads/2026/08/robots-ra610-1151-gc.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://huggingface.co/datasets/pollen-robotics/robot-previews/resolve/main/microduck/policies/bluepanda--mad-spin/31d0139.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://huggingface.co/docs/lerobot": {
   "ok": true,
   "codigo": 200,
@@ -900,6 +1914,66 @@
   "revisado": "2026-12-30"
  },
  "https://icortechnology.com/wp-content/uploads/2016/09/icor_caliber-mk4-2016_6.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ideaforgetech.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ideaforgetech.com/brochures/NETRA_V4.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://igus.widen.net/content/hdylz9kzyx/jpeg/LCA_PROD_REBEL-6DOF_10.jpeg?w=640&keep=c&crop=true&&quality=80&u=ynfd0c": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.ctfassets.net/qpo1z0ycuc50/4fl6WFCEJ6jlU1Kp75IhIS/e49a7398c14235b623f775d872def70a/X3-Ultra_tether_transparent__2100x_2100px.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.ctfassets.net/qpo1z0ycuc50/5IFZhvqye4djbBiKFFAkuJ/09a7ee131c7f40543bd47818eff2cedf/X7-render-30-persp-mirror-01_-_cropped.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.ctfassets.net/qx5k8y1u9drj/6rREWE2DjWe7W3AFbZYSyH/21889f6a8f17464410b45c9ae12b718a/human-form-module-figure-3-image-v3.png?fm=webp&w=3840&q=70": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.prismic.io/enchanted-tools/KgH5as6wolUBfiM9_Miroka_Newdesign_buy.png?auto=format%2Ccompress&rect=352%2C360%2C3098%2C2065&w=3872&h=2581": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.prismic.io/mda-corp/Zgrpict2UUcvBT-5_commercial_robotics_banner_generic_arm01.jpg?auto=format%2Ccompress&rect=0%2C0%2C1920%2C704&w=3840&fit=max": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.prismic.io/mda-corp/c7391696-de76-437e-9a98-e210785e7df0_C2.jpg?auto=format%2Ccompress&fit=max&w=3840": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://images.squarespace-cdn.com/content/606b788e71df0270bd2616de/0f924224-5780-4d86-a589-6554f3bb5407/LaserWeeder-G2-400-Render-web-sq.png?content-type=image%2Fpng": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -959,6 +2033,258 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://kachaka.life/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kachaka.life/_next/static/chunks/images/_next/static/media/main-visual-4.507c185f_2048.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kachaka.life/business/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kachaka.life/evo/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kachaka.life/img/evo/ogimage2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kachaka.life/posts/press-amr-share-no1/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://kawasakirobotics.com/": {
+  "ok": null,
+  "codigo": 403,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://knightscope.com/blog/how-the-k5-robot-patrols-without-human-help": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://knightscope.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://knightscope.com/hubfs/KSCP%20Website%20Images/The-Arsenal-k5.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://knightscope.com/products/k5": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lexxpluss.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lexxpluss.com/about-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lexxpluss.com/lexx500/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lexxpluss.com/wp-content/uploads/2024/04/Lexx500-3.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://limx-video-oss.limxdynamics.com/limx-website/products/oli/card/6.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://limx-video-oss.limxdynamics.com/limx-website/products/tron2/image-134.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/feeding/vector/lely-vector-feeding-barn-cows-mfr-next.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/latest-innovations/exos/updated-page/features/2026-bt-next-exos-awareness_campaign-feed_fresh_grass-ii_product-152247-lowres.jpg?width=544&height=544&quality=60&format=webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/manure/discovery-collector/product-image-discovery-collector-c2-clean-dirty-barn-close.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/milking/astronaut-a5-next/customer-testimonial/03.-wigboldus---lely-astronaut-a5-next-willard.jpg?width=529&height=424&quality=60&format=webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://locusrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://locusrobotics.com/platform/locus-vector/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://locusrobotics.com/privacy-policy/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://locusrobotics.com/products/locus-origin": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lovot.life/_nuxt/hero_01.C3qRAO1K.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://lovot.life/en/technology/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://luxai.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://luxai.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://luxai.com/humanoid-social-robot-for-research-and-teaching/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://luxai.com/wp-content/uploads/website-refactor/qt-robots/Qtrobot-arm-up-happy.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://mda.space/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://mda.space/article/mda-space-and-canadian-space-agency-repurpose-canadarm3-technologies-to-deliver-robotics-to-the-moon": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://mda.space/canadarm3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://mda.space/contact/canada/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://mda.space/skymaker": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://media.us.lg.com/m/5a37b1a5622946d7/original/MD08004960-medium04.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://medical.genrobotics.com/_next/image/?url=%2Fhome%2Fsolutions%2Fg-gaiter-adult.webp&w=828&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://medical.genrobotics.com/g-gaiter/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://misorobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://misorobotics.com/flippy/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://mobile-industrial-robots.com/": {
   "ok": true,
   "codigo": 200,
@@ -966,6 +2292,198 @@
   "revisado": "2026-12-30"
  },
  "https://mobile-industrial-robots.com/products/robots/mir250/specifications": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/contact-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/products/4ne1/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/products/lara/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/products/maira/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/products/mav/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/wp-content/uploads/2025/05/MAV-rgb-black-1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/wp-content/uploads/2025/06/LARA10_NEURA_Robotics_Product_Image-e1750024565952.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/wp-content/uploads/2025/07/4NE1_Gen3_NEURA_Robotics_Header_Image-Mirrored-1024x576.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neura-robotics.com/wp-content/uploads/2026/02/maira-trans-e1771167116478-1.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://neurarobotics.px.media/plk/cE/NEURA_Robotics_4NE1_Datasheet_Web.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://news.panasonic.com/global/stories/852": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://news.panasonic.com/global/stories/assets_c/2019/07/00_HOSPI_2019-thumb-640xauto-5785433.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://nextage.kawadarobot.co.jp/company": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://nextage.kawadarobot.co.jp/en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oceaneering.com/wp-content/uploads/2023/11/Freedom-Pipeline.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://octinion.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://octinion.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://octinion.com/products/agricultural-robotics/rubion": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://octinion.com/sites/default/files/styles/og/public/meta/Rubion.png?itok=HSrCGxVH": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/en/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/en/products/3fg25": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/en/products/lift100-robot-elevator": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/en/products/vgp30-vacuum-gripper": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/img/paths/storage/products/109000-lift100-1000x1000px.png/c80e0732acf8a9f740c0bde9b4f98c89/109000-lift100-1000x1000px.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/img/paths/storage/products/3fg25-bottom.png/9b906888c29a2d02e89106a0bc0f6c3b/3fg25-bottom.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://onrobot.com/img/paths/storage/products/vgp30-bottom.png/82142b5355e62e1f2a66218283f54d9d/vgp30-bottom.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://orylab.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://orylab.com/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://orylab.com/product/orihime-d/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://orylab.com/wp-content/uploads/product_orihimed-1800x750.jpg": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -984,6 +2502,132 @@
   "revisado": "2026-12-30"
  },
  "https://oss-global-cdn.unitree.com/static/55974d98b9564521ac82128f5378b52f_1920x1080.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/camello_plus_s/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/o-r3-autonomous-outdoor-surveillance-robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/transcar/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/wp-content/uploads/2023/04/o-r3-otsaw-sim-cutout-min.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/wp-content/uploads/2025/06/Camello-01-min.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://otsaw.com/wp-content/uploads/2025/06/Transcar-Left-04Sab-min-2.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/100/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/1200/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/1500/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/600/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://ottomotors.com/policies/privacy/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/images/robee-f-011.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/images/robee-m4-parts.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/images/robee-r20-parts.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/robee-f/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/robee-m/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://oversonicrobotics.com/robee-r/": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1037,6 +2681,180 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://pollen-robotics.com/assets/og/og-reachy-2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://press.epson.eu/en_GB/news/epson-unveils-ls-c-series-scara-robots-with-faster-cycle-times-and-advanced-safety/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://primech.ai/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://primech.ai/contact-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://primech.ai/hytron/specifications/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/product/post-1532/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/product/post-369/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/product/post-4406/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/wp-content/uploads/2021/11/210930_ACSL-002_4-min-scaled.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/wp-content/uploads/2022/07/0606_acsl_raw51131-scaled.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://product.acsl.co.jp/wp-content/uploads/2026/06/PF4%E7%99%BD%E3%83%90%E3%83%83%E3%82%AF_2-scaled.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/legal-notice/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/trinity-pro/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/vector-ai/": {
+  "ok": null,
+  "codigo": null,
+  "detalle": "no respondió a tiempo",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/wp-content/uploads/2025/07/DSC09022_small-size-1.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://quantum-systems.com/wp-content/uploads/2025/08/Vector-AI-WASP.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/company/about": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/products/rbc/rb5-850": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/products/rbm/rbm-d400": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/products/rbq/rbq-10": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/en/products/rby/rb-y1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/wp-content/uploads/2026/03/RB-Y1-main.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/wp-content/uploads/2026/03/RBQ-10_main.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/wp-content/uploads/2026/04/RB5-850.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://rainbow-robotics.com/wp-content/uploads/2026/06/1-RBM-D400-v3-1024x1024.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://relayrobotics.com/_next/image?url=%2Fimages%2Fblog%2Frelay-announces-next-generation-of-delivery-robots-for-hospitals.webp&w=3840&q=75&dpl=dpl_16twd3XxNF88AAbn3cLtnKu3GPoL": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://relayrobotics.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://robo-team.com/": {
   "ok": true,
   "codigo": 200,
@@ -1062,6 +2880,102 @@
   "revisado": "2026-12-30"
  },
  "https://robotemi.wpenginepowered.com/wp-content/uploads/2018/09/temi3_Black_45Degree-320x430.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/assets/source/pageProductDALe/kv/Dal_e_key_00028.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/assets/source/pageProductMobEDNew/summary/mobed_pro_summary.webp?v=20261103": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/assets/source/pageProductXBleShoulder/kv.png?v=3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/en/unveiled-robots/service/dal-e.do": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.hyundai.com/en/unveiled-robots/wearable/xBleShoulder.do": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/about-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/products/mobile-robots/hd-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/products/mobile-robots/ld-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/products/mobile-robots/md-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/wp-content/uploads/2026/03/Omron-HD-1500-9488.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/wp-content/uploads/2026/03/Omron-MD-650-9158.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/wp-content/uploads/2026/10/LD-300-AMR-Front-View-Transparent-Background.png?w=577": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://robotics.omron.com/wp-content/uploads/LD-6090-Omron-web_optimized.png?w=577": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1098,6 +3012,108 @@
   "revisado": "2026-12-30"
  },
  "https://robotnik.eu/wp-content/uploads/2024/02/Featured-RB-WATCHER-230509-2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s-cdn.xpeng.com/commoncms/prod/2026-08-03/0bf1861efbe84acc91e040f42835dfb5.jpg?name=XPENG+IRON+humanoid+robots+walking&x-oss-process=image%2Fresize%2Cw_1920%2Fformat%2Cwebp%2Fquality%2CQ_80": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/file/237896/p_kira_b_50_brochure_a4_32s_en.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/file/238583/p_kira_cv-50_brochure_a4_en.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/file/273686/en-kira-b-200.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/image/selection/167986/d0/kira_cv_50.jpg#webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/image/selection/167988/d0/kira_b_50.jpg#webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://s1.kaercher-media.com/media/image/selection/194399/d0/kira-b-200.jpg#webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/contact-us-2/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/dex-ee_series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/dexterous-hand-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/wp-content/uploads/2022/04/Shadow-Robot-Co3721HR-copy-2-e1650536420490.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://shadowrobot.com/wp-content/uploads/2025/11/SHADOW-ROBOT-APRIL-245267-1-copia.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://site-static.ecovacs.com/upload/image/official_model/2026/05/11/084659_6624$_8_compressed1.jpeg?x-oss-process=image/format,webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://site-static.ecovacs.com/upload/image/product/2026/03/23/031017_6177$X12-OC_listingpage_01.jpg?x-oss-process=image/format,webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://solutions.lg.com/us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://solutions.lg.com/us/cloi-servebot/lg-ldltr30": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1145,6 +3161,150 @@
   "detalle": "certificado mal configurado; suele abrir en el navegador",
   "revisado": "2026-12-30"
  },
+ "https://support.dustyrobotics.com/hc/en-us/articles/52682349645851-FieldPrinter-Specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tech.panasonic.com/jp/robot/file/irex2023/1_hospi_trail.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://thehumanoid.ai/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://thehumanoid.ai/hmnd-01-alpha-bipedal/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://thehumanoid.ai/hmnd-01-alpha-wheeled/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/BTS-97-crop.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://thehumanoid.ai/wp-content/themes/SKLTech/src/assets/images/redisign/product/bipedal/Copy%20of%20Bipedal_Naked_Grey%201.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tmwebtest.blob.core.windows.net/triwebtest/images/a916aa81a40ce3cc/Product-TM12S_img.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tmwebtest.blob.core.windows.net/triwebtest/images/ee57f8fe02ce84f4/Product-TM5S_img.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tmwebtest.blob.core.windows.net/triwebtest/images/fb33c2babd46283a/Product-TM30S_img.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://twinny.ai/assets/img/full_targo_02.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://twinny.ai/en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://twinny.ai/en/product/nargo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://twinny.ai/en/product/nargow": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://twinny.ai/en/product/targo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tx-inc.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tx-inc.com/en/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://tx-inc.com/en/blog/2026/11/19/12836/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.aibo.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.aibo.com/feature/ai.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.aibo.com/images/intro-mv-pc-0.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.roborock.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.roborock.com/pages/roborock-saros-z70": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://us.roborock.com/products/roborock-saros-z70": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
  "https://uvd.blue-ocean-robotics.com/": {
   "ok": true,
   "codigo": 200,
@@ -1181,7 +3341,61 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://vinmotion.net/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://vinmotion.net/en/products/motion-2/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://vinmotion.net/images/products/motion2-stance.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://website-file.lejugym.com/images/8765f6379e4ea5a45566c7a1dccc44ee.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://website-file.lejugym.com/images/e06f281ce04b92335b32cb1ec0d3461e.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://wiki.xgorobot.com/kb/the-xgo-series-robot/models/duck": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://wingtra.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://wingtra.com/imprint/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://wingtra.com/ray/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://wingtra.com/wp-content/uploads/wingtraray-drone-flying-with-operator-quarry-1.jpg": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1217,6 +3431,192 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.aboutamazon.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.aboutamazon.com/news/operations/amazon-hercules-robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.aboutamazon.com/news/operations/amazon-unveils-titan-fulfillment-center-robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.acsl.co.jp/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.advancednavigation.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.advancednavigation.com/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.advancednavigation.com/robotics/micro-auv/hydrus/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.advancednavigation.com/wp-content/uploads/2024/09/hydrus-thumb-600x600-1.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/en/imprint/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/en/products/diana-7/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/en/products/thor-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/media/_processed_/3/6/csm_AgileRobots-AgileONE-Content-Pose-Front_66a5404261.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/media/_processed_/3/7/csm_AgileRobots_Agile-ONE-S_Frontpose-Freisteller_Web_fc68795ae7.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/media/_processed_/6/9/csm_DIA7_DRK_CLA_P14_IMG01_V02_32dd37e695.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agile-robots.com/media/files/New_website/Products/Thor_series/AgileRobots-ThorSeries-Thor20.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilityrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilityrobotics.com/privacy": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilityrobotics.com/solutions/digit-5": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/en/privacy-policy-imprint/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/en/product/agilox-ocf/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/en/product/agilox-odm/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/en/product/agilox-one/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/media/ocf-3.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/media/odm_hellgrauer-hintergrund.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.agilox.net/media/one-1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.agxeed.com/": {
   "ok": true,
   "codigo": 200,
@@ -1236,6 +3636,24 @@
   "revisado": "2026-12-30"
  },
  "https://www.agxeed.com/wp-content/uploads/2025/11/Specsheet-T2-5series.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.akara.ai/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.akara.ai/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.akara.ai/technology": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1415,6 +3833,138 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.angel-robotics.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.angel-robotics.com/en/products/angel-medi/m20": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.angel-robotics.com/en/products/angel-suit/h10": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.angel-robotics.com/images/products/angel-medi/m20/feature-size-model.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.angel-robotics.com/images/products/angel-suit/h10/feature-1-product.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/_next/image?url=%2Fanscer%2Fimages%2Far-500-hero-latest.png&w=1200&q=75&dpl=dpl_8QGmDKTSZRCGpBsptZ9AWDs2cxyi": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/_next/image?url=%2Fanscer%2Fimages%2Fpsr-2000-product-hero.png&w=1200&q=75&dpl=dpl_8QGmDKTSZRCGpBsptZ9AWDs2cxyi": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/products/ar/ar500": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.anscer.com/products/psr/psr2000": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.autostoresystem.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.autostoresystem.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.autostoresystem.com/hs-fs/hubfs/R5%20and%20R5+.jpg?width=1324&height=1077&name=R5%20and%20R5+.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.autostoresystem.com/hubfs/Red%20Line_Technical_Specs-1.pdf?hsLang=en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.autostoresystem.com/system/robot-r5": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/_next/image?url=https%3A%2F%2Fa.storyblok.com%2Ff%2F287159%2F12486x9611%2Fb4583a5961%2Fvtx-stock.png&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/_next/image?url=https%3A%2F%2Fa.storyblok.com%2Ff%2F287159%2F2880x1620%2F2bcb84ef7d%2F2_org-iso-shadow.webp&w=3840&q=90": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/drones": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.avular.com/robots": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.bearrobotics.ai/": {
   "ok": true,
   "codigo": 200,
@@ -1457,6 +4007,252 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.blueyerobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.blueyerobotics.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.blueyerobotics.com/rov/x3-ultra": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.blueyerobotics.com/rov/x7": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.booster.tech": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.booster.tech/booster-k1?target=en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.booster.tech/booster-t2?target=en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/products/auv-products-by-comparison/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/products/boxfish-auv/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/products/boxfish-rov/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/wp-content/uploads/2021/09/Boxfish-AUV-family.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.boxfishrobotics.com/wp-content/uploads/2021/09/Boxfish-ROV-family.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/product/brokk-70-plus/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/product/brokk-900/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/wp-content/uploads/2026/04/Brokk_B70_shadow.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.brokk.com/wp-content/uploads/2026/09/Brokk-900-shadow-cutout-992x820.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.builtrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.builtrobotics.com/contact/general": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.builtrobotics.com/solutions/solar-piling": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/en/about-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/autonomous-mobile-robots/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/myco-15-1300/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/nj-650-2-7/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/racer-5-0-80-cobot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/wp-content/uploads/2021/06/NJ650_2.7-a.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/wp-content/uploads/2021/07/01.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.comau.com/wp-content/uploads/2025/06/Header-Image-1920x606-Autonomous-Mobile-Robot-Family.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/company/outline": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/english/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/english/products/LowerLimb_medical.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/english/products/Lumbar_CareSupport.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/media/20445/lumber_bb04__featured.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.cyberdyne.jp/media/23620/hal-ml08.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dconstruct.ai/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dconstruct.ai/about": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dconstruct.ai/products/dasher": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.deeprobotics.cn/en": {
   "ok": true,
   "codigo": 200,
@@ -1481,7 +4277,121 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.delaval.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delaval.com/en-gb/farm-solutions/feeding/delaval-optiduo/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delaval.com/en-gb/farm-solutions/milking/delaval-vms-series/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delaval.com/globalassets/en-master/bettle/vms-emea/2025/kc-combined-delaval-vms-4ch-rgb.jpg?w=616&h=462": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delaval.com/globalassets/inriverresources/images/d/optiduo-keybenefit6.jpg?w=395&h=296": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delta-emea.com/D-Bot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.delta-emea.com/D-Bot/assets/MAR_main_intro_gradient.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.deltaww.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.deltaww.com/en-US/company/global-operations": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.denso-wave.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.denso-wave.com/en/about/outline/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.densorobotics.com/products/cobotta": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.densorobotics.com/products/collaborative/cobotta-pro/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.densorobotics.com/wp-content/uploads/2023/02/COBOTTA-PRO1300_gray_kageari_06-web2-e1684764893571.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.densorobotics.com/wp-content/uploads/2024/12/COBOTTA_frontview_no_gripper.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dfautomation.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dfautomation.com/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dfautomation.com/zalpha4-series-configurable-amr": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.diligentrobots.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.diligentrobots.com/blog/serve-robotics-to-acquire-diligent-robotics-expandingphysical-ai-platform-beyond-the-sidewalk": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1499,7 +4409,787 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.dji.com/flycart-30": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dji.com/flycart-30/specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com/about/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com/media/upload/2023/CRA/CR10A.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com/media/upload/2023/CRA/CR20A.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com/media/upload/2023/CRA/CR5A.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doog-inc.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/about/company/location/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/product-solutions/product/a-series/a0912/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/product-solutions/product/e-series/e0509/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2017/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/en/product-solutions/product/p-series/p3020/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/images/product/a0912-slide01.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/images/product/e0509-slide01.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/images/product/h2017-slide01.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.doosanrobotics.com/images/product/p3020-slide01.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dreametech.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dreametech.com/products/x50-ultra-robot-vacuum": {
+  "ok": null,
+  "codigo": 429,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://www.dustyrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ecovacs.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ecovacs.com/us/goat-robotic-lawn-mower": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ecovacs.com/us/shop/deebot-robotic-vacuum-cleaner/deebot-x12-omnicyclone": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com/ehang216s/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com/images/ehang216s/index/9-2.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com/images/tvt35.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ehang.com/vt35/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.elephantrobotics.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.elephantrobotics.com/en/contact-us-en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.elephantrobotics.com/en/mercury-x1-en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.eliterobots.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.eliterobots.com/cobots/cs630": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.eliterobots.com/cobots/cs66": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.eliterobots.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.espressif.com/en/products/socs/esp32-s3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.estun.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.estun.com/about-us/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.estun.com/uploads/20260109/117af155f41e3c0b1bec34f3aedb2ee5.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.estun.com/zxfzxl/347.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/legal-terms": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media-file/7642/exail-datasheet-iguana-e.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media-file/7658/exail-datasheet-r7.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media/10850/exail-produit-a6k_804x498.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media/10941/exail-drix-h-8-2024-gmr_1200x800.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media/7904/exail-produits-r7_5937x4474.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/media/8146/exail-header-unmanned-ground-vehicles_1200x630.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/product-range/unmanned-ground-vehicles": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/product/a6k-ultra-deep-autonomous-underwater-vehicles": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/product/drix-h8-medium-range-usv": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exail.com/product/r7-remotely-operated-vehicle": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exotec.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exotec.com/app/uploads/2022/09/Gray_Skypod_SoftShadow_3_Transparent.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exotec.com/legal-notice/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.exotec.com/system/automated-warehouse-robots/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fanuc.co.jp/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fanuc.co.jp/en/profile/outline.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fanuc.eu/eu-en/product/robot/crx-10ia": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fanuc.eu/eu-en/product/robot/m-2000ia2300": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fanuc.eu/eu-en/product/robot/m-20id25": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fbr.com.au/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fbr.com.au/about/about-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fbr.com.au/products/hadrian": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fbr.com.au/products/mantis": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fftai.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fftai.com/pdf/en/gr2.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.figure.ai/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.figure.ai/careers": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.figure.ai/figure": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.figure.ai/news/f-03-battery-development": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.flyability.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.flyability.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.flyability.com/elios-3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.flyability.com/hs-fs/hubfs/01-12-37-15.jpg?width=5000&height=3335&name=01-12-37-15.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/legal-notice/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/solutions/cobots/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/solutions/mobile-robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/wp-content/uploads/2026/07/Frame-212.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.fp-robotics.com/wp-content/uploads/2026/10/sample-1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.furhatrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.furhatrobotics.com/furhat-robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.furhatrobotics.com/privacy-policy": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com/_nuxt/g1-670w.BYUAn6RQ.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com/_nuxt/s1-900w.BSvgtlns.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com/g1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com/privacy": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.galbot.com/s1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.geekplus.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.geekplus.com/global-offices-contacts": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.geekplus.com/hubfs/front%20rs%20hyper.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.geekplus.com/solutions/tote-to-person/rs-hyper": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.genrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.genrobotics.com/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ghostrobotics.io/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ghostrobotics.io/vision-60": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.gotokepler.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.gotokepler.com/js/app.6503224d.js": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com/contact/global-locations": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com/robots/haiclimber": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com/robots/haipick-a42t": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com/sites/default/files/2026-03/haiclimber-robot_1000x800_1.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hairobotics.com/sites/default/files/styles/convert_to_webp/public/2022-09/haipick-a42t-warehouse-robots-back.jpg.webp?itok=XKsVADzl": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hd-hyundairobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hd-hyundairobotics.com/biz/hdc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hiwin.tw/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.hiwin.tw/about_hiwin.aspx": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.husqvarna.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.husqvarna.com/-/images/aprimo/husqvarna/robotic-mowers/photos/action/e/et/et-659710.jpg?v=86e1529b2f8f9fdf&format=JPG_LANDSCAPE_COVER_LG": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.husqvarna.com/uk/learn-and-discover/ceora/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-312v/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.husqvarna.com/uk/robotic-lawn-mowers/automower-430v-nera/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.igus.eu/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.igus.eu/automation/robot-types/cobot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.igus.eu/service/imprint": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/dw/image/v2/BFXP_PRD/on/demandware.static/-/Library-Sites-iRobotSharedLibrary/default/dw1338d8f8/North-America/Content-Asset-Images/PDP-Images/Combo/Z185020/Z185020_A_1.jpg?sw=1000&fmt=auto": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/dw/image/v2/BFXP_PRD/on/demandware.static/-/Library-Sites-iRobotSharedLibrary/default/dw4bac5d90/North-America/Content-Asset-Images/PDP-Images/Roomba/Q352020/Roomba_105_Vac_Combo_AE_Black_Photo_InSitu_iRobot_HassleFree_3000x3000.jpg?sw=1000&fmt=auto": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/en_US/legal/terms-and-conditions.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/en_US/roomba-105-vac-robot-plus-autoempty-dock/Q352020.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.irobot.com/en_US/roomba-max-875-combo-robot-plus-autowash-dock/Z185020.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kaercher.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kaercher.com/int/inside-kaercher/company/legal/imprint.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kaercher.com/int/professional/cleaning-robots.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kawadarobot.co.jp/": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1524,6 +5214,348 @@
   "revisado": "2026-12-30"
  },
  "https://www.keenon.com/en/product/XMAN-R1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.knightscope.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/corporate/overview/index.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/innovation/our-stories/autonomous-combine-harvester.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/innovation/our-stories/images/autonomous-combine-harvester/img_hero_slider_01.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/news/2026/20260806-001252.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kubota.com/news/2026/data/001252-1.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/-/media/kuka-corporate/images/products/mobility/kmr-iisy-mobile-cobot/kuka-kmr-iisy-mobile-cobot.jpg?rev=5a7824ca3d4743d688d471595472a703&w=767&hash=F431C8BCCFECAFC2D250451611FF4CBA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/-/media/kuka-corporate/images/products/robots/cta-images/kuka-lbr-iisy-cobot.png?rev=bf7dc90c46a64e398fd35f25b37adde3&w=767&hash=8EBEBB2CF8566A576042BC145369CDE6": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/en-de/imprint": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/topload-transport-robots": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iisy-cobot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lejurobot.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lejurobot.com/en/products/kuavo-my": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/legal/privacy/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/solutions/feeding/vector/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/solutions/latest-innovations/exos/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/solutions/manure/discovery-collector/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lely.com/solutions/milking/astronaut/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.limxdynamics.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.limxdynamics.com/en/products/oli": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.limxdynamics.com/en/products/oli/spec": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.limxdynamics.com/en/products/tron2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.limxdynamics.com/en/videos": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/about": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/api/component-asset/01-hero-10/7b2100d7c785bde10a9e-r3vac_hero.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/api/component-asset/01-hero-34/ddac460e150b2cc5658e-s3_hero_sunlit.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/api/component-asset/03-advantage-2/5ad9afc49e271cd066da-r3sp_supermarket.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/api/component-asset/05-fleet-coverage/3a85b7e394da9f60e3a3-r5_mall.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/robots/r3-scrub-pro": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/robots/r3-vac": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/robots/r5": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.lionsbot.com/robots/s3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magazino.eu/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magazino.eu/en/imprint/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magazino.eu/en/robot-soto-for-logistics-automation-injection-moulding/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magazino.eu/wp-content/uploads/2024/10/oliver_jung_magazino_wago_2024_0412-SOTO-klein-scaled-e1728553854951.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/en/dog-y": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/en/human": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/en/z1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/imgs/dog-y/dog-y1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/imgs/human/gen-p-new-en.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.magiclab.top/imgs/z1/menu/menu-z1-v2.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.medtronic.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.medtronic.com/content/dam/medtronic-wide/imagery/product/surgical-robotics/robotic-assisted-surgery/hugo-ras-system-components-group-navy-fam-hero.psd.thumb.3600.3600.png?impolicy=ogimage": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-robotics/robotic-systems/hugo-robotic-assisted-surgery-system.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.misorobotics.com/hubfs/flippy-Misso-img%20(1).png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.mitsubishielectric.com.au/wp-content/uploads/2023/08/MELFA-RV-5AS-D-Cobot-1024x768.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.mitsubishielectric.com/en/about/corporate-data/index.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.mitsubishielectric.com/fa/products/rbt/robot/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp25": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.motoman.com/getmedia/5b3364a1-00cb-4555-9e34-7f59c7d5f21a/GP25_500.jpg.aspx?width=500&height=500&ext=.jpg": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1595,6 +5627,36 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.nachi-fujikoshi.co.jp/dcms_media/image/prod_detail_robot_MZ07F_tab1_pict1_l.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7709E.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7710E.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nachi-fujikoshi.co.jp/eng/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nachi-fujikoshi.co.jp/eng/company/company.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.naio-technologies.com/": {
   "ok": true,
   "codigo": 200,
@@ -1619,6 +5681,30 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.nuwarobotics.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nuwarobotics.com/en/kebbi-3/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nuwarobotics.com/en/team/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.nuwarobotics.com/wp-content/uploads/2026/05/250922_NB3_CMF_Assembly.1995_修圖-1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/": {
   "ok": true,
   "codigo": 200,
@@ -1632,6 +5718,120 @@
   "revisado": "2026-12-30"
  },
  "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/locations/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/oceaneering-mobile-robotics-omr/compactmover-1200-forklift/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/rov-services/next-generation-subsea-vehicles/freedom-autonomous-underwater-vehicle/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/rov-services/rov-systems/momentum-electric-rov/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/wp-content/uploads/2024/03/CompactMover-FOL-U-1200-m.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.oceaneering.com/wp-content/uploads/2026/02/260205_Momentum_ROV_0000-1-copy.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/_next/image?url=https%3A%2F%2Fpublic-peppermint-services.s3.ap-south-1.amazonaws.com%2Fweb_public%2Fassets%2Fsd20-images%2Fsd20-gen3-v2-side-lh.webp&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/_next/image?url=https%3A%2F%2Fpublic-peppermint-services.s3.ap-south-1.amazonaws.com%2Fweb_public%2Fassets%2Fsd45-images%2Fsd45-side-lh.webp&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/products/sd20": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.peppermintrobotics.com/products/sd45": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/assets/level-up/beat-hats-chef.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/legal-notice/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/microduck/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/reachy-2/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.pollen-robotics.com/reachy-mini/": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1667,10 +5867,190 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.qinetiq.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.qinetiq.com/-/media/8ccf725867fb4f8295dde541d6938c8f.ashx?ver=5f340c19c0e044f2b8d9bbaf92c97c8c": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.qinetiq.com/en/terms-of-use": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.qinetiq.com/en/what-we-do/services-and-products/talon-medium-sized-tactical-robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.quicktron.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.quicktron.com/en_US/about-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.quicktron.com/en_US/products/c-series": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.quicktron.com/en_US/products/m-series": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.quicktron.com/storage/659/conversions/M100-md.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.rapyuta-robotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.rapyuta-robotics.com/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.rapyuta-robotics.com/solutions-pa-amr-high-capacity/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.rapyuta-robotics.com/solutions-pa-amr/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.raspberrypi.com/products/raspberry-pi-5/": {
   "ok": null,
   "codigo": 403,
   "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2026-12-30"
+ },
+ "https://www.relayrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ricerobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ricerobotics.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ricerobotics.com/delivery": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.ricerobotics.com/patrol": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/adam": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/hs-fs/hubfs/richtech/pages/why-media/adam-vgk-arena.jpg?width=2000&height=1333&name=adam-vgk-arena.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/hs-fs/hubfs/richtech/pages/why-media/scorpion-wine-pouring.jpg?width=1334&height=2000&name=scorpion-wine-pouring.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/hubfs/richtech/pages/71457295e3aeda22ab8fc1c73d358b4035449d6c-1350x1364.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/hubfs/richtech/pages/aeef4a893dbe4a9be7f4eb0933e4458ffd6b98d2-1820x920.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/resources/new-headquarters": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/solutions/dex": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/solutions/dust-e-mx": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/solutions/matradee-plus": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/solutions/scorpion": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.richtechrobotics.com/solutions/titan": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
   "revisado": "2026-12-30"
  },
  "https://www.robotemi.com/": {
@@ -1686,6 +6066,138 @@
   "revisado": "2026-12-30"
  },
  "https://www.robotemi.com/product/temi/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com/img/L7.CnEgyQii.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com/img/Q5.jhuTF58z.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com/js/index.CVAkSncd.js": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com/product/Q5": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotera.com/product/l7": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.robotis.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sagarobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sagarobotics.com/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sagarobotics.com/thorvald-platform": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.saildrone.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.saildrone.com/eu-en/media-room/press-releases/saildrone-voyager-usv-announcement": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.saildrone.com/platform/explorer": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.saildrone.com/platform/surveyor": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.saildrone.com/platform/voyager": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sanitation.genrobotics.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbandicoot.27b92sldgxk2m.webp&w=1920&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sanitation.genrobotics.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwhy-wilboar-lg.1gj-7jq5mqwjv.webp&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sanitation.genrobotics.com/bandicoot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sanitation.genrobotics.com/wilboar": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.serverobotics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.serverobotics.com/company": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.serverobotics.com/safety/index.html": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1722,6 +6234,270 @@
   "revisado": "2026-12-30"
  },
  "https://www.showrobotics.ai/moss/build/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.skydio.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.skydio.com/legal": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.skydio.com/r10": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.skydio.com/x10": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.skydio.com/x10/technical-specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/corp/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/product/cleaning/whiz-v/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/product/pepper/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/product/pepper/spec/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/set/data/product/biz3/img/new/spec-panel-1.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.softbankrobotics.com/jp/set/data/product/cleaning/images/v2/lineup/whiz-v.webp": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.sony.co.jp/corporate/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.stryker.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.stryker.com/content/dam/stryker/joint-replacement/systems/mako-system-overview/images/Mako%204%20Family%205_ALL%20GRAY.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.stryker.com/us/en/about/contact.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.swarmfarm.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.swarmfarm.com/_next/image?url=https%3A%2F%2Fuog2zju0ox49fsuh.public.blob.vercel-storage.com%2F43a0c452-377f-4c42-9e88-63cf00ab9315%2FSwarmBot.jpg&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.swarmfarm.com/solutions/swarmbot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.systemantics.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.systemantics.com/contact/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.systemantics.com/products/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/content/dam/tennant/tennantco/products/machines/scrubber%20walk-behinds/x2-rovr-scrub/images/x2-rovr-scrub-back-705x640.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/content/dam/tennant/tennantco/products/machines/vacuums/p1-vac/images/p1-vac-back-705x640.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/en_us/1/machines/robotics/product.p1-vac.autonomous-vacuum.2216378.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/en_us/1/machines/robotics/product.x2-rovr-scrub.autonomous-floor-scrubber.2215278.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tennantco.com/en_us/about-us/global-locations.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.terex.com/images/zenroboticsnewlibraries/default-album/heavy-picker-robot-sorting-mixed-inert.jpg?sfvrsn=727a86a6_3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.terex.com/images/zenroboticsnewlibraries/default-album/zenrobotics-waste-sorting-fast-picker.jpg?sfvrsn=9e12d30c_1": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.terex.com/zenrobotics": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.terex.com/zenrobotics/contact-us": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.terex.com/zenrobotics/robots/waste-sorting": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tm-robot.com/en/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tm-robot.com/en/company/about/techman-robot": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm12s": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm30s": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm5s": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tmsuk.co.jp/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tmsuk.co.jp/about/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tmsuk.co.jp/products/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tmsuk.co.jp/rodem": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.tmsuk.co.jp/wp-content/themes/tmsuk/images/rodem/rodem_img01a.png": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1811,6 +6587,36 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.wandercraft.eu/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.wandercraft.eu/atalante": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.wandercraft.eu/calvin": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.wandercraft.eu/eve": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.wandercraft.eu/mentions-legales": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.xa.com/en": {
   "ok": true,
   "codigo": 200,
@@ -1835,7 +6641,61 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.xpeng.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.xpeng.com/technology/ai_robot_iron": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yaskawa-global.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yaskawa-global.com/company/profile/data": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yaskawa.eu.com/Global%20Assets/Pictures/Products/Robotics/Robots/HC/HC20DT/12222/image-thumb__12222__content-swiper-contain/YASKAWA_RD_HC20DT_06042021-5.b412a924.png": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yaskawa.eu.com/products/robots/collaborative/productdetail/product/hc20dt_1702": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=06XMZyzkEnA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=07b3PGlVRX8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=0SkoNlXNP5Q": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1853,7 +6713,37 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=1WGHd92axqE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=1iM6oe4D66w": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=1wVIzW_rHE4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=2QAcz8IUh2A": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=2bUUkzk3qlQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=2lZmrEilpBg": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1865,7 +6755,67 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=3Z7nEx39Ctc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=3ezq-WJbPJw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=44WPYlAvIK0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=477VHElMCwM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=4a_l2U_fods": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=4fylYilNaYk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=4s7_ng-pSow": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=5GeCpveKJZM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=5vjf13h2f6o": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=6AEkC3A_K5Q": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=6Csk2HSid3s": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1883,6 +6833,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=6RIExTOxXkU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=6VB9bMymAao": {
   "ok": true,
   "codigo": 200,
@@ -1895,7 +6851,49 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=6kp3A_8v0Z8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=6nTcHpFmKbQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=6w-SdLYoL7c": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=7SvTdW4OLUQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=7jYCvi2D9wU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=7yx_iYsQPmA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=84A5HnABJZM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=87Q6hE4cKPM": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1913,13 +6911,127 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=AURiIz1Ciyw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=AVv6TqbNApA": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=AZUGbXOR9s0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Ak-Qj5mnzvE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=AqRquSReZHY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Az9vZfDcvVY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BFtVv0BZogA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BIBdZz80mq8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BJUp3h9JNXI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BR5lhgjDLos": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BRtGYnBNG7U": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Bm7XSlhXApo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=BmOmpcwQXQM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=CLPN-vGudu0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Cbf1M3o3tg0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=CdQnfga65W0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ChLg3fjImgg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=DByb6vNxwmI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=DX7DEf9s3Eg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=DeUAaQzj2a8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Dp0JxQzJ-NM": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1937,7 +7049,109 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=EQI_ri9dKFA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=EaRZLODHhng": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Eu5mYMavctM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=F02bTm_2FSo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=FLMHm_3vrFE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=FufuZaVTIc4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=G7uWAuLd5Po": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GD22w5JSeTg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GFHkj-D4TA0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GJxvemrghMs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GQ8Tjg_kRP8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GYYnf--bmBg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GeXsUEPiBoQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=GsdRvu-2nZ4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Gv-S362GtCI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=HH-DMs7FMDs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=HthVo0Fw3zk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=I1KdmuAtp9g": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1955,7 +7169,31 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=ITzu6nyV15k": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=ItuQkmvrtRA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Ix56HgLM4Kw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=IxwuZVBQj8E": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=IyC5BlppLHk": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1967,7 +7205,49 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=JEUwst7JK5M": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Jot4njVA-Lc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=K41ph99lO-Y": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=KHNXq2qHkes": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Khk0yjPDuVI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Kj9FDXKSK0g": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=KoyyV74R_18": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=LI_w-xzj4EE": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1979,7 +7259,49 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=LfVk2qFgPks": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=MPAJhn-SJoI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=MVLInf2hku4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=MoA4ogXMBgQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=MsCMdV5EhRU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=NQBXVcwpF1o": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=NanOJForilc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Ngbh3FX9dTQ": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -1991,13 +7313,85 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=NzGiecnMywI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=O1G4YogpU_s": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=OHk16zFDQ5w": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=OX84eairHbI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=OyA9XnW6BV4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=P1mCsFra3R4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=PC7Vuh00sfA": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=PGcEaE2oETY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Pb8MAqIbtfY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=PsBTzC7HgI8": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=QcN1mFSYXAI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=QdhFqemV_Yc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=QoS-40Xe75Q": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=QrqvDQoMnFo": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2015,6 +7409,18 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=SX_Si5gT3Ts": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Sid6d_QtLsA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=StxkOD-oAXY": {
   "ok": true,
   "codigo": 200,
@@ -2027,6 +7433,60 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=TWz6FTO7Ntw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UAXUBeOjlKo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UGrtHy_6X_w": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UR37T7KTiWo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UWKPnVgx72U": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UkZc3lIwfSM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=UzDR6-xUnuY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=VQJDIhIXMkM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=VqKwf0_4qlM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=W7vje3R4T5k": {
   "ok": true,
   "codigo": 200,
@@ -2034,6 +7494,12 @@
   "revisado": "2026-12-30"
  },
  "https://www.youtube.com/watch?v=WFiVUWgkwdc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=WocM5kZq8R0": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2057,7 +7523,49 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=Xa-jbNzeAGM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=Xq_-OTQgzf0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=YTkQHQ_zIE4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=YddS-aI097Q": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=Z9y8FXwqxbM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ZCShALqw2Iw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ZQmw6EdaddA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ZT23uBIHOtY": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2069,7 +7577,19 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=_IjTICm4zmk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=_aCEE9560jM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=_tIuqDJ_I0c": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2081,7 +7601,91 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=affS1NmsIwg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=be5sX_Y91co": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=bpYNkeVWe2k": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=cs8glq6-lto": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=d0reyvprZng": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=d4mfflIC-3A": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=dJpUTzaRFxk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=dLuVJibi2dw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=dWVMONSlNSU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=dvNc3bvn3hc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=eFRftVHCwUs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=eMIDJB3Pd-M": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=eOawHPJVOUE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ecG23gsElyA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=exX7gsj8QNo": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2099,7 +7703,73 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=f_IIIGoFlvE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=fjjI9lYj26Q": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=gWEDF6Mx5WA": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=gaUQFSg-ez4": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=gcDDg07naaE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ggQ6ovc0nEU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=gilezX2y_po": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=h0o5lPgm9Cs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=hDSXD_cB_Hc": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=hMNivNp5i3E": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=hSJducw172o": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=i6DyG80ivM0": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2111,7 +7781,43 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=iSUBUB1iP5Q": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=iaJN3AaVHJs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=j-uMnH_f7cU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=j4liz-A-rVo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=jSSLJ9ib064": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=kL4rOu8vOQg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=kOUtzGp95sM": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2123,13 +7829,79 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=lpXoJ_mT0m0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=m37eGBGcGQo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=m6laicFUK_I": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=m9Rm20lxMkI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=mAWgXGK0Pwo": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=mRtjlopUBsY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=mnlKJicrADY": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=n-G82LdoFac": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=n7PuiIWJGa0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=nGtymFArZRQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=njFccpQEzro": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=oyq9BOwK5XI": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=p6zm7ED9CuY": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2159,7 +7931,55 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=qEhrckxGWAk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=qSM9h7JRdBM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=qYkjpvsAqgM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=qdkbY1ReayE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=qfRnieKeQzM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=qhR5H2o3ybQ": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=rNPI5z6qfp0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=rsNmVAbqjhg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=sGmLHYTJJTo": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2171,7 +7991,43 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=tIrEk9TTBao": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=tVX7q9qGqh0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=tcea2SLCYmU": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=ti-P3bKMcXs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=tiiVYP3Kros": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=u0mq5U-u-04": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=uDQzIqJcg14": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2183,7 +8039,37 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.youtube.com/watch?v=upi6c9dmJpM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=vFWEBwIsIUM": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=vH1_AfeooAk": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=wZ-4sPqTP1g": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
  "https://www.youtube.com/watch?v=whCnsqJ44sw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=wlAWdRjV1ck": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
@@ -2196,6 +8082,96 @@
   "revisado": "2026-12-30"
  },
  "https://www.youtube.com/watch?v=xDfgMwiu604": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=xqgC1vBVGIE": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=xznaYPHn_2U": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=yIVBoI5oz4Y": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.youtube.com/watch?v=yekGh0Hw_iw": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yujinrobot.com/en": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yujinrobot.com/en/ams": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yunjichina.com.cn": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yunjichina.com.cn/contact": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yunjichina.com.cn/product/3": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.yunjichina.com.cn/upload/20261004/b8ab41d6e635a1e3ed113395e81b4572.jpg": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.zipline.com/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.zipline.com/_next/image?url=https%3A%2F%2Fa-us.storyblok.com%2Ff%2F1003963%2F1374x914%2F1f3712c322%2Fsound_p1.jpg&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.zipline.com/_next/image?url=https%3A%2F%2Fa-us.storyblok.com%2Ff%2F1003963%2F1856x1226%2F8c8d623b46%2Fp2-flying.png&w=3840&q=75": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.zipline.com/about": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2026-12-30"
+ },
+ "https://www.zipline.com/about/zipline-fact-sheet": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",

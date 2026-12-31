@@ -36,6 +36,7 @@ class Config:
     groq_modelo_guia: str
     github_token: str
     notebooklm_url: str
+    clave_actualizar: str = ""
 
 
 def cargar_config() -> Config:
@@ -45,4 +46,5 @@ def cargar_config() -> Config:
         groq_modelo_guia=_valor("GROQ_MODELO_GUIA", "openai/gpt-oss-20b"),
         github_token=_valor("GITHUB_TOKEN"),
         notebooklm_url=_valor("NOTEBOOKLM_URL"),
+        clave_actualizar=_valor("CLAVE_ACTUALIZAR"),
     )

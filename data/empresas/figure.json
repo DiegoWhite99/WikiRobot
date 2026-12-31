@@ -1,0 +1,103 @@
+{
+  "id": "figure",
+  "nombre": "Figure",
+  "web": "https://www.figure.ai/",
+  "resumen": "Fabrica robots humanoides de uso general para el trabajo y el hogar.",
+  "fuentes": {
+    "batt": {
+      "titulo": "F.03 Battery Development",
+      "url": "https://www.figure.ai/news/f-03-battery-development",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "careers": {
+      "titulo": "Careers | Figure",
+      "url": "https://www.figure.ai/careers",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "f03": {
+      "titulo": "Figure 03 | Figure",
+      "url": "https://www.figure.ai/figure",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "figure-03",
+      "nombre": "Figure 03",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de uso general que ahora se orienta también al hogar.",
+      "imagen": "https://images.ctfassets.net/qx5k8y1u9drj/6rREWE2DjWe7W3AFbZYSyH/21889f6a8f17464410b45c9ae12b718a/human-form-module-figure-3-image-v3.png?fm=webp&w=3840&q=70",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "La página dice que se le puede hablar, pedir o delegar, y que Figure entiende y actúa con su IA Helix.",
+        "fuente": "f03"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Trabajo en empresas; la página cita su avance en entornos laborales",
+          "fuente": "f03"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Tareas domésticas: es el uso que destaca la página",
+          "fuente": "f03"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "5'8\"",
+          "fuente": "f03"
+        },
+        {
+          "clave": "carga",
+          "valor": "20KG",
+          "fuente": "f03"
+        },
+        {
+          "clave": "peso",
+          "valor": "61KG",
+          "fuente": "f03"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5HR",
+          "fuente": "f03"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2M/S",
+          "fuente": "f03"
+        },
+        {
+          "clave": "bateria",
+          "valor": "2.3 kWh",
+          "fuente": "batt"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "2 kW fast charge",
+          "fuente": "batt",
+          "condicion": "potencia de carga rápida"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing Figure 03",
+          "url": "https://www.youtube.com/watch?v=Eu5mYMavctM",
+          "tipo": "demostracion",
+          "autor": "Figure",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.figure.ai/figure"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "careers",
+  "ciudad": "San Jose"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "elite-robots",
+ "nombre": "Elite Robots",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://www.eliterobots.com",
+ "resumen": "Empresa de Suzhou que hace brazos colaborativos.",
+ "fuentes": {
+  "cs66": {
+   "titulo": "CS66 (página oficial)",
+   "url": "https://www.eliterobots.com/cobots/cs66",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "cs630": {
+   "titulo": "CS630 (página oficial)",
+   "url": "https://www.eliterobots.com/cobots/cs630",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Contacto de Elite Robots",
+   "url": "https://www.eliterobots.com/contact",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "HQ & Manufacturing Site"
+  }
+ },
+ "robots": [
+  {
+   "id": "elite-cs66",
+   "nombre": "Elite CS66",
+   "tipo": "Brazo",
+   "resumen": "Brazo colaborativo para tareas ligeras y medias.",
+   "url": "https://www.eliterobots.com/cobots/cs66",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa con consola o guiando el brazo a mano.",
+    "fuente": "cs66"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Coger y empaquetar al final de la línea.",
+     "fuente": "cs66"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "carga",
+     "valor": "6kg",
+     "fuente": "cs66"
+    },
+    {
+     "clave": "alcance",
+     "valor": "914mm",
+     "condicion": "Radio de trabajo; otro texto de la misma página dice 924 mm",
+     "fuente": "cs66"
+    },
+    {
+     "clave": "peso",
+     "valor": "20 kg",
+     "fuente": "cs66"
+    },
+    {
+     "clave": "repetibilidad",
+     "valor": "±0.03mm",
+     "fuente": "cs66"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "2.8 m/s",
+     "condicion": "Típica en la punta",
+     "fuente": "cs66"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Elite Robots CS Series in Action: Multi-Scenario Automation",
+     "url": "https://www.youtube.com/watch?v=m9Rm20lxMkI",
+     "tipo": "demostracion",
+     "autor": "ELITE ROBOTS",
+     "oficial": true
+    }
+   ]
+  },
+  {
+   "id": "elite-cs630",
+   "nombre": "Elite CS630",
+   "tipo": "Brazo",
+   "resumen": "Brazo colaborativo para cargas de hasta 30 kg.",
+   "url": "https://www.eliterobots.com/cobots/cs630",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa con consola.",
+    "fuente": "cs630"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Manejo de cargas pesadas en taller.",
+     "fuente": "cs630"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "carga",
+     "valor": "30 kg",
+     "fuente": "cs630"
+    },
+    {
+     "clave": "alcance",
+     "valor": "1300 mm",
+     "condicion": "Radio de trabajo",
+     "fuente": "cs630"
+    },
+    {
+     "clave": "repetibilidad",
+     "valor": "±0.05 mm",
+     "fuente": "cs630"
+    },
+    {
+     "clave": "gdl",
+     "valor": "6",
+     "fuente": "cs630"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "2 m/s",
+     "condicion": "En la punta",
+     "fuente": "cs630"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP68",
+     "condicion": "Opcional",
+     "fuente": "cs630"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

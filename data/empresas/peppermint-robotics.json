@@ -1,0 +1,142 @@
+{
+  "id": "peppermint-robotics",
+  "nombre": "Peppermint Robotics",
+  "pais": "IN",
+  "ciudad": "Pune",
+  "pais_fuente": "contact",
+  "web": "https://www.peppermintrobotics.com/",
+  "resumen": "Fregadoras autónomas de suelos.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Peppermint Robotics · empresa y sede",
+      "url": "https://www.peppermintrobotics.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sd45": {
+      "titulo": "Peppermint Robotics · SD45",
+      "url": "https://www.peppermintrobotics.com/products/sd45",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sd20": {
+      "titulo": "Peppermint Robotics · SD20",
+      "url": "https://www.peppermintrobotics.com/products/sd20",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "peppermint-sd45",
+      "nombre": "SD45",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma para grandes superficies.",
+      "url": "https://www.peppermintrobotics.com/products/sd45",
+      "imagen": "https://www.peppermintrobotics.com/_next/image?url=https%3A%2F%2Fpublic-peppermint-services.s3.ap-south-1.amazonaws.com%2Fweb_public%2Fassets%2Fsd45-images%2Fsd45-side-lh.webp&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con LiDAR y mapa.",
+        "fuente": "sd45"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de suelos",
+          "fuente": "sd45"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "600mm",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "depositos",
+          "valor": "45L limpia / 55L sucia",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "~6.5hrs",
+          "condicion": "Fregando",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "23,250 sq ft/hr",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "peso",
+          "valor": "300 kg",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "LiDAR + SLAM",
+          "fuente": "sd45"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6; funciona sin conexión",
+          "fuente": "sd45"
+        }
+      ]
+    },
+    {
+      "id": "peppermint-sd20",
+      "nombre": "SD20",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma compacta para pasillos estrechos.",
+      "url": "https://www.peppermintrobotics.com/products/sd20",
+      "imagen": "https://www.peppermintrobotics.com/_next/image?url=https%3A%2F%2Fpublic-peppermint-services.s3.ap-south-1.amazonaws.com%2Fweb_public%2Fassets%2Fsd20-images%2Fsd20-gen3-v2-side-lh.webp&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola con LiDAR y mapa.",
+        "fuente": "sd20"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de suelos",
+          "fuente": "sd20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "435mm",
+          "fuente": "sd20"
+        },
+        {
+          "clave": "depositos",
+          "valor": "20L limpia / 28L sucia",
+          "fuente": "sd20"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "~2hrs",
+          "condicion": "Fregando",
+          "fuente": "sd20"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "11,797 sq ft/hr",
+          "fuente": "sd20"
+        },
+        {
+          "clave": "peso",
+          "valor": "135 kg",
+          "fuente": "sd20"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6; funciona sin conexión",
+          "fuente": "sd20"
+        }
+      ]
+    }
+  ]
+}

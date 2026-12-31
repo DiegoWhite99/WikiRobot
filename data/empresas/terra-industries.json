@@ -1,0 +1,233 @@
+{
+ "id": "terra-industries",
+ "nombre": "Terra Industries",
+ "pais": "NG",
+ "ciudad": "Abuja",
+ "pais_fuente": "contact",
+ "web": "https://www.terraindustries.co",
+ "resumen": "Empresa con sede en Abuja que fabrica drones y vehículos terrestres para vigilar infraestructuras. También tiene oficinas en Acra y Londres.",
+ "fuentes": {
+  "contact": {
+   "titulo": "Terra Industries · página oficial",
+   "url": "https://www.terraindustries.co/contact",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "archer": {
+   "titulo": "Terra Industries · página oficial",
+   "url": "https://www.terraindustries.co/archer",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "duma": {
+   "titulo": "Terra Industries · página oficial",
+   "url": "https://www.terraindustries.co/duma",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "iroko": {
+   "titulo": "Terra Industries · página oficial",
+   "url": "https://www.terraindustries.co/iroko",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  }
+ },
+ "robots": [
+  {
+   "id": "terra-archer-x",
+   "nombre": "Archer X",
+   "familia": "Archer",
+   "tipo": "Dron",
+   "resumen": "Avión no tripulado de despegue vertical y larga autonomía para vigilar zonas extensas.",
+   "url": "https://www.terraindustries.co/archer",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "La página describe vigilancia supervisada por operadores; no detalla decisiones propias.",
+    "fuente": "archer"
+   },
+   "entornos": [
+    {
+     "id": "seguridad",
+     "uso": "Vigilancia de zonas extensas.",
+     "fuente": "archer"
+    },
+    {
+     "id": "inspeccion",
+     "uso": "Revisión de líneas eléctricas, tuberías e instalaciones remotas.",
+     "fuente": "archer"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "distancia",
+     "valor": "1,000 km",
+     "condicion": "Máxima",
+     "fuente": "archer"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "110 km/h",
+     "condicion": "Máxima",
+     "fuente": "archer"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "15 hours",
+     "fuente": "archer"
+    },
+    {
+     "clave": "carga",
+     "valor": "20 kg",
+     "fuente": "archer"
+    },
+    {
+     "clave": "peso",
+     "valor": "60 kg",
+     "condicion": "Máximo al despegue",
+     "fuente": "archer"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IPX4",
+     "fuente": "archer"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "−20 °C to +60 °C",
+     "fuente": "archer"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "terra-duma-isr",
+   "nombre": "Duma ISR",
+   "familia": "Duma",
+   "tipo": "Terrestre táctico",
+   "resumen": "Vehículo eléctrico sobre orugas para observar y trabajar en terreno con menos exposición de personas.",
+   "url": "https://www.terraindustries.co/duma",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Tiene modos autónomos por puntos de paso, seguimiento y regreso a la base.",
+    "fuente": "duma"
+   },
+   "entornos": [
+    {
+     "id": "defensa",
+     "uso": "Reconocimiento y trabajos en terreno de riesgo.",
+     "fuente": "duma"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "velocidad",
+     "valor": "55 km/h",
+     "condicion": "Máxima",
+     "fuente": "duma"
+    },
+    {
+     "clave": "distancia",
+     "valor": "150 km",
+     "condicion": "Alcance; control hasta 10 km",
+     "fuente": "duma"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "15 hours",
+     "condicion": "Máximo",
+     "fuente": "duma"
+    },
+    {
+     "clave": "carga",
+     "valor": "600 kg",
+     "fuente": "duma"
+    },
+    {
+     "clave": "peso",
+     "valor": "450 kg",
+     "condicion": "Con barreminas",
+     "fuente": "duma"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP67",
+     "fuente": "duma"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "−20°C to +55°C",
+     "fuente": "duma"
+    },
+    {
+     "clave": "sensores",
+     "valor": "4K UHD PTZ, 30×",
+     "condicion": "Cámara con zoom óptico y visión térmica integrada",
+     "fuente": "duma"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "terra-iroko",
+   "nombre": "Iroko",
+   "tipo": "Dron",
+   "resumen": "Dron ligero de despliegue rápido para inspeccionar, hacer mapas y seguir una situación desde el aire.",
+   "url": "https://www.terraindustries.co/iroko",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "La página describe el uso por operadores; no detalla decisiones propias.",
+    "fuente": "iroko"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Inspección y mapas aéreos.",
+     "fuente": "iroko"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "autonomia",
+     "valor": "50 min",
+     "condicion": "Máxima",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "distancia",
+     "valor": "20 km",
+     "condicion": "Con línea de vista",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "35 km/h",
+     "condicion": "Máxima",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "carga",
+     "valor": "1.5 kg",
+     "condicion": "Máxima",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "peso",
+     "valor": "8 kg",
+     "condicion": "Máximo al despegue",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP65",
+     "fuente": "iroko"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "−10°C to +55°C",
+     "fuente": "iroko"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

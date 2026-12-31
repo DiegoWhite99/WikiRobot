@@ -1,0 +1,101 @@
+{
+  "id": "dusty",
+  "nombre": "Dusty Robotics",
+  "web": "https://www.dustyrobotics.com/",
+  "resumen": "Fabrica un robot que imprime los planos en el suelo de la obra.",
+  "fuentes": {
+    "specs": {
+      "titulo": "FieldPrinter Specs – Dusty Robotics",
+      "url": "https://support.dustyrobotics.com/hc/en-us/articles/52682349645851-FieldPrinter-Specs",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "fieldprinter-2",
+      "nombre": "FieldPrinter 2",
+      "tipo": "Construcción",
+      "resumen": "Robot pequeño que marca en el suelo la distribución de la obra a partir del plano digital.",
+      "imagen": "https://framerusercontent.com/images/3IkXW72crD0M957ivhPoA17E2Y.png?width=1067&height=1600",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Imprime el plano en el suelo por sí solo a partir del modelo digital.",
+        "fuente": "specs"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Replanteo en obras de construcción",
+          "fuente": "specs"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "333 x 254 x 211 mm",
+          "fuente": "specs"
+        },
+        {
+          "clave": "peso",
+          "valor": "10.4 kg",
+          "fuente": "specs",
+          "condicion": "con batería"
+        },
+        {
+          "clave": "precision",
+          "valor": "±1.6 mm",
+          "fuente": "specs"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.75 m/s",
+          "fuente": "specs",
+          "condicion": "máxima al imprimir"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP51",
+          "fuente": "specs",
+          "condicion": "equivalente"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2-3 hours",
+          "fuente": "specs",
+          "condicion": "por batería"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "fuente": "specs",
+          "condicion": "aproximado"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-15°C to 43°C",
+          "fuente": "specs",
+          "condicion": "con estación AT500"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5.8°",
+          "fuente": "specs"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Dusty Robotics jobsite testimonial with Southland Industries & Prime Electric",
+          "url": "https://www.youtube.com/watch?v=Khk0yjPDuVI",
+          "tipo": "terreno",
+          "autor": "Dusty Robotics",
+          "oficial": true,
+          "lugar": "Obra de Southland y Prime Electric"
+        }
+      ],
+      "url": "https://support.dustyrobotics.com/hc/en-us/articles/52682349645851-FieldPrinter-Specs"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "specs"
+}

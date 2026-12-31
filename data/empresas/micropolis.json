@@ -1,0 +1,243 @@
+{
+ "id": "micropolis",
+ "nombre": "Micropolis Robotics",
+ "pais": "AE",
+ "ciudad": "Dubái",
+ "pais_fuente": "contact",
+ "web": "https://micropolis.ai",
+ "resumen": "Empresa de Dubái que fabrica vehículos eléctricos autónomos para patrulla y transporte.",
+ "fuentes": {
+  "contact": {
+   "titulo": "Micropolis Robotics · página oficial",
+   "url": "https://micropolis.ai/contact",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "m1urban": {
+   "titulo": "Micropolis Robotics · página oficial",
+   "url": "https://micropolis.ai/products/m1-urban",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "m2urban": {
+   "titulo": "Micropolis Robotics · página oficial",
+   "url": "https://micropolis.ai/products/m2-urban",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "logx": {
+   "titulo": "Micropolis Robotics · página oficial",
+   "url": "https://micropolis.ai/products/logx-max",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  }
+ },
+ "robots": [
+  {
+   "id": "micropolis-m1-urban",
+   "nombre": "M1 Urban",
+   "tipo": "Vigilancia",
+   "resumen": "Vehículo autónomo de patrulla para urbanizaciones y zonas controladas, con cámaras alrededor y compartimento para dron.",
+   "url": "https://micropolis.ai/products/m1-urban",
+   "imagen": "https://micropolis.ai/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhero-m1-urban-drone-1.webp%3Fprefix%3Dmedia%262026-09-15T01%253A21%253A35.818Z&w=3840&q=100&dpl=dpl_DuGmitwsbFehkkQexPCPdXm7j8xd",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "El fabricante indica autonomía de nivel 4 en comunidades y zonas cerradas, con detección de obstáculos en 360 grados.",
+    "fuente": "m1urban"
+   },
+   "entornos": [
+    {
+     "id": "seguridad",
+     "uso": "Patrulla de urbanizaciones y zonas cerradas.",
+     "fuente": "m1urban"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "L 3620 MM, W 2010 MM, H 1520 MM",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "peso",
+     "valor": "1800 KG",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "120 KM/H",
+     "condicion": "Máxima, limitada por software",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "14h",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "6 h",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "carga",
+     "valor": "500 KG",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "20 °",
+     "condicion": "Máxima",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-10 ~ 70 C",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "sensores",
+     "valor": "8x Intelligent vision sensor",
+     "fuente": "m1urban"
+    },
+    {
+     "clave": "conectividad",
+     "valor": "4G/5G, WIFI, RADIO",
+     "fuente": "m1urban"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "micropolis-m2-urban",
+   "nombre": "M2 Urban",
+   "tipo": "Vigilancia",
+   "resumen": "Vehículo autónomo de patrulla más pequeño, para espacios públicos e instalaciones controladas.",
+   "url": "https://micropolis.ai/products/m2-urban",
+   "imagen": "https://micropolis.ai/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhero-m2-urban.webp%3Fprefix%3Dmedia%262026-08-17T00%253A29%253A33.469Z&w=3840&q=100&dpl=dpl_DuGmitwsbFehkkQexPCPdXm7j8xd",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "El fabricante indica autonomía de nivel 4 en comunidades y zonas cerradas, con detección de obstáculos en 360 grados.",
+    "fuente": "m2urban"
+   },
+   "entornos": [
+    {
+     "id": "seguridad",
+     "uso": "Patrulla de espacios públicos e instalaciones.",
+     "fuente": "m2urban"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "L 2010 MM, W 1420 MM, H 1153 MM",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "peso",
+     "valor": "453 KG",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "25 KM/H",
+     "condicion": "Máxima, limitada por software",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "10h",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "2.9 h",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "carga",
+     "valor": "350 KG",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "25 °",
+     "condicion": "Máxima",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-10 ~ 70 C",
+     "fuente": "m2urban"
+    },
+    {
+     "clave": "sensores",
+     "valor": "6x Intelligent vision sensor",
+     "fuente": "m2urban"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "micropolis-logx-max",
+   "nombre": "LogX Max",
+   "tipo": "Móvil autónomo (AMR)",
+   "resumen": "Plataforma eléctrica autónoma para mover mercancía, equipos y piezas de gran peso.",
+   "url": "https://micropolis.ai/products/logx-max",
+   "imagen": "https://micropolis.ai/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhero-logx-max.webp%3Fprefix%3Dmedia%262026-08-17T00%253A29%253A34.880Z&w=3840&q=100&dpl=dpl_DuGmitwsbFehkkQexPCPdXm7j8xd",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "El fabricante indica autonomía de nivel 4 y detección de obstáculos en 360 grados.",
+    "fuente": "logx"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Transporte de carga, equipos y suministros.",
+     "fuente": "logx"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "L 4400 MM, W 2350 MM, H 1068 MM",
+     "fuente": "logx"
+    },
+    {
+     "clave": "peso",
+     "valor": "2.4 TON",
+     "fuente": "logx"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "80 KM/H",
+     "condicion": "Máxima",
+     "fuente": "logx"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "10h",
+     "fuente": "logx"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "1.5 h",
+     "condicion": "Carga rápida",
+     "fuente": "logx"
+    },
+    {
+     "clave": "carga",
+     "valor": "5 TON",
+     "condicion": "Máxima",
+     "fuente": "logx"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-10 ~ 70 C",
+     "fuente": "logx"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

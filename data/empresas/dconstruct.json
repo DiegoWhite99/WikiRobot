@@ -1,0 +1,71 @@
+{
+  "id": "dconstruct",
+  "nombre": "dConstruct Robotics",
+  "pais": "SG",
+  "pais_fuente": "about",
+  "web": "https://www.dconstruct.ai/",
+  "resumen": "Robots autónomos y captura 3D de edificios.",
+  "fuentes": {
+    "about": {
+      "titulo": "dConstruct Robotics · empresa y sede",
+      "url": "https://www.dconstruct.ai/about",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dasher": {
+      "titulo": "dConstruct Robotics · d.ASH-ER",
+      "url": "https://www.dconstruct.ai/products/dasher",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "dconstruct-dash-er",
+      "nombre": "d.ASH-ER",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot de reparto, vigilancia e inspección en interiores y exteriores.",
+      "url": "https://www.dconstruct.ai/products/dasher",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recorre solo rutas en un mapa previo.",
+        "fuente": "dasher"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección y captura 3D",
+          "fuente": "dasher"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia",
+          "fuente": "dasher"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "fuente": "dasher"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1m/s",
+          "condicion": "Máximo",
+          "fuente": "dasher"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "6-8h",
+          "fuente": "dasher"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR y cámaras de 360°",
+          "fuente": "dasher"
+        }
+      ]
+    }
+  ]
+}

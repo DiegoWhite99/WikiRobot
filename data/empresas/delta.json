@@ -1,0 +1,108 @@
+{
+  "id": "delta",
+  "nombre": "Delta Electronics",
+  "pais": "TW",
+  "ciudad": "Taipéi",
+  "pais_fuente": "historia",
+  "web": "https://www.deltaww.com/",
+  "resumen": "Automatización industrial, brazos colaborativos y robots móviles.",
+  "fuentes": {
+    "historia": {
+      "titulo": "Delta Electronics · empresa y sede",
+      "url": "https://www.deltaww.com/en-US/company/global-operations",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dbot2": {
+      "titulo": "Delta Electronics · D-Bot",
+      "url": "https://www.delta-emea.com/D-Bot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "delta-d-bot",
+      "nombre": "D-Bot",
+      "tipo": "Brazo",
+      "resumen": "Serie de brazos colaborativos de seis ejes, de 6 a 30 kg.",
+      "url": "https://www.delta-emea.com/D-Bot/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "dbot2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Automatización industrial",
+          "fuente": "dbot2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "6 kg to 30 kg",
+          "condicion": "Según el modelo",
+          "fuente": "dbot2"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.02 mm",
+          "condicion": "Mejor valor de la serie",
+          "fuente": "dbot2"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP66",
+          "condicion": "Modelos seleccionados",
+          "fuente": "dbot2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "dbot2"
+        }
+      ]
+    },
+    {
+      "id": "delta-d-bot-mar",
+      "nombre": "D-Bot MAR",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 500 kg.",
+      "url": "https://www.delta-emea.com/D-Bot/",
+      "imagen": "https://www.delta-emea.com/D-Bot/assets/MAR_main_intro_gradient.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula solo y detecta obstáculos a su alrededor.",
+        "fuente": "dbot2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno",
+          "fuente": "dbot2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "500 kg",
+          "condicion": "Máximo",
+          "fuente": "dbot2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "Máximo",
+          "fuente": "dbot2"
+        },
+        {
+          "clave": "precision",
+          "valor": "±5 mm",
+          "fuente": "dbot2"
+        }
+      ]
+    }
+  ]
+}

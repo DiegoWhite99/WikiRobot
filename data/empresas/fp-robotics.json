@@ -1,0 +1,124 @@
+{
+  "id": "fp-robotics",
+  "nombre": "F&P Robotics",
+  "pais": "CH",
+  "ciudad": "Glattbrugg",
+  "pais_fuente": "legal",
+  "web": "https://www.fp-robotics.com/",
+  "resumen": "Robots asistenciales y cobots.",
+  "fuentes": {
+    "cobots": {
+      "titulo": "Cobots · página oficial",
+      "url": "https://www.fp-robotics.com/solutions/cobots/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "legal": {
+      "titulo": "F&P Robotics · aviso legal",
+      "url": "https://www.fp-robotics.com/legal-notice/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "movil": {
+      "titulo": "Lio y Sola · página oficial",
+      "url": "https://www.fp-robotics.com/solutions/mobile-robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "fp-robotics-sola",
+      "nombre": "Sola",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot móvil con brazo para laboratorios y hospitales.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Percibe, razona y planifica sus propias tareas.",
+        "fuente": "movil"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Flujos de trabajo de laboratorio en el Hospital Universitario de Basilea",
+          "fuente": "movil"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "navegacion",
+          "valor": "Navegación autónoma con evasión de obstáculos",
+          "fuente": "movil"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.fp-robotics.com/wp-content/uploads/2026/10/sample-1.png",
+      "url": "https://www.fp-robotics.com/solutions/mobile-robot/"
+    },
+    {
+      "id": "fp-robotics-lio",
+      "nombre": "Lio",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot asistencial con brazo y voz.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa por voz con integración de ChatGPT.",
+        "fuente": "movil"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Entregas internas y recepción en clínicas",
+          "fuente": "movil"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "audio",
+          "valor": "Control por voz",
+          "fuente": "movil"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.fp-robotics.com/solutions/mobile-robot/"
+    },
+    {
+      "id": "fp-robotics-ax6",
+      "nombre": "AX6",
+      "tipo": "Brazo",
+      "resumen": "Cobot ligero de seis ejes.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta tareas programadas.",
+        "fuente": "cobots"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, manipulación e inspección",
+          "fuente": "cobots"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "cobots"
+        },
+        {
+          "clave": "alcance",
+          "valor": "900 mm",
+          "fuente": "cobots"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.03 mm",
+          "fuente": "cobots"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.fp-robotics.com/wp-content/uploads/2026/07/Frame-212.png",
+      "url": "https://www.fp-robotics.com/solutions/cobots/"
+    }
+  ]
+}

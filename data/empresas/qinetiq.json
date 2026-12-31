@@ -1,0 +1,103 @@
+{
+  "id": "qinetiq",
+  "nombre": "QinetiQ",
+  "pais": "GB",
+  "ciudad": "Farnborough",
+  "pais_fuente": "terminos",
+  "web": "https://www.qinetiq.com/",
+  "resumen": "Robots terrestres para defensa y emergencias.",
+  "fuentes": {
+    "home": {
+      "titulo": "TALON · página oficial",
+      "url": "https://www.qinetiq.com/en/what-we-do/services-and-products/talon-medium-sized-tactical-robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pdftalon": {
+      "titulo": "TALON 5 · ficha técnica",
+      "url": "https://www.qinetiq.com/-/media/8ccf725867fb4f8295dde541d6938c8f.ashx?ver=5f340c19c0e044f2b8d9bbaf92c97c8c",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "terminos": {
+      "titulo": "QinetiQ · condiciones de uso",
+      "url": "https://www.qinetiq.com/en/terms-of-use",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "qinetiq-talon",
+      "nombre": "TALON",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot de orugas para neutralizar explosivos.",
+      "nota": "Las medidas son de la ficha del TALON 5.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador a distancia.",
+        "fuente": "home"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Explosivos, reconocimiento y riesgo NRBQ",
+          "fuente": "home"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Policía y emergencias",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "34.5” (87 cm) × 22.75” (58 cm) × 33” (83 cm)",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "peso",
+          "valor": "81 kg",
+          "condicion": "Con baterías",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3-4 hours",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45 degree",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "100 kg",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "carga",
+          "valor": "68 kg",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "alcance",
+          "valor": "157 cm",
+          "condicion": "Horizontal",
+          "fuente": "pdftalon"
+        },
+        {
+          "clave": "distancia",
+          "valor": "800 m",
+          "condicion": "Alcance del enlace",
+          "fuente": "pdftalon"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.qinetiq.com/en/what-we-do/services-and-products/talon-medium-sized-tactical-robot"
+    }
+  ]
+}

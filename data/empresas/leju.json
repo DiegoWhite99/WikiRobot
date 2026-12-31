@@ -1,0 +1,100 @@
+{
+  "id": "leju",
+  "nombre": "Leju Robot",
+  "web": "https://www.lejurobot.com",
+  "resumen": "Empresa de Shenzhen que hace los humanoides KUAVO y robots para enseñar.",
+  "fuentes": {
+    "kuavo": {
+      "titulo": "KUAVO 4Pro (página oficial)",
+      "url": "https://www.lejurobot.com/en/products/kuavo-my",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kuavospec": {
+      "titulo": "Tabla de parámetros del KUAVO 4Pro (imagen oficial)",
+      "url": "https://website-file.lejugym.com/images/e06f281ce04b92335b32cb1ec0d3461e.jpg",
+      "tipo": "imagen",
+      "consultado": "2026-12-30",
+      "nota": "KUAVO 4Pro 基本参数"
+    },
+    "sede": {
+      "titulo": "Leju Robot: sede",
+      "url": "https://www.lejurobot.com/en/about-us/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "kuavo-4pro",
+      "nombre": "KUAVO 4Pro",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para guiar visitas, investigar y trabajar en industria.",
+      "url": "https://www.lejurobot.com/en/products/kuavo-my",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Responde preguntas con un modelo de lenguaje y guía a los visitantes.",
+        "fuente": "kuavo"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Guía y explica en salas de exposición y tiendas.",
+          "fuente": "kuavo"
+        },
+        {
+          "id": "educacion",
+          "uso": "Tutor personal y sistema de preguntas y respuestas.",
+          "fuente": "kuavo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1.66m",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "peso",
+          "valor": "约55kg",
+          "condicion": "Aproximado",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5km/h",
+          "condicion": "Máxima, corriendo",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "gdl",
+          "valor": "22/30/40",
+          "condicion": "Según la configuración",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "manos",
+          "valor": "6自由度",
+          "condicion": "Mano con 6 grados de libertad y 10 articulaciones móviles",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "bateria",
+          "valor": "60V",
+          "fuente": "kuavospec"
+        },
+        {
+          "clave": "audio",
+          "valor": "6MIC",
+          "condicion": "Seis micrófonos",
+          "fuente": "kuavospec"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://website-file.lejugym.com/images/8765f6379e4ea5a45566c7a1dccc44ee.jpg"
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Shenzhen"
+}

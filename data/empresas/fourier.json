@@ -1,0 +1,124 @@
+{
+  "id": "fourier",
+  "nombre": "Fourier",
+  "web": "https://www.fftai.com",
+  "resumen": "Hace los humanoides GRx para investigación, recepción e industria.",
+  "fuentes": {
+    "gr2pdf": {
+      "titulo": "GR-2 (folleto oficial en PDF)",
+      "url": "https://www.fftai.com/pdf/en/gr2.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30",
+      "nota": "academic research, reception services, manufacturing"
+    },
+    "sede": {
+      "titulo": "Fourier: sede",
+      "url": "https://www.thewirechina.com/wp-content/uploads/2025/09/Whos-Who-in-Chinas-Robotics-Industry.pdf",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "fourier-gr2",
+      "nombre": "Fourier GR-2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de tamaño real con manos de 12 grados de libertad.",
+      "url": "https://www.fftai.com/pdf/en/gr2.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Admite control remoto en tiempo real y voz; el folleto no describe trabajo autónomo.",
+        "fuente": "gr2pdf"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación académica.",
+          "fuente": "gr2pdf"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Servicio de recepción.",
+          "fuente": "gr2pdf"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1750 mm x 552 mm x 275 mm",
+          "condicion": "Alto, ancho y fondo",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "peso",
+          "valor": "63 kg",
+          "condicion": "Aproximado",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "gdl",
+          "valor": "53",
+          "condicion": "Número máximo de motores, con manos de 12 grados",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "manos",
+          "valor": "12-DoF",
+          "condicion": "Mano avanzada con sensores de tacto",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg",
+          "condicion": "Por mano, aproximada",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 km/h",
+          "condicion": "Máxima",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "436 N.m",
+          "condicion": "Cadera",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 h",
+          "condicion": "Media, aproximada",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 h",
+          "condicion": "Aproximado",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "bateria",
+          "valor": "950 Wh",
+          "condicion": "Aproximada",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "tops",
+          "valor": "275 Tops",
+          "condicion": "Módulo opcional",
+          "fuente": "gr2pdf"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminium Alloy + Engineering Plastic",
+          "fuente": "gr2pdf"
+        }
+      ],
+      "videos": []
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Shanghái"
+}

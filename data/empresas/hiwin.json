@@ -1,0 +1,211 @@
+{
+  "id": "hiwin",
+  "nombre": "HIWIN",
+  "pais": "TW",
+  "ciudad": "Taichung",
+  "pais_fuente": "about",
+  "web": "https://www.hiwin.tw/",
+  "resumen": "Robots industriales y componentes de movimiento.",
+  "fuentes": {
+    "about": {
+      "titulo": "HIWIN · empresa y sede",
+      "url": "https://www.hiwin.tw/about_hiwin.aspx",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ra605": {
+      "titulo": "HIWIN · RA605-GC",
+      "url": "https://hiwin.com/products/robots/ra605-gc/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ra610": {
+      "titulo": "HIWIN · RA610-GC",
+      "url": "https://hiwin.com/products/robots/ra610-gc/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rs410": {
+      "titulo": "HIWIN · RS410",
+      "url": "https://hiwin.com/products/robots/rs410/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "hiwin-ra605-gc",
+      "nombre": "RA605-GC",
+      "tipo": "Brazo",
+      "resumen": "Robot articulado de seis ejes para piezas ligeras.",
+      "url": "https://hiwin.com/products/robots/ra605-gc/",
+      "imagen": "https://hiwin.com/wp-content/uploads/2026/08/robots-ra605-909-gc.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "ra605"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación",
+          "fuente": "ra605"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "condicion": "Nominal",
+          "fuente": "ra605"
+        },
+        {
+          "clave": "carga",
+          "valor": "7 kg",
+          "condicion": "Máximo",
+          "fuente": "ra605"
+        },
+        {
+          "clave": "alcance",
+          "valor": "710–909 mm",
+          "condicion": "Según el modelo",
+          "fuente": "ra605"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.02–0.03 mm",
+          "condicion": "Según el modelo",
+          "fuente": "ra605"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "ra605"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "ra605"
+        }
+      ]
+    },
+    {
+      "id": "hiwin-ra610-gc",
+      "nombre": "RA610-GC",
+      "tipo": "Brazo",
+      "resumen": "Robot articulado de seis ejes para cargas medias.",
+      "url": "https://hiwin.com/products/robots/ra610-gc/",
+      "imagen": "https://hiwin.com/wp-content/uploads/2026/08/robots-ra610-1151-gc.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "ra610"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación y carga de máquinas",
+          "fuente": "ra610"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "7–30 kg",
+          "condicion": "Según el modelo",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1151–1869 mm",
+          "condicion": "Según el modelo",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05–0.06 mm",
+          "condicion": "Según el modelo",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "peso",
+          "valor": "136–152 kg",
+          "condicion": "Según el modelo",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "condicion": "Muñeca",
+          "fuente": "ra610"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "ra610"
+        }
+      ]
+    },
+    {
+      "id": "hiwin-rs410",
+      "nombre": "RS410",
+      "tipo": "Brazo",
+      "resumen": "Robot SCARA de cuatro ejes para montaje rápido.",
+      "url": "https://hiwin.com/products/robots/rs410/",
+      "imagen": "https://hiwin.com/wp-content/uploads/2026/08/hiwin-rs410.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "rs410"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación rápida",
+          "fuente": "rs410"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "condicion": "Nominal",
+          "fuente": "rs410"
+        },
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "condicion": "Máximo",
+          "fuente": "rs410"
+        },
+        {
+          "clave": "alcance",
+          "valor": "600–800 mm",
+          "condicion": "Según el modelo",
+          "fuente": "rs410"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.02–0.025 mm",
+          "condicion": "Según el modelo",
+          "fuente": "rs410"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "rs410"
+        },
+        {
+          "clave": "gdl",
+          "valor": "4",
+          "fuente": "rs410"
+        }
+      ]
+    }
+  ]
+}

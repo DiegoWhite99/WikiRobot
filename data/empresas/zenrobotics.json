@@ -1,0 +1,69 @@
+{
+  "id": "zenrobotics",
+  "nombre": "ZenRobotics",
+  "pais": "FI",
+  "ciudad": "Vantaa",
+  "pais_fuente": "contacto",
+  "web": "https://www.terex.com/zenrobotics",
+  "resumen": "Robots con IA para clasificar residuos.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "ZenRobotics · contacto",
+      "url": "https://www.terex.com/zenrobotics/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robots": {
+      "titulo": "Robots · página oficial",
+      "url": "https://www.terex.com/zenrobotics/robots/waste-sorting",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "zenrobotics-heavy-picker",
+      "nombre": "Heavy Picker",
+      "tipo": "Brazo",
+      "resumen": "Robot para clasificar residuos voluminosos.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Reconoce los residuos con IA y decide de forma autónoma.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Clasificación de residuos",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [],
+      "videos": [],
+      "imagen": "https://www.terex.com/images/zenroboticsnewlibraries/default-album/heavy-picker-robot-sorting-mixed-inert.jpg?sfvrsn=727a86a6_3",
+      "url": "https://www.terex.com/zenrobotics/robots/waste-sorting"
+    },
+    {
+      "id": "zenrobotics-fast-picker",
+      "nombre": "Fast Picker",
+      "tipo": "Brazo",
+      "resumen": "Robot rápido para residuos ligeros.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Reconoce los residuos con IA y decide de forma autónoma.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Clasificación de residuos",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [],
+      "videos": [],
+      "imagen": "https://www.terex.com/images/zenroboticsnewlibraries/default-album/zenrobotics-waste-sorting-fast-picker.jpg?sfvrsn=9e12d30c_1",
+      "url": "https://www.terex.com/zenrobotics/robots/waste-sorting"
+    }
+  ]
+}

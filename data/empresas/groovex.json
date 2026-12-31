@@ -1,0 +1,89 @@
+{
+  "id": "groovex",
+  "nombre": "GROOVE X",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "corp",
+  "web": "https://groove-x.com/",
+  "resumen": "Fabricante del robot de compañía LOVOT.",
+  "fuentes": {
+    "corp": {
+      "titulo": "GROOVE X",
+      "url": "https://groove-x.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tech3": {
+      "titulo": "TECHNOLOGY | LOVOT",
+      "url": "https://lovot.life/en/technology/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "lovot-3",
+      "nombre": "LOVOT 3.0",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot de compañía cálido al tacto que aprende y responde a las caricias.",
+      "url": "https://lovot.life/en/technology/",
+      "imagen": "https://lovot.life/_nuxt/hero_01.C3qRAO1K.webp",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Percibe con cámara y sensores, decide sus movimientos en tiempo real con aprendizaje automático y vuelve solo a su base",
+        "fuente": "tech3"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Compañía en casa y en el trabajo",
+          "fuente": "tech3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "280 x 430 x 260 mm",
+          "condicion": "En brazos",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "peso",
+          "valor": "4.6kg",
+          "condicion": "Aproximado",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "gdl",
+          "valor": "11 degrees of freedom",
+          "condicion": "Incluye 2 de las ruedas",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "tops",
+          "valor": "100 TOPS",
+          "condicion": "Hasta",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "30–45 minutes",
+          "condicion": "Aproximado",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "15–30 minutes",
+          "condicion": "Aproximado",
+          "fuente": "tech3"
+        },
+        {
+          "clave": "bateria",
+          "valor": "LFP (52Wh)",
+          "fuente": "tech3"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

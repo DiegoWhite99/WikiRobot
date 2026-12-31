@@ -56,6 +56,9 @@ class Biblioteca:
         self.specs = t("SELECT * FROM specs ORDER BY id")
         self.empresas = t("SELECT e.*, p.nombre pais_nombre, p.bandera FROM empresas e LEFT JOIN paises p ON p.codigo=e.pais "
                           "ORDER BY e.nombre COLLATE NOCASE")
+        self.directorio = t("SELECT d.*, p.nombre pais_nombre FROM directorio d JOIN paises p ON p.codigo=d.pais ORDER BY d.nombre COLLATE NOCASE")
+        self.directorio["_busca"] = [normal(f"{f['nombre']} {f['productos'] or ''} {f['categoria']} {f['pais_nombre']} {f['ciudad'] or ''}")
+                                     for _, f in self.directorio.iterrows()]
         self.proyecto_placas = t("SELECT pp.*, p.nombre FROM proyecto_placas pp JOIN placas p ON p.id=pp.placa")
         self.empresas["pais_nombre"] = self.empresas["pais_nombre"].fillna(SIN_PAIS)
         self.empresas["bandera"] = self.empresas["bandera"].fillna("🏳️")
@@ -106,6 +109,13 @@ class Biblioteca:
         for palabra in normal(texto).split():
             ok &= serie.str.contains(palabra, regex=False)
         return ok
+
+    def filtrar_directorio(self, texto: str = "", paises=None, categorias=None) -> pd.DataFrame:
+        d = self.directorio
+        d = d[self._contiene(d["_busca"], texto)]
+        if paises:
+            d = d[d["pais_nombre"].isin(paises)]
+        return d[d["categoria"].isin(categorias)] if categorias else d
 
     def filtrar(self, texto: str = "", entornos=None, tipos=None, empresas=None, paises=None, niveles=None, nivel_min: int = 0,
                 carga_min: float = 0, autonomia_min: float = 0, solo_terreno: bool = False) -> Resultado:

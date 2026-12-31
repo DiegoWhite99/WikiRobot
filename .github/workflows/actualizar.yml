@@ -1,4 +1,4 @@
-# Cada lunes revisa las páginas de los fabricantes y los repositorios open source, y propone los cambios en un
+# Cada día revisa las páginas de los fabricantes y los repositorios open source, y propone los cambios en un
 # Pull Request. Nada se publica sin que alguien lo revise y lo acepte.
 #
 # Configuración (una vez, en Settings del repositorio):
@@ -8,7 +8,7 @@ name: Actualizar datos
 
 on:
   schedule:
-    - cron: "17 11 * * 1"   # lunes 11:17 UTC (6:17 en Colombia)
+    - cron: "17 11 * * *"   # todos los días 11:17 UTC (6:17 en Colombia)
   workflow_dispatch:
 
 permissions:

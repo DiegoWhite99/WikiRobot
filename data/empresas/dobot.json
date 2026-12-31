@@ -1,0 +1,171 @@
+{
+ "id": "dobot",
+ "nombre": "Dobot",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://www.dobot-robots.com",
+ "resumen": "Empresa de Shenzhen que hace brazos colaborativos, robots educativos y humanoides.",
+ "fuentes": {
+  "cra": {
+   "titulo": "Serie CRA (página oficial)",
+   "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Contacto de Dobot",
+   "url": "https://www.dobot-robots.com/about/contact-us",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "SHENZHEN DOBOT CORP LTD"
+  }
+ },
+ "robots": [
+  {
+   "id": "dobot-cr20a",
+   "nombre": "Dobot CR20A",
+   "tipo": "Brazo",
+   "resumen": "Brazo colaborativo para cargas pesadas y paletizado.",
+   "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa con bloques o código y con una consola.",
+    "fuente": "cra"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Paletizado, con programas ya preparados.",
+     "fuente": "cra"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "73 kg",
+     "fuente": "cra"
+    },
+    {
+     "clave": "carga",
+     "valor": "20 kg",
+     "condicion": "Máxima",
+     "fuente": "cra"
+    },
+    {
+     "clave": "alcance",
+     "valor": "1700mm",
+     "condicion": "Radio de trabajo",
+     "fuente": "cra"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "5.5 m/s",
+     "condicion": "Máxima, en línea recta",
+     "fuente": "cra"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "🍷 Automating Palletizing for the Wine Industry with DOBOT CR20A",
+     "url": "https://www.youtube.com/watch?v=GD22w5JSeTg",
+     "tipo": "demostracion",
+     "autor": "Dobot Robotics",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://www.dobot-robots.com/media/upload/2023/CRA/CR20A.png"
+  },
+  {
+   "id": "dobot-cr10a",
+   "nombre": "Dobot CR10A",
+   "tipo": "Brazo",
+   "resumen": "Brazo colaborativo de carga media.",
+   "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa con bloques o código y con una consola.",
+    "fuente": "cra"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Paletizado, con programas ya preparados.",
+     "fuente": "cra"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "40 kg",
+     "fuente": "cra"
+    },
+    {
+     "clave": "carga",
+     "valor": "10 kg",
+     "condicion": "Máxima",
+     "fuente": "cra"
+    },
+    {
+     "clave": "alcance",
+     "valor": "1300mm",
+     "condicion": "Radio de trabajo",
+     "fuente": "cra"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "5 m/s",
+     "condicion": "Máxima, en línea recta",
+     "fuente": "cra"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.dobot-robots.com/media/upload/2023/CRA/CR10A.png"
+  },
+  {
+   "id": "dobot-cr5a",
+   "nombre": "Dobot CR5A",
+   "tipo": "Brazo",
+   "resumen": "Brazo colaborativo ligero.",
+   "url": "https://www.dobot-robots.com/products/cra-series/dobot-cra-series.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa con bloques o código y con una consola.",
+    "fuente": "cra"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Paletizado, con programas ya preparados.",
+     "fuente": "cra"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "25 kg",
+     "fuente": "cra"
+    },
+    {
+     "clave": "carga",
+     "valor": "5 kg",
+     "condicion": "Máxima",
+     "fuente": "cra"
+    },
+    {
+     "clave": "alcance",
+     "valor": "900mm",
+     "condicion": "Radio de trabajo",
+     "fuente": "cra"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "4 m/s",
+     "condicion": "Máxima, en línea recta",
+     "fuente": "cra"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.dobot-robots.com/media/upload/2023/CRA/CR5A.png"
+  }
+ ]
+}

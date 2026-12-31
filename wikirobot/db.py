@@ -12,6 +12,8 @@ CREATE TABLE paises(codigo TEXT PRIMARY KEY, nombre TEXT NOT NULL, bandera TEXT,
 CREATE TABLE entornos(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, icono TEXT, descripcion TEXT, orden INTEGER);
 CREATE TABLE empresas(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, pais TEXT REFERENCES paises(codigo), ciudad TEXT,
   pais_fuente TEXT REFERENCES fuentes(id), web TEXT NOT NULL, resumen TEXT, contacto TEXT);
+CREATE TABLE directorio(id INTEGER PRIMARY KEY, nombre TEXT NOT NULL, pais TEXT NOT NULL REFERENCES paises(codigo), ciudad TEXT,
+  web TEXT NOT NULL, categoria TEXT NOT NULL, productos TEXT, fuente TEXT NOT NULL);
 CREATE TABLE fuentes(id TEXT PRIMARY KEY, titulo TEXT NOT NULL, url TEXT, tipo TEXT NOT NULL, consultado TEXT NOT NULL, nota TEXT);
 CREATE TABLE robots(id TEXT PRIMARY KEY, empresa TEXT NOT NULL REFERENCES empresas(id), nombre TEXT NOT NULL, familia TEXT,
   tipo TEXT NOT NULL, resumen TEXT NOT NULL, url TEXT NOT NULL, imagen TEXT, nota TEXT,

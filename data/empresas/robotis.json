@@ -1,0 +1,236 @@
+{
+  "id": "robotis",
+  "nombre": "ROBOTIS",
+  "pais": "KR",
+  "ciudad": "Seúl",
+  "pais_fuente": "contact",
+  "web": "https://www.robotis.com/",
+  "resumen": "Humanoides, manipuladores de investigación y actuadores.",
+  "fuentes": {
+    "contact": {
+      "titulo": "ROBOTIS · empresa y sede",
+      "url": "https://ai.robotis.com/contact.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "aiwspec": {
+      "titulo": "ROBOTIS · AI Worker, especificaciones",
+      "url": "https://ai.robotis.com/ai_worker/hardware_ai_worker.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sapiens": {
+      "titulo": "ROBOTIS · AI Sapiens K0",
+      "url": "https://ai.robotis.com/ai_sapiens/introduction_ai_sapiens.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "omy": {
+      "titulo": "ROBOTIS · OMY",
+      "url": "https://ai.robotis.com/omy/introduction_omy.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "robotis-ai-worker-sg2",
+      "nombre": "AI Worker FFW-SG2",
+      "tipo": "Manipulador móvil",
+      "resumen": "Semihumanoide de dos brazos sobre base móvil, para aprender tareas por imitación.",
+      "url": "https://ai.robotis.com/ai_worker/hardware_ai_worker.html",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se teleopera para grabar demostraciones y ejecuta los modelos que entrena el usuario.",
+        "fuente": "aiwspec"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en aprendizaje por imitación",
+          "fuente": "aiwspec"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "604x602x1,623 (mm)",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "peso",
+          "valor": "90 kg (198 lb)",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "gdl",
+          "valor": "25",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3.0 kg",
+          "condicion": "Un brazo, nominal",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "5.0 kg",
+          "condicion": "Un brazo, pico",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "alcance",
+          "valor": "641 mm",
+          "condicion": "Hasta la muñeca",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "bateria",
+          "valor": "25V, 80Ah (2,040Wh)",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 ~ 40℃",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "sensores",
+          "valor": "RGBD Camera x 3, LiDAR x 2, IMU",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson AGX Orin 32GB",
+          "fuente": "aiwspec"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, Python, C++",
+          "fuente": "aiwspec"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Demostración de AI Worker",
+          "url": "https://www.youtube.com/watch?v=DX7DEf9s3Eg",
+          "tipo": "demostracion",
+          "autor": "로보티V  l  ROBOTV  l  ROBOTIS  l  로보티브이  l  로보티즈",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "robotis-ai-sapiens-k0",
+      "nombre": "AI Sapiens K0",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide bípedo de 1,3 m para investigación.",
+      "url": "https://ai.robotis.com/ai_sapiens/introduction_ai_sapiens.html",
+      "imagen": "https://ai.robotis.com/ai_sapiens/k0_no_background.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Plataforma de desarrollo que ejecuta movimientos programados o entrenados por el usuario.",
+        "fuente": "sapiens"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en humanoides",
+          "fuente": "sapiens"
+        }
+      ],
+      "nota": "El fabricante avisa de que las especificaciones pueden cambiar.",
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1.3 m (1300 mm)",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "peso",
+          "valor": "34 kg",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "gdl",
+          "valor": "23",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg",
+          "condicion": "Máximo",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "bateria",
+          "valor": "46.8 V, 9000 mAh",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "computo",
+          "valor": "Jetson Orin NX 16GB",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "tops",
+          "valor": "100 Sparse INT8 TOPS / 50 Dense INT8 TOPS",
+          "condicion": "Máximo",
+          "fuente": "sapiens"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 5, Bluetooth 5.0",
+          "fuente": "sapiens"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AI Sapiens",
+          "url": "https://www.youtube.com/watch?v=eFRftVHCwUs",
+          "tipo": "demostracion",
+          "autor": "ROBOTIS",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "robotis-omy",
+      "nombre": "OMY",
+      "tipo": "Brazo",
+      "resumen": "Brazo de seis ejes para investigación en inteligencia artificial.",
+      "url": "https://ai.robotis.com/omy/introduction_omy.html",
+      "imagen": "https://ai.robotis.com/overview/omy_product.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Aprende tareas a partir de demostraciones grabadas por el usuario.",
+        "fuente": "omy"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y laboratorios",
+          "fuente": "omy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "omy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "omy"
+        }
+      ]
+    }
+  ]
+}

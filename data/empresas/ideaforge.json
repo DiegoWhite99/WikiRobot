@@ -1,0 +1,60 @@
+{
+  "id": "ideaforge",
+  "nombre": "ideaForge",
+  "web": "https://ideaforgetech.com/",
+  "resumen": "Drones de vigilancia y cartografía.",
+  "fuentes": {
+    "netra": {
+      "titulo": "ideaForge · NETRA V4+",
+      "url": "https://ideaforgetech.com/brochures/NETRA_V4.pdf",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "ideaforge-netra-v4-plus",
+      "nombre": "NETRA V4+",
+      "tipo": "Dron",
+      "resumen": "Cuadricóptero para vigilancia, cartografía e inspección.",
+      "url": "https://ideaforgetech.com/brochures/NETRA_V4.pdf",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela rutas por puntos definidos por el usuario.",
+        "fuente": "netra"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia aérea",
+          "fuente": "netra"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "10 km",
+          "condicion": "Alcance con línea de visión",
+          "fuente": "netra"
+        },
+        {
+          "clave": "peso",
+          "valor": "6 kg",
+          "condicion": "Máximo al despegue",
+          "fuente": "netra"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "60 minutes",
+          "condicion": "Superior a este valor",
+          "fuente": "netra"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "netra"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "dji-enterprise",
+ "nombre": "DJI Enterprise",
+ "pais": "CN",
+ "pais_fuente": "company",
+ "web": "https://enterprise.dji.com",
+ "resumen": "División de DJI para drones profesionales de inspección, rescate, mapas y carga.",
+ "fuentes": {
+  "m400": {
+   "titulo": "Matrice 400 (ficha técnica oficial)",
+   "url": "https://enterprise.dji.com/matrice-400/specs",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "m400web": {
+   "titulo": "Matrice 400 (página oficial)",
+   "url": "https://enterprise.dji.com/matrice-400",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "dock3": {
+   "titulo": "Dock 3 (ficha técnica oficial)",
+   "url": "https://enterprise.dji.com/dock-3/specs",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "dock3web": {
+   "titulo": "Dock 3 (página oficial)",
+   "url": "https://enterprise.dji.com/dock-3",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "m4": {
+   "titulo": "Matrice 4 (ficha técnica oficial)",
+   "url": "https://enterprise.dji.com/matrice-4-series/specs",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "m4web": {
+   "titulo": "Matrice 4 (página oficial)",
+   "url": "https://enterprise.dji.com/matrice-4-series",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "fc30": {
+   "titulo": "FlyCart 30 (ficha técnica oficial)",
+   "url": "https://www.dji.com/flycart-30/specs",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "fc30web": {
+   "titulo": "FlyCart 30 (página oficial)",
+   "url": "https://www.dji.com/flycart-30",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "company": {
+   "titulo": "Sobre DJI",
+   "url": "https://www.dji.com/company",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "Headquartered in Shenzhen"
+  }
+ },
+ "robots": [
+  {
+   "id": "dji-matrice-400",
+   "nombre": "DJI Matrice 400",
+   "tipo": "Dron",
+   "resumen": "Dron grande para inspección, emergencias y mapas.",
+   "url": "https://enterprise.dji.com/matrice-400",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Detecta obstáculos y tiene funciones automáticas de vuelo.",
+    "fuente": "m400web"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Inspección eléctrica y mapas.",
+     "fuente": "m400web"
+    },
+    {
+     "id": "seguridad",
+     "uso": "Respuesta a emergencias.",
+     "fuente": "m400web"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "9740±40 g",
+     "condicion": "Con baterías y hélices",
+     "fuente": "m400"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "980×760×480 mm",
+     "condicion": "Desplegado, con tren de aterrizaje",
+     "fuente": "m400"
+    },
+    {
+     "clave": "dimensiones_plegado",
+     "valor": "490×490×480 mm",
+     "fuente": "m400"
+    },
+    {
+     "clave": "carga",
+     "valor": "6 kg",
+     "condicion": "Máxima, a nivel del mar",
+     "fuente": "m400"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "25 m/s",
+     "condicion": "Máxima, sin viento",
+     "fuente": "m400"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "59 minutes",
+     "condicion": "Máxima, sin viento y con cámara H30T",
+     "fuente": "m400"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-20° to 50° C",
+     "fuente": "m400"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP55",
+     "fuente": "m400"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "DJI Matrice 400 Drone Inspection: 162 Offshore Wind Turbine Blades Each Year",
+     "url": "https://www.youtube.com/watch?v=6AEkC3A_K5Q",
+     "tipo": "demostracion",
+     "autor": "DJI Enterprise",
+     "oficial": true
+    }
+   ]
+  },
+  {
+   "id": "dji-dock-3",
+   "nombre": "DJI Dock 3",
+   "tipo": "Dron",
+   "resumen": "Estación que guarda, carga y lanza un dron a distancia.",
+   "url": "https://enterprise.dji.com/dock-3",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Permite operar el dron a distancia las 24 horas.",
+    "fuente": "dock3web"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Vuelos remotos a cualquier hora, también desde un vehículo.",
+     "fuente": "dock3web"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "55 kg",
+     "condicion": "Estación sin el dron",
+     "fuente": "dock3"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "640×745×770 mm",
+     "condicion": "Estación cerrada",
+     "fuente": "dock3"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP56",
+     "condicion": "Estación",
+     "fuente": "dock3"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-30° to 50° C",
+     "condicion": "Estación",
+     "fuente": "dock3"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "27 minutes",
+     "condicion": "Dron, del 15 al 95 %",
+     "fuente": "dock3"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Tracking Bridge Repairs by Drone in the Philippines: DJI Dock 3 Case Study",
+     "url": "https://www.youtube.com/watch?v=DByb6vNxwmI",
+     "tipo": "terreno",
+     "lugar": "Puente en reparación, Filipinas",
+     "autor": "DJI Enterprise",
+     "oficial": true
+    }
+   ]
+  },
+  {
+   "id": "dji-matrice-4",
+   "nombre": "DJI Matrice 4",
+   "tipo": "Dron",
+   "resumen": "Dron compacto con varios sensores para empresas.",
+   "url": "https://enterprise.dji.com/matrice-4-series",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Tiene detección inteligente de objetos y medición.",
+    "fuente": "m4web"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Detección y medición con varios sensores.",
+     "fuente": "m4web"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "1219 g",
+     "condicion": "Con batería y hélices",
+     "fuente": "m4"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "307.0×387.5×149.5 mm",
+     "condicion": "Desplegado, sin hélices",
+     "fuente": "m4"
+    },
+    {
+     "clave": "dimensiones_plegado",
+     "valor": "260.6×113.7×138.4 mm",
+     "fuente": "m4"
+    },
+    {
+     "clave": "carga",
+     "valor": "200 g",
+     "condicion": "Máxima",
+     "fuente": "m4"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "21 m/s",
+     "condicion": "Máxima, sin viento",
+     "fuente": "m4"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "49 min",
+     "condicion": "Máxima, sin viento",
+     "fuente": "m4"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "id": "dji-flycart-30",
+   "nombre": "DJI FlyCart 30",
+   "tipo": "Dron",
+   "resumen": "Dron de carga para llevar mercancía por aire.",
+   "url": "https://www.dji.com/flycart-30",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "La ficha describe carga y vuelo, no decisiones propias.",
+    "fuente": "fc30"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Transporta mercancía por aire, en caja o con cable.",
+     "fuente": "fc30web"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "65 kg",
+     "condicion": "Con dos baterías",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "carga",
+     "valor": "30 kg",
+     "condicion": "Con dos baterías; 40 kg con una",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "distancia",
+     "valor": "16 km",
+     "condicion": "Con 30 kg y dos baterías",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "18 mins",
+     "condicion": "En vuelo fijo, con 30 kg y dos baterías",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "2800x3085x947 mm",
+     "condicion": "Brazos y hélices desplegados",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-20° to 45° C",
+     "fuente": "fc30"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP55",
+     "fuente": "fc30"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

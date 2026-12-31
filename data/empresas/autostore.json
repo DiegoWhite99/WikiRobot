@@ -1,0 +1,81 @@
+{
+  "id": "autostore",
+  "nombre": "AutoStore",
+  "pais": "NO",
+  "ciudad": "Nedre Vats",
+  "pais_fuente": "contacto",
+  "web": "https://www.autostoresystem.com/",
+  "resumen": "Almacén en cubo con robots sobre una rejilla.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "AutoStore · contacto",
+      "url": "https://www.autostoresystem.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pdfred": {
+      "titulo": "Red Line · ficha técnica",
+      "url": "https://www.autostoresystem.com/hubfs/Red%20Line_Technical_Specs-1.pdf?hsLang=en",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "r5": {
+      "titulo": "R5 y R5+ · página oficial",
+      "url": "https://www.autostoresystem.com/system/robot-r5",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "autostore-r5",
+      "nombre": "R5",
+      "tipo": "Almacén automatizado",
+      "resumen": "Robot que saca y mueve cajas sobre la rejilla.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Busca y entrega cajas de forma autónoma.",
+        "fuente": "r5"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación de pedidos",
+          "fuente": "r5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "151 kg",
+          "condicion": "Versión SDG",
+          "fuente": "pdfred"
+        },
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "condicion": "Dentro de la caja",
+          "fuente": "pdfred"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3.1 m/s",
+          "fuente": "pdfred"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "+1 °C to +35 °C",
+          "fuente": "pdfred"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 20",
+          "fuente": "pdfred"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.autostoresystem.com/hs-fs/hubfs/R5%20and%20R5+.jpg?width=1324&height=1077&name=R5%20and%20R5+.jpg",
+      "url": "https://www.autostoresystem.com/system/robot-r5"
+    }
+  ]
+}

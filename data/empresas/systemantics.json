@@ -1,0 +1,108 @@
+{
+  "id": "systemantics",
+  "nombre": "Systemantics",
+  "pais": "IN",
+  "ciudad": "Bangalore",
+  "pais_fuente": "contact",
+  "web": "https://www.systemantics.com/",
+  "resumen": "Brazos colaborativos diseñados en India.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Systemantics · empresa y sede",
+      "url": "https://www.systemantics.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "products": {
+      "titulo": "Systemantics · ASYSTR",
+      "url": "https://www.systemantics.com/products/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "systemantics-asystr-3c",
+      "nombre": "ASYSTR 3C",
+      "familia": "ASYSTR",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 3 kg.",
+      "url": "https://www.systemantics.com/products/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "products"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga de máquinas, inspección y dosificación",
+          "fuente": "products"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "3 kg",
+          "fuente": "products"
+        },
+        {
+          "clave": "alcance",
+          "valor": "600 mm",
+          "fuente": "products"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1 mm",
+          "fuente": "products"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "La serie ASYSTR",
+          "url": "https://www.youtube.com/watch?v=ti-P3bKMcXs",
+          "tipo": "demostracion",
+          "autor": "Systemantics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "systemantics-asystr-5c",
+      "nombre": "ASYSTR 5C",
+      "familia": "ASYSTR",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 5 kg.",
+      "url": "https://www.systemantics.com/products/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "products"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga de máquinas, inspección y dosificación",
+          "fuente": "products"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "fuente": "products"
+        },
+        {
+          "clave": "alcance",
+          "valor": "850 mm",
+          "fuente": "products"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1 mm",
+          "fuente": "products"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "melfa",
+  "nombre": "Mitsubishi Electric (MELFA)",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "corp",
+  "web": "https://www.mitsubishielectric.com/fa/products/rbt/robot/",
+  "resumen": "Fabricante de los robots industriales y colaborativos MELFA.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Corporate data | MITSUBISHI ELECTRIC Global website",
+      "url": "https://www.mitsubishielectric.com/en/about/corporate-data/index.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "assistaeu": {
+      "titulo": "PDF: T r u l y  i n d u s T r i a l",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt5412ff9af9aef77f/bltb3afc20e75e76ffa/[ENG]-Assista--Cobot-Mitsubishi-Electric.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "melfa-assista-rv-5as-d",
+      "nombre": "MELFA ASSISTA RV-5AS-D",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 5 kg con programación visual.",
+      "url": "https://eu-assets.contentstack.com/v3/assets/blt5412ff9af9aef77f/bltb3afc20e75e76ffa/[ENG]-Assista--Cobot-Mitsubishi-Electric.pdf",
+      "imagen": "https://www.mitsubishielectric.com.au/wp-content/uploads/2023/08/MELFA-RV-5AS-D-Cobot-1024x768.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas con un programa visual",
+        "fuente": "assistaeu"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación junto a personas",
+          "fuente": "assistaeu"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "5 kg",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "alcance",
+          "valor": "910 mm",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.03 mm",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1000 mm/s",
+          "condicion": "Máxima",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "peso",
+          "valor": "32 kg",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6-axis",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "assistaeu"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "AC 200-230V",
+          "fuente": "assistaeu"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MELFA ASSISTA - Mitsubishi Electric cobot, can share workspace with humans (extended version)",
+          "url": "https://www.youtube.com/watch?v=FufuZaVTIc4",
+          "tipo": "demostracion",
+          "autor": "MitsubishiFAEU",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

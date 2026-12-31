@@ -1,0 +1,124 @@
+{
+  "id": "vinmotion",
+  "nombre": "VinMotion",
+  "pais": "VN",
+  "ciudad": "Hanói",
+  "pais_fuente": "motion2",
+  "web": "https://vinmotion.net/",
+  "resumen": "Humanoides de uso general.",
+  "fuentes": {
+    "motion2": {
+      "titulo": "VinMotion · Motion 2",
+      "url": "https://vinmotion.net/en/products/motion-2/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "home": {
+      "titulo": "VinMotion · empresa y sede",
+      "url": "https://vinmotion.net/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "vinmotion-motion-2",
+      "nombre": "Motion 2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de 1,63 m programable, para industria y logística.",
+      "url": "https://vinmotion.net/en/products/motion-2/",
+      "imagen": "https://vinmotion.net/images/products/motion2-stance.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La ficha ofrece una plataforma programable con ROS 2, Python y C++.",
+        "fuente": "motion2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fábricas y logística",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "163 × 49 × 25 cm",
+          "condicion": "De pie",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "85 × 49 × 47 cm",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "peso",
+          "valor": "63 ± 1 kg",
+          "condicion": "Con batería",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "29",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "condicion": "Nominal",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "condicion": "Pico, aproximado",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "330 N·m",
+          "condicion": "Rodilla, pico",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48 V 9.6 Ah × 2",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 h",
+          "condicion": "Caminando, aproximado",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 h",
+          "condicion": "De pie, aproximado",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR 3D y 3 cámaras estéreo RGB de profundidad",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6, Bluetooth 5.3",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, Python, C++",
+          "fuente": "motion2"
+        },
+        {
+          "clave": "garantia",
+          "valor": "12 meses",
+          "fuente": "motion2"
+        }
+      ]
+    }
+  ]
+}

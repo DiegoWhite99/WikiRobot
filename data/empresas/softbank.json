@@ -1,0 +1,196 @@
+{
+  "id": "softbank",
+  "nombre": "SoftBank Robotics",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "corp",
+  "web": "https://www.softbankrobotics.com/jp/",
+  "resumen": "Empresa de robots de atención al público y de limpieza.",
+  "fuentes": {
+    "corp": {
+      "titulo": "会社概要 | ソフトバンクロボティクス",
+      "url": "https://www.softbankrobotics.com/jp/corp/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "spec": {
+      "titulo": "製品仕様 | 人型ロボットPepper（ペッパー） | ソフトバンクロボティクス",
+      "url": "https://www.softbankrobotics.com/jp/product/pepper/spec/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pepper": {
+      "titulo": "人型ロボット Pepper（ペッパー） | ソフトバンクロボティクス",
+      "url": "https://www.softbankrobotics.com/jp/product/pepper/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "whizv": {
+      "titulo": "業務用スマート清掃ロボット Whiz V | ソフトバンクロボティクス",
+      "url": "https://www.softbankrobotics.com/jp/product/cleaning/whiz-v/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "softbank-pepper",
+      "nombre": "Pepper",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot con forma humana que conversa y atiende al público.",
+      "url": "https://www.softbankrobotics.com/jp/product/pepper/spec/",
+      "imagen": "https://www.softbankrobotics.com/jp/set/data/product/biz3/img/new/spec-panel-1.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa con ChatGPT y combina la charla con gestos y tableta",
+        "fuente": "pepper"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Atención y bienvenida a clientes",
+          "fuente": "spec"
+        },
+        {
+          "id": "educacion",
+          "uso": "Enseñanza de programación",
+          "fuente": "spec"
+        },
+        {
+          "id": "salud",
+          "uso": "Actividades en residencias de mayores",
+          "fuente": "spec"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1210×480×425 ［mm］",
+          "condicion": "Alto × ancho × fondo",
+          "fuente": "spec"
+        },
+        {
+          "clave": "peso",
+          "valor": "29kg",
+          "fuente": "spec"
+        },
+        {
+          "clave": "bateria",
+          "valor": "30.0Ah/795Wh",
+          "fuente": "spec"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2km/h",
+          "condicion": "Máxima",
+          "fuente": "spec"
+        },
+        {
+          "clave": "escalon",
+          "valor": "1.5cm",
+          "condicion": "Máximo",
+          "fuente": "spec"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "10.1インチ",
+          "condicion": "Pulgadas, táctil",
+          "fuente": "spec"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【Pepper導入事例】ペッパーくんを活用したロボット接客｜中部国際空港 様",
+          "url": "https://www.youtube.com/watch?v=Gv-S362GtCI",
+          "tipo": "terreno",
+          "autor": "ソフトバンクロボティクス(SoftBank Robotics)",
+          "oficial": true,
+          "lugar": "Aeropuerto Internacional Chubu Centrair (Japón)"
+        }
+      ]
+    },
+    {
+      "id": "softbank-whiz-v",
+      "nombre": "Whiz V",
+      "tipo": "Limpieza",
+      "resumen": "Robot que barre, aspira y pasa la mopa en oficinas y comercios.",
+      "url": "https://www.softbankrobotics.com/jp/product/cleaning/whiz-v/",
+      "imagen": "https://www.softbankrobotics.com/jp/set/data/product/cleaning/images/v2/lineup/whiz-v.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia solo, detecta suciedad con IA y vuelve a cargarse",
+        "fuente": "whizv"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Suelos y alfombras de oficinas, tiendas y hospitales",
+          "fuente": "whizv"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "540 × 440 × 595 mm",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "peso",
+          "valor": "約47kg",
+          "condicion": "Con batería",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "60 cm",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "約5時間",
+          "condicion": "Horas aspirando, máximo",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "約10時間",
+          "condicion": "Horas barriendo, máximo",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "約8時間",
+          "condicion": "Horas con mopa, máximo",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1,180㎡/h",
+          "condicion": "Máximo teórico",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "500〜800㎡/h",
+          "condicion": "Uso real según el fabricante",
+          "fuente": "whizv"
+        },
+        {
+          "clave": "depositos",
+          "valor": "6.0L",
+          "condicion": "Bolsa de polvo",
+          "fuente": "whizv"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【Whiz V】高品質な清掃を、より導入しやすい価格帯で実現。Whizシリーズの新たな選択肢「ウィズ ヴイ」",
+          "url": "https://www.youtube.com/watch?v=2lZmrEilpBg",
+          "tipo": "demostracion",
+          "autor": "ソフトバンクロボティクス(SoftBank Robotics)",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

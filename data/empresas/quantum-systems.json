@@ -1,0 +1,122 @@
+{
+  "id": "quantum-systems",
+  "nombre": "Quantum Systems",
+  "pais": "DE",
+  "ciudad": "Gilching",
+  "pais_fuente": "legal",
+  "web": "https://quantum-systems.com/",
+  "resumen": "Drones de ala fija con despegue vertical.",
+  "fuentes": {
+    "legal": {
+      "titulo": "Quantum Systems · aviso legal",
+      "url": "https://quantum-systems.com/legal-notice/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "trinity": {
+      "titulo": "Trinity Pro · página oficial",
+      "url": "https://quantum-systems.com/trinity-pro/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vector": {
+      "titulo": "Vector AI · página oficial",
+      "url": "https://quantum-systems.com/vector-ai/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "quantum-systems-vector-ai",
+      "nombre": "Vector AI",
+      "tipo": "Dron",
+      "resumen": "Dron de reconocimiento con IA a bordo.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Despega y aterriza de forma autónoma.",
+        "fuente": "vector"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Reconocimiento y vigilancia",
+          "fuente": "vector"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "180+ min",
+          "fuente": "vector"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "15 m/s - 20 m/s",
+          "fuente": "vector"
+        },
+        {
+          "clave": "peso",
+          "valor": "9.5 kg",
+          "condicion": "Al despegue",
+          "fuente": "vector"
+        },
+        {
+          "clave": "computo",
+          "valor": "Dos placas Jetson Orin",
+          "fuente": "vector"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Vector AI - The next-generation, AI-powered tactical sUAS",
+          "url": "https://www.youtube.com/watch?v=mnlKJicrADY",
+          "tipo": "demostracion",
+          "autor": "Quantum Systems",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://quantum-systems.com/wp-content/uploads/2025/08/Vector-AI-WASP.jpg",
+      "url": "https://quantum-systems.com/vector-ai/"
+    },
+    {
+      "id": "quantum-systems-trinity-pro",
+      "nombre": "Trinity Pro",
+      "tipo": "Dron",
+      "resumen": "Dron de cartografía de despegue vertical.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela misiones de cartografía planificadas.",
+        "fuente": "trinity"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía de grandes superficies",
+          "fuente": "trinity"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "90 min",
+          "fuente": "trinity"
+        },
+        {
+          "clave": "distancia",
+          "valor": "100 km",
+          "condicion": "Corredor por vuelo",
+          "fuente": "trinity"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 55",
+          "fuente": "trinity"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://quantum-systems.com/wp-content/uploads/2025/07/DSC09022_small-size-1.jpg",
+      "url": "https://quantum-systems.com/trinity-pro/"
+    }
+  ]
+}

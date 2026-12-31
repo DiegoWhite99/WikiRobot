@@ -1,0 +1,70 @@
+{
+  "id": "stryker",
+  "nombre": "Stryker",
+  "web": "https://www.stryker.com/",
+  "resumen": "Empresa de tecnología médica. Fabrica el brazo quirúrgico Mako para cirugía ortopédica.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact | Stryker",
+      "url": "https://www.stryker.com/us/en/about/contact.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mako": {
+      "titulo": "Mako SmartRobotics Overview | Stryker",
+      "url": "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "mako-4",
+      "nombre": "Mako 4",
+      "tipo": "Médico o quirúrgico",
+      "resumen": "Brazo robótico para cirugía de articulaciones, guiado por un plan hecho con un TAC en 3D.",
+      "imagen": "https://www.stryker.com/content/dam/stryker/joint-replacement/systems/mako-system-overview/images/Mako%204%20Family%205_ALL%20GRAY.png",
+      "nota": "El vídeo muestra el sistema Mako en un hospital; no se indica que sea la versión 4.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El cirujano guía el brazo siguiendo un plan previo; AccuStop limita el corte con respuesta háptica.",
+        "fuente": "mako"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Cirugía ortopédica asistida por brazo robótico",
+          "fuente": "mako"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "FP8000 camera",
+          "fuente": "mako",
+          "condicion": "cámara de seguimiento"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "3D CT-based planning",
+          "fuente": "mako",
+          "condicion": "planificación con TAC en 3D"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Stryker Mako Robot-Assisted Orthopedic Surgical Device in use at Newman Regional Health",
+          "url": "https://www.youtube.com/watch?v=MsCMdV5EhRU",
+          "tipo": "terreno",
+          "autor": "Newman Regional Health",
+          "oficial": false,
+          "lugar": "Newman Regional Health"
+        }
+      ],
+      "url": "https://www.stryker.com/us/en/joint-replacement/systems/Mako_SmartRobotics_Overview.html"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "contact",
+  "ciudad": "Portage, Michigan"
+}

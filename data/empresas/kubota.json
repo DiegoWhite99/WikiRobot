@@ -1,0 +1,100 @@
+{
+  "id": "kubota",
+  "nombre": "Kubota",
+  "pais": "JP",
+  "ciudad": "Osaka",
+  "pais_fuente": "corp",
+  "web": "https://www.kubota.com/",
+  "resumen": "Fabricante de maquinaria agrícola con modelos autónomos Agri Robo.",
+  "fuentes": {
+    "corp": {
+      "titulo": "About Kubota | Corporate Information | Kubota Global Site",
+      "url": "https://www.kubota.com/corporate/overview/index.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mr26": {
+      "titulo": "Kubota to Launch Unmanned Autonomous Tractors with Remote Monitoring Capabilities | News | Kubota Global Site",
+      "url": "https://www.kubota.com/news/2026/20260806-001252.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "combine": {
+      "titulo": "Shaping Agriculture’s Future: Reproducing Expert Skills with Automated and Unmanned Combine Harvesters | Innov",
+      "url": "https://www.kubota.com/innovation/our-stories/autonomous-combine-harvester.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "kubota-agri-robo-mr",
+      "nombre": "Agri Robo Tractor serie MR (no tripulado)",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Tractor que trabaja solo mientras una persona vigila a distancia. Venta en Japón desde abril de 2027.",
+      "url": "https://www.kubota.com/news/2026/20260806-001252.html",
+      "imagen": "https://www.kubota.com/news/2026/data/001252-1.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace las tareas del campo solo, con vigilancia a distancia; usa cámaras con IA y radares",
+        "fuente": "mr26"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Labores de campo sin conductor",
+          "fuente": "mr26"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "five cameras that use AI-based image recognition, five millimeter-wave radars",
+          "fuente": "mr26"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "10 degrees",
+          "fuente": "mr26"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "kubota-drh1200a",
+      "nombre": "DRH1200A Agri Robo",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Cosechadora que siega sola con una persona vigilando.",
+      "url": "https://www.kubota.com/innovation/our-stories/autonomous-combine-harvester.html",
+      "imagen": "https://www.kubota.com/innovation/our-stories/images/autonomous-combine-harvester/img_hero_slider_01.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Cosecha sola bajo vigilancia y distingue cultivo, personas y obstáculos",
+        "fuente": "combine"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Cosecha de cereal",
+          "fuente": "combine"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "AI camera, millimeter-wave radar, and laser sensor",
+          "fuente": "combine"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "クボタ普通型コンバイン DIONITH＜ディオニスシリーズ＞ アグリロボ（無人仕様）DRH1200A-A【無人自動運転】",
+          "url": "https://www.youtube.com/watch?v=vFWEBwIsIUM",
+          "tipo": "demostracion",
+          "autor": "TheKubotaChannel",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

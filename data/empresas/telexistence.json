@@ -1,0 +1,61 @@
+{
+  "id": "telexistence",
+  "nombre": "Telexistence",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "about",
+  "web": "https://tx-inc.com/en/",
+  "resumen": "Fabricante de robots que reponen productos en tiendas.",
+  "fuentes": {
+    "about": {
+      "titulo": "About – TELEXISTENCE inc.",
+      "url": "https://tx-inc.com/en/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "n26": {
+      "titulo": "Telexistence to Begin Full-Scale Deployment of AI Robot “TX GHOST” Across FamilyMart Stores Nationwide from Ja",
+      "url": "https://tx-inc.com/en/blog/2026/11/19/12836/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "tx-ghost",
+      "nombre": "TX GHOST",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot que repone bebidas en las neveras de tiendas.",
+      "url": "https://tx-inc.com/en/blog/2026/11/19/12836/",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace solo la mayor parte de la reposición; un operador ayuda a distancia si algo falla",
+        "fuente": "n26"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Reposición de bebidas en tiendas de conveniencia",
+          "fuente": "n26"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "rendimiento",
+          "valor": "1,800 items per day",
+          "condicion": "Artículos repuestos al día, hasta (aproximado)",
+          "fuente": "n26"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【Telexistence】TX GHOST Robot Restocking Beverages",
+          "url": "https://www.youtube.com/watch?v=P1mCsFra3R4",
+          "tipo": "demostracion",
+          "autor": "Telexistence Inc.",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

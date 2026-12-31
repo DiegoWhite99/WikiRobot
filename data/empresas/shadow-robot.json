@@ -1,0 +1,137 @@
+{
+  "id": "shadow-robot",
+  "nombre": "Shadow Robot",
+  "pais": "GB",
+  "ciudad": "Londres",
+  "pais_fuente": "contacto",
+  "web": "https://shadowrobot.com/",
+  "resumen": "Manos robóticas diestras.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Shadow Robot · contacto",
+      "url": "https://shadowrobot.com/contact-us-2/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dexee": {
+      "titulo": "DEX-EE · página oficial",
+      "url": "https://shadowrobot.com/dex-ee_series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hand": {
+      "titulo": "Dexterous Hand · página oficial",
+      "url": "https://shadowrobot.com/dexterous-hand-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "shadow-robot-dexterous-hand",
+      "nombre": "Shadow Dexterous Hand",
+      "tipo": "Brazo",
+      "resumen": "Mano robótica con forma y movimientos humanos.",
+      "nota": "Es una mano para montar en un brazo, no un robot completo.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se controla por software o teleoperación.",
+        "fuente": "hand"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en robótica e IA",
+          "fuente": "hand"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "20",
+          "condicion": "Actuados; 24 articulaciones",
+          "fuente": "hand"
+        },
+        {
+          "clave": "peso",
+          "valor": "4.3 kg",
+          "fuente": "hand"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Más de 100 sensores",
+          "fuente": "hand"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "hand"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Shadow Robot Hand making coffee at the Beko stand at IFA 2016 in Berlin",
+          "url": "https://www.youtube.com/watch?v=tVX7q9qGqh0",
+          "tipo": "demostracion",
+          "autor": "Shadow Robot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://shadowrobot.com/wp-content/uploads/2022/04/Shadow-Robot-Co3721HR-copy-2-e1650536420490.png",
+      "url": "https://shadowrobot.com/dexterous-hand-series/"
+    },
+    {
+      "id": "shadow-robot-dex-ee",
+      "nombre": "DEX-EE",
+      "tipo": "Brazo",
+      "resumen": "Mano de tres dedos resistente para entrenar IA.",
+      "nota": "Es una mano para montar en un brazo, no un robot completo.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se controla por software de investigación.",
+        "fuente": "dexee"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en manipulación",
+          "fuente": "dexee"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "4.1 kg",
+          "fuente": "dexee"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "350mm",
+          "condicion": "Longitud",
+          "fuente": "dexee"
+        },
+        {
+          "clave": "gdl",
+          "valor": "12",
+          "fuente": "dexee"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "dexee"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "DEX-EE - A new robust robot hand by Shadow Robot",
+          "url": "https://www.youtube.com/watch?v=upi6c9dmJpM",
+          "tipo": "demostracion",
+          "autor": "Shadow Robot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://shadowrobot.com/wp-content/uploads/2025/11/SHADOW-ROBOT-APRIL-245267-1-copia.webp",
+      "url": "https://shadowrobot.com/dex-ee_series/"
+    }
+  ]
+}

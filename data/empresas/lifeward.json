@@ -1,0 +1,69 @@
+{
+  "id": "lifeward",
+  "nombre": "Lifeward (ReWalk)",
+  "web": "https://golifeward.com/",
+  "resumen": "Fabrica el exoesqueleto personal ReWalk y equipos de rehabilitación.",
+  "fuentes": {
+    "meet": {
+      "titulo": "Meet the Lifeward Team",
+      "url": "https://golifeward.com/company/meet-lifeward/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "La web lista oficinas en EE. UU., Alemania e Israel; la primera es la de EE. UU. y no la rotula como sede."
+    },
+    "rw7": {
+      "titulo": "Lifeward | ReWalk 7 Personal Exoskeleton for Spinal Cord Injury",
+      "url": "https://golifeward.com/products/rewalkpersonal-exoskeleton/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "rewalk-7",
+      "nombre": "ReWalk 7",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto personal para lesión medular. También sube y baja escaleras y bordillos.",
+      "imagen": "https://golifeward.com/wp-content/uploads/2025/04/ReWalk7_Hero_Alt-2.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La persona elige velocidad, marcha y parada con un mando en la muleta.",
+        "fuente": "rw7"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Caminar en casa y en la calle con lesión medular",
+          "fuente": "rw7"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "locomocion",
+          "valor": "stairs and curbs",
+          "fuente": "rw7",
+          "condicion": "sube y baja escaleras y bordillos"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "two customizable walking speeds",
+          "fuente": "rw7",
+          "condicion": "dos velocidades ajustables"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "ReWalk 7 Has Arrived!",
+          "url": "https://www.youtube.com/watch?v=gWEDF6Mx5WA",
+          "tipo": "demostracion",
+          "autor": "Lifeward",
+          "oficial": true
+        }
+      ],
+      "url": "https://golifeward.com/products/rewalkpersonal-exoskeleton/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "meet",
+  "ciudad": "Hudson, Massachusetts"
+}

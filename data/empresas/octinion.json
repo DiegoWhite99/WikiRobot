@@ -1,0 +1,55 @@
+{
+  "id": "octinion",
+  "nombre": "Octinion",
+  "pais": "BE",
+  "ciudad": "Lovaina",
+  "pais_fuente": "contacto",
+  "web": "https://octinion.com/",
+  "resumen": "Robótica agrícola.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Octinion · contacto",
+      "url": "https://octinion.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rubion": {
+      "titulo": "Rubion · página oficial",
+      "url": "https://octinion.com/products/agricultural-robotics/rubion",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "octinion-rubion",
+      "nombre": "Rubion",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot autónomo que recoge fresas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se mueve por el cultivo y recoge las fresas maduras solo.",
+        "fuente": "rubion"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Recolección de fresas",
+          "fuente": "rubion"
+        }
+      ],
+      "specs": [],
+      "videos": [
+        {
+          "titulo": "Rubion - Strawberry Picking Robot",
+          "url": "https://www.youtube.com/watch?v=OyA9XnW6BV4",
+          "tipo": "demostracion",
+          "autor": "Octinion",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://octinion.com/sites/default/files/styles/og/public/meta/Rubion.png?itok=HSrCGxVH",
+      "url": "https://octinion.com/products/agricultural-robotics/rubion"
+    }
+  ]
+}

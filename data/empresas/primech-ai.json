@@ -1,0 +1,113 @@
+{
+  "id": "primech-ai",
+  "nombre": "Primech AI",
+  "pais": "SG",
+  "pais_fuente": "contact",
+  "web": "https://primech.ai/",
+  "resumen": "Robots de limpieza de baños.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Primech AI · empresa y sede",
+      "url": "https://primech.ai/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "spec": {
+      "titulo": "Primech AI · HYTRON",
+      "url": "https://primech.ai/hytron/specifications/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "primech-hytron",
+      "nombre": "HYTRON",
+      "tipo": "Limpieza",
+      "resumen": "Robot con brazo que limpia inodoros, lavabos y espejos.",
+      "url": "https://primech.ai/hytron/specifications/",
+      "imagen": "http://primech.ai/wp-content/uploads/2026/11/Hytron_Silver_Front-Edited.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia baños sin ayuda y vuelve solo a su base.",
+        "fuente": "spec"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de baños públicos",
+          "fuente": "spec"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "733 x 409 x 1311 mm",
+          "fuente": "spec"
+        },
+        {
+          "clave": "peso",
+          "valor": "128 kg",
+          "fuente": "spec"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.6 m/s",
+          "fuente": "spec"
+        },
+        {
+          "clave": "computo",
+          "valor": "Jetson Orin NX 16GB",
+          "fuente": "spec"
+        },
+        {
+          "clave": "tops",
+          "valor": "100 TOPS",
+          "condicion": "Máximo",
+          "fuente": "spec"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48 V 25 Ah, 1,200 Wh, LiFePO4",
+          "fuente": "spec"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hours",
+          "condicion": "Máximo",
+          "fuente": "spec"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "condicion": "Aproximado",
+          "fuente": "spec"
+        },
+        {
+          "clave": "depositos",
+          "valor": "8 L limpia / 5 L sucia",
+          "fuente": "spec"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IPX2",
+          "fuente": "spec"
+        },
+        {
+          "clave": "escalon",
+          "valor": "10 mm",
+          "fuente": "spec"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Presentación de HYTRON",
+          "url": "https://www.youtube.com/watch?v=SX_Si5gT3Ts",
+          "tipo": "demostracion",
+          "autor": "Primech AI",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

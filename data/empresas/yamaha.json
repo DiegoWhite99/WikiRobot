@@ -1,0 +1,134 @@
+{
+  "id": "yamaha",
+  "nombre": "Yamaha Motor Robotics",
+  "pais": "JP",
+  "ciudad": "Iwata, Shizuoka",
+  "pais_fuente": "corp",
+  "web": "https://global.yamaha-motor.com/business/robot/",
+  "resumen": "División de Yamaha Motor: robots SCARA, cartesianos y colaborativos.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Overview - Company information | Yamaha Motor Co., Ltd.",
+      "url": "https://global.yamaha-motor.com/about/overview/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "cobot": {
+      "titulo": "7-Axis Collaborative Robot Yamaha Motor Cobot - Industrial Robots | Yamaha Motor Co., Ltd.",
+      "url": "https://global.yamaha-motor.com/business/robot/lineup/cobot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "large": {
+      "titulo": "Large type SCARA robots YK-XG - Industrial Robots | Yamaha Motor Co., Ltd.",
+      "url": "https://global.yamaha-motor.com/business/robot/lineup/ykxg/large/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "yamaha-motor-cobot",
+      "nombre": "Yamaha Motor Cobot",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 7 ejes que cambia de postura sin mover la punta.",
+      "url": "https://global.yamaha-motor.com/business/robot/lineup/cobot/",
+      "imagen": "https://global.yamaha-motor.com/business/robot/lineup/cobot/img/main.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "cobot"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, inserción y pulido",
+          "fuente": "cobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "10kg",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1300mm",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3000mm/s",
+          "condicion": "Máxima en la punta",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.04mm",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "peso",
+          "valor": "45kg",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "gdl",
+          "valor": "7 DOF",
+          "fuente": "cobot"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "DC 48 V",
+          "fuente": "cobot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "[Case Study] Humans and Cobots working together! An example of automation at Yamaha Motor's Plant.",
+          "url": "https://www.youtube.com/watch?v=qEhrckxGWAk",
+          "tipo": "terreno",
+          "autor": "Yamaha Motor Global -Robotics-",
+          "oficial": true,
+          "lugar": "Planta de Yamaha Motor"
+        }
+      ]
+    },
+    {
+      "id": "yamaha-yk1200xg",
+      "nombre": "YK1200XG",
+      "tipo": "Brazo",
+      "resumen": "SCARA grande para piezas pesadas, sin correas.",
+      "url": "https://global.yamaha-motor.com/business/robot/lineup/ykxg/large/",
+      "imagen": "https://global.yamaha-motor.com/business/robot/lineup/ykxg/large/img/index/bnr_YK1200XG.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "large"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación de piezas pesadas",
+          "fuente": "large"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "1200mm",
+          "condicion": "Mayor brazo de la serie",
+          "fuente": "large"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "50kg",
+          "condicion": "Máxima de la serie",
+          "fuente": "large"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

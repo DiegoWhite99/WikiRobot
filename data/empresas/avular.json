@@ -1,0 +1,165 @@
+{
+  "id": "avular",
+  "nombre": "Avular",
+  "pais": "NL",
+  "ciudad": "Eindhoven",
+  "pais_fuente": "contacto",
+  "web": "https://www.avular.com/",
+  "resumen": "Robots móviles y drones programables.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Avular · contacto",
+      "url": "https://www.avular.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "drones": {
+      "titulo": "Vertex One · página oficial",
+      "url": "https://www.avular.com/drones",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robots": {
+      "titulo": "Origin One · página oficial",
+      "url": "https://www.avular.com/robots",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "avular-origin-one",
+      "nombre": "Origin One",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma móvil para desarrollar aplicaciones propias.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Planifica rutas y evita obstáculos por sí solo.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección",
+          "fuente": "robots"
+        },
+        {
+          "id": "educacion",
+          "uso": "Investigación en universidades",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "655 x 578 x 330 mm",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "robots"
+        },
+        {
+          "clave": "distancia",
+          "valor": "10 km",
+          "fuente": "robots"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5 hours",
+          "condicion": "Uso nominal",
+          "fuente": "robots"
+        },
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "fuente": "robots"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin NX",
+          "fuente": "robots"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2 y C++",
+          "fuente": "robots"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Technical Demo - Avular x Syracuse x ProRail",
+          "url": "https://www.youtube.com/watch?v=n7PuiIWJGa0",
+          "tipo": "demostracion",
+          "autor": "Avular Robotics",
+          "oficial": true
+        },
+        {
+          "titulo": "Dynamic Obstacle Avoidance (running on the Origin One)",
+          "url": "https://www.youtube.com/watch?v=DeUAaQzj2a8",
+          "tipo": "demostracion",
+          "autor": "Avular Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.avular.com/_next/image?url=https%3A%2F%2Fa.storyblok.com%2Ff%2F287159%2F2880x1620%2F2bcb84ef7d%2F2_org-iso-shadow.webp&w=3840&q=90",
+      "url": "https://www.avular.com/robots"
+    },
+    {
+      "id": "avular-vertex-one",
+      "nombre": "Vertex One",
+      "tipo": "Dron",
+      "resumen": "Dron modular para investigación e inspección.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Tiene navegación autónoma en tiempo real.",
+        "fuente": "drones"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Chimeneas industriales y bosques",
+          "fuente": "drones"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "476 x 512 x 304 mm",
+          "condicion": "Con antenas GNSS",
+          "fuente": "drones"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "30 min",
+          "condicion": "Máxima",
+          "fuente": "drones"
+        },
+        {
+          "clave": "carga",
+          "valor": "2 kg",
+          "condicion": "Máxima",
+          "fuente": "drones"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin NX",
+          "fuente": "drones"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2 y C++",
+          "fuente": "drones"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Vertex One 4th Generation - Modular Drone Platform",
+          "url": "https://www.youtube.com/watch?v=PGcEaE2oETY",
+          "tipo": "demostracion",
+          "autor": "Avular Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.avular.com/_next/image?url=https%3A%2F%2Fa.storyblok.com%2Ff%2F287159%2F1920x1192%2F548d60e362%2Fvtx_research.webp&w=3840&q=75",
+      "url": "https://www.avular.com/drones"
+    }
+  ]
+}

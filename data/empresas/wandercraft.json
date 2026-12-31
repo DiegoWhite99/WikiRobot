@@ -1,0 +1,168 @@
+{
+  "id": "wandercraft",
+  "nombre": "Wandercraft",
+  "pais": "FR",
+  "ciudad": "París",
+  "pais_fuente": "legal",
+  "web": "https://www.wandercraft.eu/",
+  "resumen": "Exoesqueletos que caminan solos y un humanoide industrial.",
+  "fuentes": {
+    "atalante": {
+      "titulo": "Atalante X · página oficial",
+      "url": "https://www.wandercraft.eu/atalante",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "calvin": {
+      "titulo": "Calvin-40 · página oficial",
+      "url": "https://www.wandercraft.eu/calvin",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "eve": {
+      "titulo": "Eve · página oficial",
+      "url": "https://www.wandercraft.eu/eve",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "legal": {
+      "titulo": "Wandercraft · aviso legal",
+      "url": "https://www.wandercraft.eu/mentions-legales",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "wandercraft-atalante-x",
+      "nombre": "Atalante X",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto autoequilibrado para rehabilitar la marcha.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Asiste la marcha bajo la supervisión de un terapeuta.",
+        "fuente": "atalante"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Rehabilitación de la marcha en clínicas",
+          "fuente": "atalante"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "locomocion",
+          "valor": "12 motores",
+          "fuente": "atalante"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Atalante at the Albert-Chenevier Hospital - APHP",
+          "url": "https://www.youtube.com/watch?v=GFHkj-D4TA0",
+          "tipo": "terreno",
+          "autor": "Wandercraft",
+          "oficial": true,
+          "lugar": "Hospital Albert-Chenevier (AP-HP)"
+        },
+        {
+          "titulo": "ATALANTE X",
+          "url": "https://www.youtube.com/watch?v=sGmLHYTJJTo",
+          "tipo": "demostracion",
+          "autor": "Wandercraft",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.wandercraft.eu/atalante"
+    },
+    {
+      "id": "wandercraft-eve",
+      "nombre": "Eve",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto personal para estar de pie y caminar en casa.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Asiste la marcha del usuario con un acompañante formado.",
+        "fuente": "eve"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Movilidad diaria de personas en silla de ruedas",
+          "fuente": "eve"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "4 hours",
+          "fuente": "eve"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "12 motores",
+          "fuente": "eve"
+        },
+        {
+          "clave": "carga",
+          "valor": "220 lb",
+          "condicion": "Peso máximo del usuario",
+          "fuente": "eve"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Meet Eve: The Personal Exoskeleton Built for Everyday Life",
+          "url": "https://www.youtube.com/watch?v=4a_l2U_fods",
+          "tipo": "demostracion",
+          "autor": "Wandercraft",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.wandercraft.eu/eve"
+    },
+    {
+      "id": "wandercraft-calvin-40",
+      "nombre": "Calvin-40",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para mover cajas y cargas pesadas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma para ejecutar tareas.",
+        "fuente": "calvin"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Flujo de material entre puestos",
+          "fuente": "calvin"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "navegacion",
+          "valor": "Autónoma",
+          "fuente": "calvin"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing Calvin-40",
+          "url": "https://www.youtube.com/watch?v=YddS-aI097Q",
+          "tipo": "demostracion",
+          "autor": "Wandercraft",
+          "oficial": true
+        },
+        {
+          "titulo": "This Humanoid Robot Moved 2,000 kg in 2 Hours with 100% Success",
+          "url": "https://www.youtube.com/watch?v=84A5HnABJZM",
+          "tipo": "demostracion",
+          "autor": "Wandercraft",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.wandercraft.eu/calvin"
+    }
+  ]
+}

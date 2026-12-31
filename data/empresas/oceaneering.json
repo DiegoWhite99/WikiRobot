@@ -1,0 +1,169 @@
+{
+  "id": "oceaneering",
+  "nombre": "Oceaneering",
+  "web": "https://www.oceaneering.com/",
+  "resumen": "Presta servicios y fabrica vehículos submarinos y robots móviles.",
+  "fuentes": {
+    "compact": {
+      "titulo": "CompactMover™ 1200 Forklift | Oceaneering",
+      "url": "https://www.oceaneering.com/oceaneering-mobile-robotics-omr/compactmover-1200-forklift/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "freedom": {
+      "titulo": "Freedom™ Autonomous Underwater Vehicle (AUV) | Oceaneering",
+      "url": "https://www.oceaneering.com/rov-services/next-generation-subsea-vehicles/freedom-autonomous-underwater-vehicle/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "loc": {
+      "titulo": "Global Locations and Offices | Oceaneering",
+      "url": "https://www.oceaneering.com/locations/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "momentum": {
+      "titulo": "Momentum™ Electric Work Class ROV | ROV Systems",
+      "url": "https://www.oceaneering.com/rov-services/rov-systems/momentum-electric-rov/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "momentum-rov",
+      "nombre": "Momentum Electric ROV",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino eléctrico de trabajo, manejado a distancia.",
+      "imagen": "https://www.oceaneering.com/wp-content/uploads/2026/02/260205_Momentum_ROV_0000-1-copy.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es un vehículo operado a distancia (ROV).",
+        "fuente": "momentum"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Trabajo e inspección en instalaciones submarinas",
+          "fuente": "momentum"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "30 days",
+          "fuente": "momentum",
+          "condicion": "permanencia bajo el agua sin mantenimiento ni recuperación"
+        },
+        {
+          "clave": "sensores",
+          "valor": "360-degree vision",
+          "fuente": "momentum"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "45% less power",
+          "fuente": "momentum",
+          "condicion": "frente a sistemas tradicionales, según el fabricante"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Momentum™ Electric Work Class ROV | 30‑Day Subsea Residency, 360° Vision & Next‑Gen Electric Power",
+          "url": "https://www.youtube.com/watch?v=cs8glq6-lto",
+          "tipo": "demostracion",
+          "autor": "Oceaneering",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.oceaneering.com/rov-services/rov-systems/momentum-electric-rov/"
+    },
+    {
+      "id": "freedom-auv",
+      "nombre": "Freedom AUV",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino autónomo para inspeccionar tuberías.",
+      "imagen": "https://oceaneering.com/wp-content/uploads/2023/11/Freedom-Pipeline.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Localiza la estación submarina, se alinea y se acopla de forma autónoma.",
+        "fuente": "freedom"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección de tuberías submarinas",
+          "fuente": "freedom"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "navegacion",
+          "valor": "3-5m altitude",
+          "fuente": "freedom",
+          "condicion": "altitud mínima sobre la tubería al inspeccionar"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "✅ Oceaneering Freedom™ AUV Achieves Historic Docking with Equinor UID Station",
+          "url": "https://www.youtube.com/watch?v=UzDR6-xUnuY",
+          "tipo": "demostracion",
+          "autor": "Oceaneering",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.oceaneering.com/rov-services/next-generation-subsea-vehicles/freedom-autonomous-underwater-vehicle/"
+    },
+    {
+      "id": "compactmover-fol-u-1200",
+      "nombre": "CompactMover FOL U 1200",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carretilla elevadora autónoma para espacios estrechos.",
+      "imagen": "https://www.oceaneering.com/wp-content/uploads/2024/03/CompactMover-FOL-U-1200-m.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se mueve sin conductor y navega por las formas del entorno.",
+        "fuente": "compact"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte y elevación de palés",
+          "fuente": "compact"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1200 kg",
+          "fuente": "compact"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.9 m/s",
+          "fuente": "compact"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1100 mm",
+          "fuente": "compact",
+          "condicion": "altura de elevación"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Inside a High-Care Facility: How CompactMover™ Transforms Hygienic Material Handling",
+          "url": "https://www.youtube.com/watch?v=qYkjpvsAqgM",
+          "tipo": "demostracion",
+          "autor": "Oceaneering",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.oceaneering.com/oceaneering-mobile-robotics-omr/compactmover-1200-forklift/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "loc",
+  "ciudad": "Houston, Texas"
+}

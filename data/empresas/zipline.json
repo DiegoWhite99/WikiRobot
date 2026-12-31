@@ -1,0 +1,116 @@
+{
+  "id": "zipline",
+  "nombre": "Zipline",
+  "web": "https://www.zipline.com/",
+  "resumen": "Fabrica y opera drones autónomos de reparto.",
+  "fuentes": {
+    "about": {
+      "titulo": "About Zipline | Instant Delivery",
+      "url": "https://www.zipline.com/about",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "facts": {
+      "titulo": "Zipline Fact Sheet | Zipline",
+      "url": "https://www.zipline.com/about/zipline-fact-sheet",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "zipline-p1",
+      "nombre": "Zipline Platform 1",
+      "tipo": "Dron",
+      "resumen": "Dron de ala fija para envíos a larga distancia. Suelta el paquete con paracaídas.",
+      "familia": "Zipline",
+      "imagen": "https://www.zipline.com/_next/image?url=https%3A%2F%2Fa-us.storyblok.com%2Ff%2F1003963%2F1374x914%2F1f3712c322%2Fsound_p1.jpg&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La empresa suma millones de millas de vuelo autónomo con sus drones.",
+        "fuente": "facts"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Entrega de sangre, vacunas y medicinas",
+          "fuente": "facts"
+        },
+        {
+          "id": "logistica",
+          "uso": "Reparto a larga distancia",
+          "fuente": "facts"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "4 pounds",
+          "fuente": "facts"
+        },
+        {
+          "clave": "distancia",
+          "valor": "120+ miles roundtrip",
+          "fuente": "facts",
+          "condicion": "ida y vuelta"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "60 miles per hour",
+          "fuente": "facts"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.zipline.com/about/zipline-fact-sheet"
+    },
+    {
+      "id": "zipline-p2",
+      "nombre": "Zipline Platform 2",
+      "tipo": "Dron",
+      "resumen": "Dron de reparto a domicilio. Baja el paquete con un cable desde el aire.",
+      "familia": "Zipline",
+      "imagen": "https://www.zipline.com/_next/image?url=https%3A%2F%2Fa-us.storyblok.com%2Ff%2F1003963%2F1856x1226%2F8c8d623b46%2Fp2-flying.png&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La empresa suma millones de millas de vuelo autónomo con sus drones.",
+        "fuente": "facts"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto a domicilio",
+          "fuente": "facts"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "8 pounds",
+          "fuente": "facts"
+        },
+        {
+          "clave": "distancia",
+          "valor": "10 miles service radius",
+          "fuente": "facts",
+          "condicion": "radio de servicio; 24 millas en un solo sentido"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "70 miles per hour",
+          "fuente": "facts"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Tethered delivery from up to 300 feet above ground level",
+          "fuente": "facts",
+          "condicion": "baja el paquete con un cable"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.zipline.com/about/zipline-fact-sheet"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "about",
+  "ciudad": "South San Francisco, California"
+}

@@ -1,0 +1,358 @@
+{
+  "id": "lionsbot",
+  "nombre": "LionsBot",
+  "pais": "SG",
+  "pais_fuente": "about",
+  "web": "https://www.lionsbot.com/",
+  "resumen": "Robots de limpieza de suelos.",
+  "fuentes": {
+    "about": {
+      "titulo": "LionsBot · empresa y sede",
+      "url": "https://www.lionsbot.com/about",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "r5": {
+      "titulo": "LionsBot · R5",
+      "url": "https://www.lionsbot.com/robots/r5",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "s3": {
+      "titulo": "LionsBot · S3",
+      "url": "https://www.lionsbot.com/robots/s3",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "r3scrub": {
+      "titulo": "LionsBot · R3 Scrub Pro",
+      "url": "https://www.lionsbot.com/robots/r3-scrub-pro",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "r3vac": {
+      "titulo": "LionsBot · R3 Vac",
+      "url": "https://www.lionsbot.com/robots/r3-vac",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "lionsbot-r5",
+      "nombre": "R5",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma para centros comerciales y grandes espacios.",
+      "url": "https://www.lionsbot.com/robots/r5",
+      "imagen": "https://www.lionsbot.com/api/component-asset/05-fleet-coverage/3a85b7e394da9f60e3a3-r5_mall.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia y navega de forma autónoma.",
+        "fuente": "r5"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de suelos",
+          "fuente": "r5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "690 × 690 × 1,125 mm",
+          "fuente": "r5"
+        },
+        {
+          "clave": "peso",
+          "valor": "200 kg",
+          "fuente": "r5"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "520 mm",
+          "fuente": "r5"
+        },
+        {
+          "clave": "depositos",
+          "valor": "50 L / 40 L",
+          "fuente": "r5"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.1 m/s",
+          "fuente": "r5"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1,300 m²/h",
+          "condicion": "Media",
+          "fuente": "r5"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "2,059 m²/h",
+          "condicion": "Máximo",
+          "fuente": "r5"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 h 20 min",
+          "fuente": "r5"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 h 30 min",
+          "fuente": "r5"
+        },
+        {
+          "clave": "ruido",
+          "valor": "70 dB",
+          "fuente": "r5"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "R5 en funcionamiento",
+          "url": "https://www.youtube.com/watch?v=4fylYilNaYk",
+          "tipo": "demostracion",
+          "autor": "LionsBot International",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "lionsbot-s3",
+      "nombre": "S3",
+      "tipo": "Limpieza",
+      "resumen": "Barredora autónoma para interiores y zonas semicubiertas.",
+      "url": "https://www.lionsbot.com/robots/s3",
+      "imagen": "https://www.lionsbot.com/api/component-asset/01-hero-34/ddac460e150b2cc5658e-s3_hero_sunlit.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia y navega de forma autónoma.",
+        "fuente": "s3"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Barrido de suelos",
+          "fuente": "s3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "910 × 780 × 480 mm",
+          "fuente": "s3"
+        },
+        {
+          "clave": "peso",
+          "valor": "80 kg",
+          "fuente": "s3"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "780 mm",
+          "fuente": "s3"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "800 mm",
+          "fuente": "s3"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "8°",
+          "fuente": "s3"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "condicion": "Máximo",
+          "fuente": "s3"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "2,300 m²/h",
+          "condicion": "Máximo",
+          "fuente": "s3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 h",
+          "condicion": "Máximo",
+          "fuente": "s3"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2.5 h",
+          "fuente": "s3"
+        },
+        {
+          "clave": "ruido",
+          "valor": "75 dB",
+          "condicion": "Inferior a este valor",
+          "fuente": "s3"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "s3"
+        }
+      ]
+    },
+    {
+      "id": "lionsbot-r3-scrub-pro",
+      "nombre": "R3 Scrub Pro",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma compacta.",
+      "url": "https://www.lionsbot.com/robots/r3-scrub-pro",
+      "imagen": "https://www.lionsbot.com/api/component-asset/03-advantage-2/5ad9afc49e271cd066da-r3sp_supermarket.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia y navega de forma autónoma.",
+        "fuente": "r3scrub"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Limpieza de suelos",
+          "fuente": "r3scrub"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "635 × 570 × 828 mm",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "peso",
+          "valor": "85.5 kg",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "366 mm",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "682 mm",
+          "condicion": "Con cepillo lateral",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "depositos",
+          "valor": "21 L / 24 L",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1,200 m²/h",
+          "condicion": "Máximo",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 hours",
+          "condicion": "Máximo",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "fuente": "r3scrub"
+        },
+        {
+          "clave": "ruido",
+          "valor": "71 dB",
+          "fuente": "r3scrub"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "R3 Scrub Pro",
+          "url": "https://www.youtube.com/watch?v=VQJDIhIXMkM",
+          "tipo": "demostracion",
+          "autor": "LionsBot International",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "lionsbot-r3-vac",
+      "nombre": "R3 Vac",
+      "tipo": "Limpieza",
+      "resumen": "Aspiradora autónoma para moquetas.",
+      "url": "https://www.lionsbot.com/robots/r3-vac",
+      "imagen": "https://www.lionsbot.com/api/component-asset/01-hero-10/7b2100d7c785bde10a9e-r3vac_hero.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia y navega de forma autónoma.",
+        "fuente": "r3vac"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspirado de moquetas",
+          "fuente": "r3vac"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "521 × 482 × 655 mm",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "peso",
+          "valor": "53 kg",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "350 mm",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "depositos",
+          "valor": "6 L",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1,000 m²/h",
+          "condicion": "Máximo",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3 hours",
+          "condicion": "Máximo",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "fuente": "r3vac"
+        },
+        {
+          "clave": "ruido",
+          "valor": "61.7 dB",
+          "fuente": "r3vac"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "R3 Vac",
+          "url": "https://www.youtube.com/watch?v=xqgC1vBVGIE",
+          "tipo": "demostracion",
+          "autor": "LionsBot International",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

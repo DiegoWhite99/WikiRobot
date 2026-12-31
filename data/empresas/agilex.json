@@ -1,0 +1,316 @@
+{
+ "id": "agilex",
+ "nombre": "AgileX Robotics",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://global.agilex.ai",
+ "resumen": "Hace bases móviles y brazos ligeros para construir robots propios.",
+ "fuentes": {
+  "scout": {
+   "titulo": "SCOUT 2.0 (página oficial)",
+   "url": "https://global.agilex.ai/products/scout-2-0-off-road-ugv",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "hunter": {
+   "titulo": "HUNTER SE (página oficial)",
+   "url": "https://global.agilex.ai/products/hunter-se-high-speed-ackermann-mobile-robot",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "ranger": {
+   "titulo": "RANGER MINI 3.0 (página oficial)",
+   "url": "https://global.agilex.ai/products/ranger-mini-3-omnidirectional-field-robotics",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "piper": {
+   "titulo": "PiPER (página oficial)",
+   "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Sobre AgileX",
+   "url": "https://global.agilex.ai/pages/about-agilex-robotics",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "AgileX Robotics (松灵机器人) was founded in Dongguan, China"
+  }
+ },
+ "robots": [
+  {
+   "id": "agilex-scout-2",
+   "nombre": "AgileX SCOUT 2.0",
+   "tipo": "Móvil autónomo (AMR)",
+   "resumen": "Base de cuatro ruedas para exterior sobre la que montar sensores.",
+   "url": "https://global.agilex.ai/products/scout-2-0-off-road-ugv",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una base programable; la autonomía depende del ordenador y los sensores que se añadan.",
+    "fuente": "scout"
+   },
+   "entornos": [
+    {
+     "id": "agricultura",
+     "uso": "Vigilancia de cultivos y trabajo en invernaderos.",
+     "fuente": "scout"
+    },
+    {
+     "id": "inspeccion",
+     "uso": "Inspección de infraestructuras.",
+     "fuente": "scout"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "67 kg",
+     "fuente": "scout"
+    },
+    {
+     "clave": "dimensiones",
+     "valor": "930*699*337 mm",
+     "fuente": "scout"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP22",
+     "condicion": "Se puede personalizar",
+     "fuente": "scout"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "-10~40 ℃",
+     "fuente": "scout"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "2.5 hour",
+     "fuente": "scout"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "30 °",
+     "fuente": "scout"
+    },
+    {
+     "clave": "escalon",
+     "valor": "110 mm",
+     "condicion": "Obstáculo que supera",
+     "fuente": "scout"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "1.67 m/s",
+     "condicion": "Máxima",
+     "fuente": "scout"
+    },
+    {
+     "clave": "distancia",
+     "valor": "15 km",
+     "condicion": "Máxima",
+     "fuente": "scout"
+    },
+    {
+     "clave": "carga",
+     "valor": "50 kg",
+     "fuente": "scout"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Customer Case: Desert Ecological Restoration Magician - Tree Planing Robot",
+     "url": "https://www.youtube.com/watch?v=m37eGBGcGQo",
+     "tipo": "terreno",
+     "lugar": "Proyecto de reforestación en el desierto",
+     "autor": "AgileX Robotics",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://global.agilex.ai/cdn/shop/files/Scout-2.0-_45_fa120060-427f-4c0a-b979-a733e027b742.jpg?v=1792647822&width=1200"
+  },
+  {
+   "id": "agilex-hunter-se",
+   "nombre": "AgileX HUNTER SE",
+   "tipo": "Móvil autónomo (AMR)",
+   "resumen": "Base rápida con dirección como la de un coche.",
+   "url": "https://global.agilex.ai/products/hunter-se-high-speed-ackermann-mobile-robot",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una base programable para desarrollar vehículos autónomos.",
+    "fuente": "hunter"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Misiones de inspección y transporte de equipos.",
+     "fuente": "hunter"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "velocidad",
+     "valor": "4.8 m/s",
+     "condicion": "Máxima",
+     "fuente": "hunter"
+    },
+    {
+     "clave": "carga",
+     "valor": "50 kg",
+     "fuente": "hunter"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "9.5 Hours",
+     "fuente": "hunter"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "8 °",
+     "condicion": "Con carga completa",
+     "fuente": "hunter"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://global.agilex.ai/cdn/shop/files/Hunter-SE-_45.jpg?v=1792139190&width=1200"
+  },
+  {
+   "id": "agilex-ranger-mini-3",
+   "nombre": "AgileX RANGER MINI 3.0",
+   "tipo": "Móvil autónomo (AMR)",
+   "resumen": "Base compacta que se mueve en cualquier dirección.",
+   "url": "https://global.agilex.ai/products/ranger-mini-3-omnidirectional-field-robotics",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Es una base programable para montar otros robots.",
+    "fuente": "ranger"
+   },
+   "entornos": [
+    {
+     "id": "inspeccion",
+     "uso": "Reparto, inspección y robótica de campo.",
+     "fuente": "ranger"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "73 kg",
+     "condicion": "Aproximado",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "2 m/s",
+     "condicion": "Máxima",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "carga",
+     "valor": "120 kg",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "3 Hours",
+     "condicion": "Con carga completa",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "20 °",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "escalon",
+     "valor": "75 mm",
+     "condicion": "Obstáculo que supera",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "distancia",
+     "valor": "15 km",
+     "condicion": "Con carga",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "1.5 hours",
+     "condicion": "Aproximado",
+     "fuente": "ranger"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "IP54",
+     "fuente": "ranger"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "New Ranger Mini 3.0 Omnidirectional Mobile Robot - AgileX Robotics",
+     "url": "https://www.youtube.com/watch?v=UGrtHy_6X_w",
+     "tipo": "demostracion",
+     "autor": "AgileX Robotics",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://global.agilex.ai/cdn/shop/files/RM3_45_6710d725-0c21-4cb1-8b35-d45da1dec065.jpg?v=1792576074&width=1200"
+  },
+  {
+   "id": "agilex-piper",
+   "nombre": "AgileX PiPER",
+   "tipo": "Brazo",
+   "resumen": "Brazo ligero de seis ejes para investigar y enseñar.",
+   "url": "https://global.agilex.ai/products/piper-6-dof-robotic-arm",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se programa o se le enseña el movimiento a mano.",
+    "fuente": "piper"
+   },
+   "entornos": [
+    {
+     "id": "educacion",
+     "uso": "Enseñanza e investigación de robótica.",
+     "fuente": "piper"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "4.2 kg",
+     "fuente": "piper"
+    },
+    {
+     "clave": "carga",
+     "valor": "1.5 kg",
+     "fuente": "piper"
+    },
+    {
+     "clave": "alcance",
+     "valor": "626 mm",
+     "fuente": "piper"
+    },
+    {
+     "clave": "repetibilidad",
+     "valor": "±0.1 mm",
+     "fuente": "piper"
+    },
+    {
+     "clave": "gdl",
+     "valor": "6",
+     "fuente": "piper"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "PiPER: The Next-Gen Lightweight Robotic Arm by AgileX - - Only $2,499 USD!",
+     "url": "https://www.youtube.com/watch?v=Xa-jbNzeAGM",
+     "tipo": "demostracion",
+     "autor": "AgileX Robotics",
+     "oficial": true
+    }
+   ]
+  }
+ ]
+}

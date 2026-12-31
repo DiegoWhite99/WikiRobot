@@ -1,0 +1,66 @@
+{
+  "id": "ory",
+  "nombre": "Ory Laboratory",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "corp",
+  "web": "https://orylab.com/",
+  "resumen": "Fabricante de robots para participar y trabajar a distancia.",
+  "fuentes": {
+    "corp": {
+      "titulo": "ABOUT | OryLab（オリィ研究所）テクノロジーの力で「不可能を可能に変えていく」",
+      "url": "https://orylab.com/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "orihimed": {
+      "titulo": "OriHime-D PRODUCT | OryLab（オリィ研究所）テクノロジーの力で「不可能を可能に変えていく」",
+      "url": "https://orylab.com/product/orihime-d/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "orihime-d",
+      "nombre": "OriHime-D",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de 120 cm que una persona maneja por internet para atender o servir.",
+      "url": "https://orylab.com/product/orihime-d/",
+      "imagen": "https://orylab.com/wp-content/uploads/product_orihimed-1800x750.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja por internet",
+        "fuente": "orihimed"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Servicio en cafetería y guía en edificios",
+          "fuente": "orihimed"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "120cm",
+          "condicion": "Aproximada",
+          "fuente": "orihimed"
+        },
+        {
+          "clave": "gdl",
+          "valor": "14",
+          "condicion": "Motores en la parte superior",
+          "fuente": "orihimed"
+        },
+        {
+          "clave": "sensores",
+          "valor": "カメラ・マイク・スピーカー",
+          "condicion": "Cámara, micrófono y altavoz",
+          "fuente": "orihimed"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

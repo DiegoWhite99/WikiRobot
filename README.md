@@ -8,7 +8,7 @@ y Jetson.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/streamlit run app.py        # abre http://localhost:8502
+.venv/bin/streamlit run app.py        # abre http://localhost:8501 o el siguiente puerto libre
 ```
 
 La base se compila sola la primera vez y cada vez que cambian los datos.
@@ -20,6 +20,8 @@ La base se compila sola la primera vez y cada vez que cambian los datos.
 | Ruta | Qué hay |
 |---|---|
 | `data/empresas/<id>.json` | Empresa, sus robots, datos técnicos, entornos, videos y fuentes |
+| `data/directorio.json` | Directorio mundial: otras empresas, con país, categoría, web y fuente |
+| `static/` | Banderas ([flag-icons](https://github.com/lipis/flag-icons), MIT) y su fuente para las listas |
 | `data/proyectos/<id>.json` | Proyectos open source |
 | `data/{entornos,placas,paises}.json` | Listas de referencia |
 | `estado/` | Huella de cada página revisada y estado de los enlaces |
@@ -53,13 +55,22 @@ fuente o un entorno no existe, dice exactamente qué corregir.
 
 ## Actualización automática
 
-Cada lunes, GitHub Actions revisa las páginas y abre un Pull Request. La IA solo propone: un valor entra si aparece
+Cada día, GitHub Actions revisa las páginas y abre un Pull Request. La IA solo propone: un valor entra si aparece
 literalmente en la página y el anterior ya no está. Se respeta `robots.txt`, y los sitios que bloquean la lectura
 automática se revisan a mano. La configuración está al inicio de `.github/workflows/actualizar.yml`.
+
+Desde la app, **Actualizar → Buscar novedades** hace la misma revisión al momento y, si nada cambió, responde «No hay
+movimiento». Los datos nuevos se guardan en `data/`; publicada en Streamlit Cloud, esos cambios se pierden al reiniciar la
+app, y los permanentes llegan por el Pull Request diario. La revisión mira las páginas ya registradas: no descubre empresas.
+
+## Exportar a Excel
+
+Desde la ficha, el comparador, Explorar (respeta los filtros), cada empresa y el directorio.
 
 ## Claves (opcionales)
 
 Copia `.env.example` a `.env`. La app funciona sin ninguna.
 
-- `GROQ_API_KEY`: solo para el actualizador. En la guía con IA cada visitante usa la suya, que vive en su sesión.
+- `GROQ_API_KEY`: solo para el actualizador y su botón. En la guía con IA cada visitante usa la suya, que vive en su sesión.
+- `CLAVE_ACTUALIZAR`: contraseña del botón «Actualizar» cuando la app está publicada. Sin ella, ahí no aparece.
 - `NOTEBOOKLM_URL`: enlace a un cuaderno público, para mostrar el botón «Preguntar en el cuaderno».

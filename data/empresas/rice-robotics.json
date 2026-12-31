@@ -1,0 +1,133 @@
+{
+  "id": "rice-robotics",
+  "nombre": "Rice Robotics",
+  "pais": "HK",
+  "pais_fuente": "contact",
+  "web": "https://www.ricerobotics.com/",
+  "resumen": "Robots de reparto y patrulla en interiores.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Rice Robotics · empresa y sede",
+      "url": "https://www.ricerobotics.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "delivery": {
+      "titulo": "Rice Robotics · RICE Delivery",
+      "url": "https://www.ricerobotics.com/delivery",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "patrol": {
+      "titulo": "Rice Robotics · RICE Patrol",
+      "url": "https://www.ricerobotics.com/patrol",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "rice-delivery",
+      "nombre": "RICE Delivery",
+      "tipo": "Reparto",
+      "resumen": "Robot de reparto en interiores con compartimento cerrado.",
+      "url": "https://www.ricerobotics.com/delivery",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reparte solo en interiores con LiDAR.",
+        "fuente": "delivery"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Reparto en hoteles, oficinas y comercios",
+          "fuente": "delivery"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "54cm x 49cm x 77cm",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "carga",
+          "valor": "30kg",
+          "condicion": "Máximo",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "peso",
+          "valor": "52kg",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 hours",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "22 hours",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, infrarrojos y sonar",
+          "fuente": "delivery"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4G, 5G, WiFi",
+          "fuente": "delivery"
+        }
+      ]
+    },
+    {
+      "id": "rice-patrol",
+      "nombre": "RICE Patrol",
+      "tipo": "Vigilancia",
+      "resumen": "Robot de patrulla en interiores con cámara de 360°.",
+      "url": "https://www.ricerobotics.com/patrol",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrulla solo según un horario.",
+        "fuente": "patrol"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrulla de edificios",
+          "fuente": "patrol"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "54cm x 49cm x 77cm",
+          "fuente": "patrol"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "fuente": "patrol"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "22 hours",
+          "fuente": "patrol"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, infrarrojos, sonar y cámara 8K de 360°",
+          "fuente": "patrol"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4G, 5G, WiFi",
+          "fuente": "patrol"
+        }
+      ]
+    }
+  ]
+}

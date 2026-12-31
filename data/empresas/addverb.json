@@ -1,0 +1,142 @@
+{
+  "id": "addverb",
+  "nombre": "Addverb",
+  "pais": "IN",
+  "ciudad": "Noida",
+  "pais_fuente": "contact",
+  "web": "https://addverb.com/",
+  "resumen": "Robots móviles y automatización de almacenes.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Addverb · empresa y sede",
+      "url": "https://addverb.com/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "amr": {
+      "titulo": "Addverb · Dynamo 100",
+      "url": "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "forklift": {
+      "titulo": "Addverb · FlowT 1000",
+      "url": "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-forklift/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "addverb-dynamo-100",
+      "nombre": "Dynamo 100",
+      "familia": "Dynamo",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 100 kg.",
+      "url": "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot/",
+      "imagen": "https://addverb.com/wp-content/uploads/2023/03/dynamo-100-autonomous-mobile-robots-amrs-addverb.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con LiDAR y sin guías.",
+        "fuente": "amr"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno",
+          "fuente": "amr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "condicion": "Máximo",
+          "fuente": "amr"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máximo",
+          "fuente": "amr"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 hours",
+          "condicion": "Máximo",
+          "fuente": "amr"
+        },
+        {
+          "clave": "precision",
+          "valor": "+/- 20 mm",
+          "condicion": "Posicionamiento",
+          "fuente": "amr"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Robots móviles Dynamo en almacén",
+          "url": "https://www.youtube.com/watch?v=mRtjlopUBsY",
+          "tipo": "demostracion",
+          "autor": "Addverb ",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "addverb-flowt-1000",
+      "nombre": "FlowT 1000",
+      "familia": "FlowT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Transpaleta autónoma para palés.",
+      "url": "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-forklift/",
+      "imagen": "https://addverb.com/wp-content/uploads/2026/01/autonomous-pallet-truck-flowt-1000-autonomous-forklift-side-scaled.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Mueve palés de forma autónoma.",
+        "fuente": "forklift"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Movimiento de palés",
+          "fuente": "forklift"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máximo",
+          "fuente": "forklift"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "Máximo",
+          "fuente": "forklift"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.5 hours",
+          "fuente": "forklift"
+        },
+        {
+          "clave": "precision",
+          "valor": "+/- 50 mm",
+          "condicion": "Navegación",
+          "fuente": "forklift"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Carretilla autónoma FlowT",
+          "url": "https://www.youtube.com/watch?v=BmOmpcwQXQM",
+          "tipo": "demostracion",
+          "autor": "Addverb ",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

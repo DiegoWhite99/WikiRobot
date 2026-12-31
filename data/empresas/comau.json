@@ -1,0 +1,298 @@
+{
+  "id": "comau",
+  "nombre": "Comau",
+  "pais": "IT",
+  "ciudad": "Grugliasco",
+  "pais_fuente": "about",
+  "web": "https://www.comau.com/",
+  "resumen": "Robots industriales, cobots y robots móviles.",
+  "fuentes": {
+    "about": {
+      "titulo": "Comau · quiénes somos",
+      "url": "https://www.comau.com/en/about-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "amr": {
+      "titulo": "MyMR · página oficial",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/autonomous-mobile-robots/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "myco15": {
+      "titulo": "MyCo-15-1300 · página oficial",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/myco-15-1300/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "nj650": {
+      "titulo": "NJ-650-2.7 · página oficial",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/nj-650-2-7/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "racer5cobot": {
+      "titulo": "Racer-5-0.80 COBOT · página oficial",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/racer-5-0-80-cobot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "comau-myco-15",
+      "nombre": "MyCo-15-1300",
+      "tipo": "Brazo",
+      "resumen": "Cobot de seis ejes y 15 kg de carga.",
+      "familia": "MyCo",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "myco15"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Almacén y embalaje secundario",
+          "fuente": "myco15"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "peso",
+          "valor": "60 kg",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1.300 mm",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05 mm",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "condicion": "IP66 opcional",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-50°C",
+          "fuente": "myco15"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS/ROS2",
+          "fuente": "myco15"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MyCo Collaborative Family @Automatica 2025",
+          "url": "https://www.youtube.com/watch?v=gaUQFSg-ez4",
+          "tipo": "demostracion",
+          "autor": "Comau",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/myco-15-1300/"
+    },
+    {
+      "id": "comau-racer-5-cobot",
+      "nombre": "Racer-5-0.80 COBOT",
+      "tipo": "Brazo",
+      "resumen": "Robot que alterna modo colaborativo e industrial.",
+      "familia": "Racer",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "racer5cobot"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Procesos e inspección de calidad en fábrica",
+          "fuente": "racer5cobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "alcance",
+          "valor": "809 mm",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "+/- 0,03 mm",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "peso",
+          "valor": "34 kg",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6 m/s",
+          "condicion": "Máxima en modo no colaborativo",
+          "fuente": "racer5cobot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "500 mm/s",
+          "condicion": "Modo colaborativo",
+          "fuente": "racer5cobot"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.comau.com/wp-content/uploads/2021/07/01.png",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/racer-5-0-80-cobot/"
+    },
+    {
+      "id": "comau-nj-650",
+      "nombre": "NJ-650-2.7",
+      "tipo": "Brazo",
+      "resumen": "Robot industrial para cargas muy pesadas.",
+      "familia": "NJ",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "nj650"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación industrial pesada",
+          "fuente": "nj650"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "650 kg",
+          "fuente": "nj650"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2703 mm",
+          "fuente": "nj650"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.15 mm",
+          "fuente": "nj650"
+        },
+        {
+          "clave": "peso",
+          "valor": "2450 kg",
+          "fuente": "nj650"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "nj650"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP44 / IP65",
+          "condicion": "IP65 en la muñeca",
+          "fuente": "nj650"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.comau.com/wp-content/uploads/2021/06/NJ650_2.7-a.jpg",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/nj-650-2-7/"
+    },
+    {
+      "id": "comau-mymr-1500",
+      "nombre": "MyMR-1500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para transporte interno.",
+      "familia": "MyMR",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporta material de forma autónoma.",
+        "fuente": "amr"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Entrega a puestos de montaje y prueba",
+          "fuente": "amr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1500kg",
+          "fuente": "amr"
+        },
+        {
+          "clave": "peso",
+          "valor": "265kg",
+          "fuente": "amr"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5m/s",
+          "fuente": "amr"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "14 hrs",
+          "fuente": "amr"
+        },
+        {
+          "clave": "precision",
+          "valor": "+/- 1cm",
+          "fuente": "amr"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MyMR Mobile Robots @Automatica 2025",
+          "url": "https://www.youtube.com/watch?v=GYYnf--bmBg",
+          "tipo": "demostracion",
+          "autor": "Comau",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.comau.com/wp-content/uploads/2025/06/Header-Image-1920x606-Autonomous-Mobile-Robot-Family.jpg",
+      "url": "https://www.comau.com/en/our-offer/products-and-solutions/robot-team/autonomous-mobile-robots/"
+    }
+  ]
+}

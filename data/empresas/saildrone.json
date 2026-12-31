@@ -1,0 +1,185 @@
+{
+  "id": "saildrone",
+  "nombre": "Saildrone",
+  "web": "https://www.saildrone.com/",
+  "resumen": "Fabrica y opera barcos sin tripulación para medir el océano y vigilar el mar.",
+  "fuentes": {
+    "explorer": {
+      "titulo": "Saildrone Explorer | Autonomous Ocean Monitoring Platform",
+      "url": "https://www.saildrone.com/platform/explorer",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hq": {
+      "titulo": "Saildrone Scales Production of New Mid-size Voyager USV – Mar 28, 2023",
+      "url": "https://www.saildrone.com/eu-en/media-room/press-releases/saildrone-voyager-usv-announcement",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Nota de prensa de 2023."
+    },
+    "surveyor": {
+      "titulo": "Saildrone Surveyor | Extreme-Range ISR and Ocean Mapping",
+      "url": "https://www.saildrone.com/platform/surveyor",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "voyager": {
+      "titulo": "Saildrone Voyager | Autonomous Coastal Defense & Mapping USV",
+      "url": "https://www.saildrone.com/platform/voyager",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "saildrone-explorer",
+      "nombre": "Saildrone Explorer",
+      "tipo": "Submarino o acuático",
+      "resumen": "Barco sin tripulación movido por el viento, para misiones largas de medición.",
+      "imagen": "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2a9f73afcf8e76aa2494f7_654b988bb73c83b3eeadb232_6185e85857b4023d25d9732b_SD%2525201021%252520atlantic%252520crossing_0955.jpeg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página describe travesías autónomas, como la vuelta a la Antártida.",
+        "fuente": "explorer"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Medición del océano y del tiempo",
+          "fuente": "explorer"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "7 m",
+          "fuente": "explorer",
+          "condicion": "eslora; ala de 5 m y calado de 2 m"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1 - 3 knots",
+          "fuente": "explorer",
+          "condicion": "media"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12+ months",
+          "fuente": "explorer"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "2024 NOAA & Saildrone Hurricane Mission",
+          "url": "https://www.youtube.com/watch?v=dvNc3bvn3hc",
+          "tipo": "terreno",
+          "autor": "Saildrone",
+          "oficial": true,
+          "lugar": "Océano Atlántico, misión con NOAA"
+        }
+      ],
+      "url": "https://www.saildrone.com/platform/explorer"
+    },
+    {
+      "id": "saildrone-voyager",
+      "nombre": "Saildrone Voyager",
+      "tipo": "Submarino o acuático",
+      "resumen": "Barco sin tripulación de tamaño medio, con motor eléctrico y ala.",
+      "imagen": "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2aa05d01703f1cc53c2edc_6792d42de38dded734969678_mission-4flt-ows-hero.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vehículo de superficie sin tripulación para vigilancia persistente.",
+        "fuente": "voyager"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía del fondo marino",
+          "fuente": "voyager"
+        },
+        {
+          "id": "defensa",
+          "uso": "Vigilancia marítima",
+          "fuente": "voyager"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "10 m",
+          "fuente": "voyager",
+          "condicion": "eslora; ala de 6 m y calado de 2 m"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 knots",
+          "fuente": "voyager",
+          "condicion": "al cartografiar"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "100 days",
+          "fuente": "voyager",
+          "condicion": "entre paradas de servicio"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "3.5 kW peak",
+          "fuente": "voyager",
+          "condicion": "para la carga útil"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.saildrone.com/platform/voyager"
+    },
+    {
+      "id": "saildrone-surveyor",
+      "nombre": "Saildrone Surveyor",
+      "tipo": "Submarino o acuático",
+      "resumen": "Barco sin tripulación grande para cartografía de aguas profundas.",
+      "imagen": "https://cdn.prod.website-files.com/6a2a99df4aa57512b7342446/6a2aa05d01703f1cc53c2edf_688b961dae7fb206bf208978_Meta%2520mission%2520header_2.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vehículo de superficie sin tripulación para misiones largas.",
+        "fuente": "surveyor"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía de aguas profundas",
+          "fuente": "surveyor"
+        },
+        {
+          "id": "defensa",
+          "uso": "Vigilancia marítima",
+          "fuente": "surveyor"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "20 m",
+          "fuente": "surveyor",
+          "condicion": "eslora; ala de 13 m y calado de 3,6 m"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6 knots",
+          "fuente": "surveyor",
+          "condicion": "al cartografiar"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "100 days",
+          "fuente": "surveyor",
+          "condicion": "entre paradas de servicio"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.saildrone.com/platform/surveyor"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "hq",
+  "ciudad": "Alameda, California"
+}

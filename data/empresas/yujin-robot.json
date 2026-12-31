@@ -1,0 +1,147 @@
+{
+  "id": "yujin-robot",
+  "nombre": "Yujin Robot",
+  "pais": "KR",
+  "ciudad": "Incheon",
+  "pais_fuente": "ams",
+  "web": "https://www.yujinrobot.com/en",
+  "resumen": "Robots móviles y sensores para fábricas.",
+  "fuentes": {
+    "ams": {
+      "titulo": "Yujin Robot · GoCart",
+      "url": "https://www.yujinrobot.com/en/ams",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "yujin-gocart180",
+      "nombre": "GoCart180",
+      "familia": "GoCart",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 180 kg.",
+      "url": "https://www.yujinrobot.com/en/ams",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa y LiDAR 3D.",
+        "fuente": "ams"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "ams"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "180kg",
+          "fuente": "ams"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM con LiDAR 3D",
+          "fuente": "ams"
+        }
+      ]
+    },
+    {
+      "id": "yujin-gocart250",
+      "nombre": "GoCart250",
+      "familia": "GoCart",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 250 kg.",
+      "url": "https://www.yujinrobot.com/en/ams",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa y LiDAR 3D.",
+        "fuente": "ams"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "ams"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "250kg",
+          "fuente": "ams"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM con LiDAR 3D",
+          "fuente": "ams"
+        }
+      ]
+    },
+    {
+      "id": "yujin-gocart1000",
+      "nombre": "GoCart1000",
+      "familia": "GoCart",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 500 kg.",
+      "url": "https://www.yujinrobot.com/en/ams",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa y LiDAR 3D.",
+        "fuente": "ams"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "ams"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "500kg",
+          "fuente": "ams"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM con LiDAR 3D",
+          "fuente": "ams"
+        }
+      ]
+    },
+    {
+      "id": "yujin-gocart1500",
+      "nombre": "GoCart1500",
+      "familia": "GoCart",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 1500 kg.",
+      "url": "https://www.yujinrobot.com/en/ams",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa y LiDAR 3D.",
+        "fuente": "ams"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "ams"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,500 kg",
+          "fuente": "ams"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM con LiDAR 3D",
+          "fuente": "ams"
+        }
+      ]
+    }
+  ]
+}

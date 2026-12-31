@@ -1,0 +1,140 @@
+{
+  "id": "anscer",
+  "nombre": "ANSCER Robotics",
+  "pais": "IN",
+  "ciudad": "Bengaluru",
+  "pais_fuente": "contact",
+  "web": "https://www.anscer.com/",
+  "resumen": "Robots móviles y apiladores autónomos.",
+  "fuentes": {
+    "contact": {
+      "titulo": "ANSCER Robotics · empresa y sede",
+      "url": "https://www.anscer.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ar500": {
+      "titulo": "ANSCER Robotics · AR 500",
+      "url": "https://www.anscer.com/products/ar/ar500",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "psr2000": {
+      "titulo": "ANSCER Robotics · PSR 2000",
+      "url": "https://www.anscer.com/products/psr/psr2000",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "anscer-ar-500",
+      "nombre": "AR 500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 500 kg.",
+      "url": "https://www.anscer.com/products/ar/ar500",
+      "imagen": "https://www.anscer.com/_next/image?url=%2Fanscer%2Fimages%2Far-500-hero-latest.png&w=1200&q=75&dpl=dpl_8QGmDKTSZRCGpBsptZ9AWDs2cxyi",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa SLAM.",
+        "fuente": "ar500"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas",
+          "fuente": "ar500"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "500 kg",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "900 * 580 * 295 mm",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "precision",
+          "valor": "15 mm",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 Hrs",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.5 hrs",
+          "fuente": "ar500"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM",
+          "fuente": "ar500"
+        }
+      ]
+    },
+    {
+      "id": "anscer-psr-2000",
+      "nombre": "PSR 2000",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Apilador autónomo de palés de hasta 2000 kg.",
+      "url": "https://www.anscer.com/products/psr/psr2000",
+      "imagen": "https://www.anscer.com/_next/image?url=%2Fanscer%2Fimages%2Fpsr-2000-product-hero.png&w=1200&q=75&dpl=dpl_8QGmDKTSZRCGpBsptZ9AWDs2cxyi",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recoge y mueve palés de forma autónoma.",
+        "fuente": "psr2000"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Movimiento y apilado de palés",
+          "fuente": "psr2000"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "2000 kg",
+          "fuente": "psr2000"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "2050 * 1000 * 1500 mm",
+          "fuente": "psr2000"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "psr2000"
+        },
+        {
+          "clave": "precision",
+          "valor": "10 mm",
+          "fuente": "psr2000"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 Hrs",
+          "fuente": "psr2000"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.5 hr",
+          "fuente": "psr2000"
+        }
+      ]
+    }
+  ]
+}

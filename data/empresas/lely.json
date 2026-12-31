@@ -1,0 +1,222 @@
+{
+  "id": "lely",
+  "nombre": "Lely",
+  "pais": "NL",
+  "ciudad": "Maassluis",
+  "pais_fuente": "privacidad",
+  "web": "https://www.lely.com/",
+  "resumen": "Robots para granjas lecheras.",
+  "fuentes": {
+    "astronaut": {
+      "titulo": "Astronaut A5 Next · página oficial",
+      "url": "https://www.lely.com/solutions/milking/astronaut/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "collector": {
+      "titulo": "Discovery Collector · página oficial",
+      "url": "https://www.lely.com/solutions/manure/discovery-collector/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "exos": {
+      "titulo": "Exos · página oficial",
+      "url": "https://www.lely.com/solutions/latest-innovations/exos/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "privacidad": {
+      "titulo": "Lely · privacidad",
+      "url": "https://www.lely.com/legal/privacy/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vector": {
+      "titulo": "Vector · página oficial",
+      "url": "https://www.lely.com/solutions/feeding/vector/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "lely-astronaut-a5-next",
+      "nombre": "Astronaut A5 Next",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot de ordeño automático.",
+      "nota": "Es una estación fija de ordeño.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Detecta los pezones y ordeña sin operario.",
+        "fuente": "astronaut"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Ordeño de vacas",
+          "fuente": "astronaut"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Láser y cámara para detectar los pezones",
+          "fuente": "astronaut"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "60 cows",
+          "condicion": "Vacas por robot, aproximado",
+          "fuente": "astronaut"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Lely Astronaut A5 Next - Customer Testimonial - Dairy automation - Lugli",
+          "url": "https://www.youtube.com/watch?v=MPAJhn-SJoI",
+          "tipo": "demostracion",
+          "autor": "Lely",
+          "oficial": true
+        },
+        {
+          "titulo": "Lely Astronaut A5 Next - Milking robot - Automatic milking",
+          "url": "https://www.youtube.com/watch?v=iSUBUB1iP5Q",
+          "tipo": "demostracion",
+          "autor": "Lely",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/milking/astronaut-a5-next/features-in-accordion/01.-operating-system-aos-2---features---lely-astronaut-a5-next.jpg?width=544&height=544&quality=60&format=webp",
+      "url": "https://www.lely.com/solutions/milking/astronaut/"
+    },
+    {
+      "id": "lely-vector",
+      "nombre": "Vector",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot que mezcla y reparte el pienso.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Carga, mezcla y reparte el alimento de forma automática.",
+        "fuente": "vector"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Alimentación del ganado",
+          "fuente": "vector"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Sensor de altura del alimento",
+          "fuente": "vector"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "8%",
+          "condicion": "Máxima",
+          "fuente": "vector"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "This is how the Lely Vector works - Automatic feeding",
+          "url": "https://www.youtube.com/watch?v=qhR5H2o3ybQ",
+          "tipo": "demostracion",
+          "autor": "Lely",
+          "oficial": true
+        },
+        {
+          "titulo": "Lely Vector - Farmer Stories - Torben Hørlyck Jørgensen DK with EN subtitles",
+          "url": "https://www.youtube.com/watch?v=BFtVv0BZogA",
+          "tipo": "demostracion",
+          "autor": "Lely",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/feeding/vector/lely-vector-feeding-barn-cows-mfr-next.jpg",
+      "url": "https://www.lely.com/solutions/feeding/vector/"
+    },
+    {
+      "id": "lely-discovery-collector-c2",
+      "nombre": "Discovery Collector C2",
+      "tipo": "Limpieza",
+      "resumen": "Robot que aspira el estiércol del establo.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recorre el establo y recoge el estiércol solo.",
+        "fuente": "collector"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Limpieza de suelos de establo",
+          "fuente": "collector"
+        },
+        {
+          "id": "limpieza",
+          "uso": "Suelos cerrados de establo",
+          "fuente": "collector"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "rendimiento",
+          "valor": "120 cows",
+          "condicion": "Vacas atendidas, aproximado",
+          "fuente": "collector"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Sensores integrados",
+          "fuente": "collector"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Behind the scenes: building the 10,000th Discovery Collector",
+          "url": "https://www.youtube.com/watch?v=O1G4YogpU_s",
+          "tipo": "demostracion",
+          "autor": "Lely",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/manure/discovery-collector/product-image-discovery-collector-c2-clean-dirty-barn-close.jpg",
+      "url": "https://www.lely.com/solutions/manure/discovery-collector/"
+    },
+    {
+      "id": "lely-exos",
+      "nombre": "Exos",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Vehículo autónomo que siega hierba fresca y la reparte.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Siega, transporta y reparte la hierba de forma autónoma.",
+        "fuente": "exos"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Siega y alimentación con hierba fresca",
+          "fuente": "exos"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "navegacion",
+          "valor": "GPS en exterior",
+          "fuente": "exos"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámaras estéreo y ultrasonidos",
+          "fuente": "exos"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://linn01mstr1r92oprod.dxcloud.episerver.net/globalassets/international/images---solution-product-or-service/lint---solutions/latest-innovations/exos/updated-page/features/2026-bt-next-exos-awareness_campaign-feed_fresh_grass-ii_product-152247-lowres.jpg?width=544&height=544&quality=60&format=webp",
+      "url": "https://www.lely.com/solutions/latest-innovations/exos/"
+    }
+  ]
+}

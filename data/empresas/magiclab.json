@@ -1,0 +1,272 @@
+{
+  "id": "magiclab",
+  "nombre": "MagicLab",
+  "web": "https://www.magiclab.top",
+  "resumen": "Hace humanoides, robots de cuatro patas y manos robóticas.",
+  "fuentes": {
+    "z1": {
+      "titulo": "MagicBot Z1 (ficha oficial)",
+      "url": "https://www.magiclab.top/en/z1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "gen1": {
+      "titulo": "MagicBot Gen1 (ficha oficial)",
+      "url": "https://www.magiclab.top/en/human",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dogy": {
+      "titulo": "MagicDog Y1 (ficha oficial)",
+      "url": "https://www.magiclab.top/en/dog-y",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "MagicLab: sede",
+      "url": "https://www.magiclab.top/en/policy",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "magicbot-gen1",
+      "nombre": "MagicBot Gen1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide de tamaño real para fábricas y visitas guiadas.",
+      "url": "https://www.magiclab.top/en/human",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Atiende órdenes de voz, conversa y guía por voz; también esquiva obstáculos solo.",
+        "fuente": "gen1"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Visitas guiadas en salas de exposición, museos y ferias.",
+          "fuente": "gen1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1740*580*280 mm",
+          "condicion": "De pie",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "peso",
+          "valor": "70kg",
+          "condicion": "Aproximado",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "42",
+          "condicion": "Grados activos",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "≥ 350 N·m",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "≥ 4 km/h",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3-5 Hours",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 Hours",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "tops",
+          "valor": "100 TOPS",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "25 Ah (1.35 kWh)",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR + Depth Cameras ×2 + Fisheye Cameras ×3",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6, 5G, BT 5.2",
+          "fuente": "gen1"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminum Alloy, PC+ABS Plastic",
+          "condicion": "Estructura de aluminio y carcasa de plástico",
+          "fuente": "gen1"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.magiclab.top/imgs/human/gen-p-new-en.png"
+    },
+    {
+      "id": "magicbot-z1",
+      "nombre": "MagicBot Z1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide mediano y plegable para desarrollo.",
+      "url": "https://www.magiclab.top/en/z1",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega solo y esquiva obstáculos, según el fabricante.",
+        "fuente": "z1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Tiene una versión para desarrolladores.",
+          "fuente": "z1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1369*422*200mm",
+          "condicion": "De pie",
+          "fuente": "z1"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "730*422*395mm",
+          "fuente": "z1"
+        },
+        {
+          "clave": "peso",
+          "valor": "40kg",
+          "condicion": "Aproximado, con batería",
+          "fuente": "z1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "24",
+          "condicion": "Hasta 50 en la versión de desarrollo",
+          "fuente": "z1"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "100N.m",
+          "condicion": "Rodilla; 130 en la versión de desarrollo",
+          "fuente": "z1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "2kg",
+          "condicion": "3 kg en la versión de desarrollo",
+          "fuente": "z1"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.magiclab.top/imgs/z1/menu/menu-z1-v2.png"
+    },
+    {
+      "id": "magicdog-y1",
+      "nombre": "MagicDog Y1",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Robot de cuatro patas para carga e inspección en terreno difícil.",
+      "url": "https://www.magiclab.top/en/dog-y",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La ficha da sensores y potencia, pero no describe trabajo autónomo.",
+        "fuente": "dogy"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Admite cámara térmica, sensor de gas y sensor de descargas parciales.",
+          "fuente": "dogy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1050mm×458mm×810mm",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "peso",
+          "valor": "70Kg",
+          "condicion": "Con batería",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "carga",
+          "valor": "45kg",
+          "condicion": "En movimiento; 150 kg parado como máximo",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6m/s",
+          "condicion": "Máxima",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "escalon",
+          "valor": "≥60cm",
+          "condicion": "Altura máxima que sube",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "≥45°",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4–6h",
+          "condicion": "Más de 4 h caminando con 20 kg",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "bateria",
+          "valor": "45Ah (2400Wh)",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "tops",
+          "valor": "157 TOPS",
+          "condicion": "Módulo ampliado",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR ×1 + Depth Cameras ×2 + Optical Cameras ×2",
+          "condicion": "Puede variar",
+          "fuente": "dogy"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6, BT 5.2",
+          "fuente": "dogy"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.magiclab.top/imgs/dog-y/dog-y1.png"
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Wuxi"
+}

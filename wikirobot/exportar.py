@@ -93,6 +93,9 @@ def paises_md(b: Biblioteca) -> str:
         for _, e in g.iterrows():
             l.append(f"- **{e['nombre']}**: {', '.join(robots.loc[robots['empresa'] == e['id'], 'nombre'])}")
         l.append("")
+    l.append("## Directorio mundial: otras empresas de robots\n")
+    for pais, g in b.directorio.groupby("pais_nombre"):
+        l.append(f"**{pais}:** " + "; ".join(f"[{_c(e['nombre'])}]({e['web']}) ({e['categoria'].lower()})" for _, e in g.iterrows()) + "\n")
     l.append("## Proyectos open source con país comprobable\n")
     l += [f"- **{p['pais_nombre']}**: [{p['nombre']}]({p['repo']}). {p['resumen']}"
           for _, p in b.proyectos[b.proyectos["pais"].notna()].sort_values("pais_nombre").iterrows()]

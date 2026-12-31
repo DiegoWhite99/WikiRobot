@@ -1,0 +1,324 @@
+{
+ "id": "gausium",
+ "nombre": "Gausium",
+ "pais": "CN",
+ "pais_fuente": "contacto",
+ "web": "https://gausium.com",
+ "resumen": "Empresa de Shanghái que hace robots de limpieza para edificios, tiendas y fábricas.",
+ "fuentes": {
+  "omnie": {
+   "titulo": "Omnie (página oficial)",
+   "url": "https://gausium.com/products/omnie/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "spomnie": {
+   "titulo": "Omnie (ficha técnica oficial)",
+   "url": "https://gausium.com/specs/omnie/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "phantas": {
+   "titulo": "Phantas (página oficial)",
+   "url": "https://gausium.com/products/phantas/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "spphantas": {
+   "titulo": "Phantas (ficha técnica oficial)",
+   "url": "https://gausium.com/specs/phantas/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "beetle": {
+   "titulo": "Beetle (página oficial)",
+   "url": "https://gausium.com/products/beetle/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "spbeetle": {
+   "titulo": "Beetle (ficha técnica oficial)",
+   "url": "https://gausium.com/specs/beetle/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "contacto": {
+   "titulo": "Contacto de Gausium",
+   "url": "https://gausium.com/contact/",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "Mainland China (Headquarter):"
+  }
+ },
+ "robots": [
+  {
+   "id": "gausium-omnie",
+   "nombre": "Gausium Omnie",
+   "tipo": "Limpieza",
+   "resumen": "Fregadora autónoma para suelos grandes.",
+   "url": "https://gausium.com/products/omnie/",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Limpia sola y usa IA en sitios con mucho movimiento de gente.",
+    "fuente": "omnie"
+   },
+   "entornos": [
+    {
+     "id": "limpieza",
+     "uso": "Friega y pasa la mopa en supermercados y edificios grandes.",
+     "fuente": "omnie"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "810 × 700 × 1,070 mm",
+     "condicion": "Largo, ancho y alto",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "peso",
+     "valor": "157 kg",
+     "condicion": "Con cepillo de disco",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "ancho_trabajo",
+     "valor": "520 mm",
+     "condicion": "Fregado, cepillo de disco",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "rendimiento",
+     "valor": "2,621 m²/h",
+     "condicion": "Fregado, máximo teórico",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "depositos",
+     "valor": "33 L / 24 L",
+     "condicion": "Agua limpia y agua sucia",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "4.6°",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "1.2 m/s",
+     "condicion": "Máxima al limpiar",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "paso_minimo",
+     "valor": "800 mm",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "3 h",
+     "condicion": "Fregando; 8 h pasando la mopa",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "2.5 h",
+     "fuente": "spomnie"
+    },
+    {
+     "clave": "bateria",
+     "valor": "60 Ah",
+     "condicion": "24 VDC",
+     "fuente": "spomnie"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Cleaning Robots on Shenzhen Metro: Gausium Omnie at MTR, Two Lines",
+     "url": "https://www.youtube.com/watch?v=BIBdZz80mq8",
+     "tipo": "terreno",
+     "lugar": "Metro de Shenzhen",
+     "autor": "Gausium Official",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://gausium.com/wp-content/uploads/2024/12/omnie-roller-card.png"
+  },
+  {
+   "id": "gausium-phantas",
+   "nombre": "Gausium Phantas",
+   "tipo": "Limpieza",
+   "resumen": "Robot compacto que friega, aspira, barre y pasa la mopa.",
+   "url": "https://gausium.com/products/phantas/",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Esquiva obstáculos sola en tiempo real.",
+    "fuente": "phantas"
+   },
+   "entornos": [
+    {
+     "id": "limpieza",
+     "uso": "Limpia tiendas, oficinas y otros espacios interiores.",
+     "fuente": "phantas"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "590 × 455 × 620 mm",
+     "condicion": "Largo, ancho y alto",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "peso",
+     "valor": "65 kg",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "ancho_trabajo",
+     "valor": "330 mm",
+     "condicion": "Fregado; 465 mm aspirando",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "rendimiento",
+     "valor": "1,188 m²/h",
+     "condicion": "Fregado, máximo teórico",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "depositos",
+     "valor": "11.5 L / 10.5 L",
+     "condicion": "Agua limpia y agua sucia",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "5°",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "paso_minimo",
+     "valor": "650 mm",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "4.5 h",
+     "condicion": "Fregando",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "≈2 h",
+     "fuente": "spphantas"
+    },
+    {
+     "clave": "ruido",
+     "valor": "≤60 dB",
+     "condicion": "Modo silencioso",
+     "fuente": "spphantas"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Gausium Robots in Finnish K-Group Stores | Mira, Phantas & PhanShop Pro at Kesko Supermarkets",
+     "url": "https://www.youtube.com/watch?v=n-G82LdoFac",
+     "tipo": "terreno",
+     "lugar": "Supermercados K-Group (Kesko), Finlandia",
+     "autor": "Gausium Official",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://gausium.com/wp-content/uploads/2022/04/phantas-v1.3-card.png"
+  },
+  {
+   "id": "gausium-beetle",
+   "nombre": "Gausium Beetle",
+   "tipo": "Limpieza",
+   "resumen": "Barredora autónoma para interior y exterior.",
+   "url": "https://gausium.com/products/beetle/",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Barre sola y detecta vehículos en movimiento.",
+    "fuente": "beetle"
+   },
+   "entornos": [
+    {
+     "id": "limpieza",
+     "uso": "Barre garajes, almacenes y patios.",
+     "fuente": "beetle"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "990 × 750 × 755 mm",
+     "condicion": "Edición estándar, sin banderín",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "peso",
+     "valor": "108 kg",
+     "condicion": "Edición estándar",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "ancho_trabajo",
+     "valor": "750 mm",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "rendimiento",
+     "valor": "3,240 ㎡/h",
+     "condicion": "Máximo teórico",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "depositos",
+     "valor": "45 L",
+     "condicion": "Residuos",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "pendiente",
+     "valor": "8°",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "1.2 m/s",
+     "condicion": "Máxima",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "5 h",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "＜2.5 h",
+     "fuente": "spbeetle"
+    },
+    {
+     "clave": "bateria",
+     "valor": "60 Ah",
+     "fuente": "spbeetle"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Gausium Beetle 2.0 | Autonomous Sweeper for Indoor & Outdoor Use",
+     "url": "https://www.youtube.com/watch?v=h0o5lPgm9Cs",
+     "tipo": "demostracion",
+     "autor": "Gausium Official",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://gausium.com/wp-content/uploads/2024/11/Beetle-2.0-card-1-1024x637.png"
+  }
+ ]
+}

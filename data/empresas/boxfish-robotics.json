@@ -1,0 +1,129 @@
+{
+  "id": "boxfish-robotics",
+  "nombre": "Boxfish Robotics",
+  "pais": "NZ",
+  "ciudad": "Auckland",
+  "pais_fuente": "contact",
+  "web": "https://www.boxfishrobotics.com/",
+  "resumen": "Vehículos submarinos autónomos y teleoperados.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Boxfish Robotics · empresa y sede",
+      "url": "https://www.boxfishrobotics.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "auv": {
+      "titulo": "Boxfish Robotics · Boxfish AUV",
+      "url": "https://www.boxfishrobotics.com/products/boxfish-auv/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "comp": {
+      "titulo": "Boxfish Robotics · comparativa de vehículos",
+      "url": "https://www.boxfishrobotics.com/products/auv-products-by-comparison/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rov": {
+      "titulo": "Boxfish Robotics · Boxfish ROV",
+      "url": "https://www.boxfishrobotics.com/products/boxfish-rov/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "boxfish-auv",
+      "nombre": "Boxfish AUV",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino autónomo que puede quedarse inmóvil en el agua.",
+      "url": "https://www.boxfishrobotics.com/products/boxfish-auv/",
+      "imagen": "https://www.boxfishrobotics.com/wp-content/uploads/2021/09/Boxfish-AUV-family.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Realiza misiones autónomas sin cable.",
+        "fuente": "auv"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía e inspección submarina",
+          "fuente": "auv"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "25 kg",
+          "fuente": "comp"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 hrs",
+          "condicion": "Máximo",
+          "fuente": "comp"
+        },
+        {
+          "clave": "distancia",
+          "valor": "6km",
+          "condicion": "Máximo",
+          "fuente": "auv"
+        }
+      ]
+    },
+    {
+      "id": "boxfish-rov",
+      "nombre": "Boxfish ROV",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino teleoperado con ocho propulsores.",
+      "url": "https://www.boxfishrobotics.com/products/boxfish-rov/",
+      "imagen": "https://www.boxfishrobotics.com/wp-content/uploads/2021/09/Boxfish-ROV-family.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja por cable desde la superficie.",
+        "fuente": "rov"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección y ciencia marina",
+          "fuente": "rov"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "24kg",
+          "fuente": "rov"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "15 hours",
+          "condicion": "Máximo",
+          "fuente": "rov"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "45 min",
+          "condicion": "Carga rápida",
+          "fuente": "rov"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "rov"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Boxfish ROV en ciencia marina",
+          "url": "https://www.youtube.com/watch?v=MVLInf2hku4",
+          "tipo": "demostracion",
+          "autor": "Boxfish Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "hai-robotics",
+ "nombre": "Hai Robotics",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://www.hairobotics.com",
+ "resumen": "Hace robots que guardan y recogen cajas en almacenes, con el sistema HaiPick.",
+ "fuentes": {
+  "a42t": {
+   "titulo": "HaiPick A42T (página oficial)",
+   "url": "https://www.hairobotics.com/robots/haipick-a42t",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "climber": {
+   "titulo": "HaiClimber (página oficial)",
+   "url": "https://www.hairobotics.com/robots/haiclimber",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Oficinas de Hai Robotics",
+   "url": "https://www.hairobotics.com/contact/global-locations",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "Hairou Innovation Technology Industrial Park, Nanchang Community, Xixiang Street, Bao'an District, Shenzhen"
+  }
+ },
+ "robots": [
+  {
+   "id": "haiclimber",
+   "nombre": "HaiClimber",
+   "tipo": "Almacén automatizado",
+   "resumen": "Robot que circula por el suelo y trepa por la estantería para coger cajas.",
+   "url": "https://www.hairobotics.com/robots/haiclimber",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Se mueve solo por el almacén y se recarga solo.",
+    "fuente": "climber"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Guarda y recupera cajas en almacenes.",
+     "fuente": "climber"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "velocidad",
+     "valor": "4 m/s",
+     "condicion": "Máxima en el suelo; 1m/s trepando",
+     "fuente": "climber"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "How Mettler Toledo & Arvato Unlocked 300% More Storage with HaiPick Climb",
+     "url": "https://www.youtube.com/watch?v=Kj9FDXKSK0g",
+     "tipo": "terreno",
+     "lugar": "Almacén de Arvato para Mettler Toledo",
+     "autor": "Hai Robotics",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://www.hairobotics.com/sites/default/files/2026-03/haiclimber-robot_1000x800_1.jpg"
+  },
+  {
+   "id": "haipick-a42t",
+   "nombre": "HaiPick A42T",
+   "tipo": "Almacén automatizado",
+   "resumen": "Robot con mástil telescópico que coge cajas a gran altura.",
+   "url": "https://www.hairobotics.com/robots/haipick-a42t",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Coge y guarda cajas en estanterías sin conductor.",
+    "fuente": "a42t"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Coge y guarda cajas en estanterías altas.",
+     "fuente": "a42t"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "alcance",
+     "valor": "12m",
+     "condicion": "Altura máxima de recogida",
+     "fuente": "a42t"
+    },
+    {
+     "clave": "carga",
+     "valor": "30kg",
+     "condicion": "Lleva hasta nueve cajas a la vez",
+     "fuente": "a42t"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.hairobotics.com/sites/default/files/styles/convert_to_webp/public/2022-09/haipick-a42t-warehouse-robots-back.jpg.webp?itok=XKsVADzl"
+  }
+ ]
+}

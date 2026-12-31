@@ -1,0 +1,98 @@
+{
+  "id": "toyota",
+  "nombre": "Toyota Motor",
+  "pais": "JP",
+  "ciudad": "Toyota, Aichi",
+  "pais_fuente": "corp",
+  "web": "https://global.toyota/",
+  "resumen": "Fabricante de vehículos con robots de ayuda a las personas.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Overview | Profile | Company | Toyota Motor Corporation Official Global Website",
+      "url": "https://global.toyota/en/company/profile/overview/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hsr": {
+      "titulo": "Toyota Shifts Home Helper Robot R&D into High Gear with",
+      "url": "https://global.toyota/en/detail/8709541",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "toyota-hsr",
+      "nombre": "HSR (Human Support Robot)",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot de ayuda en casa que recoge objetos y se puede manejar a distancia. Datos del prototipo de 2015.",
+      "url": "https://global.toyota/en/detail/8709541",
+      "imagen": "https://global.toyota/pages/news/images/2015/07/16/1330/001.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja en el lugar o a distancia por familiares y amigos",
+        "fuente": "hsr"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Ayuda a personas con movilidad reducida",
+          "fuente": "hsr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "430 mm",
+          "condicion": "Diámetro del cuerpo",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "altura",
+          "valor": "1,005 mm―1,350 mm",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 37 kg",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "alcance",
+          "valor": "Approx. 600 mm",
+          "condicion": "Longitud del brazo",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "1.2 kg",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.8 km/h",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "escalon",
+          "valor": "5 mm",
+          "fuente": "hsr"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "hsr"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Human Support Robot (HSR) Practical Demonstration",
+          "url": "https://www.youtube.com/watch?v=QoS-40Xe75Q",
+          "tipo": "demostracion",
+          "autor": "Toyota Motor Corporation",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "igus",
+  "nombre": "igus",
+  "pais": "DE",
+  "ciudad": "Colonia",
+  "pais_fuente": "imprint",
+  "web": "https://www.igus.eu/",
+  "resumen": "Componentes de plástico y robots de bajo coste.",
+  "fuentes": {
+    "cobot2": {
+      "titulo": "ReBeL · página oficial",
+      "url": "https://www.igus.eu/automation/robot-types/cobot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "imprint": {
+      "titulo": "igus · aviso legal",
+      "url": "https://www.igus.eu/service/imprint",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "igus-rebel",
+      "nombre": "ReBeL",
+      "tipo": "Brazo",
+      "resumen": "Cobot ligero fabricado en plástico de alto rendimiento.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "cobot2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Tareas sencillas de recoger y colocar",
+          "fuente": "cobot2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "2kg",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "alcance",
+          "valor": "664mm",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±1.0mm",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "peso",
+          "valor": "8.2kg",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "ruido",
+          "valor": "58.2dBA",
+          "fuente": "cobot2"
+        },
+        {
+          "clave": "precio",
+          "valor": "€4,970",
+          "fuente": "cobot2"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://igus.widen.net/content/hdylz9kzyx/jpeg/LCA_PROD_REBEL-6DOF_10.jpeg?w=640&keep=c&crop=true&&quality=80&u=ynfd0c",
+      "url": "https://www.igus.eu/automation/robot-types/cobot"
+    }
+  ]
+}

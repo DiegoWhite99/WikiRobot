@@ -1,0 +1,177 @@
+{
+  "id": "tennant",
+  "nombre": "Tennant",
+  "web": "https://www.tennantco.com/",
+  "resumen": "Fabrica máquinas de limpieza de suelos, también robóticas.",
+  "fuentes": {
+    "about": {
+      "titulo": "Global Locations | Tennant Company",
+      "url": "https://www.tennantco.com/en_us/about-us/global-locations.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "p1": {
+      "titulo": "P1 VAC Autonomous Vacuum | Tennant Company",
+      "url": "https://www.tennantco.com/en_us/1/machines/robotics/product.p1-vac.autonomous-vacuum.2216378.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "x2": {
+      "titulo": "X2 ROVR SCRUB Autonomous Floor Scrubber | Tennant Company",
+      "url": "https://www.tennantco.com/en_us/1/machines/robotics/product.x2-rovr-scrub.autonomous-floor-scrubber.2215278.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "x2-rovr-scrub",
+      "nombre": "X2 ROVR SCRUB",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora robótica pequeña para espacios estrechos.",
+      "imagen": "https://www.tennantco.com/content/dam/tennant/tennantco/products/machines/scrubber%20walk-behinds/x2-rovr-scrub/images/x2-rovr-scrub-back-705x640.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Friega sola con BrainOS, cámara 2D y lídar 3D.",
+        "fuente": "x2"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Fregado de suelos en espacios comerciales",
+          "fuente": "x2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "109 kg",
+          "fuente": "x2",
+          "condicion": "tanques vacíos y con batería"
+        },
+        {
+          "clave": "altura",
+          "valor": "851 mm",
+          "fuente": "x2"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "686 mm",
+          "fuente": "x2",
+          "condicion": "de ancho y de largo"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "406 mm",
+          "fuente": "x2"
+        },
+        {
+          "clave": "depositos",
+          "valor": "11.35 L",
+          "fuente": "x2",
+          "condicion": "solución y recuperación, cada uno"
+        },
+        {
+          "clave": "ruido",
+          "valor": "66 dBA",
+          "fuente": "x2",
+          "condicion": "desde"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Up to 2 hours",
+          "fuente": "x2"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "762 mm",
+          "fuente": "x2",
+          "condicion": "menos de"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR",
+          "fuente": "x2",
+          "condicion": "y cámara 2D"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.tennantco.com/en_us/1/machines/robotics/product.x2-rovr-scrub.autonomous-floor-scrubber.2215278.html"
+    },
+    {
+      "id": "p1-vac",
+      "nombre": "P1 VAC",
+      "tipo": "Limpieza",
+      "resumen": "Aspiradora robótica para suelos comerciales.",
+      "imagen": "https://www.tennantco.com/content/dam/tennant/tennantco/products/machines/vacuums/p1-vac/images/p1-vac-back-705x640.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "El fabricante la presenta como aspiradora autónoma.",
+        "fuente": "p1"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspirado de suelos en espacios comerciales",
+          "fuente": "p1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "46 kg",
+          "fuente": "p1"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "22 in / 558 mm",
+          "fuente": "p1",
+          "condicion": "largo; ancho 420 mm y alto 592 mm"
+        },
+        {
+          "clave": "altura",
+          "valor": "592 mm",
+          "fuente": "p1"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "440 mm",
+          "fuente": "p1"
+        },
+        {
+          "clave": "depositos",
+          "valor": "10 L",
+          "fuente": "p1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Up to 3.5 hours",
+          "fuente": "p1",
+          "condicion": "modo estándar"
+        },
+        {
+          "clave": "ruido",
+          "valor": "62 dBA",
+          "fuente": "p1",
+          "condicion": "modo suave"
+        },
+        {
+          "clave": "ruido",
+          "valor": "65 dBA",
+          "fuente": "p1",
+          "condicion": "modo estándar"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "584 mm",
+          "fuente": "p1"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.tennantco.com/en_us/1/machines/robotics/product.p1-vac.autonomous-vacuum.2216378.html"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "about",
+  "ciudad": "Eden Prairie, Minnesota"
+}

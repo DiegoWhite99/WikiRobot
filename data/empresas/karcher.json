@@ -1,0 +1,267 @@
+{
+  "id": "karcher",
+  "nombre": "Kärcher",
+  "pais": "DE",
+  "ciudad": "Winnenden",
+  "pais_fuente": "imprint",
+  "web": "https://www.kaercher.com/",
+  "resumen": "Robots de limpieza profesional KIRA.",
+  "fuentes": {
+    "b200": {
+      "titulo": "KIRA B 200 · folleto oficial",
+      "url": "https://s1.kaercher-media.com/media/file/273686/en-kira-b-200.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "b50": {
+      "titulo": "KIRA B 50 · folleto oficial",
+      "url": "https://s1.kaercher-media.com/media/file/237896/p_kira_b_50_brochure_a4_32s_en.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "cv50": {
+      "titulo": "KIRA CV 50 · folleto oficial",
+      "url": "https://s1.kaercher-media.com/media/file/238583/p_kira_cv-50_brochure_a4_en.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "imprint": {
+      "titulo": "Kärcher · aviso legal",
+      "url": "https://www.kaercher.com/int/inside-kaercher/company/legal/imprint.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "karcher-kira-b-200",
+      "nombre": "KIRA B 200",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma para superficies grandes.",
+      "familia": "KIRA",
+      "url": "https://www.kaercher.com/int/professional/cleaning-robots.html",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia sola y vuelve a la base para cargar y cambiar el agua.",
+        "fuente": "b200"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aeropuertos, estaciones y almacenes",
+          "fuente": "b200"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1,898 × 1,138 × 1,471 mm",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "b200"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24 / 320",
+          "condicion": "Voltios / Ah, ion de litio",
+          "fuente": "b200"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 h",
+          "fuente": "b200"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5.4 km/h",
+          "condicion": "En autónomo",
+          "fuente": "b200"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "850 mm",
+          "condicion": "BR, rodillos",
+          "fuente": "b200"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "900 mm",
+          "condicion": "BD, discos",
+          "fuente": "b200"
+        },
+        {
+          "clave": "depositos",
+          "valor": "200/200 l",
+          "condicion": "Agua limpia / sucia",
+          "fuente": "b200"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "4,590 m²/h",
+          "condicion": "BR, rodillos",
+          "fuente": "b200"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "4,860 m²/h",
+          "condicion": "BD, discos",
+          "fuente": "b200"
+        },
+        {
+          "clave": "peso",
+          "valor": "619 kg",
+          "condicion": "BR, sin agua",
+          "fuente": "b200"
+        },
+        {
+          "clave": "peso",
+          "valor": "650 kg",
+          "condicion": "BD, sin agua",
+          "fuente": "b200"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://s1.kaercher-media.com/media/image/selection/194399/d0/kira-b-200.jpg#webp"
+    },
+    {
+      "id": "karcher-kira-b-50",
+      "nombre": "KIRA B 50",
+      "tipo": "Limpieza",
+      "resumen": "Fregadora autónoma compacta.",
+      "familia": "KIRA",
+      "url": "https://www.kaercher.com/int/professional/cleaning-robots.html",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Limpia sola y puede cargar y cambiar el agua en su base.",
+        "fuente": "b50"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aeropuertos, supermercados y fábricas",
+          "fuente": "b50"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "550 mm",
+          "fuente": "b50"
+        },
+        {
+          "clave": "depositos",
+          "valor": "55 / 55 l",
+          "condicion": "Agua limpia / sucia",
+          "fuente": "b50"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24 / 160",
+          "condicion": "Voltios / Ah, ion de litio",
+          "fuente": "b50"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.5 h",
+          "fuente": "b50"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "4.3 km/h",
+          "condicion": "Máxima en autónomo",
+          "fuente": "b50"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "2,365 m²/h",
+          "condicion": "Máximo",
+          "fuente": "b50"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,062 × 760 × 1,161 mm",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "b50"
+        },
+        {
+          "clave": "peso",
+          "valor": "228 kg",
+          "condicion": "Sin agua",
+          "fuente": "b50"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "1,000 mm",
+          "condicion": "En autónomo",
+          "fuente": "b50"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://s1.kaercher-media.com/media/image/selection/167988/d0/kira_b_50.jpg#webp"
+    },
+    {
+      "id": "karcher-kira-cv-50",
+      "nombre": "KIRA CV 50",
+      "tipo": "Limpieza",
+      "resumen": "Aspirador autónomo para oficinas y hoteles.",
+      "familia": "KIRA",
+      "url": "https://www.kaercher.com/int/professional/cleaning-robots.html",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Aspira solo y detecta paredes, obstáculos, desniveles y personas.",
+        "fuente": "cv50"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Oficinas, hoteles y bibliotecas",
+          "fuente": "cv50"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Pasillos de hotel",
+          "fuente": "cv50"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "350 mm",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "depositos",
+          "valor": "4.5 l",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.5 h",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 km/h",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "525 m²/h",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "580 × 577 × 302 mm",
+          "fuente": "cv50"
+        },
+        {
+          "clave": "peso",
+          "valor": "15.5 kg",
+          "condicion": "Sin baterías",
+          "fuente": "cv50"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://s1.kaercher-media.com/media/image/selection/167986/d0/kira_cv_50.jpg#webp"
+    }
+  ]
+}

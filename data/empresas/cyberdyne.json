@@ -1,0 +1,121 @@
+{
+  "id": "cyberdyne",
+  "nombre": "CYBERDYNE",
+  "pais": "JP",
+  "ciudad": "Tsukuba, Ibaraki",
+  "pais_fuente": "outline",
+  "web": "https://www.cyberdyne.jp/english/",
+  "resumen": "Fabricante de los exoesqueletos HAL para rehabilitación y trabajo.",
+  "fuentes": {
+    "outline": {
+      "titulo": "会社情報 | CYBERDYNE",
+      "url": "https://www.cyberdyne.jp/company/outline",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hal": {
+      "titulo": "Medical HAL – Lower Limb Type | CYBERDYNE",
+      "url": "https://www.cyberdyne.jp/english/products/LowerLimb_medical.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lumbar": {
+      "titulo": "HAL Lumbar Type for Well-being | CYBERDYNE",
+      "url": "https://www.cyberdyne.jp/english/products/Lumbar_CareSupport.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "cyberdyne-hal-ml08",
+      "nombre": "Medical HAL, tipo pierna (HAL-ML08)",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto de piernas para tratamiento y rehabilitación.",
+      "url": "https://www.cyberdyne.jp/english/products/LowerLimb_medical.html",
+      "imagen": "https://www.cyberdyne.jp/media/23620/hal-ml08.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se mueve según las señales del cuerpo de quien lo lleva; no actúa por su cuenta",
+        "fuente": "hal"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Tratamiento para mejorar la función física",
+          "fuente": "hal"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1,190 mm",
+          "fuente": "hal"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 13 kg",
+          "condicion": "Dos piernas",
+          "fuente": "hal"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 9 kg",
+          "condicion": "Una pierna",
+          "fuente": "hal"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Approx. 1 hour",
+          "fuente": "hal"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "cyberdyne-hal-lumbar-bb04",
+      "nombre": "HAL Lumbar Type (BB04)",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto de cintura que reduce el esfuerzo lumbar de quien cuida a otra persona.",
+      "url": "https://www.cyberdyne.jp/english/products/Lumbar_CareSupport.html",
+      "imagen": "https://www.cyberdyne.jp/media/20445/lumber_bb04__featured.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ayuda al movimiento de quien lo lleva; no actúa por su cuenta",
+        "fuente": "lumbar"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Apoyo a cuidadores y a personas cuidadas",
+          "fuente": "lumbar"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "292 mm x width 450 mm x height 522 mm",
+          "condicion": "Fondo × ancho × alto",
+          "fuente": "lumbar"
+        },
+        {
+          "clave": "peso",
+          "valor": "3.1 kg",
+          "condicion": "Con batería",
+          "fuente": "lumbar"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "lumbar"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0℃–40℃",
+          "fuente": "lumbar"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

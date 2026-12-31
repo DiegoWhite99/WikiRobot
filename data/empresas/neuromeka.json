@@ -1,0 +1,96 @@
+{
+  "id": "neuromeka",
+  "nombre": "Neuromeka",
+  "pais": "KR",
+  "ciudad": "Seúl",
+  "pais_fuente": "contactus",
+  "web": "https://en.neuromeka.com/",
+  "resumen": "Brazos colaborativos y plataforma humanoide.",
+  "fuentes": {
+    "contactus": {
+      "titulo": "Neuromeka · empresa y sede",
+      "url": "https://en.neuromeka.com/contactus",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "indy": {
+      "titulo": "Neuromeka · Indy",
+      "url": "https://en.neuromeka.com/indy",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "neuromeka-indy7",
+      "nombre": "Indy7",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 7 kg para pequeñas y medianas fábricas.",
+      "url": "https://en.neuromeka.com/indy",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "indy"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Automatización en pequeñas y medianas fábricas",
+          "fuente": "indy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "7 kg",
+          "fuente": "indy"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "Tableta para programar",
+          "fuente": "indy"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Presentación de Indy7",
+          "url": "https://www.youtube.com/watch?v=_tIuqDJ_I0c",
+          "tipo": "demostracion",
+          "autor": "뉴로메카 neuromeka official",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "neuromeka-indy12",
+      "nombre": "Indy12",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 12 kg para pequeñas y medianas fábricas.",
+      "url": "https://en.neuromeka.com/indy",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "indy"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Automatización en pequeñas y medianas fábricas",
+          "fuente": "indy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "12 kg",
+          "fuente": "indy"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "Tableta para programar",
+          "fuente": "indy"
+        }
+      ]
+    }
+  ]
+}

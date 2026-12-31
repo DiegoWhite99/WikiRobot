@@ -1,0 +1,49 @@
+{
+  "id": "medtronic",
+  "nombre": "Medtronic",
+  "web": "https://www.medtronic.com/",
+  "resumen": "Empresa de tecnología médica. Fabrica el sistema de cirugía robótica Hugo.",
+  "fuentes": {
+    "hugo": {
+      "titulo": "Hugo™ Robotic-Assisted Surgery (RAS) System | Medtronic",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-robotics/robotic-systems/hugo-robotic-assisted-surgery-system.html",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "La página da la sede operativa en Minneapolis; la sede legal de Medtronic plc es otra."
+    }
+  },
+  "robots": [
+    {
+      "id": "hugo-ras",
+      "nombre": "Hugo RAS",
+      "tipo": "Médico o quirúrgico",
+      "resumen": "Sistema de cirugía asistida por robot, con brazos en carros independientes y consola abierta.",
+      "imagen": "https://www.medtronic.com/content/dam/medtronic-wide/imagery/product/surgical-robotics/robotic-assisted-surgery/hugo-ras-system-components-group-navy-fam-hero.psd.thumb.3600.3600.png?impolicy=ogimage",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El cirujano maneja los brazos desde una consola; la página no describe tareas autónomas.",
+        "fuente": "hugo"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Cirugía mínimamente invasiva asistida por robot",
+          "fuente": "hugo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "locomocion",
+          "valor": "Independent arm carts",
+          "fuente": "hugo",
+          "condicion": "cada brazo va en su propio carro"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/products/surgical-robotics/robotic-systems/hugo-robotic-assisted-surgery-system.html"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "hugo",
+  "ciudad": "Minneapolis"
+}

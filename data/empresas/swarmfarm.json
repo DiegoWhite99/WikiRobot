@@ -1,0 +1,97 @@
+{
+  "id": "swarmfarm",
+  "nombre": "SwarmFarm Robotics",
+  "pais": "AU",
+  "pais_fuente": "home",
+  "web": "https://www.swarmfarm.com/",
+  "resumen": "Vehículos agrícolas autónomos.",
+  "fuentes": {
+    "home": {
+      "titulo": "SwarmFarm Robotics · empresa y sede",
+      "url": "https://www.swarmfarm.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "swarmbot": {
+      "titulo": "SwarmFarm Robotics · SwarmBot",
+      "url": "https://www.swarmfarm.com/solutions/swarmbot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "swarmfarm-swarmbot",
+      "nombre": "SwarmBot",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Vehículo autónomo ligero para pulverizar, segar y desherbar.",
+      "url": "https://www.swarmfarm.com/solutions/swarmbot",
+      "imagen": "https://www.swarmfarm.com/_next/image?url=https%3A%2F%2Fuog2zju0ox49fsuh.public.blob.vercel-storage.com%2F43a0c452-377f-4c42-9e88-63cf00ab9315%2FSwarmBot.jpg&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Trabaja solo en el campo y detecta obstáculos con LiDAR y visión.",
+        "fuente": "swarmbot"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Pulverización, siega y control de malas hierbas",
+          "fuente": "swarmbot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "2,500kg",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "carga",
+          "valor": "2.5t",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "5.5t",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "10km/h",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "Diésel, 86hp, depósito de 210L",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "15%",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "precio",
+          "valor": "AUD$359,060 + GST",
+          "condicion": "Desde",
+          "fuente": "swarmbot"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "4G, 5G y Starlink",
+          "fuente": "swarmbot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "SwarmBot en Coggan Farms",
+          "url": "https://www.youtube.com/watch?v=ZT23uBIHOtY",
+          "tipo": "terreno",
+          "lugar": "Coggan Farms, Australia",
+          "autor": "SwarmFarm Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

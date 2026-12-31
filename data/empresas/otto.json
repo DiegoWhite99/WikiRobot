@@ -1,0 +1,338 @@
+{
+  "id": "otto",
+  "nombre": "OTTO by Rockwell Automation",
+  "web": "https://ottomotors.com/",
+  "resumen": "Fabrica robots móviles autónomos para fábricas y almacenes. Es parte de Rockwell Automation.",
+  "fuentes": {
+    "ds100": {
+      "titulo": "01OTTO BY ROCKWELL AUTOMATION OTTO 100 SPEC SHEET OTTO-DS001F-EN-AUG2026",
+      "url": "https://cdn.sanity.io/files/armc7p5y/production/09a9a89cb03ecf15c4a6621d9a1b387b49a9ae4b.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "ds1200": {
+      "titulo": "01OTTO BY ROCKWELL AUTOMATION OTTO 1200 SPEC SHEET OTTO-DS001G-EN-SEP2026",
+      "url": "https://cdn.sanity.io/files/armc7p5y/production/173d1e47001b7a119cec1905e589104412e96d8c.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "ds1500": {
+      "titulo": "OTTO BY ROCKWELL AUTOMATION OTTO 1500 SPEC SHEET 01OTTO-DS001F-EN-AUG2026",
+      "url": "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "ds600": {
+      "titulo": "01OTTO BY ROCKWELL AUTOMATION OTTO 600 SPEC SHEET OTTO-DS001G-EN-SEP2026",
+      "url": "https://cdn.sanity.io/files/armc7p5y/production/f129af51892f18ec0d8e62a1d6c1b196cae487f9.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "otto100": {
+      "titulo": "OTTO 100 Autonomous Mobile Robot | Autonomous Material Handling | OTTO by Rockwell Automation",
+      "url": "https://ottomotors.com/100/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "otto1200": {
+      "titulo": "OTTO 1200 Autonomous Mobile Robot | Autonomous Material Handling | OTTO by Rockwell Automation",
+      "url": "https://ottomotors.com/1200/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "otto1500": {
+      "titulo": "OTTO 1500 Autonomous Mobile Robot | Autonomous Material Handling | OTTO by Rockwell Automation",
+      "url": "https://ottomotors.com/1500/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "otto600": {
+      "titulo": "OTTO 600 Autonomous Mobile Robot | Autonomous Material Handling | OTTO by Rockwell Automation",
+      "url": "https://ottomotors.com/600/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "priv": {
+      "titulo": "Privacy Policy | Autonomous Material Handling | OTTO by Rockwell Automation",
+      "url": "https://ottomotors.com/policies/privacy/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "otto-100",
+      "nombre": "OTTO 100",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cajas y cargas ligeras. Se usa en fábricas y almacenes.",
+      "familia": "OTTO",
+      "imagen": "https://cdn.sanity.io/images/armc7p5y/production/79b467968bea5bf037e248908bb32934ed297754-3000x2000.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo: planifica la ruta y transporta material sin conductor.",
+        "fuente": "otto100"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de material en fábricas y almacenes",
+          "fuente": "otto100"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "150 kg",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.0 m/sec",
+          "fuente": "ds100",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "740 x 550 x 308 mm",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "peso",
+          "valor": "107 kg",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "18 min",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "1,099 mm",
+          "fuente": "ds100",
+          "condicion": "ancho mínimo de pasillo"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "6 hr",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "ds100"
+        },
+        {
+          "clave": "bateria",
+          "valor": "35 Ah",
+          "fuente": "ds100",
+          "condicion": "26,4 V"
+        }
+      ],
+      "videos": [],
+      "url": "https://ottomotors.com/100/"
+    },
+    {
+      "id": "otto-600",
+      "nombre": "OTTO 600",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas medianas, con cuerpo compacto. Se usa en fábricas y almacenes.",
+      "familia": "OTTO",
+      "imagen": "https://cdn.sanity.io/images/armc7p5y/production/292f450b6ee52787392e0752eaf9b40a158d2fe4-3000x2000.png?w=3000&h=2000&auto=format",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo: planifica la ruta y transporta material sin conductor.",
+        "fuente": "otto600"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de material en fábricas y almacenes",
+          "fuente": "otto600"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "600 kg",
+          "fuente": "ds600"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/sec",
+          "fuente": "ds600",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,050 x 700 x 320 mm",
+          "fuente": "ds600"
+        },
+        {
+          "clave": "peso",
+          "valor": "250 kg",
+          "fuente": "ds600"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "30 min",
+          "fuente": "ds600"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "1,575 mm",
+          "fuente": "ds600",
+          "condicion": "ancho mínimo de pasillo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "21 Ah",
+          "fuente": "ds600",
+          "condicion": "48 V"
+        }
+      ],
+      "videos": [],
+      "url": "https://ottomotors.com/600/"
+    },
+    {
+      "id": "otto-1200",
+      "nombre": "OTTO 1200",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas pesadas en pasillos estrechos. Se usa en fábricas y almacenes.",
+      "familia": "OTTO",
+      "imagen": "https://cdn.sanity.io/images/armc7p5y/production/c6e6dcefc2859b346b664492e65cda8ed6f916a6-3000x2000.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo: planifica la ruta y transporta material sin conductor.",
+        "fuente": "otto1200"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de material en fábricas y almacenes",
+          "fuente": "otto1200"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,200 kg",
+          "fuente": "ds1200"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/sec",
+          "fuente": "ds1200",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,350 x 910 x 320 mm",
+          "fuente": "ds1200"
+        },
+        {
+          "clave": "peso",
+          "valor": "370 kg",
+          "fuente": "ds1200"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "30 min",
+          "fuente": "ds1200"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "1,882 mm",
+          "fuente": "ds1200",
+          "condicion": "ancho mínimo de pasillo"
+        }
+      ],
+      "videos": [],
+      "url": "https://ottomotors.com/1200/"
+    },
+    {
+      "id": "otto-1500",
+      "nombre": "OTTO 1500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para palés y cargas muy pesadas. Se usa en fábricas y almacenes.",
+      "familia": "OTTO",
+      "imagen": "https://cdn.sanity.io/images/armc7p5y/production/9427e46cb16b70a83caf6a55a10a293b410b8f49-3000x2000.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Robot móvil autónomo: planifica la ruta y transporta material sin conductor.",
+        "fuente": "otto1500"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de material en fábricas y almacenes",
+          "fuente": "otto1500"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,900 kg",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.0 m/sec",
+          "fuente": "ds1500",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,837 x 1,283 x 351 mm",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "peso",
+          "valor": "627 kg",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "60 min",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "2,209 mm",
+          "fuente": "ds1500",
+          "condicion": "pasillo de un solo sentido, sin carga"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 hr",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "ds1500"
+        },
+        {
+          "clave": "bateria",
+          "valor": "80 Ah",
+          "fuente": "ds1500",
+          "condicion": "52,8 V"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "GE HealthCare achieves lean manufacturing with OTTO",
+          "url": "https://www.youtube.com/watch?v=rsNmVAbqjhg",
+          "tipo": "terreno",
+          "autor": "OTTO by Rockwell Automation",
+          "oficial": true,
+          "lugar": "GE HealthCare Repair Operations Center, Milwaukee, Estados Unidos"
+        }
+      ],
+      "url": "https://ottomotors.com/1500/"
+    }
+  ],
+  "pais": "CA",
+  "pais_fuente": "priv",
+  "ciudad": "Kitchener, Ontario"
+}

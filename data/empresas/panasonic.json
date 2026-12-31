@@ -1,0 +1,130 @@
+{
+  "id": "panasonic",
+  "nombre": "Panasonic (HOSPI)",
+  "web": "https://news.panasonic.com/global/stories/852",
+  "resumen": "Grupo de electrónica que fabrica los robots de reparto hospitalario HOSPI.",
+  "fuentes": {
+    "hospi": {
+      "titulo": "Autonomous Mobility Robot for More Secure and Comfortable Life | Business Solutions | Products & Solutions | P",
+      "url": "https://news.panasonic.com/global/stories/852",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "trail": {
+      "titulo": "PDF: 自律搬送ロボットシステム",
+      "url": "https://tech.panasonic.com/jp/robot/file/irex2023/1_hospi_trail.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Panasonic (HOSPI): sede",
+      "url": "https://news.panasonic.com/global/stories/852",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "panasonic-hospi",
+      "nombre": "HOSPI",
+      "tipo": "Reparto",
+      "resumen": "Robot que lleva medicinas y muestras por el hospital y usa ascensores.",
+      "url": "https://news.panasonic.com/global/stories/852",
+      "imagen": "https://news.panasonic.com/global/stories/assets_c/2019/07/00_HOSPI_2019-thumb-640xauto-5785433.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se mueve solo con el mapa del hospital, evita obstáculos y usa ascensores y puertas",
+        "fuente": "hospi"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Reparto de medicinas y muestras en hospitales",
+          "fuente": "hospi"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "1m/sec",
+          "fuente": "hospi"
+        },
+        {
+          "clave": "peso",
+          "valor": "Approx. 170 kg",
+          "fuente": "hospi"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "fuente": "hospi"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "630×705×1390 [mm]",
+          "condicion": "Ancho × fondo × alto",
+          "fuente": "hospi"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "Approx. 7 hrs",
+          "fuente": "hospi"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "Approx. 2.5hrs",
+          "fuente": "hospi"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "panasonic-hospi-trail",
+      "nombre": "HOSPI Trail",
+      "tipo": "Reparto",
+      "resumen": "Versión de HOSPI que lleva un carro con más carga y lo suelta al llegar.",
+      "url": "https://tech.panasonic.com/jp/robot/file/irex2023/1_hospi_trail.pdf",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Lleva el carro a su destino, lo suelta y vuelve solo",
+        "fuente": "trail"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Reparto de bandejas de medicinas y contenedores",
+          "fuente": "trail"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "60ｋｇ",
+          "condicion": "Máxima en el carro",
+          "fuente": "trail"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.75ｍ／秒",
+          "condicion": "Metros por segundo, máxima",
+          "fuente": "trail"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "5時間",
+          "condicion": "Horas",
+          "fuente": "trail"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2.5時間",
+          "condicion": "Horas",
+          "fuente": "trail"
+        }
+      ],
+      "videos": []
+    }
+  ],
+  "pais": "JP",
+  "pais_fuente": "sede"
+}

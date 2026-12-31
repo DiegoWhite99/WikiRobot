@@ -1,0 +1,168 @@
+{
+  "id": "ghost-robotics",
+  "nombre": "Ghost Robotics",
+  "web": "https://www.ghostrobotics.io/",
+  "resumen": "Fabrica robots cuadrúpedos para defensa, seguridad e inspección.",
+  "fuentes": {
+    "v60": {
+      "titulo": "Vision 60 | Ghost Robotics",
+      "url": "https://www.ghostrobotics.io/vision-60",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Ghost Robotics: sede",
+      "url": "https://www.phillymag.com/news/2026/09/25/robot-dogs-ghost-asylon/",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "vision-60",
+      "nombre": "Vision 60",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo todoterreno para vigilancia, inspección y reconocimiento.",
+      "imagen": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6813d4d52fe18437fc73b836_ghost-robotics-commercial.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página ofrece modos de autonomía y navegación con SLAM, con y sin GPS.",
+        "fuente": "v60"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Reconocimiento y patrulla",
+          "fuente": "v60"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Patrulla de perímetros",
+          "fuente": "v60"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Inspección industrial en zonas peligrosas",
+          "fuente": "v60"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "Overall length: 950mm",
+          "fuente": "v60",
+          "condicion": "ancho 570 mm, alto 685 mm de pie"
+        },
+        {
+          "clave": "altura",
+          "valor": "685mm",
+          "fuente": "v60",
+          "condicion": "de pie"
+        },
+        {
+          "clave": "peso",
+          "valor": "51kg",
+          "fuente": "v60"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.9m/s",
+          "fuente": "v60",
+          "condicion": "marcha estándar"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2m/s",
+          "fuente": "v60",
+          "condicion": "marcha rápida"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.4m/s",
+          "fuente": "v60",
+          "condicion": "carrera"
+        },
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "fuente": "v60"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.15 hours",
+          "fuente": "v60",
+          "condicion": "caminando a 0,9 m/s"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "21 hours",
+          "fuente": "v60",
+          "condicion": "en espera"
+        },
+        {
+          "clave": "distancia",
+          "valor": "10km",
+          "fuente": "v60",
+          "condicion": "caminando a 0,9 m/s"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 hours",
+          "fuente": "v60",
+          "condicion": "aproximado"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "v60"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-40º to 55º C",
+          "fuente": "v60"
+        },
+        {
+          "clave": "gdl",
+          "valor": "3 Degrees of Freedom per leg",
+          "fuente": "v60",
+          "condicion": "12 motores"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA® Xavier 32GB RAM",
+          "fuente": "v60"
+        },
+        {
+          "clave": "sensores",
+          "valor": "5 x RGB (1080p resolution)",
+          "fuente": "v60",
+          "condicion": "también 4 cámaras de profundidad D435"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "2.4, 5.8 GHz Wi-Fi & 4G/LTE",
+          "fuente": "v60"
+        },
+        {
+          "clave": "sdk",
+          "valor": "C/C++, ROS, ROS2",
+          "fuente": "v60"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Vision 60 Swamp Dog Q-UGV: Tyndall AFB 24x7 Perimeter Autonomous Patrol",
+          "url": "https://www.youtube.com/watch?v=hDSXD_cB_Hc",
+          "tipo": "terreno",
+          "autor": "Ghost Robotics",
+          "oficial": true,
+          "lugar": "Base aérea de Tyndall"
+        }
+      ],
+      "url": "https://www.ghostrobotics.io/vision-60"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "sede",
+  "ciudad": "Filadelfia, Pensilvania"
+}

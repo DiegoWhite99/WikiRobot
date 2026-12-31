@@ -1,0 +1,158 @@
+{
+  "id": "nachi",
+  "nombre": "Nachi-Fujikoshi",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "outline",
+  "web": "https://www.nachi-fujikoshi.co.jp/eng/",
+  "resumen": "Fabricante de maquinaria, rodamientos y robots industriales.",
+  "fuentes": {
+    "outline": {
+      "titulo": "Outline｜株式会社不二越",
+      "url": "https://www.nachi-fujikoshi.co.jp/eng/company/company.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mz07f": {
+      "titulo": "PDF: High speed & High precision Robot",
+      "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7709E.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "mz07fb": {
+      "titulo": "PDF: Compact 10kg payload long reach robot",
+      "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7710E.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "nachi-mz07f",
+      "nombre": "MZ07F",
+      "tipo": "Brazo",
+      "resumen": "Brazo pequeño y rápido de 7 kg con muñeca hueca.",
+      "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7709E.pdf",
+      "imagen": "https://www.nachi-fujikoshi.co.jp/dcms_media/image/prod_detail_robot_MZ07F_tab1_pict1_l.jpg",
+      "nota": "La foto oficial muestra el MZ07F (izquierda) y el MZ07LF (derecha).",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "mz07f"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación de piezas",
+          "fuente": "mz07f"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "7kg",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "alcance",
+          "valor": "723mm",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.015mm",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "peso",
+          "valor": "41kg",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 67 equivalent",
+          "fuente": "mz07f"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 ~ 45°C",
+          "fuente": "mz07f"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MZ-Fシリーズ 高速・高精度ロボット MZ07F/MZ07LF/MZ10LF",
+          "url": "https://www.youtube.com/watch?v=j4liz-A-rVo",
+          "tipo": "demostracion",
+          "autor": "NACHI-FUJIKOSHI CORP.",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "nachi-mz10lf",
+      "nombre": "MZ10LF",
+      "tipo": "Brazo",
+      "resumen": "Brazo delgado de 10 kg y largo alcance.",
+      "url": "https://www.nachi-fujikoshi.co.jp/dcms_media/other/R7710E.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "mz07fb"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación de piezas y carga de máquinas",
+          "fuente": "mz07fb"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "10kg",
+          "fuente": "mz07fb"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1202mm",
+          "fuente": "mz07fb"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.025mm",
+          "fuente": "mz07fb"
+        },
+        {
+          "clave": "peso",
+          "valor": "55kg",
+          "fuente": "mz07fb"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 67 equivalent",
+          "fuente": "mz07fb"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 ~ 45°C",
+          "fuente": "mz07fb"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MZシリーズ スリム型10kg可搬ロングリーチロボット MZ10LF",
+          "url": "https://www.youtube.com/watch?v=kOUtzGp95sM",
+          "tipo": "demostracion",
+          "autor": "NACHI-FUJIKOSHI CORP.",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

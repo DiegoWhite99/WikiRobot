@@ -1,0 +1,91 @@
+{
+ "id": "yunji",
+ "nombre": "Yunji",
+ "pais": "CN",
+ "pais_fuente": "contacto",
+ "web": "https://www.yunjichina.com.cn",
+ "resumen": "Empresa de Pekín que hace robots de reparto para hoteles, edificios y hospitales.",
+ "fuentes": {
+  "p3": {
+   "titulo": "Robot UP con módulo de reparto (página oficial)",
+   "url": "https://www.yunjichina.com.cn/product/3",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "contacto": {
+   "titulo": "Contacto de Yunji",
+   "url": "https://www.yunjichina.com.cn/contact",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "北京公司(总部)：北京市海淀区永泰庄北路1号中关村东升国际科学园1号楼B座"
+  }
+ },
+ "robots": [
+  {
+   "id": "yunji-up-reparto",
+   "nombre": "Yunji UP (reparto)",
+   "tipo": "Reparto",
+   "resumen": "Robot con dos compartimentos que lleva pedidos en hoteles y edificios.",
+   "url": "https://www.yunjichina.com.cn/product/3",
+   "agentico": {
+    "nivel": 1,
+    "evidencia": "Se orienta con láser y usa ascensores, puertas y tornos conectados.",
+    "fuente": "p3"
+   },
+   "entornos": [
+    {
+     "id": "hosteleria",
+     "uso": "Lleva pedidos en hoteles.",
+     "fuente": "p3"
+    },
+    {
+     "id": "salud",
+     "uso": "Reparto en hospitales.",
+     "fuente": "p3"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "volumen",
+     "valor": "46L",
+     "condicion": "Dos compartimentos de 23L",
+     "fuente": "p3"
+    },
+    {
+     "clave": "carga",
+     "valor": "20kg",
+     "condicion": "Máxima, entre los dos compartimentos",
+     "fuente": "p3"
+    },
+    {
+     "clave": "autonomia",
+     "valor": ">10 h",
+     "condicion": "Base sobre suelo duro; 13 horas el módulo de reparto",
+     "fuente": "p3"
+    },
+    {
+     "clave": "pantalla",
+     "valor": "10.1寸",
+     "condicion": "10,1 pulgadas",
+     "fuente": "p3"
+    },
+    {
+     "clave": "navegacion",
+     "valor": "SLAM, 350°",
+     "condicion": "Campo de visión del láser",
+     "fuente": "p3"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "UP in the Office | The Future of Intelligent Food Delivery",
+     "url": "https://www.youtube.com/watch?v=dWVMONSlNSU",
+     "tipo": "demostracion",
+     "autor": "Yunji Technology ",
+     "oficial": true
+    }
+   ],
+   "imagen": "https://www.yunjichina.com.cn/upload/20261004/b8ab41d6e635a1e3ed113395e81b4572.jpg"
+  }
+ ]
+}

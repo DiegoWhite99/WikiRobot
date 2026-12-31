@@ -1,0 +1,227 @@
+{
+  "id": "doog",
+  "nombre": "Doog",
+  "pais": "JP",
+  "ciudad": "Tsukuba, Ibaraki",
+  "pais_fuente": "top",
+  "web": "https://doog-inc.com/",
+  "resumen": "Fabricante de carros y sillas robot que siguen a una persona.",
+  "fuentes": {
+    "top": {
+      "titulo": "Doog Inc. | Robotic Cart & Robotic Wheelchairs from Japan",
+      "url": "https://www.doog-inc.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "thouzer": {
+      "titulo": "THOUZER Robotic Cart | Doog Inc.",
+      "url": "https://doog-inc.com/en/type-transport/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "garoo": {
+      "titulo": "GAROO Robotic Wheelchair | Doog Inc.",
+      "url": "https://doog-inc.com/en/type-ride/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "doog-thouzer-mini",
+      "nombre": "THOUZER MINI",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carro robot que sigue a una persona o una línea y lleva 60 kg.",
+      "url": "https://doog-inc.com/en/type-transport/",
+      "imagen": "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/thouzer/mini-fallback.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Sigue a una persona con LiDAR o una cinta y evita obstáculos",
+        "fuente": "thouzer"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "thouzer"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "450 × 485 mm",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "carga",
+          "valor": "60 kg",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "150 kg",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5.5 km/h",
+          "condicion": "Siguiendo a una persona",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "6°",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "escalon",
+          "valor": "3 cm",
+          "fuente": "thouzer"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "THOUZER: The Mobile Robot You Define and Deploy",
+          "url": "https://www.youtube.com/watch?v=G7uWAuLd5Po",
+          "tipo": "demostracion",
+          "autor": "Doog Inc.",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "doog-thouzer-giant",
+      "nombre": "THOUZER GIANT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Versión grande del carro robot, para 300 kg encima y 600 kg de arrastre.",
+      "url": "https://doog-inc.com/en/type-transport/",
+      "imagen": "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/thouzer/giant-fallback.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Sigue a una persona con LiDAR o una cinta y evita obstáculos",
+        "fuente": "thouzer"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte y arrastre de carros",
+          "fuente": "thouzer"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "700 × 1,180 mm",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "carga",
+          "valor": "300 kg",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "600 kg",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7.5 km/h",
+          "condicion": "Siguiendo a una persona",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "6°",
+          "fuente": "thouzer"
+        },
+        {
+          "clave": "escalon",
+          "valor": "3 cm",
+          "fuente": "thouzer"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【Thouzer導入事例】 （株）ワイビーエーの唯常務インタビュー",
+          "url": "https://www.youtube.com/watch?v=WocM5kZq8R0",
+          "tipo": "demostracion",
+          "autor": "Doog Inc.",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "doog-garoo",
+      "nombre": "GAROO",
+      "tipo": "Servicio y recepción",
+      "resumen": "Silla robot que sigue al personal en aeropuertos y hospitales.",
+      "url": "https://doog-inc.com/en/type-ride/",
+      "imagen": "https://doog-inc.com/wp-content/themes/doogHP_2.2.2_Bruce/img/garoo/garoo-cutout-side.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Sigue sola a un miembro del personal; la persona dirige el recorrido",
+        "fuente": "garoo"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Traslado de pacientes y pasajeros",
+          "fuente": "garoo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "580 x 825 mm",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "peso",
+          "valor": "~52 kg",
+          "condicion": "Con batería",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 km/h",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "distancia",
+          "valor": "10 to 15 km",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "6°",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "~8 hours",
+          "fuente": "garoo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12V, 20Ah x 2",
+          "fuente": "garoo"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Follow-Me Wheelchair 【GAROO】　Robotic Mobility",
+          "url": "https://www.youtube.com/watch?v=lpXoJ_mT0m0",
+          "tipo": "demostracion",
+          "autor": "Doog Inc.",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -21,6 +21,12 @@
       "url": "https://www.xa.com/en/r200",
       "tipo": "web",
       "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "XAG: sede",
+      "url": "https://www.xa.com/en/about-us/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-31"
     }
   },
   "robots": [
@@ -251,5 +257,8 @@
         }
       ]
     }
-  ]
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Guangzhou"
 }

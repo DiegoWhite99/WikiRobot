@@ -1,0 +1,90 @@
+{
+  "id": "serve",
+  "nombre": "Serve Robotics",
+  "web": "https://www.serverobotics.com/",
+  "resumen": "Fabrica robots de acera para repartir comida. Es dueña de Diligent Robotics.",
+  "fuentes": {
+    "company": {
+      "titulo": "Our Company | Serve Robotics",
+      "url": "https://www.serverobotics.com/company",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Dirección que figura al pie de la web."
+    },
+    "home": {
+      "titulo": "Serve Robotics",
+      "url": "https://www.serverobotics.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "safety": {
+      "titulo": "Safety & Privacy | Serve Robotics",
+      "url": "https://www.serverobotics.com/safety/index.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "serve-gen3",
+      "nombre": "Serve (3.ª generación)",
+      "tipo": "Reparto exterior",
+      "resumen": "Robot con ruedas que reparte pedidos por la acera.",
+      "imagen": "https://cdn.sanity.io/images/dh33lj7y/production/0de18583da3ffc2c736461a4ed0be76a8a7d5b5f-3600x2571.jpg?rect=0,86,3600,2400&w=600&h=400&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página de seguridad indica autonomía de nivel 4.",
+        "fuente": "safety"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto de última milla por acera",
+          "fuente": "home"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Entrega de pedidos de restaurantes",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "volumen",
+          "valor": "~13 GAL",
+          "fuente": "home"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "~11 MPH",
+          "fuente": "home",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "14 hours",
+          "fuente": "safety"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-4°F to 113°F",
+          "fuente": "safety",
+          "condicion": "también con lluvia fuerte"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Serve Robotics and Shake Shack roll out autonomous robotic delivery via Uber Eats",
+          "url": "https://www.youtube.com/watch?v=i6DyG80ivM0",
+          "tipo": "demostracion",
+          "autor": "Serve Robotics",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.serverobotics.com/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "company",
+  "ciudad": "San Carlos, California"
+}

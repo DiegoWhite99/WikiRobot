@@ -1,0 +1,86 @@
+{
+  "id": "ecorobotix",
+  "nombre": "Ecorobotix",
+  "pais": "CH",
+  "ciudad": "Yverdon-les-Bains",
+  "pais_fuente": "contacto",
+  "web": "https://ecorobotix.com/",
+  "resumen": "Pulverización agrícola de precisión con IA.",
+  "fuentes": {
+    "ara620": {
+      "titulo": "ARA 620 · página oficial",
+      "url": "https://ecorobotix.com/crop-care/ara-620-uhp-sprayer/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "Ecorobotix · contacto",
+      "url": "https://ecorobotix.com/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "ecorobotix-ara-620",
+      "nombre": "ARA 620",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Pulverizador con cámaras que trata planta a planta.",
+      "nota": "Es un apero que arrastra un tractor.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Distingue cultivo y malas hierbas y decide dónde pulverizar.",
+        "fuente": "ara620"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Tratamiento de malas hierbas",
+          "fuente": "ara620"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "1200 kg",
+          "condicion": "Módulo trasero",
+          "fuente": "ara620"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "6.20 m",
+          "condicion": "Máximo",
+          "fuente": "ara620"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7.2 km/h",
+          "condicion": "Máxima",
+          "fuente": "ara620"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "156 boquillas",
+          "fuente": "ara620"
+        },
+        {
+          "clave": "depositos",
+          "valor": "600 L",
+          "condicion": "Agua",
+          "fuente": "ara620"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "ARA - Fonctionnement du pulvérisateur de haute précision - FR (2022)",
+          "url": "https://www.youtube.com/watch?v=Jot4njVA-Lc",
+          "tipo": "demostracion",
+          "autor": "Ecorobotix",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://ecorobotix.com/wp-content/uploads/2025/10/ECOROBOTIX_14.05.25-27_LD-1-e1761823623321.jpg",
+      "url": "https://ecorobotix.com/crop-care/ara-620-uhp-sprayer/"
+    }
+  ]
+}

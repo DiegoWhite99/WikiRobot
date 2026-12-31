@@ -1,0 +1,79 @@
+{
+  "id": "flyability",
+  "nombre": "Flyability",
+  "pais": "CH",
+  "ciudad": "Paudex",
+  "pais_fuente": "contacto",
+  "web": "https://www.flyability.com/",
+  "resumen": "Drones para inspeccionar espacios interiores.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Flyability · contacto",
+      "url": "https://www.flyability.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "home": {
+      "titulo": "Elios 3 · página oficial",
+      "url": "https://www.flyability.com/elios-3",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "flyability-elios-3",
+      "nombre": "Elios 3",
+      "tipo": "Dron",
+      "resumen": "Dron con jaula protectora para inspeccionar interiores.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo pilota una persona con ayudas avanzadas a la navegación.",
+        "fuente": "home"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección de espacios interiores y confinados",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, cámaras y cámara 4K",
+          "fuente": "home"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM",
+          "fuente": "home"
+        },
+        {
+          "clave": "accesorios",
+          "valor": "Cargas útiles de ultrasonidos (UT), radiación (RAD) y topografía",
+          "fuente": "home"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Drone inspects the deepest mine in the world at Glencore Kidd Operations. Discover mining drones",
+          "url": "https://www.youtube.com/watch?v=wZ-4sPqTP1g",
+          "tipo": "terreno",
+          "autor": "Flyability",
+          "oficial": true,
+          "lugar": "Mina Kidd Operations (Glencore)"
+        },
+        {
+          "titulo": "EDF explains the power of nuclear inspection drones - the Elios 3",
+          "url": "https://www.youtube.com/watch?v=d0reyvprZng",
+          "tipo": "demostracion",
+          "autor": "Flyability",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.flyability.com/hs-fs/hubfs/01-12-37-15.jpg?width=5000&height=3335&name=01-12-37-15.jpg",
+      "url": "https://www.flyability.com/elios-3"
+    }
+  ]
+}

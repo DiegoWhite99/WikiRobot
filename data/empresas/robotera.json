@@ -1,0 +1,140 @@
+{
+ "id": "robotera",
+ "nombre": "ROBOTERA",
+ "pais": "CN",
+ "pais_fuente": "sitio",
+ "web": "https://www.robotera.com",
+ "resumen": "Empresa de Pekín que hace humanoides y manos robóticas.",
+ "fuentes": {
+  "sitio": {
+   "titulo": "Textos de la web oficial de ROBOTERA (la página se dibuja con JavaScript)",
+   "url": "https://www.robotera.com/js/index.CVAkSncd.js",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "7F, VIA Building, Tsinghua Science Park, Haidian District, Beijing"
+  }
+ },
+ "robots": [
+  {
+   "id": "robotera-l7",
+   "nombre": "ROBOTERA L7",
+   "tipo": "Humanoide",
+   "resumen": "Humanoide de dos piernas para logística, industria e investigación.",
+   "url": "https://www.robotera.com/product/l7",
+   "agentico": {
+    "nivel": 3,
+    "evidencia": "Su modelo ERA-42 une visión, lenguaje y acción, y maneja todo el cuerpo.",
+    "fuente": "sitio"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Clasifica, carga y descarga en almacenes.",
+     "fuente": "sitio"
+    },
+    {
+     "id": "inspeccion",
+     "uso": "Control de calidad en fábrica.",
+     "fuente": "sitio"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "gdl",
+     "valor": "55",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "carga",
+     "valor": "20 KG",
+     "condicion": "Entre los dos brazos",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "tops",
+     "valor": "275 TOPS",
+     "condicion": "Módulo Orin, más 80 TOPS del X86",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "manos",
+     "valor": "12 DOF",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "sensores",
+     "valor": "3D LIDAR, Binocular Camera",
+     "fuente": "sitio"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.robotera.com/img/L7.CnEgyQii.png"
+  },
+  {
+   "id": "robotera-q5",
+   "nombre": "ROBOTERA Q5",
+   "tipo": "Humanoide",
+   "resumen": "Humanoide con ruedas para atender al público y guiar visitas.",
+   "url": "https://www.robotera.com/product/Q5",
+   "agentico": {
+    "nivel": 2,
+    "evidencia": "Conversa y navega solo con láser y visión.",
+    "fuente": "sitio"
+   },
+   "entornos": [
+    {
+     "id": "marketing",
+     "uso": "Atención comercial y visitas guiadas.",
+     "fuente": "sitio"
+    },
+    {
+     "id": "educacion",
+     "uso": "Uso en aulas.",
+     "fuente": "sitio"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "altura",
+     "valor": "165 CM",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "gdl",
+     "valor": "44",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "alcance",
+     "valor": "1380 mm",
+     "condicion": "Brazo de 7 grados de libertad",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "carga_brazo",
+     "valor": "10 kg",
+     "condicion": "Por mano",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "manos",
+     "valor": "11 DOF",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "> 4 hours",
+     "condicion": "Con carga",
+     "fuente": "sitio"
+    },
+    {
+     "clave": "sensores",
+     "valor": "3D Laser Radar+Stereo Camera",
+     "fuente": "sitio"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.robotera.com/img/Q5.jhuTF58z.png"
+  }
+ ]
+}

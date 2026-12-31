@@ -1,0 +1,144 @@
+{
+  "id": "tmsuk",
+  "nombre": "tmsuk",
+  "pais": "JP",
+  "ciudad": "Kioto",
+  "pais_fuente": "about",
+  "web": "https://www.tmsuk.co.jp/",
+  "resumen": "Fabricante de robots de movilidad, rescate y formación médica.",
+  "fuentes": {
+    "about": {
+      "titulo": "会社概要 | テムザック – tmsuk",
+      "url": "https://www.tmsuk.co.jp/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rodem": {
+      "titulo": "RODEM | テムザック – tmsuk",
+      "url": "https://www.tmsuk.co.jp/rodem",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "products": {
+      "titulo": "製品紹介 | テムザック – tmsuk",
+      "url": "https://www.tmsuk.co.jp/products/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "tmsuk-rodem",
+      "nombre": "RODEM",
+      "tipo": "Servicio y recepción",
+      "resumen": "Silla robot a la que se sube por detrás, para pasar de la cama sin girarse.",
+      "url": "https://www.tmsuk.co.jp/rodem",
+      "imagen": "https://www.tmsuk.co.jp/wp-content/themes/tmsuk/images/rodem/rodem_img01a.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja con palanca o con el teléfono",
+        "fuente": "rodem"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Movilidad y traslado de personas",
+          "fuente": "rodem"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "690mm × 全長：1000（～1203）mm",
+          "condicion": "Ancho × largo",
+          "fuente": "rodem"
+        },
+        {
+          "clave": "altura",
+          "valor": "920（～1254）mm",
+          "fuente": "rodem"
+        },
+        {
+          "clave": "peso",
+          "valor": "174kg",
+          "condicion": "Con batería",
+          "fuente": "rodem"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6km/h",
+          "condicion": "Máxima",
+          "fuente": "rodem"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "8時間",
+          "condicion": "Horas",
+          "fuente": "rodem"
+        },
+        {
+          "clave": "bateria",
+          "valor": "12V20Ah×4",
+          "fuente": "rodem"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【tmsuk】RODEM / 【テムザック】ロデム 車いす型ロボット",
+          "url": "https://www.youtube.com/watch?v=affS1NmsIwg",
+          "tipo": "demostracion",
+          "autor": "tmsuk",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "tmsuk-t54-enryu",
+      "nombre": "T-54 Enryu",
+      "tipo": "Terrestre táctico",
+      "resumen": "Máquina de rescate con dos brazos hidráulicos manejada por radio.",
+      "url": "https://www.tmsuk.co.jp/products/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja por radio",
+        "fuente": "products"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Rescate en desastres",
+          "fuente": "products"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "全高1.7m 全幅1.4m 全長5.4m",
+          "condicion": "Alto, ancho y largo",
+          "fuente": "products"
+        },
+        {
+          "clave": "peso",
+          "valor": "3.5t",
+          "condicion": "Menos de este valor",
+          "fuente": "products"
+        },
+        {
+          "clave": "sensores",
+          "valor": "7台のカメラ",
+          "condicion": "7 cámaras",
+          "fuente": "products"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "【レスキューロボット】T-54援竜｜警察・防災関係機関との合同訓練に初参加（2025)",
+          "url": "https://www.youtube.com/watch?v=6Csk2HSid3s",
+          "tipo": "demostracion",
+          "autor": "tmsuk",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

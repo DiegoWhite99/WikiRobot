@@ -1,0 +1,112 @@
+{
+  "id": "capra-robotics",
+  "nombre": "Capra Robotics",
+  "pais": "DK",
+  "ciudad": "Aarhus",
+  "pais_fuente": "robots",
+  "web": "https://capra.ooo/",
+  "resumen": "Robots móviles de interior y exterior.",
+  "fuentes": {
+    "robots": {
+      "titulo": "Capra500 · página oficial",
+      "url": "https://capra.ooo/robots/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "capra-robotics-capra500",
+      "nombre": "Capra500",
+      "tipo": "Reparto exterior",
+      "resumen": "Robot móvil para logística dentro y fuera de la fábrica.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporta cargas de forma autónoma en interior y exterior.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte entre naves y patios",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1,145 mm × 635 mm × 356 mm",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "robots"
+        },
+        {
+          "clave": "peso",
+          "valor": "73.5 kg",
+          "fuente": "robots"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "condicion": "Máxima",
+          "fuente": "robots"
+        },
+        {
+          "clave": "arrastre",
+          "valor": "500 kg",
+          "condicion": "Máximo",
+          "fuente": "robots"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6 km/h",
+          "fuente": "robots"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30%",
+          "fuente": "robots"
+        },
+        {
+          "clave": "escalon",
+          "valor": "140 mm",
+          "fuente": "robots"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "60 min",
+          "condicion": "Del 20 al 80 %",
+          "fuente": "robots"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "robots"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "−20 to +40 °C",
+          "fuente": "robots"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Interlogistics at VELUX | Capra Robotics",
+          "url": "https://www.youtube.com/watch?v=Ix56HgLM4Kw",
+          "tipo": "terreno",
+          "autor": "Capra Robotics",
+          "oficial": true,
+          "lugar": "VELUX"
+        },
+        {
+          "titulo": "Capra500 - First Sighting",
+          "url": "https://www.youtube.com/watch?v=BJUp3h9JNXI",
+          "tipo": "demostracion",
+          "autor": "Capra Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://caprarobotics.com/wp-content/themes/capra/assets/scroll-story/spin/poster.webp",
+      "url": "https://capra.ooo/robots/"
+    }
+  ]
+}

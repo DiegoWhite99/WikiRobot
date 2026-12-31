@@ -1,0 +1,230 @@
+{
+  "id": "agile-robots",
+  "nombre": "Agile Robots",
+  "pais": "DE",
+  "ciudad": "Múnich",
+  "pais_fuente": "imprint",
+  "web": "https://www.agile-robots.com/",
+  "resumen": "Humanoides y brazos para la industria.",
+  "fuentes": {
+    "diana7": {
+      "titulo": "Diana 7 · página oficial",
+      "url": "https://www.agile-robots.com/en/products/diana-7/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "imprint": {
+      "titulo": "Agile Robots · aviso legal",
+      "url": "https://www.agile-robots.com/en/imprint/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "one": {
+      "titulo": "Agile ONE · página oficial",
+      "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ones": {
+      "titulo": "Agile ONE S · página oficial",
+      "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "thor": {
+      "titulo": "Thor · página oficial",
+      "url": "https://www.agile-robots.com/en/products/thor-series/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "agile-robots-agile-one",
+      "nombre": "Agile ONE",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para la planta de producción.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Se mueve solo entre puestos y trabaja junto a personas.",
+        "fuente": "one"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Fabricación y logística",
+          "fuente": "one"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "2 meters per second",
+          "condicion": "Al caminar",
+          "fuente": "one"
+        },
+        {
+          "clave": "manos",
+          "valor": "21 joints",
+          "fuente": "one"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR y cámaras",
+          "fuente": "one"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Meet Agile ONE.",
+          "url": "https://www.youtube.com/watch?v=1iM6oe4D66w",
+          "tipo": "demostracion",
+          "autor": "Agile Robots SE",
+          "oficial": true
+        },
+        {
+          "titulo": "Agile ONE at Hannover Messe 2026 – Day 2",
+          "url": "https://www.youtube.com/watch?v=ZQmw6EdaddA",
+          "tipo": "demostracion",
+          "autor": "Agile Robots SE",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.agile-robots.com/media/_processed_/3/6/csm_AgileRobots-AgileONE-Content-Pose-Front_66a5404261.png",
+      "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/"
+    },
+    {
+      "id": "agile-robots-agile-one-s",
+      "nombre": "Agile ONE S",
+      "tipo": "Humanoide",
+      "resumen": "Plataforma humanoide compacta y abierta para desarrolladores.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Aprende habilidades nuevas con datos recogidos o simulados.",
+        "fuente": "ones"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y desarrollo",
+          "fuente": "ones"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "computo",
+          "valor": "Jetson Thor e Intel Core i3 N305",
+          "fuente": "ones"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D LiDAR",
+          "fuente": "ones"
+        },
+        {
+          "clave": "manos",
+          "valor": "9 DoF",
+          "fuente": "ones"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.agile-robots.com/media/_processed_/3/7/csm_AgileRobots_Agile-ONE-S_Frontpose-Freisteller_Web_fc68795ae7.png",
+      "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/"
+    },
+    {
+      "id": "agile-robots-diana-7",
+      "nombre": "Diana 7",
+      "tipo": "Brazo",
+      "resumen": "Brazo de siete ejes con control de fuerza.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta tareas de montaje con control de fuerza.",
+        "fuente": "diana7"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje sensible en producción",
+          "fuente": "diana7"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "7 kg",
+          "fuente": "diana7"
+        },
+        {
+          "clave": "alcance",
+          "valor": "923 mm",
+          "fuente": "diana7"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "± 0.05 mm",
+          "fuente": "diana7"
+        },
+        {
+          "clave": "gdl",
+          "valor": "7",
+          "fuente": "diana7"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.agile-robots.com/media/_processed_/6/9/csm_DIA7_DRK_CLA_P14_IMG01_V02_32dd37e695.png",
+      "url": "https://www.agile-robots.com/en/products/diana-7/"
+    },
+    {
+      "id": "agile-robots-thor-20",
+      "nombre": "Thor 20",
+      "tipo": "Brazo",
+      "resumen": "Brazo de seis ejes para cargas pesadas.",
+      "familia": "Thor",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta tareas de carga y paletizado programadas.",
+        "fuente": "thor"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga, descarga y paletizado",
+          "fuente": "thor"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "fuente": "thor"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,700 mm",
+          "fuente": "thor"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.1 mm",
+          "fuente": "thor"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.8 m/s",
+          "fuente": "thor"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Thoroughly powerful: The Thor series at Hannover Messe 2026 – Day 3",
+          "url": "https://www.youtube.com/watch?v=tiiVYP3Kros",
+          "tipo": "demostracion",
+          "autor": "Agile Robots SE",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.agile-robots.com/media/files/New_website/Products/Thor_series/AgileRobots-ThorSeries-Thor20.jpg",
+      "url": "https://www.agile-robots.com/en/products/thor-series/"
+    }
+  ]
+}

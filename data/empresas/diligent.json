@@ -9,6 +9,12 @@
       "url": "https://www.diligentrobots.com/moxi",
       "tipo": "web",
       "consultado": "2026-12-30"
+    },
+    "pais": {
+      "titulo": "Diligent Robotics: anuncio de Serve Robotics",
+      "url": "https://www.diligentrobots.com/blog/serve-robotics-to-acquire-diligent-robotics-expandingphysical-ai-platform-beyond-the-sidewalk",
+      "tipo": "web",
+      "consultado": "2026-12-30"
     }
   },
   "robots": [
@@ -51,5 +57,8 @@
         }
       ]
     }
-  ]
+  ],
+  "pais": "US",
+  "ciudad": "Austin",
+  "pais_fuente": "pais"
 }

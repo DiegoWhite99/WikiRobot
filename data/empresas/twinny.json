@@ -1,0 +1,207 @@
+{
+  "id": "twinny",
+  "nombre": "Twinny",
+  "pais": "KR",
+  "ciudad": "Daejeon",
+  "pais_fuente": "nargo",
+  "web": "https://twinny.ai/en",
+  "resumen": "Robots móviles de transporte.",
+  "fuentes": {
+    "nargo": {
+      "titulo": "Twinny · NarGo",
+      "url": "https://twinny.ai/en/product/nargo",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "nargow": {
+      "titulo": "Twinny · NarGoW100",
+      "url": "https://twinny.ai/en/product/nargow",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "targo": {
+      "titulo": "Twinny · TarGo100",
+      "url": "https://twinny.ai/en/product/targo",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "twinny-nargo100",
+      "nombre": "NarGo100",
+      "familia": "NarGo",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil con estantes para llevar hasta 100 kg.",
+      "url": "https://twinny.ai/en/product/nargo",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con LiDAR.",
+        "fuente": "nargo"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno",
+          "fuente": "nargo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "916 × 667 × 1,446 mm",
+          "fuente": "nargo"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "nargo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "condicion": "Máximo",
+          "fuente": "nargo"
+        }
+      ]
+    },
+    {
+      "id": "twinny-nargo500ft",
+      "nombre": "NarGo500FT",
+      "familia": "NarGo",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 500 kg.",
+      "url": "https://twinny.ai/en/product/nargo",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con LiDAR.",
+        "fuente": "nargo"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de cargas",
+          "fuente": "nargo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1,200 × 930 × 1,330 mm",
+          "fuente": "nargo"
+        },
+        {
+          "clave": "carga",
+          "valor": "500 kg",
+          "fuente": "nargo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.0 m/s",
+          "condicion": "Máximo",
+          "fuente": "nargo"
+        }
+      ]
+    },
+    {
+      "id": "twinny-nargow100",
+      "nombre": "NarGoW100",
+      "familia": "NarGo",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para la preparación de pedidos en almacenes.",
+      "url": "https://twinny.ai/en/product/nargow",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con LiDAR.",
+        "fuente": "nargow"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación de pedidos",
+          "fuente": "nargow"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "696 × 546 × 1,509 mm",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "20 kg",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "bateria",
+          "valor": "29.4 V, 54 Ah",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "escalon",
+          "valor": "±10 mm",
+          "fuente": "nargow"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "5°",
+          "fuente": "nargow"
+        }
+      ]
+    },
+    {
+      "id": "twinny-targo100",
+      "nombre": "TarGo100",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carro que sigue a una persona y lleva hasta 100 kg.",
+      "url": "https://twinny.ai/en/product/targo",
+      "imagen": "https://twinny.ai/assets/img/full_targo_02.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce a la persona y la sigue sin ayuda.",
+        "fuente": "targo"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte siguiendo a una persona",
+          "fuente": "targo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "975 × 690 × 1,288 mm",
+          "fuente": "targo"
+        },
+        {
+          "clave": "carga",
+          "valor": "100 kg",
+          "fuente": "targo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.0 m/s",
+          "condicion": "Máximo",
+          "fuente": "targo"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "10 ~ 35 ℃",
+          "fuente": "targo"
+        }
+      ]
+    }
+  ]
+}

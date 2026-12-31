@@ -1,0 +1,193 @@
+{
+  "id": "agilox",
+  "nombre": "AGILOX",
+  "pais": "AT",
+  "ciudad": "Neukirchen bei Lambach",
+  "pais_fuente": "imprint",
+  "web": "https://www.agilox.net/",
+  "resumen": "Robots móviles para intralogística.",
+  "fuentes": {
+    "imprint": {
+      "titulo": "AGILOX · aviso legal",
+      "url": "https://www.agilox.net/en/privacy-policy-imprint/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ocf": {
+      "titulo": "AGILOX OCF · página oficial",
+      "url": "https://www.agilox.net/en/product/agilox-ocf/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "odm": {
+      "titulo": "AGILOX ODM · página oficial",
+      "url": "https://www.agilox.net/en/product/agilox-odm/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "one": {
+      "titulo": "AGILOX ONE · página oficial",
+      "url": "https://www.agilox.net/en/product/agilox-one/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "agilox-one",
+      "nombre": "AGILOX ONE",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot compacto para mover palés.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reparte tareas y navega con la tecnología X-SWARM.",
+        "fuente": "one"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de palés en pasillos estrechos",
+          "fuente": "one"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,000 kg",
+          "fuente": "one"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/s",
+          "fuente": "one"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,511 x 810 x 1,862 MM",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "one"
+        },
+        {
+          "clave": "peso",
+          "valor": "420 KG",
+          "fuente": "one"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AGILOX ONE Product Video",
+          "url": "https://www.youtube.com/watch?v=KHNXq2qHkes",
+          "tipo": "demostracion",
+          "autor": "AGILOX",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.agilox.net/media/one-1.png",
+      "url": "https://www.agilox.net/en/product/agilox-one/"
+    },
+    {
+      "id": "agilox-ocf",
+      "nombre": "AGILOX OCF",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carretilla autónoma contrapesada.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reparte tareas y navega con la tecnología X-SWARM.",
+        "fuente": "ocf"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte y elevación de palés",
+          "fuente": "ocf"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,500 kg",
+          "fuente": "ocf"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/s",
+          "fuente": "ocf"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "2,784 x 1,200 x 2,566 MM",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "ocf"
+        },
+        {
+          "clave": "peso",
+          "valor": "3,600 KG",
+          "fuente": "ocf"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AGILOX OCF Product Video",
+          "url": "https://www.youtube.com/watch?v=06XMZyzkEnA",
+          "tipo": "demostracion",
+          "autor": "AGILOX",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.agilox.net/media/ocf-3.png",
+      "url": "https://www.agilox.net/en/product/agilox-ocf/"
+    },
+    {
+      "id": "agilox-odm",
+      "nombre": "AGILOX ODM",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot para cajas y cargas pequeñas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reparte tareas y navega con la tecnología X-SWARM.",
+        "fuente": "odm"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de cajas pequeñas",
+          "fuente": "odm"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "300 kg",
+          "fuente": "odm"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/s",
+          "fuente": "odm"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1,095 x 400 x 1,235 MM",
+          "condicion": "Largo × ancho × alto",
+          "fuente": "odm"
+        },
+        {
+          "clave": "peso",
+          "valor": "160 KG",
+          "fuente": "odm"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AGILOX ODM Product Video",
+          "url": "https://www.youtube.com/watch?v=OX84eairHbI",
+          "tipo": "demostracion",
+          "autor": "AGILOX",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.agilox.net/media/odm_hellgrauer-hintergrund.png",
+      "url": "https://www.agilox.net/en/product/agilox-odm/"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "pollen-robotics",
+  "nombre": "Pollen Robotics",
+  "pais": "FR",
+  "ciudad": "Burdeos",
+  "pais_fuente": "legal",
+  "web": "https://www.pollen-robotics.com/",
+  "resumen": "Robots de código abierto para investigación y hogar.",
+  "fuentes": {
+    "legal": {
+      "titulo": "Pollen Robotics · aviso legal",
+      "url": "https://www.pollen-robotics.com/legal-notice/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "microduck": {
+      "titulo": "Microduck · página oficial",
+      "url": "https://www.pollen-robotics.com/microduck/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mini": {
+      "titulo": "Reachy Mini · página oficial",
+      "url": "https://www.pollen-robotics.com/reachy-mini/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "reachy2": {
+      "titulo": "Reachy 2 · página oficial",
+      "url": "https://www.pollen-robotics.com/reachy-2/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "pollen-robotics-reachy-2",
+      "nombre": "Reachy 2",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot de dos brazos para investigación.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se programa con Python y ROS 2 o se teleopera.",
+        "fuente": "reachy2"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en manipulación",
+          "fuente": "reachy2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "7",
+          "condicion": "Por brazo",
+          "fuente": "reachy2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg",
+          "condicion": "Máxima por brazo",
+          "fuente": "reachy2"
+        },
+        {
+          "clave": "altura",
+          "valor": "136-166 cm",
+          "fuente": "reachy2"
+        },
+        {
+          "clave": "peso",
+          "valor": "50 kg",
+          "condicion": "Máximo",
+          "fuente": "reachy2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2 Humble y Python",
+          "fuente": "reachy2"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://pollen-robotics.com/assets/og/og-reachy-2.jpg",
+      "url": "https://www.pollen-robotics.com/reachy-2/"
+    },
+    {
+      "id": "pollen-robotics-reachy-mini",
+      "nombre": "Reachy Mini",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot de sobremesa programable que conversa.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Trae una aplicación de conversación incorporada.",
+        "fuente": "mini"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Aprender y crear aplicaciones de IA",
+          "fuente": "mini"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "precio",
+          "valor": "$499",
+          "condicion": "Wireless",
+          "fuente": "mini"
+        },
+        {
+          "clave": "precio",
+          "valor": "$399",
+          "condicion": "Lite",
+          "fuente": "mini"
+        },
+        {
+          "clave": "computo",
+          "valor": "Raspberry Pi CM4",
+          "condicion": "Wireless",
+          "fuente": "mini"
+        },
+        {
+          "clave": "audio",
+          "valor": "4 micrófonos y altavoz",
+          "fuente": "mini"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.pollen-robotics.com/assets/level-up/beat-hats-chef.webp",
+      "url": "https://www.pollen-robotics.com/reachy-mini/"
+    },
+    {
+      "id": "pollen-robotics-microduck",
+      "nombre": "Microduck",
+      "tipo": "Compañía y hogar",
+      "resumen": "Pequeño bípedo programable.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se programa para caminar y moverse.",
+        "fuente": "microduck"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Aprendizaje de robótica",
+          "fuente": "microduck"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "25 cm",
+          "fuente": "microduck"
+        },
+        {
+          "clave": "peso",
+          "valor": "825 g",
+          "fuente": "microduck"
+        },
+        {
+          "clave": "gdl",
+          "valor": "15",
+          "condicion": "Motores",
+          "fuente": "microduck"
+        },
+        {
+          "clave": "precio",
+          "valor": "$399",
+          "fuente": "microduck"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámara, LiDAR y dos IMU",
+          "fuente": "microduck"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://huggingface.co/datasets/pollen-robotics/robot-previews/resolve/main/microduck/policies/bluepanda--mad-spin/31d0139.jpg",
+      "url": "https://www.pollen-robotics.com/microduck/"
+    }
+  ]
+}

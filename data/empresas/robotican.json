@@ -1,0 +1,77 @@
+{
+ "id": "robotican",
+ "nombre": "Robotican",
+ "pais": "IL",
+ "ciudad": "Omer",
+ "pais_fuente": "about",
+ "web": "https://robotican.net",
+ "resumen": "Empresa israelí de drones y robots terrestres para interiores y zonas peligrosas.",
+ "fuentes": {
+  "about": {
+   "titulo": "Robotican · página oficial",
+   "url": "https://robotican.net/about-us/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "rooster": {
+   "titulo": "Robotican · página oficial",
+   "url": "https://robotican.net/rooster/",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  }
+ },
+ "robots": [
+  {
+   "id": "robotican-rooster",
+   "nombre": "ROOSTER",
+   "tipo": "Dron",
+   "resumen": "Dron dentro de una jaula que rueda y vuela, para reconocer edificios y túneles.",
+   "url": "https://robotican.net/rooster/",
+   "imagen": "https://i0.wp.com/i.ytimg.com/vi/6TQZZ6Y3w8A/hqdefault.jpg?resize=480%2C360&#038;ssl=1",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Un operador maneja hasta tres unidades a la vez.",
+    "fuente": "rooster"
+   },
+   "entornos": [
+    {
+     "id": "seguridad",
+     "uso": "Reconocimiento dentro de edificios y túneles.",
+     "fuente": "rooster"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "peso",
+     "valor": "~1,620 g",
+     "fuente": "rooster"
+    },
+    {
+     "clave": "carga",
+     "valor": "300 g",
+     "condicion": "Opcional",
+     "fuente": "rooster"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "30 min",
+     "condicion": "Rodando; 12 min en vuelo estacionario",
+     "fuente": "rooster"
+    },
+    {
+     "clave": "sensores",
+     "valor": "Day / low light / NIR",
+     "condicion": "Cámara de hasta 1080p",
+     "fuente": "rooster"
+    },
+    {
+     "clave": "conectividad",
+     "valor": "2.1–2.5 GHz",
+     "condicion": "Red mallada de 3 plataformas",
+     "fuente": "rooster"
+    }
+   ],
+   "videos": []
+  }
+ ]
+}

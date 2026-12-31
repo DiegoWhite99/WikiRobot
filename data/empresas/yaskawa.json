@@ -1,0 +1,153 @@
+{
+  "id": "yaskawa",
+  "nombre": "Yaskawa Electric (Motoman)",
+  "pais": "JP",
+  "ciudad": "Kitakyushu",
+  "pais_fuente": "corp",
+  "web": "https://www.yaskawa-global.com/",
+  "resumen": "Fabricante de los robots industriales y colaborativos MOTOMAN.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Corporate data | Yaskawa Global Site",
+      "url": "https://www.yaskawa-global.com/company/profile/data",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "gp25": {
+      "titulo": "Motoman GP25 Robot for Assembly & Handling | 25.0 kg",
+      "url": "https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp25",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hc20": {
+      "titulo": "HC20DT",
+      "url": "https://www.yaskawa.eu.com/products/robots/collaborative/productdetail/product/hc20dt_1702",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "yaskawa-gp25",
+      "nombre": "Motoman GP25",
+      "tipo": "Brazo",
+      "resumen": "Brazo industrial de 25 kg para montaje y manipulación.",
+      "url": "https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp25",
+      "imagen": "https://www.motoman.com/getmedia/5b3364a1-00cb-4555-9e34-7f59c7d5f21a/GP25_500.jpg.aspx?width=500&height=500&ext=.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas de montaje y manipulación",
+        "fuente": "gp25"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación de piezas",
+          "fuente": "gp25"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "25.0 kg",
+          "fuente": "gp25"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1730 mm",
+          "condicion": "Horizontal",
+          "fuente": "gp25"
+        },
+        {
+          "clave": "alcance",
+          "valor": "3089 mm",
+          "condicion": "Vertical",
+          "fuente": "gp25"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "YASKAWA: GP25 y controlador YRC1000",
+          "url": "https://www.youtube.com/watch?v=hSJducw172o",
+          "tipo": "demostracion",
+          "autor": "Yaskawa Ibérica",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "yaskawa-hc20dt",
+      "nombre": "Motoman HC20DT",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 20 kg protegido contra polvo y agua.",
+      "url": "https://www.yaskawa.eu.com/products/robots/collaborative/productdetail/product/hc20dt_1702",
+      "imagen": "https://www.yaskawa.eu.com/Global%20Assets/Pictures/Products/Robotics/Robots/HC/HC20DT/12222/image-thumb__12222__content-swiper-contain/YASKAWA_RD_HC20DT_06042021-5.b412a924.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas y puede trabajar junto a personas",
+        "fuente": "hc20"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación y paletizado junto a personas",
+          "fuente": "hc20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "20 kg",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,900 mm",
+          "condicion": "Absoluto",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1,700 mm",
+          "condicion": "Efectivo",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "0.05 mm",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "peso",
+          "valor": "140 kg",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "hc20"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "1.5 kVA",
+          "fuente": "hc20"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "HC20 Industrial Collaborative Robot",
+          "url": "https://www.youtube.com/watch?v=YTkQHQ_zIE4",
+          "tipo": "demostracion",
+          "autor": "Yaskawa Motoman Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "dreame",
+  "nombre": "Dreame",
+  "web": "https://www.dreametech.com",
+  "resumen": "Hace robots aspiradores y aparatos de limpieza para casa.",
+  "fuentes": {
+    "x50": {
+      "titulo": "X50 Ultra (tienda oficial)",
+      "url": "https://www.dreametech.com/products/x50-ultra-robot-vacuum",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Dreame: sede",
+      "url": "https://global.dreametech.com/pages/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "dreame-x50-ultra",
+      "nombre": "Dreame X50 Ultra",
+      "tipo": "Compañía y hogar",
+      "resumen": "Aspirador y friegasuelos con patas retráctiles para pasar obstáculos.",
+      "url": "https://www.dreametech.com/products/x50-ultra-robot-vacuum",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce objetos con cámara e IA y los esquiva.",
+        "fuente": "x50"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspira y friega suelos de casa.",
+          "fuente": "x50"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "bateria",
+          "valor": "6,400mAh",
+          "fuente": "x50"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "220 minutes",
+          "condicion": "Máxima, en modo silencioso",
+          "fuente": "x50"
+        },
+        {
+          "clave": "escalon",
+          "valor": "6 cm",
+          "condicion": "Obstáculos, según el fabricante",
+          "fuente": "x50"
+        },
+        {
+          "clave": "garantia",
+          "valor": "3-Year",
+          "fuente": "x50"
+        }
+      ],
+      "videos": [],
+      "imagen": "http://www.dreametech.com/cdn/shop/files/X50-B_1_1200x1200.webp?v=1767170679"
+    }
+  ],
+  "pais": "CN",
+  "pais_fuente": "sede",
+  "ciudad": "Suzhou"
+}

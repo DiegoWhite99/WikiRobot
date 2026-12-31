@@ -1,0 +1,341 @@
+{
+  "id": "rainbow-robotics",
+  "nombre": "Rainbow Robotics",
+  "pais": "KR",
+  "ciudad": "Sejong",
+  "pais_fuente": "about",
+  "web": "https://rainbow-robotics.com/en/",
+  "resumen": "Brazos colaborativos, cuadrúpedos, manipuladores móviles y robots móviles.",
+  "fuentes": {
+    "about": {
+      "titulo": "Rainbow Robotics · empresa y sede",
+      "url": "https://rainbow-robotics.com/en/company/about",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rb5": {
+      "titulo": "Rainbow Robotics · RB5-850",
+      "url": "https://rainbow-robotics.com/en/products/rbc/rb5-850",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rby1": {
+      "titulo": "Rainbow Robotics · RB-Y1",
+      "url": "https://rainbow-robotics.com/en/products/rby/rb-y1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rbq10": {
+      "titulo": "Rainbow Robotics · RBQ-10",
+      "url": "https://rainbow-robotics.com/en/products/rbq/rbq-10",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rbmd400": {
+      "titulo": "Rainbow Robotics · RBM-D400",
+      "url": "https://rainbow-robotics.com/en/products/rbm/rbm-d400",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "rainbow-rb5-850",
+      "nombre": "RB5-850",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 5 kg y seis ejes.",
+      "url": "https://rainbow-robotics.com/en/products/rbc/rb5-850",
+      "imagen": "https://rainbow-robotics.com/wp-content/uploads/2026/04/RB5-850.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "rb5"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación y automatización industrial",
+          "fuente": "rb5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5kg / 6.6lbs",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "alcance",
+          "valor": "927.7mm / 36.5 in",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "peso",
+          "valor": "22 kg",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1m/s",
+          "condicion": "Punta de la herramienta",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-50 °C",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "ruido",
+          "valor": "65dB(A) or less",
+          "fuente": "rb5"
+        },
+        {
+          "clave": "material",
+          "valor": "Aluminio, plástico y acero",
+          "fuente": "rb5"
+        }
+      ]
+    },
+    {
+      "id": "rainbow-rb-y1",
+      "nombre": "RB-Y1",
+      "tipo": "Manipulador móvil",
+      "resumen": "Torso humanoide de dos brazos sobre base con ruedas, para investigación.",
+      "url": "https://rainbow-robotics.com/en/products/rby/rb-y1",
+      "imagen": "https://rainbow-robotics.com/wp-content/uploads/2026/03/RB-Y1-main.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Plataforma de investigación que se maneja por teleoperación o con programas propios.",
+        "fuente": "rby1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en inteligencia artificial y manipulación",
+          "fuente": "rby1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "600 x 690 x 1,400mm (W x D x H)",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3 kg per arm",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "peso",
+          "valor": "131kg",
+          "condicion": "Base de dos ruedas motrices",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "peso",
+          "valor": "170kg",
+          "condicion": "Base de cuatro ruedas motrices",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5m/s",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "50V, 25Ah (1,250Wh)",
+          "fuente": "rby1"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK propio y ROS 2",
+          "fuente": "rby1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Teleoperación de RB-Y1",
+          "url": "https://www.youtube.com/watch?v=Dp0JxQzJ-NM",
+          "tipo": "demostracion",
+          "autor": "레인보우로보틱스 (Rainbow Robotics)",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "rainbow-rbq-10",
+      "nombre": "RBQ-10",
+      "tipo": "Cuadrúpedo",
+      "resumen": "Cuadrúpedo de 42 kg que lleva hasta 15 kg.",
+      "url": "https://rainbow-robotics.com/en/products/rbq/rbq-10",
+      "imagen": "https://rainbow-robotics.com/wp-content/uploads/2026/03/RBQ-10_main.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Evita obstáculos, patrulla y se recarga sin ayuda.",
+        "fuente": "rbq10"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Patrullas en terreno irregular",
+          "fuente": "rbq10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "98 × 43 × 62 cm (L × W × H)",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "peso",
+          "valor": "42kg",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "9 km/h",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "14 km/h",
+          "condicion": "Modo de carrera, máximo",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45%",
+          "condicion": "Longitudinal",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "escalon",
+          "valor": "25 cm",
+          "condicion": "Máximo",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 hours",
+          "condicion": "Hasta 4 horas según el uso",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "sensores",
+          "valor": "IMU, 2 cámaras RGB con profundidad y 4 de profundidad; LiDAR 3D opcional",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi; LTE opcional",
+          "fuente": "rbq10"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API ROS 2/DDS",
+          "fuente": "rbq10"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Demostración de la serie RBQ",
+          "url": "https://www.youtube.com/watch?v=rNPI5z6qfp0",
+          "tipo": "demostracion",
+          "autor": "레인보우로보틱스 (Rainbow Robotics)",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "rainbow-rbm-d400",
+      "nombre": "RBM-D400",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil bajo para cargas de hasta 400 kg.",
+      "url": "https://rainbow-robotics.com/en/products/rbm/rbm-d400",
+      "imagen": "https://rainbow-robotics.com/wp-content/uploads/2026/06/1-RBM-D400-v3-1024x1024.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega de forma autónoma con mapa SLAM.",
+        "fuente": "rbmd400"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de materiales",
+          "fuente": "rbmd400"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "600(W) x 880(D) x 270(H) mm",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "peso",
+          "valor": "121kg",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "carga",
+          "valor": "400kg",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2m/s",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "sensores",
+          "valor": "2D LiDAR x 2, 3D Depth Camera x 2",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM",
+          "fuente": "rbmd400"
+        },
+        {
+          "clave": "bateria",
+          "valor": "50V: 50Ah",
+          "fuente": "rbmd400"
+        }
+      ]
+    }
+  ]
+}

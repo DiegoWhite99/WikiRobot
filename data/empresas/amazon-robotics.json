@@ -1,0 +1,149 @@
+{
+  "id": "amazon-robotics",
+  "nombre": "Amazon Robotics",
+  "web": "https://www.aboutamazon.com/",
+  "resumen": "División de Amazon que crea los robots de sus propios centros logísticos. No los vende a terceros en estas páginas.",
+  "fuentes": {
+    "hercules": {
+      "titulo": "4 cool facts about Amazon's Hercules robot used in fulfillment centers",
+      "url": "https://www.aboutamazon.com/news/operations/amazon-hercules-robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "proteus": {
+      "titulo": "Amazon unveils new Proteus robot in €10 billion European investment in its fulfillment centers",
+      "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rob": {
+      "titulo": "Amazon robotics: Meet the robots inside fulfillment centers",
+      "url": "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "titan": {
+      "titulo": "Amazon Robotics unveils Titan, new fulfillment center robot",
+      "url": "https://www.aboutamazon.com/news/operations/amazon-unveils-titan-fulfillment-center-robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "proteus",
+      "nombre": "Proteus",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil que mueve carros con paquetes entre personas, sin zonas valladas.",
+      "imagen": "https://assets.aboutamazon.com/dims4/default/4db44c3/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ff3%2Fc1%2Fcfcea1784fbdbecaa361808c37b1%2Fabout-amazon-hero-aa-102024-proteusworkday-featured-hero-v1-600kb-2550x1125.jpg",
+      "nota": "La página anuncia una versión nueva que entiende órdenes en lenguaje natural.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Amazon lo describe como su primer robot móvil totalmente autónomo: navega y esquiva obstáculos con sensores.",
+        "fuente": "rob"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Traslado de carros en centros de Amazon",
+          "fuente": "proteus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "arrastre",
+          "valor": "400 kilograms",
+          "fuente": "proteus",
+          "condicion": "carros de casi ese peso"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing the Full Amazon Robot Line Up | Amazon News",
+          "url": "https://www.youtube.com/watch?v=7SvTdW4OLUQ",
+          "tipo": "demostracion",
+          "autor": "Amazon News",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support"
+    },
+    {
+      "id": "hercules",
+      "nombre": "Hercules",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Unidad que levanta estanterías y las lleva a los empleados.",
+      "imagen": "https://assets.aboutamazon.com/c9/10/1db3cf344ecd942ac75062035b77/amazon-robotics-hercules-fulfillment-center-robot.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Decide cómo moverse, pero recibe la planificación de un sistema central y lee marcas del suelo.",
+        "fuente": "rob"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de estanterías en centros de Amazon",
+          "fuente": "hercules"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1,250 pounds",
+          "fuente": "hercules"
+        },
+        {
+          "clave": "sensores",
+          "valor": "3D camera",
+          "fuente": "hercules",
+          "condicion": "cámara frontal"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "grid of encoded markers on the floor",
+          "fuente": "rob",
+          "condicion": "lee marcas en el suelo"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.aboutamazon.com/news/operations/amazon-hercules-robot"
+    },
+    {
+      "id": "titan-amazon",
+      "nombre": "Titan",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Unidad de transporte para artículos grandes o pesados.",
+      "imagen": "https://assets.aboutamazon.com/7d/cd/6a93fd19462f96deb2f9231d1888/about-amazon-inline-inline-004-amazon-titan-eisen-amazon111323-027.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se desplaza con visión por computador dentro de una zona restringida.",
+        "fuente": "rob"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de artículos voluminosos y palés",
+          "fuente": "titan"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "2,500 pounds",
+          "fuente": "titan"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "computer vision",
+          "fuente": "rob",
+          "condicion": "en zona restringida para robots"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.aboutamazon.com/news/operations/amazon-unveils-titan-fulfillment-center-robot"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "rob",
+  "ciudad": "Westborough, Massachusetts"
+}

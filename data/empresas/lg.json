@@ -1,0 +1,103 @@
+{
+  "id": "lg",
+  "nombre": "LG CLOi",
+  "web": "https://solutions.lg.com/us/",
+  "resumen": "Robots de servicio de LG Electronics.",
+  "fuentes": {
+    "ldltr30": {
+      "titulo": "LG CLOi · CLOi ServeBot LDLTR30",
+      "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldltr30",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "lg-cloi-servebot-ldltr30",
+      "nombre": "CLOi ServeBot LDLTR30",
+      "tipo": "Reparto",
+      "resumen": "Robot de reparto con cuatro bandejas para restaurantes y hoteles.",
+      "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldltr30",
+      "imagen": "https://media.us.lg.com/m/5a37b1a5622946d7/original/MD08004960-medium04.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se desplaza solo y evita obstáculos con LiDAR y cámaras.",
+        "fuente": "ldltr30"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Reparto de platos y objetos",
+          "fuente": "ldltr30"
+        }
+      ],
+      "nota": "La página estadounidense del fabricante lo marca como descatalogado.",
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "22.0 x 53.9 x 21.7 in / 560 x 1370 x 550 mm (W x H x D)",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "peso",
+          "valor": "51 kg",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 kg",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "carga_bandeja",
+          "valor": "10 kg",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "bateria",
+          "valor": "25,000 mAh",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "11 hours",
+          "condicion": "A 0,7 m/s",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3 - 3.5 hours",
+          "condicion": "Automática",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4 - 4.5 hours",
+          "condicion": "Manual",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "paso_minimo",
+          "valor": "800 mm",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "condicion": "Ajustable",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LIDAR, Load cell sensor, RGBD Camera, ToF",
+          "fuente": "ldltr30"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "Coreano e inglés",
+          "fuente": "ldltr30"
+        }
+      ]
+    }
+  ]
+}

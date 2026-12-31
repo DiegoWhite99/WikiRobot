@@ -1,0 +1,216 @@
+{
+ "id": "engineai",
+ "nombre": "EngineAI",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://en.engineai.com.cn",
+ "resumen": "Empresa de Shenzhen que hace humanoides ágiles para investigación, espectáculo e industria.",
+ "fuentes": {
+  "pm01": {
+   "titulo": "EngineAI PM01 (ficha oficial)",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "t800": {
+   "titulo": "EngineAI T800 (ficha oficial)",
+   "url": "https://en.engineai.com.cn/product-t800.html",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Contacto de EngineAI",
+   "url": "https://en.engineai.com.cn/contact-us.html",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "2603, Building T1, Shenzhen Bay Innovation and Technology Center, Nanshan District, Shenzhen City, Guangdong Province"
+  }
+ },
+ "robots": [
+  {
+   "id": "engineai-t800",
+   "nombre": "EngineAI T800",
+   "tipo": "Humanoide",
+   "resumen": "Humanoide de tamaño real para almacenes, hoteles y tiendas.",
+   "url": "https://en.engineai.com.cn/product-t800.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Trae biblioteca de movimientos, mando y voz; la ficha no describe trabajo autónomo.",
+    "fuente": "t800"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "Almacenes logísticos.",
+     "fuente": "t800"
+    },
+    {
+     "id": "hosteleria",
+     "uso": "Servicio en hoteles.",
+     "fuente": "t800"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "altura",
+     "valor": "173cm",
+     "fuente": "t800"
+    },
+    {
+     "clave": "peso",
+     "valor": "83Kg+",
+     "fuente": "t800"
+    },
+    {
+     "clave": "gdl",
+     "valor": "25-43",
+     "condicion": "Según brazos y manos",
+     "fuente": "t800"
+    },
+    {
+     "clave": "par_maximo",
+     "valor": "450 N·m",
+     "fuente": "t800"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "≥2m/s",
+     "condicion": "Capacidad del hardware",
+     "fuente": "t800"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "3～5 hours",
+     "fuente": "t800"
+    },
+    {
+     "clave": "computo",
+     "valor": "RK3588S + Orin 64G",
+     "fuente": "t800"
+    },
+    {
+     "clave": "sensores",
+     "valor": "Depth Camera+3D LiDAR",
+     "condicion": "En la cabeza",
+     "fuente": "t800"
+    },
+    {
+     "clave": "conectividad",
+     "valor": "Wi-Fi 5",
+     "fuente": "t800"
+    },
+    {
+     "clave": "material",
+     "valor": "Aerospace Aluminum + Titanium Alloy + Magnesium Alloy",
+     "fuente": "t800"
+    },
+    {
+     "clave": "manos",
+     "valor": "7-DOF",
+     "condicion": "Mano de tres dedos, opcional",
+     "fuente": "t800"
+    },
+    {
+     "clave": "garantia",
+     "valor": "12-month",
+     "condicion": "No cubre el uso en combates",
+     "fuente": "t800"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "EngineAI T800 Deployed at Luxshare‑ICT Factory",
+     "url": "https://www.youtube.com/watch?v=bpYNkeVWe2k",
+     "tipo": "terreno",
+     "lugar": "Fábrica de Luxshare-ICT",
+     "autor": "Engineai Robot",
+     "oficial": true
+    }
+   ]
+  },
+  {
+   "id": "engineai-pm01",
+   "nombre": "EngineAI PM01",
+   "tipo": "Humanoide",
+   "resumen": "Humanoide ligero para investigar y programar.",
+   "url": "https://en.engineai.com.cn/product-pm01.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Se maneja con mando y se programa; la ficha educativa no describe autonomía.",
+    "fuente": "pm01"
+   },
+   "entornos": [
+    {
+     "id": "educacion",
+     "uso": "Edición educativa abierta a programación propia.",
+     "fuente": "pm01"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "dimensiones",
+     "valor": "1400(H) x 540(W) x 253(D)mm",
+     "condicion": "Edición educativa 2026",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "peso",
+     "valor": "44.0kg",
+     "condicion": "Aproximado, con batería",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "gdl",
+     "valor": "24",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "par_maximo",
+     "valor": "164 N·m",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "velocidad",
+     "valor": "＞2m/s",
+     "condicion": "Capacidad del hardware",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "autonomia",
+     "valor": "2h",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "tiempo_carga",
+     "valor": "2h",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "computo",
+     "valor": "NVIDIA Jetson Orin NX (16G)",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "alcance",
+     "valor": "470mm",
+     "condicion": "Largo de un brazo",
+     "fuente": "pm01"
+    },
+    {
+     "clave": "material",
+     "valor": "Aviation Aluminum",
+     "fuente": "pm01"
+    }
+   ],
+   "videos": [
+    {
+     "titulo": "Introducing ENGINEAI PM01 – The Ultimate Embodied Intelligent Humanoid Hardware",
+     "url": "https://www.youtube.com/watch?v=j-uMnH_f7cU",
+     "tipo": "demostracion",
+     "autor": "Engineai Robot",
+     "oficial": true
+    }
+   ]
+  }
+ ]
+}

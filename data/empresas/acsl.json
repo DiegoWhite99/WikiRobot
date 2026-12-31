@@ -1,0 +1,221 @@
+{
+  "id": "acsl",
+  "nombre": "ACSL",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "pf4",
+  "web": "https://www.acsl.co.jp/",
+  "resumen": "Fabricante de drones industriales.",
+  "fuentes": {
+    "pf4": {
+      "titulo": "マルチユースドローン PF4 ｜国産産業用ドローン開発のＡＣＳＬ",
+      "url": "https://product.acsl.co.jp/product/post-4406/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "soten": {
+      "titulo": "小型空撮ドローン（SOTEN） ｜国産産業用ドローン開発のＡＣＳＬ",
+      "url": "https://product.acsl.co.jp/product/post-369/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pf2ae": {
+      "titulo": "PF2-AE Inspection インフラ点検 ｜国産産業用ドローン開発のＡＣＳＬ",
+      "url": "https://product.acsl.co.jp/product/post-1532/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "acsl-soten",
+      "nombre": "SOTEN",
+      "tipo": "Dron",
+      "resumen": "Dron plegable para fotografía aérea con datos y comunicaciones cifrados.",
+      "url": "https://product.acsl.co.jp/product/post-369/",
+      "imagen": "https://product.acsl.co.jp/wp-content/uploads/2021/11/210930_ACSL-002_4-min-scaled.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela solo, sigue objetos en la imagen y evita choques en 3 direcciones",
+        "fuente": "soten"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección, topografía y prevención de desastres",
+          "fuente": "soten"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "637mm×560mm",
+          "condicion": "Abierto, con hélices",
+          "fuente": "soten"
+        },
+        {
+          "clave": "dimensiones_plegado",
+          "valor": "162mm×363mm",
+          "fuente": "soten"
+        },
+        {
+          "clave": "peso",
+          "valor": "1,720g",
+          "condicion": "Con cámara y batería",
+          "fuente": "soten"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "25分",
+          "condicion": "Minutos, con cámara y viento de 8 m/s",
+          "fuente": "soten"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "29分",
+          "condicion": "Minutos, sin cámara y viento de 8 m/s",
+          "fuente": "soten"
+        },
+        {
+          "clave": "distancia",
+          "valor": "4km",
+          "condicion": "Transmisión, sin obstáculos",
+          "fuente": "soten"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP43",
+          "fuente": "soten"
+        },
+        {
+          "clave": "bateria",
+          "valor": "94Wh",
+          "fuente": "soten"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "SOTEN（蒼天）/ ＡＣＳＬ",
+          "url": "https://www.youtube.com/watch?v=dLuVJibi2dw",
+          "tipo": "demostracion",
+          "autor": "【業務産業用ドローン】ＡＣＳＬ",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "acsl-pf4",
+      "nombre": "PF4",
+      "tipo": "Dron",
+      "resumen": "Dron de largo alcance para reparto, topografía e inspección.",
+      "url": "https://product.acsl.co.jp/product/post-4406/",
+      "imagen": "https://product.acsl.co.jp/wp-content/uploads/2026/06/PF4%E7%99%BD%E3%83%90%E3%83%83%E3%82%AF_2-scaled.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela con posición precisa por satélite; si falla un motor, lo compensa solo",
+        "fuente": "pf4"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto con dron",
+          "fuente": "pf4"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Topografía e inspección",
+          "fuente": "pf4"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "2,265 mm × 2,493 mm × 624 mm",
+          "condicion": "Largo × ancho × alto, con hélices",
+          "fuente": "pf4"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "15 m/s",
+          "condicion": "Horizontal",
+          "fuente": "pf4"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "70分",
+          "condicion": "Minutos, sin carga",
+          "fuente": "pf4"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "50分",
+          "condicion": "Minutos, con peso máximo",
+          "fuente": "pf4"
+        },
+        {
+          "clave": "carga",
+          "valor": "6.1kg",
+          "fuente": "pf4"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-10~50 ℃",
+          "fuente": "pf4"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "acsl-pf2-ae-inspection",
+      "nombre": "PF2-AE Inspection",
+      "tipo": "Dron",
+      "resumen": "Dron con cámara para revisar infraestructuras en altura.",
+      "url": "https://product.acsl.co.jp/product/post-1532/",
+      "imagen": "https://product.acsl.co.jp/wp-content/uploads/2022/07/0606_acsl_raw51131-scaled.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace vuelo autónomo completo y evita choques en 360° horizontales",
+        "fuente": "pf2ae"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección de plantas e infraestructuras",
+          "fuente": "pf2ae"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1,173mm",
+          "condicion": "Largo, con hélices",
+          "fuente": "pf2ae"
+        },
+        {
+          "clave": "altura",
+          "valor": "526mm",
+          "fuente": "pf2ae"
+        },
+        {
+          "clave": "peso",
+          "valor": "9.0kg",
+          "condicion": "Con 2 baterías",
+          "fuente": "pf2ae"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "10m/s",
+          "condicion": "Horizontal, en vuelo autónomo",
+          "fuente": "pf2ae"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "22分",
+          "condicion": "Minutos",
+          "fuente": "pf2ae"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

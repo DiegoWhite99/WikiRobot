@@ -1,0 +1,187 @@
+{
+  "id": "techman-robot",
+  "nombre": "Techman Robot",
+  "pais": "TW",
+  "ciudad": "Taoyuan",
+  "pais_fuente": "about",
+  "web": "https://www.tm-robot.com/en/",
+  "resumen": "Brazos colaborativos con visión integrada.",
+  "fuentes": {
+    "about": {
+      "titulo": "Techman Robot · empresa y sede",
+      "url": "https://www.tm-robot.com/en/company/about/techman-robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tm5s": {
+      "titulo": "Techman Robot · TM5S",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm5s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tm12s": {
+      "titulo": "Techman Robot · TM12S",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm12s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tm30s": {
+      "titulo": "Techman Robot · TM30S",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm30s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "techman-tm5s",
+      "nombre": "TM5S",
+      "familia": "TM AI Cobot S Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 5 kg con visión integrada.",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm5s",
+      "imagen": "https://tmwebtest.blob.core.windows.net/triwebtest/images/ee57f8fe02ce84f4/Product-TM5S_img.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas del usuario; la visión con IA ayuda a localizar piezas.",
+        "fuente": "tm5s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, inspección y manejo de piezas",
+          "fuente": "tm5s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "946 mm",
+          "fuente": "tm5s"
+        },
+        {
+          "clave": "carga",
+          "valor": "5 kg",
+          "fuente": "tm5s"
+        },
+        {
+          "clave": "peso",
+          "valor": "24 kg",
+          "fuente": "tm5s"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.03 mm",
+          "fuente": "tm5s"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "tm5s"
+        }
+      ]
+    },
+    {
+      "id": "techman-tm12s",
+      "nombre": "TM12S",
+      "familia": "TM AI Cobot S Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 12 kg con visión integrada.",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm12s",
+      "imagen": "https://tmwebtest.blob.core.windows.net/triwebtest/images/a916aa81a40ce3cc/Product-TM12S_img.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas del usuario; la visión con IA ayuda a localizar piezas.",
+        "fuente": "tm12s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, inspección y manejo de piezas",
+          "fuente": "tm12s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "1300 mm",
+          "fuente": "tm12s"
+        },
+        {
+          "clave": "carga",
+          "valor": "12 kg",
+          "fuente": "tm12s"
+        },
+        {
+          "clave": "peso",
+          "valor": "33 kg",
+          "fuente": "tm12s"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.03 mm",
+          "fuente": "tm12s"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "tm12s"
+        }
+      ]
+    },
+    {
+      "id": "techman-tm30s",
+      "nombre": "TM30S",
+      "familia": "TM AI Cobot S Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 30 kg con visión integrada.",
+      "url": "https://www.tm-robot.com/en/product/tm-ai-cobot-s-series/tm30s",
+      "imagen": "https://tmwebtest.blob.core.windows.net/triwebtest/images/fb33c2babd46283a/Product-TM30S_img.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas del usuario; la visión con IA ayuda a localizar piezas.",
+        "fuente": "tm30s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje, inspección y manejo de piezas",
+          "fuente": "tm30s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "1702 mm",
+          "fuente": "tm30s"
+        },
+        {
+          "clave": "carga",
+          "valor": "30 kg",
+          "fuente": "tm30s"
+        },
+        {
+          "clave": "peso",
+          "valor": "82 kg",
+          "fuente": "tm30s"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05 mm",
+          "fuente": "tm30s"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "tm30s"
+        },
+        {
+          "clave": "carga",
+          "valor": "35kg",
+          "condicion": "Paletizado",
+          "fuente": "tm30s"
+        }
+      ]
+    }
+  ]
+}

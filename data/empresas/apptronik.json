@@ -1,0 +1,129 @@
+{
+  "id": "apptronik",
+  "nombre": "Apptronik",
+  "web": "https://apptronik.com/",
+  "resumen": "Fabrica el humanoide Apollo para logística, fabricación y comercio.",
+  "fuentes": {
+    "apollo1": {
+      "titulo": "Apptronik - News",
+      "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "apollo2": {
+      "titulo": "Apptronik - Apollo 2",
+      "url": "https://apptronik.com/apollo/apollo-2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sede": {
+      "titulo": "Apptronik: sede",
+      "url": "https://builtin.com/company/apptronik/offices",
+      "tipo": "web",
+      "consultado": "2026-12-31"
+    }
+  },
+  "robots": [
+    {
+      "id": "apollo-2",
+      "nombre": "Apollo 2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide con dos configuraciones de base, piernas o ruedas, y baterías intercambiables.",
+      "nota": "El fabricante no publica altura, peso ni carga de Apollo 2 en su página.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "La página indica que Apollo 2 habla y escucha, y muestra su actividad en una pantalla en el pecho.",
+        "fuente": "apollo2"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Trabajo en almacenes, fábricas y comercio",
+          "fuente": "apollo2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "bateria",
+          "valor": "Swappable batteries help enable 7x22 operation",
+          "fuente": "apollo2",
+          "condicion": "baterías intercambiables"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "bipedal configuration",
+          "fuente": "apollo2",
+          "condicion": "también con base de ruedas"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "built-in chest display",
+          "fuente": "apollo2",
+          "condicion": "pantalla en el pecho"
+        },
+        {
+          "clave": "audio",
+          "valor": "speech, and listening",
+          "fuente": "apollo2",
+          "condicion": "habla y escucha"
+        }
+      ],
+      "videos": [],
+      "url": "https://apptronik.com/apollo/apollo-2"
+    },
+    {
+      "id": "apollo-1",
+      "nombre": "Apollo (1.ª generación)",
+      "tipo": "Humanoide",
+      "resumen": "Primera versión de Apollo, presentada en agosto de 2023.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La nota de presentación describe el hardware y no detalla su grado de autonomía.",
+        "fuente": "apollo1"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación de cajas y contenedores en almacenes y fábricas",
+          "fuente": "apollo1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "5 foot 8 inches",
+          "fuente": "apollo1"
+        },
+        {
+          "clave": "peso",
+          "valor": "160 pounds",
+          "fuente": "apollo1"
+        },
+        {
+          "clave": "carga",
+          "valor": "55 pounds",
+          "fuente": "apollo1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "four-hour runtime",
+          "fuente": "apollo1",
+          "condicion": "por paquete de baterías"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "GXO & Apptronik",
+          "url": "https://www.youtube.com/watch?v=2QAcz8IUh2A",
+          "tipo": "demostracion",
+          "autor": "GXO",
+          "oficial": false
+        }
+      ],
+      "url": "https://apptronik.com/news-collection/apptronik-unveils-apollo"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "sede",
+  "ciudad": "Austin, Texas"
+}

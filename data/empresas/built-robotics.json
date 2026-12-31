@@ -1,0 +1,132 @@
+{
+  "id": "built-robotics",
+  "nombre": "Built Robotics",
+  "web": "https://www.builtrobotics.com/",
+  "resumen": "Convierte excavadoras en máquinas autónomas para hincar pilotes en parques solares.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact — Built Robotics",
+      "url": "https://www.builtrobotics.com/contact/general",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "home": {
+      "titulo": "Robots that Build the World — Built Robotics",
+      "url": "https://www.builtrobotics.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "piling": {
+      "titulo": "The World’s First Autonomous Piling System for Utility-Scale Solar — Built Robotics",
+      "url": "https://www.builtrobotics.com/solutions/solar-piling",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "rpd-35",
+      "nombre": "RPD 35",
+      "tipo": "Construcción",
+      "resumen": "Excavadora autónoma que transporta, coloca e hinca pilotes.",
+      "imagen": "https://assets-transform.builtrobotics.com/production/shared/built_robotics_rpd_35.png?w=2560&h=1600&auto=compress%2Cformat&fit=crop&dm=1738613551&s=5c8ceb5c7371e8854eb2e96d3e8eda75",
+      "nota": "El fabricante publica cifras de carga distintas en sus páginas; se guardan las dos.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hinca pilotes de forma autónoma, y los operarios la vigilan a distancia.",
+        "fuente": "piling"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Obra de parques solares: topografía, hincado y registro de pilotes",
+          "fuente": "piling"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "144,000 lbs",
+          "fuente": "piling",
+          "condicion": "cargada"
+        },
+        {
+          "clave": "carga",
+          "valor": "40,000 lbs",
+          "fuente": "piling",
+          "condicion": "máxima, tabla de la página del producto"
+        },
+        {
+          "clave": "carga",
+          "valor": "34,000 pounds",
+          "fuente": "home",
+          "condicion": "cifra de la página de inicio"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "10%",
+          "fuente": "piling",
+          "condicion": "máxima"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "Caterpillar 335",
+          "fuente": "piling",
+          "condicion": "máquina base"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "AI-Powered Robots for Utility-Scale Solar Construction: Meet the RPD 35 from Built Robotics",
+          "url": "https://www.youtube.com/watch?v=6RIExTOxXkU",
+          "tipo": "demostracion",
+          "autor": "Built Robotics",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.builtrobotics.com/solutions/solar-piling"
+    },
+    {
+      "id": "rps-25",
+      "nombre": "RPS 25",
+      "tipo": "Construcción",
+      "resumen": "Estabilizador robótico que trabaja en pareja con la RPD 35 y deja cada pilote recto y a su altura.",
+      "imagen": "https://assets-transform.builtrobotics.com/production/shared/built_robotics_rps_25.png?w=2560&h=1600&auto=compress%2Cformat&fit=crop&dm=1738613553&s=e6828486dd04a4536a3a632a98cb4c45",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Forma parte del sistema autónomo de hincado junto a la RPD 35; se sitúa con GPS RTK y lídar.",
+        "fuente": "piling"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Obra de parques solares: topografía, hincado y registro de pilotes",
+          "fuente": "piling"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "65,000 lbs",
+          "fuente": "piling"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "Caterpillar 325",
+          "fuente": "piling",
+          "condicion": "máquina base"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "RTK GPS and LiDAR fusion",
+          "fuente": "piling"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.builtrobotics.com/solutions/solar-piling"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "contact",
+  "ciudad": "San Francisco, California"
+}

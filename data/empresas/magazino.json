@@ -1,0 +1,71 @@
+{
+  "id": "magazino",
+  "nombre": "Magazino",
+  "pais": "DE",
+  "ciudad": "Múnich",
+  "pais_fuente": "imprint",
+  "web": "https://www.magazino.eu/",
+  "resumen": "Robots móviles para intralogística.",
+  "fuentes": {
+    "imprint": {
+      "titulo": "Magazino · aviso legal",
+      "url": "https://www.magazino.eu/en/imprint/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "soto": {
+      "titulo": "SOTO · página oficial",
+      "url": "https://www.magazino.eu/en/robot-soto-for-logistics-automation-injection-moulding/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "magazino-soto",
+      "nombre": "SOTO",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot que recoge, transporta y entrega cajas de piezas.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recibe órdenes del sistema y las completa solo.",
+        "fuente": "soto"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Suministro de cajas a producción",
+          "fuente": "soto"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_bandeja",
+          "valor": "24",
+          "condicion": "Cajas, máximo",
+          "fuente": "soto"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Logistics robot SOTO by Magazino supports material flow in the injection moulding production of WAGO",
+          "url": "https://www.youtube.com/watch?v=ChLg3fjImgg",
+          "tipo": "terreno",
+          "autor": "Magazino - a Jungheinrich company",
+          "oficial": true,
+          "lugar": "WAGO"
+        },
+        {
+          "titulo": "Magazino's logistic robot SOTO automates material flow at VEGA",
+          "url": "https://www.youtube.com/watch?v=5GeCpveKJZM",
+          "tipo": "terreno",
+          "autor": "Magazino - a Jungheinrich company",
+          "oficial": true,
+          "lugar": "VEGA"
+        }
+      ],
+      "imagen": "https://www.magazino.eu/wp-content/uploads/2024/10/oliver_jung_magazino_wago_2024_0412-SOTO-klein-scaled-e1728553854951.jpg",
+      "url": "https://www.magazino.eu/en/robot-soto-for-logistics-automation-injection-moulding/"
+    }
+  ]
+}

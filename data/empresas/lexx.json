@@ -1,0 +1,98 @@
+{
+  "id": "lexx",
+  "nombre": "LexxPluss",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "about",
+  "web": "https://lexxpluss.com/",
+  "resumen": "Fabricante de robots móviles para fábricas y almacenes.",
+  "fuentes": {
+    "about": {
+      "titulo": "About | Sustainable Solutions for Logistics & Manufacturing",
+      "url": "https://lexxpluss.com/about-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lexx500": {
+      "titulo": "Lexx500 │ Autonomous Mobile Robot | Absolute Autonomy",
+      "url": "https://lexxpluss.com/lexx500/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "lexx500",
+      "nombre": "Lexx500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil que navega solo o sigue una línea, para llevar y arrastrar carros.",
+      "url": "https://lexxpluss.com/lexx500/",
+      "imagen": "https://lexxpluss.com/wp-content/uploads/2024/04/Lexx500-3.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega solo y evita obstáculos, o sigue una línea",
+        "fuente": "lexx500"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas y almacenes",
+          "fuente": "lexx500"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "707 × 645 × 228 mm",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "peso",
+          "valor": "76kg",
+          "condicion": "Con batería",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.0 m/s",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "precision",
+          "valor": "±1 mm",
+          "condicion": "Al parar, en modo línea y sin carga",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "18 hours",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1.8 hours",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0 ~ 40°C",
+          "fuente": "lexx500"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR x 2, USS x 5",
+          "fuente": "lexx500"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Lexx500 紹介動画",
+          "url": "https://www.youtube.com/watch?v=be5sX_Y91co",
+          "tipo": "demostracion",
+          "autor": "LexxPluss Japan",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

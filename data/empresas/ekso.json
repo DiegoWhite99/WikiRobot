@@ -1,0 +1,105 @@
+{
+  "id": "ekso",
+  "nombre": "Ekso Bionics",
+  "web": "https://eksobionics.com/",
+  "resumen": "Fabrica exoesqueletos para rehabilitación y para caminar en la vida diaria.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact - Eksobionics",
+      "url": "https://eksobionics.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "indego": {
+      "titulo": "Gain Independence with Ekso Indego Personal",
+      "url": "https://eksobionics.com/ekso-indego-personal/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "nr": {
+      "titulo": "EksoNR - Eksobionics",
+      "url": "https://eksobionics.com/eksonr/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "eksonr",
+      "nombre": "EksoNR",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto para que los terapeutas entrenen la marcha de pacientes en clínica.",
+      "imagen": "https://eksobionics.com/static/3e12154ffbe2818ceb462ce64f43ea9b/8ba7e/eksonr-feature.jpg",
+      "nota": "Para pacientes de menos de 220 libras y entre 5′ y 6’4″ de estatura, según el fabricante.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ayuda a la marcha bajo control de un fisioterapeuta.",
+        "fuente": "nr"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Rehabilitación de la marcha",
+          "fuente": "nr"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "55 lbs",
+          "fuente": "nr",
+          "condicion": "aproximado, con baterías"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "EksoNR with GaitCoach Software",
+          "url": "https://www.youtube.com/watch?v=477VHElMCwM",
+          "tipo": "demostracion",
+          "autor": "Ekso Bionics",
+          "oficial": true
+        }
+      ],
+      "url": "https://eksobionics.com/eksonr/"
+    },
+    {
+      "id": "ekso-indego-personal",
+      "nombre": "Ekso Indego Personal",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto ligero de uso personal para lesión medular.",
+      "imagen": "https://eksobionics.com/static/4c72c9a647cd70608df3299b972aa436/e756c/new-indego-personal.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La persona usuaria controla la marcha.",
+        "fuente": "indego"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Caminar en casa y en la calle con lesión medular",
+          "fuente": "indego"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "14 kg",
+          "fuente": "indego"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introduction to Ekso Indego Personal",
+          "url": "https://www.youtube.com/watch?v=QdhFqemV_Yc",
+          "tipo": "demostracion",
+          "autor": "Ekso Bionics",
+          "oficial": true
+        }
+      ],
+      "url": "https://eksobionics.com/ekso-indego-personal/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "contact",
+  "ciudad": "San Rafael, California"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "saga-robotics",
+  "nombre": "Saga Robotics",
+  "pais": "NO",
+  "ciudad": "Oslo",
+  "pais_fuente": "contacto",
+  "web": "https://www.sagarobotics.com/",
+  "resumen": "Robots agrícolas con luz UV-C.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "Saga Robotics · contacto",
+      "url": "https://www.sagarobotics.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "thorvald": {
+      "titulo": "Thorvald · página oficial",
+      "url": "https://www.sagarobotics.com/thorvald-platform",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "saga-robotics-thorvald",
+      "nombre": "Thorvald",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Robot agrícola eléctrico y modular.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recorre el cultivo y lo trata de forma autónoma.",
+        "fuente": "thorvald"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Tratamiento de cultivos",
+          "fuente": "thorvald"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "locomocion",
+          "valor": "Módulos de tracción de doble eje (DAD)",
+          "fuente": "thorvald"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Oliver Pascall from Clock House Farm on the Thorvald partnership",
+          "url": "https://www.youtube.com/watch?v=p6zm7ED9CuY",
+          "tipo": "terreno",
+          "autor": "Saga Robotics",
+          "oficial": true,
+          "lugar": "Clock House Farm"
+        },
+        {
+          "titulo": "Thorvald driving autonomously in strawberry polytunnels",
+          "url": "https://www.youtube.com/watch?v=MoA4ogXMBgQ",
+          "tipo": "demostracion",
+          "autor": "Saga Robotics",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.sagarobotics.com/thorvald-platform"
+    }
+  ]
+}

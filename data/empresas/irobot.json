@@ -1,0 +1,150 @@
+{
+  "id": "irobot",
+  "nombre": "iRobot",
+  "web": "https://www.irobot.com/",
+  "resumen": "Fabrica los robots de limpieza doméstica Roomba.",
+  "fuentes": {
+    "105": {
+      "titulo": "Roomba® 105 Vac robot + AutoEmpty™ dock | iRobot®",
+      "url": "https://www.irobot.com/en_US/roomba-105-vac-robot-plus-autoempty-dock/Q352020.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "max875": {
+      "titulo": "Roomba® Max 875 Combo robot + AutoWash™ dock",
+      "url": "https://www.irobot.com/en_US/roomba-max-875-combo-robot-plus-autowash-dock/Z185020.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "privacy": {
+      "titulo": "Terms & Conditions | iRobot",
+      "url": "https://www.irobot.com/en_US/legal/terms-and-conditions.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "roomba-max-875",
+      "nombre": "Roomba Max 875 Combo",
+      "tipo": "Compañía y hogar",
+      "resumen": "Aspira y friega. Su base vacía el depósito, lava el rodillo y lo seca.",
+      "familia": "Roomba",
+      "imagen": "https://www.irobot.com/dw/image/v2/BFXP_PRD/on/demandware.static/-/Library-Sites-iRobotSharedLibrary/default/dw1338d8f8/North-America/Content-Asset-Images/PDP-Images/Combo/Z185020/Z185020_A_1.jpg?sw=1000&fmt=auto",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega y limpia solo con lídar y cámara, y reconoce objetos para esquivarlos.",
+        "fuente": "max875"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspirado y fregado de suelos en casa",
+          "fuente": "max875"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "14.17 (L) x 14.02 (W) x 3.93 (H)",
+          "fuente": "max875",
+          "condicion": "en pulgadas, robot sin base"
+        },
+        {
+          "clave": "peso",
+          "valor": "12.01 lb",
+          "fuente": "max875",
+          "condicion": "robot sin base; la ficha rotula «Robot Weight (lb)»"
+        },
+        {
+          "clave": "escalon",
+          "valor": "3.5 cm",
+          "fuente": "max875",
+          "condicion": "umbral máximo"
+        },
+        {
+          "clave": "bateria",
+          "valor": "5000mAh",
+          "fuente": "max875"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "ClearView™ Pro Dual Line LiDAR",
+          "fuente": "max875",
+          "condicion": "con cámara PrecisionVision AI"
+        },
+        {
+          "clave": "precio",
+          "valor": "$1,199.99",
+          "fuente": "max875",
+          "condicion": "precio de lista en EE. UU., 30-12-2026"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Let's meet the Roomba® Max 875 Combo Robot + AutoWash™ Dock.",
+          "url": "https://www.youtube.com/watch?v=OHk16zFDQ5w",
+          "tipo": "demostracion",
+          "autor": "iRobot",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.irobot.com/en_US/roomba-max-875-combo-robot-plus-autowash-dock/Z185020.html"
+    },
+    {
+      "id": "roomba-105",
+      "nombre": "Roomba 105",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot aspirador básico, con base que vacía el depósito.",
+      "familia": "Roomba",
+      "imagen": "https://www.irobot.com/dw/image/v2/BFXP_PRD/on/demandware.static/-/Library-Sites-iRobotSharedLibrary/default/dw4bac5d90/North-America/Content-Asset-Images/PDP-Images/Roomba/Q352020/Roomba_105_Vac_Combo_AE_Black_Photo_InSitu_iRobot_HassleFree_3000x3000.jpg?sw=1000&fmt=auto",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace el mapa de la casa con lídar y limpia solo según un horario.",
+        "fuente": "105"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspirado de suelos en casa",
+          "fuente": "105"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "13.23 (L) x 13.19 (W) x 4.09 (H)",
+          "fuente": "105",
+          "condicion": "en pulgadas, robot sin base"
+        },
+        {
+          "clave": "peso",
+          "valor": "6.24 lb",
+          "fuente": "105",
+          "condicion": "robot sin base; la ficha rotula «Robot Weight (lb)»"
+        },
+        {
+          "clave": "bateria",
+          "valor": "LFP type Li-ion",
+          "fuente": "105"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "ClearView™ LiDAR",
+          "fuente": "105"
+        },
+        {
+          "clave": "precio",
+          "valor": "$449.99",
+          "fuente": "105",
+          "condicion": "precio de lista en EE. UU. con base de vaciado, 30-12-2026"
+        }
+      ],
+      "videos": [],
+      "url": "https://www.irobot.com/en_US/roomba-105-vac-robot-plus-autoempty-dock/Q352020.html"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "privacy",
+  "ciudad": "Bedford, Massachusetts"
+}

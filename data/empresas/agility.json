@@ -1,0 +1,82 @@
+{
+  "id": "agility",
+  "nombre": "Agility Robotics",
+  "web": "https://www.agilityrobotics.com/",
+  "resumen": "Fabrica Digit, un humanoide para mover cajas y contenedores en almacenes y fábricas.",
+  "fuentes": {
+    "digit5": {
+      "titulo": "Digit 5 | Agility",
+      "url": "https://www.agilityrobotics.com/solutions/digit-5",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "privacy": {
+      "titulo": "Privacy | Agility",
+      "url": "https://www.agilityrobotics.com/privacy",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "digit-5",
+      "nombre": "Digit 5",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para manipular cargas en logística e industria. Todavía en desarrollo.",
+      "imagen": "https://cdn.prod.website-files.com/68d6ca150ffa11fdc25d7575%2F6aa924e961e5de5145b7623f_Digit-5_Hero_Cover_poster.0000000.jpg",
+      "nota": "Digit 5 está en desarrollo: el fabricante avisa de que las especificaciones pueden cambiar. El vídeo en el almacén de GXO muestra una versión anterior de Digit.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página habla de flujos de trabajo autónomos que se irán ampliando con su IA física.",
+        "fuente": "digit5"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación de cargas pesadas en almacenes y fábricas",
+          "fuente": "digit5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "23kg",
+          "fuente": "digit5",
+          "condicion": "preliminar"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2.2m",
+          "fuente": "digit5",
+          "condicion": "preliminar"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "20HRS",
+          "fuente": "digit5",
+          "condicion": "horas de trabajo por día, dato preliminar"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing Digit 5",
+          "url": "https://www.youtube.com/watch?v=oyq9BOwK5XI",
+          "tipo": "demostracion",
+          "autor": "Agility",
+          "oficial": true
+        },
+        {
+          "titulo": "Digit: GXO's human-centric robot from Agility Robotics",
+          "url": "https://www.youtube.com/watch?v=Xq_-OTQgzf0",
+          "tipo": "terreno",
+          "autor": "GXO",
+          "oficial": false,
+          "lugar": "Almacén de GXO"
+        }
+      ],
+      "url": "https://www.agilityrobotics.com/solutions/digit-5"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "privacy"
+}

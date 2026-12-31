@@ -1,0 +1,165 @@
+{
+  "id": "rapyuta",
+  "nombre": "Rapyuta Robotics",
+  "pais": "JP",
+  "ciudad": "Tokio",
+  "pais_fuente": "about",
+  "web": "https://www.rapyuta-robotics.com/",
+  "resumen": "Robots y software para almacenes.",
+  "fuentes": {
+    "about": {
+      "titulo": "About | Rapyuta Robotics",
+      "url": "https://www.rapyuta-robotics.com/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "high": {
+      "titulo": "PA-AMR High Capacity Model | Rapyuta Robotics",
+      "url": "https://www.rapyuta-robotics.com/solutions-pa-amr-high-capacity/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pa": {
+      "titulo": "PA-AMR | Rapyuta Robotics",
+      "url": "https://www.rapyuta-robotics.com/solutions-pa-amr/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "rapyuta-pa-amr-high",
+      "nombre": "PA-AMR High Capacity",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot que acompaña al personal del almacén y lleva 2 cajas de 75 L.",
+      "url": "https://www.rapyuta-robotics.com/solutions-pa-amr-high-capacity/",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Va solo hasta el punto indicado y un programa coordina la flota",
+        "fuente": "pa"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación de pedidos en almacén",
+          "fuente": "high"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "1.4 m/s",
+          "fuente": "high"
+        },
+        {
+          "clave": "carga",
+          "valor": "45 kg",
+          "fuente": "high"
+        },
+        {
+          "clave": "volumen",
+          "valor": "75 L x 2",
+          "fuente": "high"
+        },
+        {
+          "clave": "peso",
+          "valor": "45 kg",
+          "condicion": "Aproximado",
+          "fuente": "high"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Aproximada",
+          "fuente": "high"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 h",
+          "fuente": "high"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-40 °C",
+          "fuente": "high"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Rapyuta Robotics - Pick Assist Autonomous Mobile Robot (PA-AMR)",
+          "url": "https://www.youtube.com/watch?v=LI_w-xzj4EE",
+          "tipo": "demostracion",
+          "autor": "Rapyuta Robotics",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "rapyuta-pa-amr-extra",
+      "nombre": "PA-AMR Extra High Capacity",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot que acompaña al personal del almacén y lleva 3 cajas de 75 L.",
+      "url": "https://www.rapyuta-robotics.com/solutions-pa-amr-high-capacity/",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Va solo hasta el punto indicado y un programa coordina la flota",
+        "fuente": "pa"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Preparación de pedidos en almacén",
+          "fuente": "high"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "1.2 m/s",
+          "fuente": "high"
+        },
+        {
+          "clave": "carga",
+          "valor": "39.2 kg",
+          "fuente": "high"
+        },
+        {
+          "clave": "volumen",
+          "valor": "75 L x 3",
+          "fuente": "high"
+        },
+        {
+          "clave": "peso",
+          "valor": "63 kg",
+          "condicion": "Aproximado",
+          "fuente": "high"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Aproximada",
+          "fuente": "high"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 h",
+          "fuente": "high"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0-40 °C",
+          "fuente": "high"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Rapyuta Robotics - Pick Assist Autonomous Mobile Robot (PA-AMR)",
+          "url": "https://www.youtube.com/watch?v=LI_w-xzj4EE",
+          "tipo": "demostracion",
+          "autor": "Rapyuta Robotics",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

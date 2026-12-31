@@ -74,17 +74,24 @@ _UNIDADES = {
     "l/min": ("L/min", 1), "m²/h": ("m²/h", 1), "㎡/h": ("m²/h", 1), "m2/h": ("m²/h", 1),
     "n·m": ("N·m", 1), "nm": ("N·m", 1), "n.m": ("N·m", 1), "n•m": ("N·m", 1),
     "tops": ("TOPS", 1), "db(a)": ("dB", 1), "db": ("dB", 1),
-    "dof": ("gdl", 1), "gdl": ("gdl", 1),
+    "dof": ("gdl", 1), "gdl": ("gdl", 1), "degrees of freedom": ("gdl", 1), "dba": ("dB", 1),
+    "kilograms": ("kg", 1), "pounds": ("kg", .45359237), '"': ("mm", 25.4), "meters": ("mm", 1000),
+    "mm/s": ("m/s", .001), "mm/sec": ("m/s", .001), "cm/s": ("m/s", .01), "m/sec": ("m/s", 1), "m/秒": ("m/s", 1),
+    "m/min": ("m/s", 1 / 60), "meters per second": ("m/s", 1), "ft/s": ("m/s", .3048), "miles per hour": ("m/s", .44704),
+    "knots": ("m/s", .514444), "miles": ("km", 1.609344), "分": ("h", 1 / 60), "時間": ("h", 1), "days": ("h", 24),
+    "度": ("°", 1), "degree": ("°", 1), "degrees": ("°", 1), "litre": ("L", 1),
+    "m2/hr": ("m²/h", 1), "m2 /hr": ("m²/h", 1), "sq ft/hr": ("m²/h", .09290304),
 }
-_IMPERIALES = {"in", "ft", "feet", "lb", "lbs", "mph"}
+_IMPERIALES = {"in", '"', "ft", "feet", "lb", "lbs", "pounds", "mph", "miles per hour", "ft/s", "miles", "sq ft/hr"}
+_ANCHOS = {c: c - 0xFEE0 for c in range(0xFF01, 0xFF5F)}  # «６０ｋｇ» = «60kg»
 _ALT = "|".join(sorted((re.escape(u) for u in _UNIDADES), key=len, reverse=True))
 _NUM = r"\d+(?:[.,]\d+)*"
 _RE_VALOR = re.compile(
-    rf"(?P<a>{_NUM})\s*(?:(?:{_ALT})?\s*(?P<sep>±|~|-|–|—|to|a|hasta)\s*(?P<b>{_NUM}))?\s*(?P<u>{_ALT})(?![\w/²])",
+    rf"(?P<a>{_NUM})\s*(?:(?:{_ALT})?\s*(?P<sep>±|~|-|–|—|to|a|hasta)\s*(?P<b>{_NUM}))?(?P<mas>\+)?[\s-]*(?P<u>{_ALT})(?![\w/²])",
     re.I)
 
 
-_RE_PIES = re.compile(r"(\d+)\s*(?:ft|'|’)\s*(\d+(?:\.\d+)?)\s*(?:in|\"|”|″)")  # 5’6”, 5'9", 10 ft 2 in
+_RE_PIES = re.compile(r"(\d+)\s*(?:foot|ft|'|’)\s*(\d+(?:\.\d+)?)\s*(?:inches|in|\"|”|″)")  # 5’6”, 5'9", 10 ft 2 in
 
 
 def numero(texto: str) -> float | None:
@@ -106,6 +113,7 @@ def normalizar(clave: str, valor: str) -> tuple[float | None, float | None]:
     unidad = CLAVES[clave][2]
     if unidad is None:
         return None, None
+    valor = valor.translate(_ANCHOS)
     if unidad == "gdl" and re.fullmatch(r"\d+", valor.strip()):
         return float(valor), float(valor)
     if unidad == "mm" and (m := _RE_PIES.search(valor)):
@@ -114,8 +122,12 @@ def normalizar(clave: str, valor: str) -> tuple[float | None, float | None]:
     # Si el fabricante da ambas («220 lb (100 kg)»), vale su cifra métrica y no una conversión de la imperial.
     for m in sorted(_RE_VALOR.finditer(valor), key=lambda m: m["u"].lower() in _IMPERIALES):
         destino, factor = _UNIDADES[m["u"].lower()]
+        if unidad == "km" and m["u"].lower() in ("m", "meters"):
+            destino, factor = "km", .001
         if destino != unidad:
             continue
+        if unidad == "gdl" and re.match(r"\s*per (leg|arm|hand)", valor[m.end():], re.I):  # no es el total del robot
+            return None, None
         a, b = numero(m["a"]), numero(m["b"]) if m["b"] else None
         if a is None or (m["b"] and b is None):
             return None, None
@@ -127,6 +139,8 @@ def normalizar(clave: str, valor: str) -> tuple[float | None, float | None]:
             if re.search(r"(≤|<|＜|up to|hasta|máx\.?|max\.?|jusqu’à)$", antes, re.I):
                 minimo = None
             elif re.search(r"(≥|>|＞|más de|at least)$", antes, re.I):
+                maximo = None
+            if m["mas"]:  # «180+ min»
                 maximo = None
         elif m["sep"] == "±":
             minimo, maximo = a - b, a + b

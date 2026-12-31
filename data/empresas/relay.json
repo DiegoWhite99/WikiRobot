@@ -1,0 +1,78 @@
+{
+  "id": "relay",
+  "nombre": "Relay Robotics",
+  "web": "https://www.relayrobotics.com/",
+  "resumen": "Fabrica robots de reparto para hospitales y hoteles.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Contact – Relay Delivery Robots",
+      "url": "https://relayrobotics.com/contact",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "home": {
+      "titulo": "Relay Delivery Robots – Leader in delivery robots for hospitals and hotels.",
+      "url": "https://www.relayrobotics.com/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "relay",
+      "nombre": "Relay",
+      "tipo": "Reparto",
+      "resumen": "Robot de reparto interior con compartimento cerrado. Usa el ascensor solo.",
+      "imagen": "https://relayrobotics.com/_next/image?url=%2Fimages%2Fblog%2Frelay-announces-next-generation-of-delivery-robots-for-hospitals.webp&w=3840&q=75&dpl=dpl_16twd3XxNF88AAbn3cLtnKu3GPoL",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se orienta con cámaras y lídar, llama al ascensor y cambia de planta por su cuenta.",
+        "fuente": "home"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Reparto de medicinas, muestras y material",
+          "fuente": "home"
+        },
+        {
+          "id": "hosteleria",
+          "uso": "Servicio de habitaciones en hoteles",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "volumen",
+          "valor": "41-litre",
+          "fuente": "home"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cameras, lidars and safety sensors",
+          "fuente": "home"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "Rides elevators on its own",
+          "fuente": "home",
+          "condicion": "usa ascensores sin ayuda"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Meet Spencer: Hutchinson Health's laboratory specimen delivery robot",
+          "url": "https://www.youtube.com/watch?v=GJxvemrghMs",
+          "tipo": "terreno",
+          "autor": "Relay Robotics",
+          "oficial": true,
+          "lugar": "Hutchinson Health"
+        }
+      ],
+      "url": "https://www.relayrobotics.com/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "contact",
+  "ciudad": "San Jose, California"
+}

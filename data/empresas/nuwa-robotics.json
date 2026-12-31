@@ -1,0 +1,82 @@
+{
+  "id": "nuwa-robotics",
+  "nombre": "NUWA Robotics",
+  "pais": "TW",
+  "ciudad": "Taipéi",
+  "pais_fuente": "team",
+  "web": "https://www.nuwarobotics.com/en/",
+  "resumen": "Robots de compañía y educativos.",
+  "fuentes": {
+    "team": {
+      "titulo": "NUWA Robotics · empresa y sede",
+      "url": "https://www.nuwarobotics.com/en/team/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kebbi3": {
+      "titulo": "NUWA Robotics · Kebbi 3",
+      "url": "https://www.nuwarobotics.com/en/kebbi-3/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "nuwa-kebbi-3",
+      "nombre": "Kebbi 3",
+      "tipo": "Compañía y hogar",
+      "resumen": "Robot de mesa que conversa, para casa, escuelas y comercios.",
+      "url": "https://www.nuwarobotics.com/en/kebbi-3/",
+      "imagen": "https://www.nuwarobotics.com/wp-content/uploads/2026/05/250922_NB3_CMF_Assembly.1995_修圖-1.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa con modelos de lenguaje e inteligencia artificial generativa.",
+        "fuente": "kebbi3"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Aprendizaje y compañía",
+          "fuente": "kebbi3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "computo",
+          "valor": "MTK G520",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "tops",
+          "valor": "10 TOPS",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "bateria",
+          "valor": "9100 mAh",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2-3 hours",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "7-8 hours",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi 6, Bluetooth 5.3",
+          "fuente": "kebbi3"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Robot SDK",
+          "fuente": "kebbi3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "doosan-robotics",
+  "nombre": "Doosan Robotics",
+  "pais": "KR",
+  "pais_fuente": "location",
+  "web": "https://www.doosanrobotics.com/en/",
+  "resumen": "Brazos colaborativos para industria y alimentación.",
+  "fuentes": {
+    "location": {
+      "titulo": "Doosan Robotics · empresa y sede",
+      "url": "https://www.doosanrobotics.com/en/about/company/location/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "p3020": {
+      "titulo": "Doosan Robotics · P3020",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/p-series/p3020/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "h2017": {
+      "titulo": "Doosan Robotics · H2017",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2017/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "a0912": {
+      "titulo": "Doosan Robotics · A0912",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/a-series/a0912/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "e0509": {
+      "titulo": "Doosan Robotics · E0509",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/e-series/e0509/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "doosan-p3020",
+      "nombre": "P3020",
+      "familia": "P Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 30 kg para paletizado.",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/p-series/p3020/",
+      "imagen": "https://www.doosanrobotics.com/images/product/p3020-slide01.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "p3020"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación, paletizado y carga de máquinas",
+          "fuente": "p3020"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "30kg (66.1lbs)",
+          "fuente": "p3020"
+        },
+        {
+          "clave": "alcance",
+          "valor": "2030mm (79.9inch)",
+          "fuente": "p3020"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1mm",
+          "fuente": "p3020"
+        }
+      ]
+    },
+    {
+      "id": "doosan-h2017",
+      "nombre": "H2017",
+      "familia": "H Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 20 kg para cargas pesadas.",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/h-series/h2017/",
+      "imagen": "https://www.doosanrobotics.com/images/product/h2017-slide01.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "h2017"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación, paletizado y carga de máquinas",
+          "fuente": "h2017"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "20kg (44lbs)",
+          "fuente": "h2017"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1700mm (66.9inch)",
+          "fuente": "h2017"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.1mm",
+          "fuente": "h2017"
+        }
+      ]
+    },
+    {
+      "id": "doosan-a0912",
+      "nombre": "A0912",
+      "familia": "A Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 9 kg para tareas rápidas.",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/a-series/a0912/",
+      "imagen": "https://www.doosanrobotics.com/images/product/a0912-slide01.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "a0912"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación, paletizado y carga de máquinas",
+          "fuente": "a0912"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "9kg (19.8lbs)",
+          "fuente": "a0912"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1200mm (47.2inch)",
+          "fuente": "a0912"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "a0912"
+        }
+      ]
+    },
+    {
+      "id": "doosan-e0509",
+      "nombre": "E0509",
+      "familia": "E Series",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 5 kg para alimentación y bebidas.",
+      "url": "https://www.doosanrobotics.com/en/product-solutions/product/e-series/e0509/",
+      "imagen": "https://www.doosanrobotics.com/images/product/e0509-slide01.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas definidos por el usuario.",
+        "fuente": "e0509"
+      },
+      "entornos": [
+        {
+          "id": "hosteleria",
+          "uso": "Preparación de alimentos y bebidas",
+          "fuente": "e0509"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "5kg",
+          "fuente": "e0509"
+        },
+        {
+          "clave": "alcance",
+          "valor": "900mm (35.4inch)",
+          "fuente": "e0509"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.05mm",
+          "fuente": "e0509"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP66",
+          "fuente": "e0509"
+        }
+      ]
+    }
+  ]
+}

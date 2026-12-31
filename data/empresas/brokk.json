@@ -1,0 +1,135 @@
+{
+  "id": "brokk",
+  "nombre": "Brokk",
+  "pais": "SE",
+  "ciudad": "Skellefteå",
+  "pais_fuente": "contacto",
+  "web": "https://www.brokk.com/",
+  "resumen": "Robots de demolición teledirigidos.",
+  "fuentes": {
+    "b70": {
+      "titulo": "Brokk 70+ · página oficial",
+      "url": "https://www.brokk.com/product/brokk-70-plus/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "b900": {
+      "titulo": "Brokk 900 · página oficial",
+      "url": "https://www.brokk.com/product/brokk-900/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "Brokk · contacto",
+      "url": "https://www.brokk.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "brokk-70-plus",
+      "nombre": "Brokk 70+",
+      "tipo": "Construcción",
+      "resumen": "Robot de demolición compacto.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador por control remoto.",
+        "fuente": "b70"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Demolición en entornos peligrosos",
+          "fuente": "b70"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "560 kg",
+          "fuente": "b70"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.7 km/h",
+          "fuente": "b70"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "fuente": "b70"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "597 mm × 880 mm",
+          "condicion": "Ancho × alto, mínimos",
+          "fuente": "b70"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "9.8 kW",
+          "fuente": "b70"
+        },
+        {
+          "clave": "ruido",
+          "valor": "90 dB(A)",
+          "fuente": "b70"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.brokk.com/wp-content/uploads/2026/04/Brokk_B70_shadow.webp",
+      "url": "https://www.brokk.com/product/brokk-70-plus/"
+    },
+    {
+      "id": "brokk-900",
+      "nombre": "Brokk 900",
+      "tipo": "Construcción",
+      "resumen": "Robot de demolición pesado.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador por control remoto.",
+        "fuente": "b900"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Demolición en entornos peligrosos",
+          "fuente": "b900"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "11,400 kg",
+          "fuente": "b900"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.8 km/h",
+          "fuente": "b900"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "fuente": "b900"
+        },
+        {
+          "clave": "alcance",
+          "valor": "8500 mm",
+          "condicion": "Horizontal",
+          "fuente": "b900"
+        },
+        {
+          "clave": "alcance",
+          "valor": "9100 mm",
+          "condicion": "Vertical",
+          "fuente": "b900"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.brokk.com/wp-content/uploads/2026/09/Brokk-900-shadow-cutout-992x820.webp",
+      "url": "https://www.brokk.com/product/brokk-900/"
+    }
+  ]
+}

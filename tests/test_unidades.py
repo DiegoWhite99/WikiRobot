@@ -19,3 +19,14 @@ def test_normalizar(clave, valor, esperado):
 
 def test_mostrar():
     assert mostrar_numero(1100) == "1 100" and mostrar_numero(2.5) == "2,5" and mostrar_numero(None) == "—"
+
+
+@pytest.mark.parametrize("clave, valor, esperado", [
+    ("carga", "2,500 pounds", (1133.9809, 1133.9809)), ("velocidad", "70 miles per hour", (31.2928, 31.2928)),
+    ("velocidad", "7,170 mm/sec", (7.17, 7.17)), ("autonomia", "180+ min", (3, None)), ("autonomia", "30-hour", (30, 30)),
+    ("autonomia", "約5時間", (5, 5)), ("autonomia", "25分", (.4167, .4167)), ("carga", "60ｋｇ", (60, 60)), ("velocidad", "0.75ｍ／秒", (.75, .75)),
+    ("distancia", "800 m", (.8, .8)), ("gdl", "32 degrees of freedom", (32, 32)), ("gdl", "3 Degrees of Freedom per leg", (None, None)),
+    ("gdl", "12+4dof", (None, None)), ("altura", "5 foot 8 inches", (1727.2, 1727.2)), ("rendimiento", "100 baskets per hour", (None, None)),
+    ("rendimiento", "1,200 m²", (None, None)), ("velocidad", "1 - 3 knots", (.5144, 1.5433)), ("pendiente", "15%", (None, None))])
+def test_unidades_de_otros_paises(clave, valor, esperado):
+    assert normalizar(clave, valor) == esperado

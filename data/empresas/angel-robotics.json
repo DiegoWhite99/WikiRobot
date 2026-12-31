@@ -1,0 +1,120 @@
+{
+  "id": "angel-robotics",
+  "nombre": "Angel Robotics",
+  "pais": "KR",
+  "ciudad": "Seúl",
+  "pais_fuente": "h10",
+  "web": "https://www.angel-robotics.com/en/",
+  "resumen": "Exoesqueletos para la marcha y la rehabilitación.",
+  "fuentes": {
+    "h10": {
+      "titulo": "Angel Robotics · Angel Suit H10",
+      "url": "https://www.angel-robotics.com/en/products/angel-suit/h10",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "m20": {
+      "titulo": "Angel Robotics · Angel Medi M20",
+      "url": "https://www.angel-robotics.com/en/products/angel-medi/m20",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "angel-suit-h10",
+      "nombre": "Angel Suit H10",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto de cadera que ayuda a caminar.",
+      "url": "https://www.angel-robotics.com/en/products/angel-suit/h10",
+      "imagen": "https://www.angel-robotics.com/images/products/angel-suit/h10/feature-1-product.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Asiste la cadera según los ajustes que elige el usuario o el terapeuta.",
+        "fuente": "h10"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Entrenamiento de la marcha",
+          "fuente": "h10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "par_maximo",
+          "valor": "15 Nm",
+          "fuente": "h10"
+        },
+        {
+          "clave": "peso",
+          "valor": "2.8 kg",
+          "condicion": "Talla estándar",
+          "fuente": "h10"
+        },
+        {
+          "clave": "peso",
+          "valor": "3.4 kg",
+          "condicion": "Talla grande",
+          "fuente": "h10"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "435 mm(H) X 432~508 mm(W) X 300~330 mm(D)",
+          "condicion": "Talla estándar",
+          "fuente": "h10"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "120 minutes",
+          "fuente": "h10"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "90 minutes",
+          "fuente": "h10"
+        }
+      ]
+    },
+    {
+      "id": "angel-medi-m20",
+      "nombre": "Angel Medi M20",
+      "tipo": "Exoesqueleto",
+      "resumen": "Exoesqueleto de piernas para rehabilitar la marcha en hospitales.",
+      "url": "https://www.angel-robotics.com/en/products/angel-medi/m20",
+      "imagen": "https://www.angel-robotics.com/images/products/angel-medi/m20/feature-size-model.png",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta los modos de entrenamiento que elige el terapeuta.",
+        "fuente": "m20"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Rehabilitación de la marcha",
+          "fuente": "m20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "14.2kg",
+          "condicion": "Modelo M20-A-C3",
+          "fuente": "m20"
+        },
+        {
+          "clave": "peso",
+          "valor": "20kg",
+          "condicion": "Modelo M20-B-C3",
+          "fuente": "m20"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1170~1430mm(H) X 390~510mm(W) X 370~435mm(D)",
+          "condicion": "Modelo M20-A-C3",
+          "fuente": "m20"
+        }
+      ]
+    }
+  ]
+}

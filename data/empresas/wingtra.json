@@ -1,0 +1,67 @@
+{
+  "id": "wingtra",
+  "nombre": "Wingtra",
+  "pais": "CH",
+  "ciudad": "Zúrich",
+  "pais_fuente": "imprint",
+  "web": "https://wingtra.com/",
+  "resumen": "Drones de topografía.",
+  "fuentes": {
+    "imprint": {
+      "titulo": "Wingtra · aviso legal",
+      "url": "https://wingtra.com/imprint/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ray": {
+      "titulo": "WingtraRAY · página oficial",
+      "url": "https://wingtra.com/ray/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "wingtra-ray",
+      "nombre": "WingtraRAY",
+      "tipo": "Dron",
+      "resumen": "Dron de topografía y cartografía.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela rutas planificadas y detecta obstáculos con radar.",
+        "fuente": "ray"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Topografía y cartografía",
+          "fuente": "ray"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "autonomia",
+          "valor": "59 min",
+          "condicion": "Máxima",
+          "fuente": "ray"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Radar de obstáculos",
+          "fuente": "ray"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "WingtraRAY survey and mapping drone: built for faster, reliable results",
+          "url": "https://www.youtube.com/watch?v=Az9vZfDcvVY",
+          "tipo": "demostracion",
+          "autor": "Wingtra",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://wingtra.com/wp-content/uploads/wingtraray-drone-flying-with-operator-quarry-1.jpg",
+      "url": "https://wingtra.com/ray/"
+    }
+  ]
+}

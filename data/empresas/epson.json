@@ -1,0 +1,151 @@
+{
+  "id": "epson",
+  "nombre": "Epson Robots",
+  "pais": "JP",
+  "pais_fuente": "corp",
+  "web": "https://epson.com/robots-scara",
+  "resumen": "División de robots de Seiko Epson: SCARA y brazos de 6 ejes.",
+  "fuentes": {
+    "corp": {
+      "titulo": "Epson unveils LS-C series SCARA robots with faster cycle times and advanced safety - Epson Press",
+      "url": "https://press.epson.eu/en_GB/news/epson-unveils-ls-c-series-scara-robots-with-faster-cycle-times-and-advanced-safety/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "t6b": {
+      "titulo": "T6-B All-in-One SCARA Robot | Products | Epson US",
+      "url": "https://epson.com/For-Work/Robots/SCARA/T6-B-All-in-One-SCARA-Robot/p/RT6B-602SS",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "g6": {
+      "titulo": "Epson G6 SCARA Robots - 550mm | Products | Epson US",
+      "url": "https://epson.com/p/RG6-553ST13",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "epson-t6-b",
+      "nombre": "T6-B",
+      "tipo": "Brazo",
+      "resumen": "SCARA con el controlador integrado en la base, para manipulación sencilla.",
+      "url": "https://epson.com/For-Work/Robots/SCARA/T6-B-All-in-One-SCARA-Robot/p/RT6B-602SS",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "t6b"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje y manipulación de piezas",
+          "fuente": "t6b"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "600mm",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "6 kg",
+          "condicion": "Máxima",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "2kg",
+          "condicion": "Nominal",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "± 0.040 mm",
+          "condicion": "Ejes J1 + J2",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "± 0.020 mm",
+          "condicion": "Eje J3",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "peso",
+          "valor": "22 kg",
+          "fuente": "t6b"
+        },
+        {
+          "clave": "alimentacion",
+          "valor": "AC 100 - 240 V",
+          "fuente": "t6b"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Epson Synthis T-Series All-in-One SCARA Robots | Take a Product Tour",
+          "url": "https://www.youtube.com/watch?v=ggQ6ovc0nEU",
+          "tipo": "demostracion",
+          "autor": "Epson America",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "epson-g6-553",
+      "nombre": "G6 (brazo de 550 mm)",
+      "tipo": "Brazo",
+      "resumen": "SCARA de 6 kg para montaje rápido y preciso.",
+      "url": "https://epson.com/p/RG6-553ST13",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas",
+        "fuente": "g6"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Montaje rápido y preciso",
+          "fuente": "g6"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "550 mm",
+          "condicion": "Ejes J1+J2",
+          "fuente": "g6"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "6 kg",
+          "condicion": "Máxima",
+          "fuente": "g6"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "+/-0.015 mm",
+          "condicion": "Ejes J1 + J2",
+          "fuente": "g6"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "+/-0.010 mm",
+          "condicion": "Eje J3",
+          "fuente": "g6"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7,170 mm/sec",
+          "condicion": "Ejes J1 + J2",
+          "fuente": "g6"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}

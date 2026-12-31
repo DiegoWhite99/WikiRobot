@@ -1,6 +1,6 @@
 [server]
 address = "localhost"
-port = 8502
+enableStaticServing = true      # banderas en static/flags
 
 [browser]
 gatherUsageStats = false

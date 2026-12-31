@@ -1,0 +1,284 @@
+{
+  "id": "exail",
+  "nombre": "Exail",
+  "pais": "FR",
+  "pais_fuente": "legal",
+  "web": "https://www.exail.com/",
+  "resumen": "Vehículos marinos, submarinos y terrestres no tripulados.",
+  "fuentes": {
+    "a6k": {
+      "titulo": "A6K · página oficial",
+      "url": "https://www.exail.com/product/a6k-ultra-deep-autonomous-underwater-vehicles",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "h8": {
+      "titulo": "DriX H-8 · página oficial",
+      "url": "https://www.exail.com/product/drix-h8-medium-range-usv",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "legal": {
+      "titulo": "Exail · términos legales",
+      "url": "https://www.exail.com/legal-terms",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pdfiguana": {
+      "titulo": "Iguana E · ficha técnica",
+      "url": "https://www.exail.com/media-file/7642/exail-datasheet-iguana-e.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "pdfr7": {
+      "titulo": "R7 · ficha técnica",
+      "url": "https://www.exail.com/media-file/7658/exail-datasheet-r7.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "r7": {
+      "titulo": "R7 · página oficial",
+      "url": "https://www.exail.com/product/r7-remotely-operated-vehicle",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ugv": {
+      "titulo": "Robots terrestres · página oficial",
+      "url": "https://www.exail.com/product-range/unmanned-ground-vehicles",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "exail-r7",
+      "nombre": "R7",
+      "tipo": "Submarino o acuático",
+      "resumen": "Robot submarino compacto teledirigido.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador a distancia.",
+        "fuente": "r7"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Puentes, presas, parques eólicos y puertos",
+          "fuente": "r7"
+        },
+        {
+          "id": "defensa",
+          "uso": "Operaciones con artefactos explosivos",
+          "fuente": "r7"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "L 780 x W 551 x H 424 mm",
+          "fuente": "pdfr7"
+        },
+        {
+          "clave": "peso",
+          "valor": "<35 kg",
+          "fuente": "pdfr7"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3 knots",
+          "fuente": "pdfr7"
+        },
+        {
+          "clave": "distancia",
+          "valor": "300m",
+          "condicion": "Profundidad",
+          "fuente": "pdfr7"
+        },
+        {
+          "clave": "locomocion",
+          "valor": "7 thrusters",
+          "fuente": "pdfr7"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Exail - R7 Compact Observation Class ROV Fishfarm Survey",
+          "url": "https://www.youtube.com/watch?v=gcDDg07naaE",
+          "tipo": "demostracion",
+          "autor": "Exail",
+          "oficial": true
+        },
+        {
+          "titulo": "Exail - R7 Compact Observation Class ROV Wrecks Survey",
+          "url": "https://www.youtube.com/watch?v=0SkoNlXNP5Q",
+          "tipo": "demostracion",
+          "autor": "Exail",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.exail.com/media/7904/exail-produits-r7_5937x4474.png",
+      "url": "https://www.exail.com/product/r7-remotely-operated-vehicle"
+    },
+    {
+      "id": "exail-a6k",
+      "nombre": "A6K",
+      "tipo": "Submarino o acuático",
+      "resumen": "Submarino autónomo para grandes profundidades.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Hace misiones solo e inicia inspecciones cercanas de forma automática.",
+        "fuente": "a6k"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Exploración y cartografía del fondo marino",
+          "fuente": "a6k"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "6,000 meters",
+          "condicion": "Profundidad máxima",
+          "fuente": "a6k"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "30-hour",
+          "condicion": "Máxima por misión",
+          "fuente": "a6k"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.exail.com/media/10850/exail-produit-a6k_804x498.png",
+      "url": "https://www.exail.com/product/a6k-ultra-deep-autonomous-underwater-vehicles"
+    },
+    {
+      "id": "exail-drix-h-8",
+      "nombre": "DriX H-8",
+      "tipo": "Submarino o acuático",
+      "resumen": "Embarcación de superficie no tripulada para levantamientos.",
+      "familia": "DriX",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sin tripulación en misiones de varios días.",
+        "fuente": "h8"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Levantamientos hidrográficos y parques eólicos marinos",
+          "fuente": "h8"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "1,380 kg",
+          "fuente": "h8"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "14 knots",
+          "condicion": "Máxima",
+          "fuente": "h8"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "7 days",
+          "condicion": "A 7 nudos",
+          "fuente": "h8"
+        },
+        {
+          "clave": "sensores",
+          "valor": "LiDAR, radar y cámaras",
+          "condicion": "Puede llevarlos según la misión",
+          "fuente": "h8"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.exail.com/media/10941/exail-drix-h-8-2024-gmr_1200x800.jpg",
+      "url": "https://www.exail.com/product/drix-h8-medium-range-usv"
+    },
+    {
+      "id": "exail-iguana-e",
+      "nombre": "Iguana E",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot de orugas para desactivar explosivos.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo maneja un operador a distancia.",
+        "fuente": "ugv"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Explosivos, inteligencia y riesgo NRBQ",
+          "fuente": "ugv"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "52 kg",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "carga",
+          "valor": "40 kg",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "19 kg",
+          "condicion": "Máxima",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6 Km/h",
+          "condicion": "Máxima",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 h",
+          "condicion": "Máxima",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "45°",
+          "condicion": "Pendientes y escaleras",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "escalon",
+          "valor": "50 cm",
+          "condicion": "Según la ficha técnica",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "escalon",
+          "valor": "60 cm",
+          "condicion": "Según la página web",
+          "fuente": "ugv"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "pdfiguana"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to + 50°C",
+          "fuente": "pdfiguana"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.exail.com/media/8146/exail-header-unmanned-ground-vehicles_1200x630.jpg",
+      "url": "https://www.exail.com/product-range/unmanned-ground-vehicles"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "hello-robot",
+  "nombre": "Hello Robot",
+  "web": "https://hello-robot.com/",
+  "resumen": "Fabrica Stretch, un manipulador móvil para hogares, investigación y asistencia.",
+  "fuentes": {
+    "careers": {
+      "titulo": "Careers - Hello Robot",
+      "url": "https://hello-robot.com/careers/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ds": {
+      "titulo": "Stretch 4 builds upon its predecessors to provide a highly capable, 9-DOF platform",
+      "url": "https://hello-robot.com/wp-content/uploads/2026/05/HelloRobot-DataSheet-Stretch-4-Rev5_AsLaunched.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    },
+    "s4": {
+      "titulo": "Stretch 4 - Hello Robot",
+      "url": "https://hello-robot.com/stretch-4/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "stretch-4",
+      "nombre": "Stretch 4",
+      "tipo": "Manipulador móvil",
+      "resumen": "Base móvil con un brazo telescópico para manipular objetos en interiores.",
+      "imagen": "https://hello-robot.com/wp-content/uploads/2026/05/bould2.jpg",
+      "nota": "El vídeo muestra una versión anterior de Stretch.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página ofrece demostraciones de autonomía e IA; también se puede teleoperar y programar.",
+        "fuente": "s4"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación en robótica e IA",
+          "fuente": "s4"
+        },
+        {
+          "id": "salud",
+          "uso": "Ayuda a personas con discapacidad",
+          "fuente": "s4"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "9 DOF",
+          "fuente": "ds"
+        },
+        {
+          "clave": "carga",
+          "valor": "2.5 kg",
+          "fuente": "ds",
+          "condicion": "brazo extendido"
+        },
+        {
+          "clave": "carga",
+          "valor": "4 kg",
+          "fuente": "ds",
+          "condicion": "brazo recogido"
+        },
+        {
+          "clave": "peso",
+          "valor": "46 kg",
+          "fuente": "ds"
+        },
+        {
+          "clave": "altura",
+          "valor": "160 cm",
+          "fuente": "ds"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "fuente": "ds",
+          "condicion": "con poca carga de cómputo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "60 cm/s",
+          "fuente": "ds"
+        },
+        {
+          "clave": "alcance",
+          "valor": "55 cm",
+          "fuente": "ds",
+          "condicion": "sin contar la muñeca"
+        },
+        {
+          "clave": "escalon",
+          "valor": "20 mm",
+          "fuente": "ds"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "ds"
+        },
+        {
+          "clave": "bateria",
+          "valor": "512Wh",
+          "fuente": "ds"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson Orin NX",
+          "fuente": "ds",
+          "condicion": "con Intel Core Ultra 5 225H"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "ds",
+          "condicion": "y Python"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Hello Robot - Robots for Humanity - Henry and Jane Evans 2023",
+          "url": "https://www.youtube.com/watch?v=GsdRvu-2nZ4",
+          "tipo": "demostracion",
+          "autor": "Hello Robot",
+          "oficial": true
+        }
+      ],
+      "url": "https://hello-robot.com/stretch-4/"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "careers",
+  "ciudad": "Martinez, California"
+}

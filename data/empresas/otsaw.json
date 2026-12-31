@@ -1,0 +1,127 @@
+{
+  "id": "otsaw",
+  "nombre": "OTSAW",
+  "pais": "SG",
+  "pais_fuente": "about",
+  "web": "https://otsaw.com/",
+  "resumen": "Robots de vigilancia, reparto y transporte hospitalario.",
+  "fuentes": {
+    "about": {
+      "titulo": "OTSAW · empresa y sede",
+      "url": "https://otsaw.com/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "or3": {
+      "titulo": "OTSAW · O-R3",
+      "url": "https://otsaw.com/o-r3-autonomous-outdoor-surveillance-robot/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "camello": {
+      "titulo": "OTSAW · Camello+",
+      "url": "https://otsaw.com/camello_plus_s/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "transcar": {
+      "titulo": "OTSAW · TransCar",
+      "url": "https://otsaw.com/transcar/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "otsaw-or3",
+      "nombre": "O-R3",
+      "tipo": "Vigilancia",
+      "resumen": "Robot de patrulla para exteriores.",
+      "url": "https://otsaw.com/o-r3-autonomous-outdoor-surveillance-robot/",
+      "imagen": "https://otsaw.com/wp-content/uploads/2023/04/o-r3-otsaw-sim-cutout-min.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrulla sola calles y espacios abiertos y evita obstáculos.",
+        "fuente": "or3"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrulla de exteriores",
+          "fuente": "or3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "sensores",
+          "valor": "Cámaras HD con visión de 360°",
+          "fuente": "or3"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM 3D",
+          "fuente": "or3"
+        }
+      ]
+    },
+    {
+      "id": "otsaw-camello-plus",
+      "nombre": "Camello+",
+      "tipo": "Reparto exterior",
+      "resumen": "Robot de reparto y vigilancia para interiores y exteriores.",
+      "url": "https://otsaw.com/camello_plus_s/",
+      "imagen": "https://otsaw.com/wp-content/uploads/2025/06/Camello-01-min.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula solo por interiores y exteriores.",
+        "fuente": "camello"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Reparto de paquetes",
+          "fuente": "camello"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia",
+          "fuente": "camello"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "accesorios",
+          "valor": "Compartimentos intercambiables con apertura por RFID o código QR",
+          "fuente": "camello"
+        }
+      ]
+    },
+    {
+      "id": "otsaw-transcar",
+      "nombre": "TransCar",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Vehículo guiado que lleva carros en hospitales.",
+      "url": "https://otsaw.com/transcar/",
+      "imagen": "https://otsaw.com/wp-content/uploads/2025/06/Transcar-Left-04Sab-min-2.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Recorre solo rutas fijadas de antemano.",
+        "fuente": "transcar"
+      },
+      "entornos": [
+        {
+          "id": "salud",
+          "uso": "Transporte en hospitales",
+          "fuente": "transcar"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "500kg",
+          "fuente": "transcar"
+        }
+      ]
+    }
+  ]
+}

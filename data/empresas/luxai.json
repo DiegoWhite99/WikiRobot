@@ -1,0 +1,78 @@
+{
+  "id": "luxai",
+  "nombre": "LuxAI",
+  "pais": "LU",
+  "ciudad": "Capellen",
+  "pais_fuente": "contacto",
+  "web": "https://luxai.com/",
+  "resumen": "Robots sociales para educación especial.",
+  "fuentes": {
+    "contacto": {
+      "titulo": "LuxAI · contacto",
+      "url": "https://luxai.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "qtrobot": {
+      "titulo": "QTrobot · página oficial",
+      "url": "https://luxai.com/humanoid-social-robot-for-research-and-teaching/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "luxai-qtrobot",
+      "nombre": "QTrobot",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot social expresivo para investigación y enseñanza.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa con modelos de lenguaje que corren en el propio robot.",
+        "fuente": "qtrobot"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y enseñanza",
+          "fuente": "qtrobot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "tops",
+          "valor": "275 TOPS",
+          "fuente": "qtrobot"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA Jetson AGX Orin",
+          "fuente": "qtrobot"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámara de profundidad Intel RealSense D455",
+          "fuente": "qtrobot"
+        },
+        {
+          "clave": "idiomas",
+          "valor": "30",
+          "condicion": "Más de 30 en la síntesis de voz",
+          "fuente": "qtrobot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Helping learners with autism through innovative technology - Bridge College use case of QTrobot",
+          "url": "https://www.youtube.com/watch?v=7yx_iYsQPmA",
+          "tipo": "terreno",
+          "autor": "Lux AI",
+          "oficial": true,
+          "lugar": "Bridge College"
+        }
+      ],
+      "imagen": "https://luxai.com/wp-content/uploads/website-refactor/qt-robots/Qtrobot-arm-up-happy.png",
+      "url": "https://luxai.com/humanoid-social-robot-for-research-and-teaching/"
+    }
+  ]
+}

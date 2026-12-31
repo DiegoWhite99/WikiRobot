@@ -1,0 +1,149 @@
+{
+  "id": "eyerov",
+  "nombre": "EyeROV",
+  "pais": "IN",
+  "ciudad": "Kochi",
+  "pais_fuente": "contact",
+  "web": "https://eyerov.com/",
+  "resumen": "Vehículos submarinos y de superficie para inspección.",
+  "fuentes": {
+    "contact": {
+      "titulo": "EyeROV · empresa y sede",
+      "url": "https://eyerov.com/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tuna": {
+      "titulo": "EyeROV · EyeROV TUNA",
+      "url": "https://eyerov.com/products/tuna/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "trout": {
+      "titulo": "EyeROV · EyeROV TROUT",
+      "url": "https://eyerov.com/products/sagara/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "iboat": {
+      "titulo": "EyeROV · iBoat Alpha",
+      "url": "https://eyerov.com/products/i-boat-alpha/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "eyerov-tuna",
+      "nombre": "EyeROV TUNA",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino teleoperado para inspección hasta 300 m.",
+      "url": "https://eyerov.com/products/tuna/",
+      "imagen": "https://eyerov.com/_astro/tuna.DUTfVC7R_21Uqbl.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja por cable desde la superficie.",
+        "fuente": "tuna"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Presas, puertos y puentes",
+          "fuente": "tuna"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "500 x 400 x 550 (mm)",
+          "fuente": "tuna"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 knots",
+          "fuente": "tuna"
+        },
+        {
+          "clave": "gdl",
+          "valor": "4",
+          "fuente": "tuna"
+        }
+      ]
+    },
+    {
+      "id": "eyerov-trout",
+      "nombre": "EyeROV TROUT",
+      "tipo": "Submarino o acuático",
+      "resumen": "Vehículo submarino teleoperado con seis grados de libertad.",
+      "url": "https://eyerov.com/products/sagara/",
+      "imagen": "https://eyerov.com/_astro/trout.Co75SOJ0_5yrIU.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Una persona lo maneja por cable desde la superficie.",
+        "fuente": "trout"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Inspección submarina",
+          "fuente": "trout"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "760 x 600 x 600 (mm)",
+          "fuente": "trout"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3+ knots",
+          "fuente": "trout"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "trout"
+        }
+      ]
+    },
+    {
+      "id": "eyerov-iboat-alpha",
+      "nombre": "iBoat Alpha",
+      "tipo": "Submarino o acuático",
+      "resumen": "Embarcación autónoma para estudios en superficie.",
+      "url": "https://eyerov.com/products/i-boat-alpha/",
+      "imagen": "https://eyerov.com/_astro/i-boat-alpha-bg-removed.DdWKnmNw_Z2dHgCw.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Sigue misiones con navegación totalmente autónoma.",
+        "fuente": "iboat"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Estudios en superficie",
+          "fuente": "iboat"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "1050 x 860 x 860 (mm)",
+          "fuente": "iboat"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "3 m/s",
+          "fuente": "iboat"
+        },
+        {
+          "clave": "distancia",
+          "valor": "5 km",
+          "condicion": "Control remoto, máximo",
+          "fuente": "iboat"
+        }
+      ]
+    }
+  ]
+}

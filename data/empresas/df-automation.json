@@ -1,0 +1,100 @@
+{
+  "id": "df-automation",
+  "nombre": "DF Automation",
+  "pais": "MY",
+  "ciudad": "Johor",
+  "pais_fuente": "contact",
+  "web": "https://www.dfautomation.com/",
+  "resumen": "Robots móviles y vehículos guiados.",
+  "fuentes": {
+    "contact": {
+      "titulo": "DF Automation · empresa y sede",
+      "url": "https://www.dfautomation.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "zalpha": {
+      "titulo": "DF Automation · Zalpha 4",
+      "url": "https://www.dfautomation.com/zalpha4-series-configurable-amr",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "df-zalpha-4",
+      "nombre": "Zalpha 4",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta 300 kg.",
+      "url": "https://www.dfautomation.com/zalpha4-series-configurable-amr",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula solo guiado por láser o banda magnética.",
+        "fuente": "zalpha"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en fábricas",
+          "fuente": "zalpha"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "300 kg",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1 m/s",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12 hours",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4 hours",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "bateria",
+          "valor": "LiFePO4 25.6 V 65 AH",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "1.72°",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "escalon",
+          "valor": "5 mm",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP20",
+          "fuente": "zalpha"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5 ~ 40°C",
+          "fuente": "zalpha"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Aplicaciones de los robots móviles de DF",
+          "url": "https://www.youtube.com/watch?v=AURiIz1Ciyw",
+          "tipo": "demostracion",
+          "autor": "dfautomation",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

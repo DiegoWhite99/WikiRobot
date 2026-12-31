@@ -1,0 +1,269 @@
+{
+  "id": "neura-robotics",
+  "nombre": "NEURA Robotics",
+  "pais": "DE",
+  "ciudad": "Metzingen",
+  "pais_fuente": "contacto",
+  "web": "https://neura-robotics.com/",
+  "resumen": "Humanoides, cobots con percepción y robots móviles.",
+  "fuentes": {
+    "4ne1": {
+      "titulo": "4NE1 · página oficial",
+      "url": "https://neura-robotics.com/products/4ne1/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "NEURA · contacto",
+      "url": "https://neura-robotics.com/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lara": {
+      "titulo": "LARA · página oficial",
+      "url": "https://neura-robotics.com/products/lara/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "maira": {
+      "titulo": "MAiRA · página oficial",
+      "url": "https://neura-robotics.com/products/maira/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mav": {
+      "titulo": "MAV · página oficial",
+      "url": "https://neura-robotics.com/products/mav/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pdf4ne1": {
+      "titulo": "4NE1 · ficha técnica",
+      "url": "https://neurarobotics.px.media/plk/cE/NEURA_Robotics_4NE1_Datasheet_Web.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "neura-robotics-4ne1",
+      "nombre": "4NE1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para trabajar en entornos industriales.",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Entiende tareas complejas y responde en tiempo real a los cambios del entorno.",
+        "fuente": "4ne1"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Tareas en entornos industriales no estructurados",
+          "fuente": "4ne1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "180 cm",
+          "fuente": "pdf4ne1"
+        },
+        {
+          "clave": "peso",
+          "valor": "80 kg",
+          "fuente": "pdf4ne1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5 km/h",
+          "fuente": "pdf4ne1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "20 kg",
+          "condicion": "Brazos",
+          "fuente": "pdf4ne1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "55",
+          "condicion": "Cuerpo completo",
+          "fuente": "pdf4ne1"
+        },
+        {
+          "clave": "manos",
+          "valor": "12 DoF",
+          "fuente": "pdf4ne1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "4NE1 Gen4 documentary: Behind the scenes of building our newest humanoid robot",
+          "url": "https://www.youtube.com/watch?v=EaRZLODHhng",
+          "tipo": "demostracion",
+          "autor": "NEURA Robotics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://neura-robotics.com/wp-content/uploads/2025/05/260205-landingpage-navigation-product-category-humanoid.png",
+      "url": "https://neura-robotics.com/products/4ne1/"
+    },
+    {
+      "id": "neura-robotics-maira",
+      "nombre": "MAiRA",
+      "tipo": "Brazo",
+      "resumen": "Cobot de siete ejes con visión 3D, voz y tacto.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Percibe el entorno con visión 3D y recibe órdenes por voz.",
+        "fuente": "maira"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Automatización industrial",
+          "fuente": "maira"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "7",
+          "fuente": "maira"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1100 mm",
+          "condicion": "MAiRA S",
+          "fuente": "maira"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1400 mm",
+          "condicion": "MAiRA M",
+          "fuente": "maira"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1600 mm",
+          "condicion": "MAiRA L",
+          "fuente": "maira"
+        },
+        {
+          "clave": "peso",
+          "valor": "51 kg",
+          "condicion": "MAiRA S",
+          "fuente": "maira"
+        },
+        {
+          "clave": "peso",
+          "valor": "53 kg",
+          "condicion": "MAiRA M",
+          "fuente": "maira"
+        },
+        {
+          "clave": "peso",
+          "valor": "56 kg",
+          "condicion": "MAiRA L",
+          "fuente": "maira"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP65",
+          "fuente": "maira"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://neura-robotics.com/wp-content/uploads/2026/02/maira-trans-e1771167116478-1.webp",
+      "url": "https://neura-robotics.com/products/maira/"
+    },
+    {
+      "id": "neura-robotics-lara-10",
+      "nombre": "LARA 10",
+      "tipo": "Brazo",
+      "resumen": "Cobot para paletizado y soldadura.",
+      "familia": "LARA",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Trabaja con aplicaciones preconfiguradas.",
+        "fuente": "lara"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Paletizado y soldadura",
+          "fuente": "lara"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "fuente": "lara"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1000 mm",
+          "fuente": "lara"
+        },
+        {
+          "clave": "peso",
+          "valor": "45 kg",
+          "fuente": "lara"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "±0.02 mm",
+          "fuente": "lara"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://neura-robotics.com/wp-content/uploads/2025/06/LARA10_NEURA_Robotics_Product_Image-e1750024565952.webp",
+      "url": "https://neura-robotics.com/products/lara/"
+    },
+    {
+      "id": "neura-robotics-mav-1500",
+      "nombre": "MAV 1500",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para carga y transporte interno.",
+      "familia": "MAV",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Carga y mueve mercancía sola y ajusta su velocidad según la actividad cercana.",
+        "fuente": "mav"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte en almacén y producción",
+          "fuente": "mav"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1500 kg",
+          "fuente": "mav"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "fuente": "mav"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10 h",
+          "fuente": "mav"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "mav"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://neura-robotics.com/wp-content/uploads/2026/04/MAV_Trans01desktop-scaled.webp",
+      "url": "https://neura-robotics.com/products/mav/"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "estun",
+ "nombre": "Estun",
+ "pais": "CN",
+ "pais_fuente": "about",
+ "web": "https://www.estun.com",
+ "resumen": "Empresa de Nankín que hace robots industriales, colaborativos y automatización.",
+ "fuentes": {
+  "ier20": {
+   "titulo": "iER20-1760 (ficha oficial)",
+   "url": "https://www.estun.com/zxfzxl/347.html",
+   "tipo": "web",
+   "consultado": "2026-12-30"
+  },
+  "about": {
+   "titulo": "Sobre Estun",
+   "url": "https://www.estun.com/about-us/",
+   "tipo": "web",
+   "consultado": "2026-12-30",
+   "nota": "江苏省南京市江宁区吉印大道1888号"
+  }
+ },
+ "robots": [
+  {
+   "id": "estun-ier20-1760",
+   "nombre": "Estun iER20-1760",
+   "tipo": "Brazo",
+   "resumen": "Robot industrial de seis ejes para cargas de hasta 20 kg.",
+   "url": "https://www.estun.com/zxfzxl/347.html",
+   "agentico": {
+    "nivel": 0,
+    "evidencia": "Robot industrial programado con consola.",
+    "fuente": "ier20"
+   },
+   "entornos": [
+    {
+     "id": "logistica",
+     "uso": "El fabricante ofrece programas de paletizado para sus robots.",
+     "fuente": "ier20"
+    }
+   ],
+   "specs": [
+    {
+     "clave": "carga",
+     "valor": "20kg",
+     "condicion": "Máxima",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "alcance",
+     "valor": "1756mm",
+     "condicion": "Máximo",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "gdl",
+     "valor": "6",
+     "condicion": "Ejes",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "peso",
+     "valor": "273kg",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "repetibilidad",
+     "valor": "±0.03mm",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "proteccion",
+     "valor": "手腕IP65、主体IP54",
+     "condicion": "Muñeca IP65, cuerpo IP54",
+     "fuente": "ier20"
+    },
+    {
+     "clave": "temperatura",
+     "valor": "0至45℃",
+     "fuente": "ier20"
+    }
+   ],
+   "videos": [],
+   "imagen": "https://www.estun.com/uploads/20260109/117af155f41e3c0b1bec34f3aedb2ee5.png"
+  }
+ ]
+}

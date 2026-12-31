@@ -1,0 +1,127 @@
+{
+  "id": "carbon-robotics",
+  "nombre": "Carbon Robotics",
+  "web": "https://carbonrobotics.com/",
+  "resumen": "Fabrica máquinas que eliminan malas hierbas con láser y visión artificial.",
+  "fuentes": {
+    "about": {
+      "titulo": "Company | Explore Innovative Solutions — Carbon Robotics",
+      "url": "https://carbonrobotics.com/about",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "g2": {
+      "titulo": "LaserWeeder G2: Boost Crop Yields and Cut Weed Control Costs — Carbon Robotics",
+      "url": "https://carbonrobotics.com/laserweeder-g2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lw": {
+      "titulo": "LaserWeeder™ — Carbon Robotics",
+      "url": "https://carbonrobotics.com/laserweeder",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "laserweeder",
+      "nombre": "LaserWeeder",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Apero que se engancha al tractor y quema malas hierbas con láser.",
+      "imagen": "http://static1.squarespace.com/static/606b788e71df0270bd2616de/t/6780807c1d7fe058bd2d97a0/1736474757342/LaserWeeder+Blue+Skies++-++1+-+Europe.jpg?format=1500w",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce las malas hierbas con cámaras y dispara el láser; lo arrastra un tractor.",
+        "fuente": "lw"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Control de malas hierbas sin herbicida",
+          "fuente": "lw"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "609 cm W x 297 cm L x 269 cm H",
+          "fuente": "lw"
+        },
+        {
+          "clave": "peso",
+          "valor": "4,309 kg",
+          "fuente": "lw"
+        },
+        {
+          "clave": "ancho_trabajo",
+          "valor": "6.01 m",
+          "fuente": "lw"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "0.20 to 0.61 ha/hr",
+          "fuente": "lw"
+        },
+        {
+          "clave": "sensores",
+          "valor": "42 high-resolution cameras",
+          "fuente": "lw"
+        },
+        {
+          "clave": "precision",
+          "valor": "sub-millimeter accuracy",
+          "fuente": "lw"
+        },
+        {
+          "clave": "garantia",
+          "valor": "1 year",
+          "fuente": "lw"
+        }
+      ],
+      "videos": [],
+      "url": "https://carbonrobotics.com/laserweeder"
+    },
+    {
+      "id": "laserweeder-g2",
+      "nombre": "LaserWeeder G2",
+      "tipo": "Tractor o vehículo agrícola",
+      "resumen": "Segunda generación, modular y en varios anchos.",
+      "imagen": "https://images.squarespace-cdn.com/content/606b788e71df0270bd2616de/0f924224-5780-4d86-a589-6554f3bb5407/LaserWeeder-G2-400-Render-web-sq.png?content-type=image%2Fpng",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Detecta malas hierbas con visión artificial y las elimina con láser; lo arrastra un tractor.",
+        "fuente": "g2"
+      },
+      "entornos": [
+        {
+          "id": "agricultura",
+          "uso": "Control de malas hierbas sin herbicida",
+          "fuente": "g2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "ancho_trabajo",
+          "valor": "8ft to 40ft",
+          "fuente": "g2",
+          "condicion": "según modelo"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "How Hussey Cut $20,000/Week in Hand Weeding Costs with LaserWeeder G2",
+          "url": "https://www.youtube.com/watch?v=GeXsUEPiBoQ",
+          "tipo": "terreno",
+          "autor": "Carbon Robotics",
+          "oficial": true,
+          "lugar": "Hussey Farms"
+        }
+      ],
+      "url": "https://carbonrobotics.com/laserweeder-g2"
+    }
+  ],
+  "pais": "US",
+  "pais_fuente": "about",
+  "ciudad": "Seattle, Washington"
+}

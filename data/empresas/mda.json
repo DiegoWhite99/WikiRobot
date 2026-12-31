@@ -1,0 +1,104 @@
+{
+  "id": "mda",
+  "nombre": "MDA Space",
+  "web": "https://mda.space/",
+  "resumen": "Fabrica brazos robóticos espaciales, como la familia Canadarm.",
+  "fuentes": {
+    "c3": {
+      "titulo": "MDA SPACE AND CANADIAN SPACE AGENCY REPURPOSE CANADARM3 TECH | MDA Space",
+      "url": "https://mda.space/article/mda-space-and-canadian-space-agency-repurpose-canadarm3-technologies-to-deliver-robotics-to-the-moon",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "c3p": {
+      "titulo": "Canadarm3 | MDA Space",
+      "url": "https://mda.space/canadarm3",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hq": {
+      "titulo": "Global Offices - Canada | MDA Space",
+      "url": "https://mda.space/contact/canada/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "La página rotula «Toronto, ON (HQ)» y da la dirección en Brampton."
+    },
+    "sky": {
+      "titulo": "MDA Skymaker™ | MDA Space",
+      "url": "https://mda.space/skymaker",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "canadarm2",
+      "nombre": "Canadarm2",
+      "tipo": "Brazo",
+      "resumen": "Brazo robótico de la Estación Espacial Internacional.",
+      "imagen": "https://images.prismic.io/mda-corp/c7391696-de76-437e-9a98-e210785e7df0_C2.jpg?auto=format%2Ccompress&fit=max&w=3840",
+      "nota": "Un solo equipo en órbita; no es un producto a la venta.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Lo controlan desde tierra y también los astronautas.",
+        "fuente": "c3p"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Mantenimiento y captura de naves en la Estación Espacial Internacional",
+          "fuente": "c3p"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "seven degrees of freedom",
+          "fuente": "c3p"
+        }
+      ],
+      "videos": [],
+      "url": "https://mda.space/canadarm3"
+    },
+    {
+      "id": "skymaker",
+      "nombre": "MDA SKYMAKER",
+      "tipo": "Brazo",
+      "resumen": "Familia comercial de brazos robóticos para el espacio, derivada de Canadarm.",
+      "imagen": "https://images.prismic.io/mda-corp/Zgrpict2UUcvBT-5_commercial_robotics_banner_generic_arm01.jpg?auto=format%2Ccompress&rect=0%2C0%2C1920%2C704&w=3840&fit=max",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "MDA la describe como un conjunto de soluciones robóticas autónomas.",
+        "fuente": "c3"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Servicio en órbita, estaciones comerciales y superficie lunar",
+          "fuente": "sky"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "alcance",
+          "valor": "1m to 15m+",
+          "fuente": "sky",
+          "condicion": "según configuración"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MDA SKYMAKER",
+          "url": "https://www.youtube.com/watch?v=mAWgXGK0Pwo",
+          "tipo": "demostracion",
+          "autor": "MDA Space",
+          "oficial": true
+        }
+      ],
+      "url": "https://mda.space/skymaker"
+    }
+  ],
+  "pais": "CA",
+  "pais_fuente": "hq",
+  "ciudad": "Brampton, Ontario"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "advanced-navigation",
+  "nombre": "Advanced Navigation",
+  "pais": "AU",
+  "ciudad": "Sídney",
+  "pais_fuente": "about",
+  "web": "https://www.advancednavigation.com/",
+  "resumen": "Navegación y vehículos submarinos autónomos.",
+  "fuentes": {
+    "about": {
+      "titulo": "Advanced Navigation · empresa y sede",
+      "url": "https://www.advancednavigation.com/about/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "hydrus": {
+      "titulo": "Advanced Navigation · Hydrus",
+      "url": "https://www.advancednavigation.com/robotics/micro-auv/hydrus/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "advanced-navigation-hydrus",
+      "nombre": "Hydrus",
+      "tipo": "Submarino o acuático",
+      "resumen": "Dron submarino autónomo de 7,1 kg que baja hasta 300 m.",
+      "url": "https://www.advancednavigation.com/robotics/micro-auv/hydrus/",
+      "imagen": "https://www.advancednavigation.com/wp-content/uploads/2024/09/hydrus-thumb-600x600-1.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Realiza misiones autónomas sin cable.",
+        "fuente": "hydrus"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Cartografía e inspección submarina",
+          "fuente": "hydrus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "520 x 264 x 235 mm",
+          "fuente": "hydrus"
+        },
+        {
+          "clave": "peso",
+          "valor": "7.1 kg",
+          "fuente": "hydrus"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 knots",
+          "fuente": "hydrus"
+        },
+        {
+          "clave": "distancia",
+          "valor": "1.5km",
+          "fuente": "hydrus"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2hrs",
+          "fuente": "hydrus"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "hydrus"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Hydrus vigila un bosque de algas",
+          "url": "https://www.youtube.com/watch?v=EQI_ri9dKFA",
+          "tipo": "demostracion",
+          "autor": "Advanced Navigation",
+          "oficial": true
+        }
+      ]
+    }
+  ]
+}

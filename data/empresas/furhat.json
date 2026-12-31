@@ -1,0 +1,81 @@
+{
+  "id": "furhat",
+  "nombre": "Furhat Robotics",
+  "pais": "SE",
+  "ciudad": "Estocolmo",
+  "pais_fuente": "privacidad",
+  "web": "https://www.furhatrobotics.com/",
+  "resumen": "Robots sociales que conversan.",
+  "fuentes": {
+    "privacidad": {
+      "titulo": "Furhat · política de privacidad",
+      "url": "https://www.furhatrobotics.com/privacy-policy",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robot": {
+      "titulo": "Furhat · página oficial",
+      "url": "https://www.furhatrobotics.com/furhat-robot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "furhat-furhat-robot",
+      "nombre": "Furhat",
+      "tipo": "Servicio y recepción",
+      "resumen": "Busto robótico con cara proyectada que conversa.",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Mantiene conversaciones creadas con modelos de lenguaje.",
+        "fuente": "robot"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Investigación y educación",
+          "fuente": "robot"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "3.5 kg",
+          "fuente": "robot"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "410mm x 270mm x 240mm",
+          "condicion": "Alto × ancho × fondo",
+          "fuente": "robot"
+        },
+        {
+          "clave": "gdl",
+          "valor": "3",
+          "fuente": "robot"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámara de 120° de campo diagonal",
+          "fuente": "robot"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "5-25° C",
+          "fuente": "robot"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "The Furhat Robot | A Hardware Overview",
+          "url": "https://www.youtube.com/watch?v=IyC5BlppLHk",
+          "tipo": "demostracion",
+          "autor": "Furhat Robotics",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.furhatrobotics.com/furhat-robot"
+    }
+  ]
+}

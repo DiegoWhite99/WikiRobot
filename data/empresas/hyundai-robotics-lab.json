@@ -1,0 +1,213 @@
+{
+  "id": "hyundai-robotics-lab",
+  "nombre": "Hyundai Motor Group Robotics LAB",
+  "web": "https://robotics.hyundai.com/",
+  "resumen": "Laboratorio de robótica de Hyundai Motor Group.",
+  "fuentes": {
+    "mobed": {
+      "titulo": "Hyundai Motor Group Robotics LAB · MobED Pro",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "xble": {
+      "titulo": "Hyundai Motor Group Robotics LAB · X-ble Shoulder",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/wearable/xBleShoulder.do",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dale": {
+      "titulo": "Hyundai Motor Group Robotics LAB · DAL-e",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/service/dal-e.do",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "hyundai-mobed-pro",
+      "nombre": "MobED Pro",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma de cuatro ruedas independientes que mantiene el equilibrio en terreno irregular.",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do",
+      "imagen": "https://robotics.hyundai.com/assets/source/pageProductMobEDNew/summary/mobed_pro_summary.webp?v=20261103",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La versión Pro navega de forma autónoma con IA.",
+        "fuente": "mobed"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Base móvil para transporte y otros usos",
+          "fuente": "mobed"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "750 x 1150 x 510 (mm)",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "peso",
+          "valor": "83kg ± 1.5%",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "carga",
+          "valor": "47kg",
+          "condicion": "Máximo",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "10km/h",
+          "condicion": "Máximo",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "±8°",
+          "condicion": "Conducción autónoma",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "±10°",
+          "condicion": "Conducción manual",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "escalon",
+          "valor": "100 ~ 200mm",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4 h",
+          "condicion": "Mínimo indicado",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 h 30 min",
+          "condicion": "Máximo, del 10 al 90 %",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "mobed"
+        },
+        {
+          "clave": "sensores",
+          "valor": "2 LiDAR y 3 cámaras de profundidad",
+          "fuente": "mobed"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MobED, premio a la innovación del CES 2026",
+          "url": "https://www.youtube.com/watch?v=Sid6d_QtLsA",
+          "tipo": "demostracion",
+          "autor": "Hyundai Motor Group",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "hyundai-x-ble-shoulder",
+      "nombre": "X-ble Shoulder",
+      "tipo": "Exoesqueleto",
+      "resumen": "Chaleco pasivo que ayuda a levantar los brazos, sin batería.",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/wearable/xBleShoulder.do",
+      "imagen": "https://robotics.hyundai.com/assets/source/pageProductXBleShoulder/kv.png?v=3",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Mecanismo pasivo sin motores ni batería.",
+        "fuente": "xble"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Trabajos con los brazos en alto",
+          "fuente": "xble"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "1.4kg",
+          "fuente": "xble"
+        },
+        {
+          "clave": "peso",
+          "valor": "1.9kg",
+          "condicion": "Con chaleco",
+          "fuente": "xble"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "6.2Nm",
+          "condicion": "Versión ajustable",
+          "fuente": "xble"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "4.9Nm",
+          "condicion": "Versión estándar",
+          "fuente": "xble"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "X-ble Shoulder: la historia",
+          "url": "https://www.youtube.com/watch?v=Bm7XSlhXApo",
+          "tipo": "demostracion",
+          "autor": "Hyundai Motor Group",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "hyundai-dal-e",
+      "nombre": "DAL-e",
+      "tipo": "Servicio y recepción",
+      "resumen": "Robot de atención al público que se desplaza y conversa.",
+      "url": "https://robotics.hyundai.com/en/unveiled-robots/service/dal-e.do",
+      "imagen": "https://robotics.hyundai.com/assets/source/pageProductDALe/kv/Dal_e_key_00028.png",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Mantiene diálogos en lenguaje natural con las personas.",
+        "fuente": "dale"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Atención en salas de exposición",
+          "fuente": "dale"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "600 X 600 X 1150mm",
+          "fuente": "dale"
+        },
+        {
+          "clave": "peso",
+          "valor": "75~80kg",
+          "condicion": "Valor previsto por el fabricante",
+          "fuente": "dale"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Valor previsto por el fabricante",
+          "fuente": "dale"
+        }
+      ]
+    }
+  ]
+}

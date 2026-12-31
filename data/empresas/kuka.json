@@ -1,0 +1,210 @@
+{
+  "id": "kuka",
+  "nombre": "KUKA",
+  "pais": "DE",
+  "ciudad": "Augsburgo",
+  "pais_fuente": "imprint",
+  "web": "https://www.kuka.com/",
+  "resumen": "Robots industriales, cobots y robots móviles.",
+  "fuentes": {
+    "iisy": {
+      "titulo": "LBR iisy · página oficial",
+      "url": "https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iisy-cobot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "imprint": {
+      "titulo": "KUKA · aviso legal",
+      "url": "https://www.kuka.com/en-de/imprint",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "kmriisy": {
+      "titulo": "KMR iisy · página oficial",
+      "url": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "topload": {
+      "titulo": "KMP · plataformas de carga superior",
+      "url": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/topload-transport-robots",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "kuka-lbr-iisy",
+      "nombre": "LBR iisy",
+      "tipo": "Brazo",
+      "resumen": "Cobot de seis ejes con sensores de par en cada articulación.",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Ejecuta programas creados con el sistema iiQKA.OS2.",
+        "fuente": "iisy"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Soldadura, inspección y pruebas en producción",
+          "fuente": "iisy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "carga",
+          "valor": "3 kg",
+          "condicion": "iisy 3 R760",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "alcance",
+          "valor": "760 mm",
+          "condicion": "iisy 3 R760",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 30",
+          "condicion": "iisy 3 R760",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "carga",
+          "valor": "8 kg",
+          "condicion": "iisy 8 R930",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "alcance",
+          "valor": "930 mm",
+          "condicion": "iisy 8 R930",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "carga",
+          "valor": "15 kg",
+          "condicion": "iisy 15 R930",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "carga",
+          "valor": "11 kg",
+          "condicion": "iisy 11 R1300",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1300 mm",
+          "condicion": "iisy 11 R1300",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP 54",
+          "condicion": "iisy 6 R1300 e iisy 8 R930",
+          "fuente": "iisy"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Sensores de par en cada eje",
+          "fuente": "iisy"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Industrial Cobot for Quality Inspection: LBR iisy Automates Code Verification at FMO Surface",
+          "url": "https://www.youtube.com/watch?v=uDQzIqJcg14",
+          "tipo": "terreno",
+          "autor": "KUKA Group",
+          "oficial": true,
+          "lugar": "FMO Surface"
+        }
+      ],
+      "imagen": "https://www.kuka.com/-/media/kuka-corporate/images/products/robots/cta-images/kuka-lbr-iisy-cobot.png?rev=bf7dc90c46a64e398fd35f25b37adde3&w=767&hash=8EBEBB2CF8566A576042BC145369CDE6",
+      "url": "https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iisy-cobot"
+    },
+    {
+      "id": "kuka-kmr-iisy",
+      "nombre": "KMR iisy",
+      "tipo": "Manipulador móvil",
+      "resumen": "Brazo LBR iisy sobre una plataforma móvil autónoma.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega sola y esquiva obstáculos detectados con cámaras 3D.",
+        "fuente": "kmriisy"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte y manipulación en almacenes y producción",
+          "fuente": "kmriisy"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "navegacion",
+          "valor": "Navegación libre SLAM",
+          "fuente": "kmriisy"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Cámaras 3D",
+          "condicion": "Detectan personas y obstáculos hasta 2 m de altura",
+          "fuente": "kmriisy"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Next level of (intra-)logistics: The autonomous mobile cobot KMR iisy",
+          "url": "https://www.youtube.com/watch?v=AZUGbXOR9s0",
+          "tipo": "demostracion",
+          "autor": "KUKA Group",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.kuka.com/-/media/kuka-corporate/images/products/mobility/kmr-iisy-mobile-cobot/kuka-kmr-iisy-mobile-cobot.jpg?rev=5a7824ca3d4743d688d471595472a703&w=767&hash=F431C8BCCFECAFC2D250451611FF4CBA",
+      "url": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot"
+    },
+    {
+      "id": "kuka-kmp-1500p",
+      "nombre": "KMP 1500P",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Plataforma móvil para mover cargas en fábrica.",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Transporta material por sí sola entre puestos de trabajo.",
+        "fuente": "topload"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de material",
+          "fuente": "topload"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1500 kg",
+          "fuente": "topload"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Smart AMR platform KMP 1500P maximizes efficiency in production halls",
+          "url": "https://www.youtube.com/watch?v=LfVk2qFgPks",
+          "tipo": "demostracion",
+          "autor": "KUKA Group",
+          "oficial": true
+        }
+      ],
+      "url": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/topload-transport-robots"
+    }
+  ]
+}

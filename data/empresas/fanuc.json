@@ -1,0 +1,200 @@
+{
+  "id": "fanuc",
+  "nombre": "FANUC",
+  "pais": "JP",
+  "ciudad": "Oshino, Yamanashi",
+  "pais_fuente": "outline",
+  "web": "https://www.fanuc.co.jp/",
+  "resumen": "Fabricante de robots industriales, robots colaborativos y controles numéricos.",
+  "fuentes": {
+    "outline": {
+      "titulo": "Outline - About FANUC - FANUC CORPORATION",
+      "url": "https://www.fanuc.co.jp/en/profile/outline.html",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "crx10": {
+      "titulo": "FANUC CRX-10iA Cobot | Flexible & Low weight Collaborative Robot",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/crx-10ia",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "m2000": {
+      "titulo": "FANUC M-2000iA/2300 Robot | 2.3t Heavy Payload Robot",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/m-2000ia2300",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "m20": {
+      "titulo": "FANUC M-20iD/25 Robot | Compact Handling Robot",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/m-20id25",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
+  },
+  "robots": [
+    {
+      "id": "fanuc-crx-10ia",
+      "nombre": "CRX-10iA",
+      "tipo": "Brazo",
+      "resumen": "Brazo colaborativo de 10 kg que se programa arrastrando iconos o guiándolo con la mano.",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/crx-10ia",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas en una tableta con iconos o por guiado manual; detecta el contacto con personas",
+        "fuente": "crx10"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación y fabricación junto a personas",
+          "fuente": "crx10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "10 kg",
+          "fuente": "crx10"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1249 mm",
+          "fuente": "crx10"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "+/- 0.05 mm",
+          "fuente": "crx10"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes",
+          "fuente": "crx10"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "fuente": "crx10"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Introducing the new FANUC Robot CRX-10iA collaborative Robot at IREX 2019",
+          "url": "https://www.youtube.com/watch?v=QcN1mFSYXAI",
+          "tipo": "demostracion",
+          "autor": "FANUC Europe",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "fanuc-m-2000ia-2300",
+      "nombre": "M-2000iA/2300",
+      "tipo": "Brazo",
+      "resumen": "Brazo industrial para mover piezas muy pesadas, de hasta 2300 kg.",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/m-2000ia2300",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas; la página no describe decisiones propias",
+        "fuente": "m2000"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Movimiento de cargas muy pesadas en fábrica",
+          "fuente": "m2000"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "2300 kg",
+          "fuente": "m2000"
+        },
+        {
+          "clave": "alcance",
+          "valor": "3734 mm",
+          "fuente": "m2000"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54/IP56",
+          "condicion": "Cuerpo, estándar/opcional",
+          "fuente": "m2000"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "condicion": "Muñeca y brazo J3",
+          "fuente": "m2000"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "The world’s strongest FANUC robot | M-2000iA/2300",
+          "url": "https://www.youtube.com/watch?v=UkZc3lIwfSM",
+          "tipo": "demostracion",
+          "autor": "FANUC Europe",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "fanuc-m-20id-25",
+      "nombre": "M-20iD/25",
+      "tipo": "Brazo",
+      "resumen": "Brazo industrial de 25 kg con los cables por dentro del brazo y la muñeca.",
+      "url": "https://www.fanuc.eu/eu-en/product/robot/m-20id25",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Brazo que ejecuta tareas programadas; la página no describe decisiones propias",
+        "fuente": "m20"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Manipulación de piezas en fábrica",
+          "fuente": "m20"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga_brazo",
+          "valor": "25 kg",
+          "fuente": "m20"
+        },
+        {
+          "clave": "alcance",
+          "valor": "1831 mm",
+          "fuente": "m20"
+        },
+        {
+          "clave": "gdl",
+          "valor": "6",
+          "condicion": "Ejes",
+          "fuente": "m20"
+        },
+        {
+          "clave": "repetibilidad",
+          "valor": "± 0.02 mm",
+          "fuente": "m20"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54/IP65",
+          "condicion": "Cuerpo, estándar/opcional",
+          "fuente": "m20"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP67",
+          "condicion": "Muñeca y brazo J3",
+          "fuente": "m20"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}
