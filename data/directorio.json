@@ -2041,6 +2041,31 @@
   "fuente": "https://www.vistronica.com/contactenos"
  },
  {
+  "nombre": "ICRA",
+  "pais": "CO",
+  "ciudad": "Medellín",
+  "web": "https://icra.com.co",
+  "categoria": "Limpieza",
+  "productos": "BogBot, robot autónomo para limpiar grandes superficies",
+  "fuente": "https://icra.com.co"
+ },
+ {
+  "nombre": "Manakin Drones",
+  "pais": "CO",
+  "web": "https://manakindrones.com",
+  "categoria": "Dron",
+  "productos": "Servicios con drones para ingeniería y agricultura",
+  "fuente": "https://manakindrones.com"
+ },
+ {
+  "nombre": "Mdrone Colombia",
+  "pais": "CO",
+  "web": "https://www.mdronecolombia.com",
+  "categoria": "Dron",
+  "productos": "Diseño y fabricación de drones a la medida para agricultura, industria, vigilancia e inspección",
+  "fuente": "https://www.mdronecolombia.com/mdrone-colombia/"
+ },
+ {
   "nombre": "Indigo Drones",
   "pais": "CR",
   "web": "https://indigodrones.com/",

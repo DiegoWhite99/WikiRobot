@@ -122,6 +122,11 @@ def oportunidad_md(b, o: dict) -> str:
 
 
 def oportunidad_docx(b, o: dict) -> bytes:
+    return a_docx(o["titulo"], _bloques(b, o))
+
+
+def a_docx(titulo: str, bloques) -> bytes:
+    """Word horizontal a partir de los bloques."""
     from .informe import _tabla
 
     doc = Document()
@@ -129,9 +134,9 @@ def oportunidad_docx(b, o: dict) -> bytes:
     s.orientation, s.page_width, s.page_height = WD_ORIENT.LANDSCAPE, Cm(29.7), Cm(21)
     s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Cm(2)
     doc.styles["Normal"].font.name, doc.styles["Normal"].font.size = "Calibri", Pt(11)
-    doc.core_properties.author, doc.core_properties.title = "WikiRobot", o["titulo"]
-    doc.add_heading(o["titulo"], 0)
-    for tipo, *v in _bloques(b, o):
+    doc.core_properties.author, doc.core_properties.title = "WikiRobot", titulo
+    doc.add_heading(titulo, 0)
+    for tipo, *v in bloques:
         if tipo == "h":
             doc.add_heading(v[0], 1)
         elif tipo == "p":

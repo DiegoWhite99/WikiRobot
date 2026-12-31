@@ -11,7 +11,8 @@ import streamlit as st
 
 import threading
 
-from wikirobot import enlaces
+from wikirobot import __version__
+from wikirobot import enlaces, nichos
 from wikirobot.actualizador import actualizar, anotar_revision, ultima_revision
 from wikirobot.chat import SALUDO, ClaveInvalida, ErrorChat, responder, separar_opciones, validar_clave
 from wikirobot.config import cargar_config
@@ -50,6 +51,7 @@ CSS = """<style>
 .wr-cab { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 32px; }
 .wr-cab b { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
 .wr-cab b i { font-style: normal; color: #3300ff; }
+.wr-version { display: inline-block; margin-left: 10px; padding: 2px 9px; border-radius: 6px; background: #ece8ff; color: #3300ff; font-size: .76rem; font-weight: 600; vertical-align: middle; white-space: nowrap; }
 .wr-cab p { margin: 4px 0 0; opacity: .75; }
 .wr-cifras { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: .88rem; }
 .wr-cifras strong { font-size: 1.15rem; font-weight: 700; margin-right: 4px; }
@@ -83,9 +85,9 @@ CSS = """<style>
   padding: 12px 20px !important; font-weight: 600; box-shadow: 0 10px 24px -8px rgba(51,0,255,.65); }
 [data-testid="stPopoverBody"]:has(.st-key-ventana_guia) { width: min(420px, calc(100vw - 32px)) !important; max-width: calc(100vw - 32px) !important; }
 .wr-marca { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 99990; pointer-events: none; white-space: nowrap;
-  font-size: .74rem; font-weight: 500; color: rgba(60,60,85,.72); background: rgba(255,255,255,.72); padding: 3px 10px; border-radius: 6px; }
+  font-size: .66rem; font-weight: 400; color: rgba(60,60,85,.38); }
 @media (max-width: 640px) {
-  .wr-marca { left: 8px; transform: none; font-size: .64rem; padding: 2px 7px; }
+  .wr-marca { left: 8px; transform: none; font-size: .58rem; }
   .wr-tabla:not(.wr-comp) thead { display: none; }
   .wr-tabla:not(.wr-comp) tr { display: block; border-top: 1px solid rgba(120,120,150,.22); padding: 8px 0; }
   .wr-tabla:not(.wr-comp) td { display: block; width: auto !important; border: 0; padding: 1px 0; }
@@ -386,8 +388,7 @@ def vista_explorar(res) -> None:
     aviso_resto(RESTO)
     modo = b.segmented_control("Ver como", ["Tarjetas", "Tabla"], default="Tarjetas", key="modo", persist_state="session", label_visibility="collapsed")
     if d.empty:
-        st.info("Ningún robot de las empresas destacadas cumple los filtros, pero sí de otras." if RESTO else
-                "Ningún robot cumple todos los filtros. Quita alguno o escribe menos palabras.")
+        st.info("Ningún robot con ficha técnica cumple todos los filtros." + (" Mira abajo las empresas del directorio." if len(OTRAS) else " Quita alguno o escribe menos palabras."))
         st.button("Quitar filtros", on_click=limpiar_filtros)
     elif modo == "Tabla":
         t = pd.DataFrame({"Robot": d["nombre"], "Empresa": d["empresa_nombre"], " ": d["pais"].map(url_bandera), "País": d["pais_nombre"], "Estrellas": d["estrellas"], "Sector": d["sector"],
@@ -405,6 +406,10 @@ def vista_explorar(res) -> None:
     else:
         cuadricula(d, "explorar")
     aviso_sin_dato(res.sin_dato)
+    if len(OTRAS):
+        st.subheader(f"Más empresas de robots{' de ' + ' y '.join(f_pais) if f_pais else ''} ({len(OTRAS)})", anchor=False)
+        st.caption("Están en el directorio mundial, con su sitio web, pero aún no tienen fichas técnicas aquí.")
+        tabla_directorio(OTRAS, "dir_explorar")
 
 
 def vista_entornos(res) -> None:
@@ -556,6 +561,7 @@ def vista_ranking() -> None:
         d = d[d["sectores"].map(lambda s: sector in s)]
     if pais:
         d = d[d["pais_nombre"] == pais]
+    todas = todas or pais is not None or not (d["estrellas"] >= DESTACADA).any()  # por país se ven todas
     fuera = int((d["estrellas"] < DESTACADA).sum())
     if not todas:
         d = d[d["estrellas"] >= DESTACADA]
@@ -615,6 +621,135 @@ def vista_empresas() -> None:
 
 
 def vista_oportunidades() -> None:
+    modo = st.segmented_control("Qué quieres ver", ["Estudio", "Evaluador de nichos"], default="Estudio", required=True, key="op_modo", persist_state="session", label_visibility="collapsed")
+    if modo == "Evaluador de nichos":
+        vista_evaluador()
+    else:
+        vista_estudio()
+
+
+def ev_agregar() -> None:
+    s = st.session_state
+    if not s["ev_nombre"].strip():
+        s["ev_aviso"] = "Escribe el nombre del nicho."
+    elif len(s["nichos"]) >= nichos.MAX_NICHOS:
+        s["ev_aviso"] = f"El máximo es {nichos.MAX_NICHOS} nichos."
+    else:
+        n = nichos.nuevo(s["ev_nombre"], s["ev_entorno"], s["ev_pais"])
+        s["nichos"].append(n)
+        s.update(ev_elegido=n["id"], ev_nombre="")
+
+
+def ev_ejemplos() -> None:
+    o = B.oportunidades[0]
+    st.session_state["nichos"] = [nichos.nuevo(d["nombre"], o["entorno"], o["pais"]) for d in o["nichos"]]
+
+
+def ev_cargar() -> None:
+    s, archivo = st.session_state, st.session_state.get("ev_archivo")
+    if archivo is None:
+        return
+    try:
+        s["nichos"] = nichos.de_json(archivo.getvalue(), set(ENTORNO.index), set(B.paises["codigo"]))
+        s.pop("ev_elegido", None)
+    except ValueError as error:
+        s["ev_aviso"] = str(error)
+
+
+def ev_quitar(nicho: str) -> None:
+    st.session_state["nichos"] = [n for n in st.session_state["nichos"] if n["id"] != nicho]
+    st.session_state.pop("ev_elegido", None)
+
+
+def ev_robots(entorno: str) -> None:
+    limpiar_filtros()
+    st.session_state.update(vista="explorar", f_entorno=[entorno], f_destacadas=False)
+    st.query_params["vista"] = "explorar"
+
+
+def vista_evaluador() -> None:
+    lista = st.session_state.setdefault("nichos", [])
+    codigos = dict(zip(B.paises["codigo"], B.paises["nombre"]))
+    st.header("Evaluador de nichos", anchor=False)
+    st.write("Comparen ideas de negocio con datos. La biblioteca pone la oferta de robots; ustedes ponen lo que digan las empresas en las entrevistas.")
+    with st.container(border=True):
+        a, b, c, d = st.columns([2.2, 1.6, 1.6, 1.1], vertical_alignment="bottom")
+        a.text_input("Nicho", key="ev_nombre", max_chars=80, placeholder="Ej.: inspección de subestaciones")
+        b.selectbox("Sector", list(ENTORNO.index), index=list(ENTORNO.index).index("inspeccion"), key="ev_entorno", persist_state="session", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
+        paises = sorted(codigos, key=codigos.get)
+        c.selectbox("País", paises, index=paises.index("CO"), key="ev_pais", persist_state="session", format_func=lambda x: pais_con_bandera(codigos[x]))
+        d.button("Agregar", key="ev_agregar", type="primary", on_click=ev_agregar, width="stretch")
+    if aviso := st.session_state.pop("ev_aviso", None):
+        st.warning(aviso)
+    if not lista:
+        a, b = st.columns(2, gap="large")
+        a.markdown("**¿Primera vez?** Empieza con los nichos del estudio de Colombia. Llegan sin puntaje, porque falta entrevistar.")
+        a.button("Usar los nichos del estudio", key="ev_ejemplos", on_click=ev_ejemplos)
+        b.file_uploader("¿Ya tienes una evaluación guardada?", type="json", key="ev_archivo", on_change=ev_cargar, max_upload_size=1)
+        return
+
+    tabla = st.container()
+    ids = [n["id"] for n in lista]
+    if st.session_state.get("ev_elegido") not in ids:
+        st.session_state["ev_elegido"] = ids[0]
+    a, x = st.columns([4, 1], vertical_alignment="bottom")
+    elegido = a.selectbox("Nicho que estás evaluando", ids, key="ev_elegido", persist_state="session", format_func=lambda i: next(n["nombre"] for n in lista if n["id"] == i))
+    x.button("Quitar nicho", key="ev_quitar", on_click=ev_quitar, args=(elegido,), width="stretch")
+    n = next(n for n in lista if n["id"] == elegido)
+
+    izq, der = st.columns(2, gap="large")
+    with izq:
+        v = nichos.evidencia(B, n)
+        st.subheader("1. Lo que ya existe", anchor=False)
+        st.markdown(f"**{v['robots']} robots** de {v['empresas']} empresas para {ENTORNO.loc[n['entorno'], 'nombre'].lower()}. "
+                    f"De fabricantes de {codigos[n['pais']]}: **{v['locales']}**.\n\n**Lo que les falta**\n" + "\n".join(f"- {t}" for t in v["faltan"]))
+        st.caption("Solo cuenta los robots de esta biblioteca. Poca oferta es una pista, no prueba que haya compradores.")
+        st.button("Ver esos robots", key="ev_robots", on_click=ev_robots, args=(n["entorno"],))
+        st.subheader("2. Nuestra capacidad", anchor=False)
+        for k, pregunta in nichos.CAPACIDAD.items():
+            clave = f"ev_{k}_{n['id']}"
+            st.session_state.setdefault(clave, n[k])
+            n[k] = st.radio(pregunta, range(3), index=None, key=clave, horizontal=True, format_func=lambda i: nichos.NIVEL[i])
+    with der:
+        st.subheader("3. Entrevistas", anchor=False)
+        with st.form(f"ev_form_{n['id']}", clear_on_submit=True):
+            quien = st.text_input("Empresa o cargo", max_chars=80, placeholder="Ej.: jefe de mantenimiento, sector energía")
+            r = {k: st.radio(p, range(3), index=None, horizontal=True, format_func=lambda i, o=o: o[i], key=f"ev_{k}_nueva_{n['id']}") for k, (p, o) in nichos.RESPUESTAS.items()}
+            nota = st.text_area("Qué dijo", max_chars=600, height=80, placeholder="Cómo lo hacen hoy, cuánto les cuesta, qué les falta")
+            if st.form_submit_button("Guardar entrevista", type="primary"):
+                if not quien.strip() or None in r.values():
+                    st.warning("Falta la empresa o cargo, o alguna de las tres respuestas.")
+                elif len(n["entrevistas"]) >= nichos.MAX_ENTREVISTAS:
+                    st.warning(f"El máximo es {nichos.MAX_ENTREVISTAS} entrevistas por nicho.")
+                else:
+                    n["entrevistas"].append({"quien": quien.strip(), "nota": nota.strip(), **r})
+        for i, h in enumerate(n["entrevistas"]):
+            with st.container(border=True):
+                a, x = st.columns([5, 1.3], vertical_alignment="center")
+                a.text(h["quien"] + "\n" + " · ".join(f"{k.capitalize()}: {o[h[k]].lower()}" for k, (_, o) in nichos.RESPUESTAS.items()) + (f"\n{h['nota']}" if h["nota"] else ""))
+                x.button("", icon=":material/delete:", help="Borrar entrevista", key=f"ev_borrar_{n['id']}_{i}", on_click=n["entrevistas"].pop, args=(i,), width="stretch")
+        with st.expander("Qué preguntar"):
+            st.markdown("- ¿Cómo hacen hoy ese trabajo y cada cuánto?\n- ¿Cuánto les cuesta?\n- ¿Qué se les ha pasado y qué consecuencias tuvo?\n"
+                        "- ¿Ya usan robots o drones? ¿Qué les falta?\n- ¿Prestarían un sitio para una prueba? ¿Pagarían por un piloto?")
+
+    with tabla:  # se dibuja al final para que ya cuente lo que se acaba de responder
+        orden = nichos.ordenar(B, lista)
+        st.dataframe(pd.DataFrame([{"Nicho": m["nombre"], "Puntaje": e["puntaje"], "Lectura": e["lectura"], "Entrevistas": len(m["entrevistas"]),
+                                    "Sector": ENTORNO.loc[m["entorno"], "nombre"], "País": codigos[m["pais"]]} for m, e in orden]).astype({"Puntaje": "Int64"}), hide_index=True, key="ev_tabla",
+                     column_config={"Puntaje": st.column_config.ProgressColumn(format="%d", min_value=0, max_value=100), "Lectura": st.column_config.TextColumn(width=385)})
+        with st.expander("Cómo se calcula el puntaje"):
+            st.markdown("| Criterio | Puntos | Cómo se mide |\n|---|---|---|\n" + "\n".join(f"| {c} | {p} | {t} |" for c, p, t in nichos.CRITERIOS))
+            st.caption(f"Sin entrevistas no hay puntaje, y con menos de {nichos.MINIMO} es provisional. Los pesos son un criterio de WikiRobot para comparar ideas, no un pronóstico de ventas.")
+    st.divider()
+    a, b = st.columns(2)
+    a.download_button("Guardar evaluación", nichos.a_json(lista), "evaluacion-nichos.json", "application/json", key="ev_guardar", icon=":material/save:", on_click="ignore", width="stretch")
+    b.download_button("Informe en Word", nichos.nichos_docx(B, lista), "evaluacion-nichos.docx", WORD, key="ev_word", icon=":material/description:", on_click="ignore", width="stretch")
+    st.caption("Tus respuestas solo viven en esta pestaña y se pierden al recargarla. Usa «Guardar evaluación» para continuar otro día. No escribas nombres ni teléfonos de personas.")
+    with st.expander("Cargar una evaluación guardada"):
+        st.file_uploader("Reemplaza la lista actual", type="json", key="ev_archivo", on_change=ev_cargar, max_upload_size=1)
+
+
+def vista_estudio() -> None:
     n = 0
     if len(B.oportunidades) > 1:
         n = st.selectbox("Oportunidad", range(len(B.oportunidades)), key="op_elegida", persist_state="session", format_func=lambda i: B.oportunidades[i]["titulo"])
@@ -882,7 +1017,7 @@ def guia() -> None:
 
 # ───────────────────────────── página ─────────────────────────────
 st.html(CSS)
-st.html(f'<div class="wr-cab"><div><b>Wiki<i>Robot</i></b><p>Encuentra, compara y mira trabajar robots de todo el mundo.</p></div><div class="wr-cifras">'
+st.html(f'<div class="wr-cab"><div><b>Wiki<i>Robot</i></b><span class="wr-version">Versión {__version__}</span><p>Encuentra, compara y mira trabajar robots de todo el mundo.</p></div><div class="wr-cifras">'
         + "".join(f"<span><strong>{n}</strong>{t}</span>" for n, t in ((len(B.robots), "robots"), (len(B.empresas) + len(B.directorio), "empresas"),
                                                                        (len({*B.empresas["pais"].dropna(), *B.directorio["pais"]}), "países"), (len(B.proyectos), "proyectos open source"))) + "</div></div>")
 
@@ -891,7 +1026,7 @@ with st.sidebar:
     st.session_state.setdefault("f_destacadas", True)
     st.markdown("### Filtros")
     f_texto = st.text_input("Buscar", key="f_texto", placeholder="nombre, empresa o uso")
-    f_destacadas = st.toggle("Solo empresas destacadas", key="f_destacadas", help="Las mejor calificadas del ranking. Está en la sección Empresas, con el cálculo.")
+    f_destacadas = st.toggle("Solo empresas destacadas", key="f_destacadas", help="Las mejor calificadas del ranking de Empresas. No se aplica si buscas por texto, empresa o país: ahí ves todo.")
     f_sector = st.multiselect("Sector", [s for s in SECTORES if s in set(B.robots["sector"])], key="f_sector", placeholder="Todos", format_func=lambda s: f"{SECTORES[s][0]} {s}")
     f_entorno = st.multiselect("Entorno", list(ENTORNO.index), key="f_entorno", placeholder="Todos", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
     f_nivel = st.multiselect("Nivel agéntico", list(NIVELES), key="f_nivel", placeholder="Todos", format_func=lambda n: " ".join(NIVELES[n]),
@@ -899,16 +1034,20 @@ with st.sidebar:
     f_terreno = st.toggle("Con video en terreno real", key="f_terreno")
     f_programa = st.toggle("Se puede programar", key="f_programa")
     f_empresa = st.multiselect("Empresa", list(EMPRESA.index), key="f_empresa", placeholder="Todas", format_func=lambda i: EMPRESA.loc[i, "nombre"])
-    f_pais = st.multiselect("País", sorted(B.robots["pais_nombre"].unique()), key="f_pais", placeholder="Todos", format_func=pais_con_bandera)
+    f_pais = st.multiselect("País", sorted({*B.robots["pais_nombre"], *B.directorio["pais_nombre"]}), key="f_pais", placeholder="Todos", format_func=pais_con_bandera)
     f_carga = st.number_input("Carga mínima (kg)", 0, 10000, key="f_carga", step=5, help="Usa la carga máxima publicada; en brazos y humanoides, la carga por brazo.")
     f_autonomia = st.number_input("Autonomía mínima (horas)", 0, 48, key="f_autonomia")
     st.button("Quitar filtros", on_click=limpiar_filtros, width="stretch", key="quitar_lateral")
     st.caption("Se aplican en Explorar y en Por entorno.")
 COMPLETO = B.filtrar(f_texto, f_entorno, None, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno, sectores=f_sector, solo_programables=f_programa)
 FILTRO = COMPLETO
-if f_destacadas and not f_empresa:  # si la persona elige una empresa, se respeta aunque no sea destacada
+# «Solo destacadas» acorta la lista al explorar. Si la persona busca algo concreto (texto, empresa o país) lo ve todo.
+if f_destacadas and not (f_empresa or f_pais or f_texto.strip()) and (COMPLETO.robots["estrellas"] >= DESTACADA).any():
     FILTRO = type(COMPLETO)(*(x[x["estrellas"] >= DESTACADA].reset_index(drop=True) for x in (COMPLETO.robots, COMPLETO.sin_dato)))
 RESTO = len(COMPLETO.robots) - len(FILTRO.robots)
+# Empresas sin ficha que también responden a la búsqueda; los demás filtros son de robots y no aplican a una empresa.
+OTRAS = (B.filtrar_directorio(f_texto, f_pais, f_sector) if (f_texto.strip() or f_pais)
+         and not (f_entorno or f_nivel or f_empresa or f_carga or f_autonomia or f_terreno or f_programa) else B.directorio.iloc[:0])
 
 n_cmp = len(st.session_state.get("comparar", []))
 st.session_state["comparar"] = list(st.session_state.get("comparar", []))  # se conserva aunque el selector no esté en pantalla

@@ -81,3 +81,20 @@ def test_excel_grande_en_dos_pasos():
 def test_marca_de_agua(consulta):
     at = abrir_app(**consulta).run()
     assert any("Desarrollado por Diego Fernando Castelblanco Jimenez" in h.proto.body for h in at.get("html"))
+
+
+def test_todo_pais_muestra_algo_en_explorar():
+    """«Solo destacadas» no puede dejar un país vacío."""
+    at = abrir_app().run()
+    for pais in ("Colombia", "España", "Corea del Sur", "Perú"):
+        at.multiselect(key="f_pais").set_value([pais]).run()
+        assert not at.exception
+        robots = [b for b in at.button if (b.key or "").startswith("ver_explorar_")]
+        assert robots or any("Más empresas de robots" in s.value for s in at.subheader), pais
+    at.multiselect(key="f_pais").set_value(["Colombia"]).run()
+    assert "ver_explorar_blacksquare-hercules-x4" in {b.key for b in at.button}
+
+
+def test_etiqueta_de_version():
+    at = abrir_app().run()
+    assert any("Versión 1.0.5" in h.proto.body for h in at.get("html"))

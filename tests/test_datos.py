@@ -92,3 +92,10 @@ def test_exportar(b):
     assert all(f"{r['nombre']} · {r['empresa_nombre']}" in todo for _, r in b.robots.iterrows())
     ficha = ficha_md(b, "agibot-d1-ultra")
     assert "3.7m/s" in ficha and "Consultado" in ficha and "En acción" in ficha and "No publicado" in ficha
+
+
+def test_busqueda_en_plural_y_con_palabras_comunes(b):
+    dron = set(b.filtrar("dron").robots["id"])
+    assert dron and dron <= set(b.filtrar("drones").robots["id"])
+    assert set(b.filtrar("robots de Colombia").robots["pais"]) == {"CO"} and len(b.filtrar("drones Colombia").robots)
+    assert len(b.filtrar("robots").robots)

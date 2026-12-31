@@ -35,6 +35,10 @@ def normal(texto) -> str:
     return "".join(c for c in t if not unicodedata.combining(c)).lower().strip()
 
 
+# Palabras que no distinguen un robot de otro: «robots de Colombia» debe buscar «Colombia».
+_VACIAS = {"robot", "robots", "robotica", "empresa", "empresas", "de", "del", "en", "la", "las", "el", "los", "para", "con", "y", "que"}
+
+
 @dataclass
 class Resultado:
     robots: pd.DataFrame
@@ -132,8 +136,10 @@ class Biblioteca:
     @staticmethod
     def _contiene(serie: pd.Series, texto: str) -> pd.Series:
         ok = pd.Series(True, index=serie.index)
-        for palabra in normal(texto).split():
-            ok &= serie.str.contains(palabra, regex=False)
+        palabras = [p for p in re.findall(r"[^\s,;]+", normal(texto)) if p not in _VACIAS] or normal(texto).split()
+        for palabra in palabras:
+            formas = {palabra, *(palabra[:-len(f)] for f in ("es", "s") if palabra.endswith(f) and len(palabra) - len(f) >= 4)}  # «drones» → «dron»
+            ok &= serie.map(lambda t: any(f in t for f in formas)).astype(bool)
         return ok
 
     def filtrar_directorio(self, texto: str = "", paises=None, categorias=None) -> pd.DataFrame:
