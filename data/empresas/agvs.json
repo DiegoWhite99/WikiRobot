@@ -1,132 +1,132 @@
 {
- "id": "agvs",
- "nombre": "AGVS",
- "pais": "BR",
- "ciudad": "Curitiba",
- "pais_fuente": "home",
- "web": "https://www.agvs.com.br",
- "resumen": "Empresa brasileña que diseña y fabrica vehículos autónomos para fábricas y centros de distribución.",
- "fuentes": {
-  "home": {
-   "titulo": "AGVS · página oficial",
-   "url": "https://www.agvs.com.br/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "agvs-g4r3000",
-   "nombre": "G4R3000",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Remolcador autónomo que arrastra trenes de carros por el almacén sin conductor.",
-   "url": "https://www.agvs.com.br/",
-   "imagen": "https://www.agvs.com.br/_next/image?url=%2Fmedia%2Fg4r-corredor.0fd76c41.jpg&w=3840&q=75",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Sigue un recorrido definido o reconoce la nave por sí mismo, y se detiene en los puntos acordados.",
-    "fuente": "home"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Arrastre de trenes de carros en centros de distribución.",
-     "fuente": "home"
+  "id": "agvs",
+  "nombre": "AGVS",
+  "pais": "BR",
+  "ciudad": "Curitiba",
+  "pais_fuente": "home",
+  "web": "https://www.agvs.com.br",
+  "resumen": "Empresa brasileña que diseña y fabrica vehículos autónomos para fábricas y centros de distribución.",
+  "fuentes": {
+    "home": {
+      "titulo": "AGVS · página oficial",
+      "url": "https://www.agvs.com.br/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
     }
-   ],
-   "specs": [
-    {
-     "clave": "arrastre",
-     "valor": "3000 kg",
-     "fuente": "home"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "6 km/h",
-     "condicion": "Máxima",
-     "fuente": "home"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1400 × 750 × 840 mm",
-     "fuente": "home"
-    },
-    {
-     "clave": "bateria",
-     "valor": "24 V — lítio",
-     "fuente": "home"
-    },
-    {
-     "clave": "sensores",
-     "valor": "Lidar multicamada, IMU e encoders",
-     "fuente": "home"
-    },
-    {
-     "clave": "computo",
-     "valor": "Intel Core i7",
-     "fuente": "home"
-    },
-    {
-     "clave": "conectividad",
-     "valor": "rede mesh ou Wi-Fi 2,4 GHz",
-     "fuente": "home"
-    }
-   ],
-   "videos": []
   },
-  {
-   "id": "agvs-g3et1400",
-   "nombre": "G3ET1400",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Carretilla autónoma que mueve palés orientándose por la forma de la nave, sin cintas ni reflectores.",
-   "url": "https://www.agvs.com.br/",
-   "imagen": "https://www.agvs.com.br/_next/image?url=%2Fmedia%2Fg3et-cd.15f4c4d3.jpg&w=3840&q=75",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Navega por SLAM y se reorienta cuando cambia la distribución de la nave.",
-    "fuente": "home"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Movimiento de palés en almacenes.",
-     "fuente": "home"
+      "id": "agvs-g4r3000",
+      "nombre": "G4R3000",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Remolcador autónomo que arrastra trenes de carros por el almacén sin conductor.",
+      "url": "https://www.agvs.com.br/",
+      "imagen": "https://www.agvs.com.br/_next/image?url=%2Fmedia%2Fg4r-corredor.0fd76c41.jpg&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Sigue un recorrido definido o reconoce la nave por sí mismo, y se detiene en los puntos acordados.",
+        "fuente": "home"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Arrastre de trenes de carros en centros de distribución.",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "arrastre",
+          "valor": "3000 kg",
+          "fuente": "home"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6 km/h",
+          "condicion": "Máxima",
+          "fuente": "home"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1400 × 750 × 840 mm",
+          "fuente": "home"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24 V — lítio",
+          "fuente": "home"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Lidar multicamada, IMU e encoders",
+          "fuente": "home"
+        },
+        {
+          "clave": "computo",
+          "valor": "Intel Core i7",
+          "fuente": "home"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "rede mesh ou Wi-Fi 2,4 GHz",
+          "fuente": "home"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "agvs-g3et1400",
+      "nombre": "G3ET1400",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carretilla autónoma que mueve palés orientándose por la forma de la nave, sin cintas ni reflectores.",
+      "url": "https://www.agvs.com.br/",
+      "imagen": "https://www.agvs.com.br/_next/image?url=%2Fmedia%2Fg3et-cd.15f4c4d3.jpg&w=3840&q=75",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega por SLAM y se reorienta cuando cambia la distribución de la nave.",
+        "fuente": "home"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Movimiento de palés en almacenes.",
+          "fuente": "home"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1400 kg",
+          "fuente": "home"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "75 m/min",
+          "condicion": "Máxima",
+          "fuente": "home"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1600 × 600 × 2000 mm",
+          "fuente": "home"
+        },
+        {
+          "clave": "bateria",
+          "valor": "24 V — lítio",
+          "fuente": "home"
+        },
+        {
+          "clave": "sensores",
+          "valor": "Lidar multicamada, IMU e encoders",
+          "fuente": "home"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "SLAM",
+          "fuente": "home"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "1400 kg",
-     "fuente": "home"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "75 m/min",
-     "condicion": "Máxima",
-     "fuente": "home"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1600 × 600 × 2000 mm",
-     "fuente": "home"
-    },
-    {
-     "clave": "bateria",
-     "valor": "24 V — lítio",
-     "fuente": "home"
-    },
-    {
-     "clave": "sensores",
-     "valor": "Lidar multicamada, IMU e encoders",
-     "fuente": "home"
-    },
-    {
-     "clave": "navegacion",
-     "valor": "SLAM",
-     "fuente": "home"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ]
 }

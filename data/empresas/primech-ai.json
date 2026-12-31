@@ -97,6 +97,12 @@
           "clave": "escalon",
           "valor": "10 mm",
           "fuente": "spec"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "spec",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [
@@ -109,5 +115,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://primech.ai/contact-us/"
 }

@@ -50,7 +50,8 @@ def leer(datos: Path = DATOS) -> dict:
 
     return {
         "paises": j(datos / "paises.json"), "entornos": j(datos / "entornos.json"), "placas": j(datos / "placas.json"),
-        "directorio": j(datos / "directorio.json"),
+        "directorio": j(datos / "directorio.json"), "reconocimiento": j(datos / "reconocimiento.json"),
+        "tecnologias": j(datos / "tecnologias.json"),
         "empresas": [(r.stem, j(r)) for r in sorted((datos / "empresas").glob("*.json"))],
         "proyectos": [(r.stem, j(r)) for r in sorted((datos / "proyectos").glob("*.json"))],
     }
@@ -110,6 +111,8 @@ def validar(d: dict) -> list[str]:
                 err.append(f"{archivo}: fuente «{k}» sin título o fecha")
         if not _url(e.get("web")):
             err.append(f"{archivo}: web inválida")
+        if e.get("contacto_url") and not _url(e["contacto_url"]):
+            err.append(f"{archivo}: página de contacto inválida")
         if e.get("pais"):
             if e["pais"] not in paises:
                 err.append(f"{archivo}: país desconocido «{e['pais']}»")
@@ -213,7 +216,9 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
                           consultado=f["consultado"], nota=f.get("nota"))
             _insertar(con, "empresas", id=e["id"], nombre=e["nombre"], pais=e.get("pais"), ciudad=e.get("ciudad"),
                       pais_fuente=pref + e["pais_fuente"] if e.get("pais") else None, web=e["web"],
-                      resumen=e.get("resumen"), contacto=e.get("contacto"))
+                      resumen=e.get("resumen"), contacto=e.get("contacto"),
+                      contacto_url=e.get("contacto_url"), idiomas=(d["reconocimiento"].get(e["id"]) or {}).get("idiomas", 0),
+                      entidad=(d["reconocimiento"].get(e["id"]) or {}).get("entidad"))
             for r in e["robots"]:
                 a = r["agentico"]
                 _insertar(con, "robots", id=r["id"], empresa=e["id"], nombre=r["nombre"], familia=r.get("familia"),
@@ -225,6 +230,8 @@ def construir(datos: Path = DATOS, ruta: Path = DB_RUTA) -> dict:
                               unidad=CLAVES[s["clave"]][2], condicion=s.get("condicion"), fuente=pref + s["fuente"])
                 for en in r["entornos"]:
                     _insertar(con, "robot_entornos", robot=r["id"], entorno=en["id"], uso=en.get("uso"), fuente=pref + en["fuente"])
+                for nombre, fuente in d["tecnologias"].get(r["id"], {}).items():
+                    _insertar(con, "tecnologias", robot=r["id"], nombre=nombre, fuente=pref + fuente)
                 for v in r.get("videos", []):
                     _insertar(con, "videos", robot=r["id"], titulo=v["titulo"], url=v["url"], tipo=v["tipo"],
                               lugar=v.get("lugar"), autor=v["autor"], oficial=int(v["oficial"]))

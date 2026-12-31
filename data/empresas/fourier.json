@@ -113,6 +113,11 @@
           "clave": "material",
           "valor": "Aluminium Alloy + Engineering Plastic",
           "fuente": "gr2pdf"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS, API",
+          "fuente": "gr2pdf"
         }
       ],
       "videos": []

@@ -1,143 +1,144 @@
 {
- "id": "ehang",
- "nombre": "EHang",
- "pais": "CN",
- "pais_fuente": "contacto",
- "web": "https://www.ehang.com",
- "resumen": "Empresa de Guangzhou que hace aeronaves eléctricas sin piloto para pasajeros.",
- "fuentes": {
-  "eh216s": {
-   "titulo": "EH216-S (página oficial)",
-   "url": "https://www.ehang.com/ehang216s/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "ehang",
+  "nombre": "EHang",
+  "pais": "CN",
+  "pais_fuente": "contacto",
+  "web": "https://www.ehang.com",
+  "resumen": "Empresa de Guangzhou que hace aeronaves eléctricas sin piloto para pasajeros.",
+  "fuentes": {
+    "eh216s": {
+      "titulo": "EH216-S (página oficial)",
+      "url": "https://www.ehang.com/ehang216s/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vt35": {
+      "titulo": "VT35 (página oficial)",
+      "url": "https://www.ehang.com/vt35/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "Contacto de EHang",
+      "url": "https://www.ehang.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "No. 118 Dongjiang Avenue, Huangpu District, Guangzhou, Guangdong, China"
+    }
   },
-  "vt35": {
-   "titulo": "VT35 (página oficial)",
-   "url": "https://www.ehang.com/vt35/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "contacto": {
-   "titulo": "Contacto de EHang",
-   "url": "https://www.ehang.com/contact/",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "No. 118 Dongjiang Avenue, Huangpu District, Guangzhou, Guangdong, China"
-  }
- },
- "robots": [
-  {
-   "id": "ehang-eh216-s",
-   "nombre": "EHang EH216-S",
-   "tipo": "Dron",
-   "resumen": "Aeronave eléctrica de pasajeros sin piloto a bordo.",
-   "url": "https://www.ehang.com/ehang216s/",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Vuela sin piloto a bordo; un centro de control la supervisa.",
-    "fuente": "eh216s"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Transporte de pasajeros por aire.",
-     "fuente": "eh216s"
+      "id": "ehang-eh216-s",
+      "nombre": "EHang EH216-S",
+      "tipo": "Dron",
+      "resumen": "Aeronave eléctrica de pasajeros sin piloto a bordo.",
+      "url": "https://www.ehang.com/ehang216s/",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela sin piloto a bordo; un centro de control la supervisa.",
+        "fuente": "eh216s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte de pasajeros por aire.",
+          "fuente": "eh216s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1.93 m",
+          "fuente": "eh216s"
+        },
+        {
+          "clave": "peso",
+          "valor": "620 kg",
+          "condicion": "Máximo al despegue",
+          "fuente": "eh216s"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "130 km/h",
+          "condicion": "Máxima de diseño",
+          "fuente": "eh216s"
+        },
+        {
+          "clave": "distancia",
+          "valor": "30 km",
+          "fuente": "eh216s"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "EHang’s pilotless EH216‑S Takes First Public Flight at Hong Kong Cyberport",
+          "url": "https://www.youtube.com/watch?v=kL4rOu8vOQg",
+          "tipo": "demostracion",
+          "autor": "EHang",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.ehang.com/images/ehang216s/index/9-2.jpg"
+    },
+    {
+      "id": "ehang-vt35",
+      "nombre": "EHang VT35",
+      "tipo": "Dron",
+      "resumen": "Aeronave eléctrica sin piloto para trayectos más largos.",
+      "url": "https://www.ehang.com/vt35/",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Vuela sola de un punto a otro con supervisión remota.",
+        "fuente": "vt35"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte entre ciudad, afueras, montañas e islas.",
+          "fuente": "vt35"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "8.26 × 8.16 × 3.09 m",
+          "condicion": "Largo, envergadura y alto",
+          "fuente": "vt35"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "≥216 km/h",
+          "condicion": "De crucero",
+          "fuente": "vt35"
+        },
+        {
+          "clave": "distancia",
+          "valor": "≥200 km",
+          "condicion": "Con carga completa",
+          "fuente": "vt35"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "60 min",
+          "fuente": "vt35"
+        },
+        {
+          "clave": "carga",
+          "valor": "≥200 kg",
+          "fuente": "vt35"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "EHang at ICAO AAM 2026: VT35 Makes Overseas Debut, 10,000-Drone Formation Show Sets Thailand Record",
+          "url": "https://www.youtube.com/watch?v=NanOJForilc",
+          "tipo": "demostracion",
+          "autor": "EHang",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.ehang.com/images/tvt35.jpg"
     }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "1.93 m",
-     "fuente": "eh216s"
-    },
-    {
-     "clave": "peso",
-     "valor": "620 kg",
-     "condicion": "Máximo al despegue",
-     "fuente": "eh216s"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "130 km/h",
-     "condicion": "Máxima de diseño",
-     "fuente": "eh216s"
-    },
-    {
-     "clave": "distancia",
-     "valor": "30 km",
-     "fuente": "eh216s"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "EHang’s pilotless EH216‑S Takes First Public Flight at Hong Kong Cyberport",
-     "url": "https://www.youtube.com/watch?v=kL4rOu8vOQg",
-     "tipo": "demostracion",
-     "autor": "EHang",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://www.ehang.com/images/ehang216s/index/9-2.jpg"
-  },
-  {
-   "id": "ehang-vt35",
-   "nombre": "EHang VT35",
-   "tipo": "Dron",
-   "resumen": "Aeronave eléctrica sin piloto para trayectos más largos.",
-   "url": "https://www.ehang.com/vt35/",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Vuela sola de un punto a otro con supervisión remota.",
-    "fuente": "vt35"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Transporte entre ciudad, afueras, montañas e islas.",
-     "fuente": "vt35"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "8.26 × 8.16 × 3.09 m",
-     "condicion": "Largo, envergadura y alto",
-     "fuente": "vt35"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "≥216 km/h",
-     "condicion": "De crucero",
-     "fuente": "vt35"
-    },
-    {
-     "clave": "distancia",
-     "valor": "≥200 km",
-     "condicion": "Con carga completa",
-     "fuente": "vt35"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "60 min",
-     "fuente": "vt35"
-    },
-    {
-     "clave": "carga",
-     "valor": "≥200 kg",
-     "fuente": "vt35"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "EHang at ICAO AAM 2026: VT35 Makes Overseas Debut, 10,000-Drone Formation Show Sets Thailand Record",
-     "url": "https://www.youtube.com/watch?v=NanOJForilc",
-     "tipo": "demostracion",
-     "autor": "EHang",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://www.ehang.com/images/tvt35.jpg"
-  }
- ]
+  ],
+  "contacto_url": "https://www.ehang.com/contact/"
 }

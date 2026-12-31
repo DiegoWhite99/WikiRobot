@@ -170,6 +170,11 @@
           "valor": "2kg",
           "condicion": "3 kg en la versión de desarrollo",
           "fuente": "z1"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "z1"
         }
       ],
       "videos": [],
@@ -268,5 +273,6 @@
   ],
   "pais": "CN",
   "pais_fuente": "sede",
-  "ciudad": "Wuxi"
+  "ciudad": "Wuxi",
+  "contacto_url": "https://www.magiclab.top/contact"
 }

@@ -1,0 +1,1566 @@
+{
+ "1x-neo": {
+  "Visión 3D": "neo",
+  "Cámaras": "neo",
+  "SLAM": "neo",
+  "IA generativa o VLA": "neo",
+  "NVIDIA Jetson": "neo",
+  "4G o 5G": "neo",
+  "Wi-Fi": "neo",
+  "Bluetooth": "neo",
+  "Control por voz": "neo"
+ },
+ "acsl-soten": {
+  "GPS o RTK": "soten",
+  "Bluetooth": "soten"
+ },
+ "adam": {
+  "Control por voz": "adam"
+ },
+ "addverb-dynamo-100": {
+  "LiDAR o escáner láser": "amr"
+ },
+ "addverb-flowt-1000": {
+  "LiDAR o escáner láser": "forklift",
+  "4G o 5G": "forklift"
+ },
+ "advanced-navigation-hydrus": {
+  "Cámaras": "hydrus",
+  "Sonar o ultrasonido": "hydrus",
+  "Inteligencia artificial": "hydrus",
+  "Wi-Fi": "hydrus"
+ },
+ "agibot-a2-lite": {
+  "LiDAR o escáner láser": "agibot-A2_Ultra",
+  "Visión 3D": "agibot-A2_Ultra",
+  "Cámaras": "agibot-A2_Ultra"
+ },
+ "agibot-a3": {
+  "4G o 5G": "agibot-A3"
+ },
+ "agibot-a3-ultra": {
+  "4G o 5G": "agibot-A3Ultra"
+ },
+ "agibot-d1-ultra": {
+  "LiDAR o escáner láser": "agibot-D1Ultra",
+  "Visión 3D": "agibot-D1Ultra",
+  "Cámaras": "agibot-D1Ultra",
+  "GPS o RTK": "agibot-D1Ultra",
+  "Radar": "agibot-D1Ultra",
+  "4G o 5G": "agibot-D1Ultra"
+ },
+ "agibot-g1": {
+  "LiDAR o escáner láser": "agibot-G1",
+  "Visión 3D": "agibot-G1",
+  "Cámaras": "agibot-G1",
+  "Sensores de fuerza": "agibot-G1",
+  "NVIDIA Jetson": "agibot-G1"
+ },
+ "agibot-g1-max": {
+  "LiDAR o escáner láser": "agibot-A2_W"
+ },
+ "agibot-x1": {
+  "Sensores de fuerza": "agibot-X1"
+ },
+ "agibot-x2-neo": {
+  "LiDAR o escáner láser": "agibot-X2",
+  "Visión 3D": "agibot-X2",
+  "Cámaras": "agibot-X2"
+ },
+ "agibot-x2-ultra": {
+  "LiDAR o escáner láser": "agibot-X2",
+  "Visión 3D": "agibot-X2",
+  "Cámaras": "agibot-X2"
+ },
+ "agile-robots-agile-one": {
+  "LiDAR o escáner láser": "one",
+  "Cámaras": "one",
+  "Sensores de fuerza": "one",
+  "IA generativa o VLA": "one",
+  "Control por voz": "one"
+ },
+ "agile-robots-agile-one-s": {
+  "LiDAR o escáner láser": "ones",
+  "Visión 3D": "ones",
+  "Cámaras": "ones",
+  "Inteligencia artificial": "ones",
+  "NVIDIA Jetson": "ones"
+ },
+ "agile-robots-diana-7": {
+  "Sensores de fuerza": "diana7"
+ },
+ "agile-robots-thor-20": {
+  "Sensores de fuerza": "thor"
+ },
+ "agilex-hunter-se": {
+  "LiDAR o escáner láser": "hunter",
+  "Visión 3D": "hunter",
+  "Cámaras": "hunter",
+  "SLAM": "hunter",
+  "GPS o RTK": "hunter",
+  "ROS": "hunter"
+ },
+ "agilex-piper": {
+  "Visión 3D": "piper",
+  "Cámaras": "piper",
+  "IA generativa o VLA": "piper",
+  "ROS": "piper"
+ },
+ "agilex-ranger-mini-3": {
+  "LiDAR o escáner láser": "ranger",
+  "Visión 3D": "ranger",
+  "Cámaras": "ranger",
+  "SLAM": "ranger",
+  "Inteligencia artificial": "ranger",
+  "ROS": "ranger"
+ },
+ "agilex-scout-2": {
+  "LiDAR o escáner láser": "scout",
+  "Cámaras": "scout",
+  "SLAM": "scout",
+  "GPS o RTK": "scout",
+  "Cámara térmica": "scout",
+  "ROS": "scout"
+ },
+ "agilox-ocf": {
+  "LiDAR o escáner láser": "ocf"
+ },
+ "agilox-odm": {
+  "LiDAR o escáner láser": "odm"
+ },
+ "agilox-one": {
+  "LiDAR o escáner láser": "one"
+ },
+ "agvs-g3et1400": {
+  "LiDAR o escáner láser": "home",
+  "SLAM": "home",
+  "ROS": "home"
+ },
+ "agxeed-agbot-t2": {
+  "LiDAR o escáner láser": "agxeed",
+  "Cámaras": "agxeed",
+  "GPS o RTK": "agxeed.pdf",
+  "Radar": "agxeed.pdf",
+  "Sonar o ultrasonido": "agxeed.pdf"
+ },
+ "alpha-alice": {
+  "LiDAR o escáner láser": "alpha-alice",
+  "Cámaras": "alpha-alice",
+  "Inteligencia artificial": "alpha-alice",
+  "Control por voz": "alpha-alice"
+ },
+ "alpha-amy": {
+  "LiDAR o escáner láser": "alpha-amy",
+  "Cámaras": "alpha-amy",
+  "Inteligencia artificial": "alpha-amy",
+  "Control por voz": "alpha-amy"
+ },
+ "alpha-amy-delivery": {
+  "LiDAR o escáner láser": "alpha-amydelivery",
+  "Sonar o ultrasonido": "alpha-amydelivery"
+ },
+ "alpha-catcop": {
+  "4G o 5G": "alpha-catcop",
+  "Wi-Fi": "alpha-catcop"
+ },
+ "alpha-fairy": {
+  "LiDAR o escáner láser": "alpha-fairy",
+  "Cámaras": "alpha-fairy",
+  "SLAM": "alpha-fairy",
+  "Control por voz": "alpha-fairy"
+ },
+ "alpha-panda": {
+  "LiDAR o escáner láser": "alpha-panda",
+  "Sonar o ultrasonido": "alpha-panda"
+ },
+ "alpha-panda-amr-f150": {
+  "LiDAR o escáner láser": "alpha-pandaamr",
+  "Visión 3D": "alpha-pandaamr",
+  "Cámaras": "alpha-pandaamr"
+ },
+ "alpha-panda-amr-f600": {
+  "LiDAR o escáner láser": "alpha-pandaamr",
+  "Visión 3D": "alpha-pandaamr",
+  "Cámaras": "alpha-pandaamr",
+  "SLAM": "alpha-pandaamr"
+ },
+ "alpha-panda-hotel": {
+  "LiDAR o escáner láser": "alpha-pandahotel"
+ },
+ "alpha-snow": {
+  "LiDAR o escáner láser": "alpha-snow",
+  "Cámaras": "alpha-snow",
+  "Inteligencia artificial": "alpha-snow",
+  "Control por voz": "alpha-snow"
+ },
+ "alpha-specopsbot": {
+  "Cámaras": "alpha-specopsbot"
+ },
+ "alpha-speedybot-max": {
+  "LiDAR o escáner láser": "alpha-speedymax",
+  "Cámaras": "alpha-speedymax"
+ },
+ "alpha-speedybot-max-e": {
+  "LiDAR o escáner láser": "alpha-speedymaxe",
+  "Cámaras": "alpha-speedymaxe"
+ },
+ "alpha-speedybot-pro": {
+  "LiDAR o escáner láser": "alpha-speedypro"
+ },
+ "alpha-timo": {
+  "Cámaras": "alpha-timo",
+  "Inteligencia artificial": "alpha-timo",
+  "Control por voz": "alpha-timo"
+ },
+ "anscer-ar-500": {
+  "SLAM": "ar500"
+ },
+ "anscer-psr-2000": {
+  "SLAM": "psr2000"
+ },
+ "apollo-1": {
+  "Sensores de fuerza": "apollo1"
+ },
+ "apollo-2": {
+  "IA generativa o VLA": "apollo2",
+  "Control por voz": "apollo2"
+ },
+ "avular-origin-one": {
+  "LiDAR o escáner láser": "robots",
+  "GPS o RTK": "robots",
+  "Inteligencia artificial": "robots",
+  "NVIDIA Jetson": "robots",
+  "ROS": "robots"
+ },
+ "avular-vertex-one": {
+  "LiDAR o escáner láser": "drones",
+  "Visión 3D": "drones",
+  "Cámaras": "drones",
+  "GPS o RTK": "drones",
+  "NVIDIA Jetson": "drones",
+  "ROS": "drones"
+ },
+ "bear-carti-100": {
+  "LiDAR o escáner láser": "bearc",
+  "Cámaras": "bearc"
+ },
+ "blueye-x3-ultra": {
+  "Cámaras": "x3",
+  "GPS o RTK": "x3",
+  "Sonar o ultrasonido": "x3",
+  "Inteligencia artificial": "x3",
+  "NVIDIA Jetson": "x3"
+ },
+ "blueye-x7": {
+  "Cámaras": "x7",
+  "Sonar o ultrasonido": "x7",
+  "Inteligencia artificial": "x7",
+  "NVIDIA Jetson": "x7"
+ },
+ "booster-k1": {
+  "Visión 3D": "k1",
+  "Cámaras": "k1",
+  "Inteligencia artificial": "k1",
+  "Wi-Fi": "k1",
+  "Bluetooth": "k1",
+  "Control por voz": "k1"
+ },
+ "booster-t2": {
+  "LiDAR o escáner láser": "t2",
+  "Cámaras": "t2",
+  "Inteligencia artificial": "t2",
+  "NVIDIA Jetson": "t2",
+  "Wi-Fi": "t2",
+  "Bluetooth": "t2"
+ },
+ "boston-dynamics-spot": {
+  "Inteligencia artificial": "bdspot",
+  "Wi-Fi": "bdspot"
+ },
+ "boxfish-auv": {
+  "Visión 3D": "auv",
+  "Cámaras": "auv",
+  "Sonar o ultrasonido": "auv"
+ },
+ "boxfish-rov": {
+  "Visión 3D": "rov",
+  "Cámaras": "rov",
+  "GPS o RTK": "rov",
+  "Sonar o ultrasonido": "rov"
+ },
+ "camerabotics-cra1300": {
+  "Cámaras": "cam1300"
+ },
+ "camerabotics-cra1700": {
+  "Cámaras": "cam1700"
+ },
+ "capra-robotics-capra500": {
+  "SLAM": "robots",
+  "GPS o RTK": "robots",
+  "ROS": "robots"
+ },
+ "ciac-dragom": {
+  "Cámaras": "fichad",
+  "GPS o RTK": "fichad"
+ },
+ "ciac-quimbaya": {
+  "Cámaras": "fichaq"
+ },
+ "cmr-surgical-versius-plus": {
+  "Sonar o ultrasonido": "versiusplus"
+ },
+ "comau-myco-15": {
+  "ROS": "myco15"
+ },
+ "comau-mymr-1500": {
+  "LiDAR o escáner láser": "amr",
+  "Visión 3D": "amr",
+  "Cámaras": "amr",
+  "Wi-Fi": "amr"
+ },
+ "dconstruct-dash-er": {
+  "LiDAR o escáner láser": "dasher",
+  "Cámaras": "dasher",
+  "Inteligencia artificial": "dasher",
+  "Control por voz": "dasher"
+ },
+ "deebot-x12-omnicyclone": {
+  "LiDAR o escáner láser": "x12tienda",
+  "Visión 3D": "x12tienda",
+  "GPS o RTK": "x12tienda",
+  "IA generativa o VLA": "x12tienda",
+  "Wi-Fi": "x12tienda",
+  "Control por voz": "x12tienda"
+ },
+ "delaval-vms-v300": {
+  "Cámaras": "vms"
+ },
+ "denso-cobotta": {
+  "Cámaras": "cobotta",
+  "NVIDIA Jetson": "cobotta"
+ },
+ "dex-m": {
+  "LiDAR o escáner láser": "dex",
+  "Visión 3D": "dex",
+  "Cámaras": "dex",
+  "Wi-Fi": "dex",
+  "Control por voz": "dex"
+ },
+ "df-zalpha-4": {
+  "LiDAR o escáner láser": "zalpha",
+  "Wi-Fi": "zalpha"
+ },
+ "diligent-moxi": {
+  "Wi-Fi": "diligent"
+ },
+ "dji-agras-t100": {
+  "LiDAR o escáner láser": "dji100",
+  "Cámaras": "dji100",
+  "GPS o RTK": "dji100",
+  "Radar": "dji100"
+ },
+ "dji-agras-t50": {
+  "GPS o RTK": "dji50",
+  "Radar": "dji50",
+  "Wi-Fi": "dji50",
+  "Bluetooth": "dji50"
+ },
+ "dji-dock-3": {
+  "LiDAR o escáner láser": "dock3",
+  "Cámaras": "dock3",
+  "GPS o RTK": "dock3",
+  "Radar": "dock3",
+  "Cámara térmica": "dock3",
+  "4G o 5G": "dock3",
+  "Wi-Fi": "dock3",
+  "Bluetooth": "dock3",
+  "Control por voz": "dock3"
+ },
+ "dji-flycart-30": {
+  "Cámaras": "fc30",
+  "GPS o RTK": "fc30",
+  "Radar": "fc30",
+  "Wi-Fi": "fc30",
+  "Bluetooth": "fc30"
+ },
+ "dji-matrice-4": {
+  "Cámaras": "m4",
+  "GPS o RTK": "m4",
+  "Cámara térmica": "m4",
+  "4G o 5G": "m4",
+  "Wi-Fi": "m4",
+  "Bluetooth": "m4",
+  "Control por voz": "m4"
+ },
+ "dji-matrice-400": {
+  "LiDAR o escáner láser": "m400",
+  "Cámaras": "m400",
+  "GPS o RTK": "m400",
+  "Radar": "m400",
+  "4G o 5G": "m400",
+  "Wi-Fi": "m400",
+  "Bluetooth": "m400",
+  "Cámara térmica": "m400web"
+ },
+ "dok-ing-komodo": {
+  "LiDAR o escáner láser": "komodo"
+ },
+ "dok-ing-mv-10": {
+  "Cámaras": "mv10"
+ },
+ "dok-ing-mv-4": {
+  "Cámaras": "mv4"
+ },
+ "dok-ing-mvf-5": {
+  "Cámaras": "mvf5",
+  "Cámara térmica": "mvf5"
+ },
+ "doog-garoo": {
+  "LiDAR o escáner láser": "garoo"
+ },
+ "doosan-a0912": {
+  "Sensores de fuerza": "a0912"
+ },
+ "doosan-h2017": {
+  "Sensores de fuerza": "h2017"
+ },
+ "dreame-x50-ultra": {
+  "LiDAR o escáner láser": "x50",
+  "Cámaras": "x50",
+  "Inteligencia artificial": "x50",
+  "Control por voz": "x50"
+ },
+ "dust-e-mx": {
+  "LiDAR o escáner láser": "mx",
+  "Visión 3D": "mx",
+  "Cámaras": "mx",
+  "Sonar o ultrasonido": "mx"
+ },
+ "ecorobotix-ara-620": {
+  "Cámaras": "ara620",
+  "GPS o RTK": "ara620",
+  "Inteligencia artificial": "ara620"
+ },
+ "eelume-s3": {
+  "Cámaras": "productos",
+  "GPS o RTK": "productos",
+  "Sonar o ultrasonido": "productos",
+  "Wi-Fi": "productos"
+ },
+ "ehang-eh216-s": {
+  "GPS o RTK": "eh216s"
+ },
+ "elite-cs630": {
+  "Inteligencia artificial": "cs630"
+ },
+ "elite-cs66": {
+  "Inteligencia artificial": "cs66"
+ },
+ "enchanted-tools-mirokai": {
+  "Inteligencia artificial": "robot",
+  "Wi-Fi": "robot"
+ },
+ "engineai-pm01": {
+  "LiDAR o escáner láser": "pm01",
+  "Cámaras": "pm01",
+  "Inteligencia artificial": "pm01",
+  "NVIDIA Jetson": "pm01",
+  "ROS": "pm01"
+ },
+ "engineai-t800": {
+  "LiDAR o escáner láser": "t800",
+  "Visión 3D": "t800",
+  "Cámaras": "t800",
+  "Sensores de fuerza": "t800",
+  "Inteligencia artificial": "t800",
+  "NVIDIA Jetson": "t800",
+  "Wi-Fi": "t800",
+  "Control por voz": "t800"
+ },
+ "enova-pguard": {
+  "Cámaras": "pguard",
+  "Cámara térmica": "pguard",
+  "4G o 5G": "pguard",
+  "Wi-Fi": "pguard"
+ },
+ "exail-a6k": {
+  "Cámaras": "a6k",
+  "Sonar o ultrasonido": "a6k"
+ },
+ "exail-drix-h-8": {
+  "LiDAR o escáner láser": "h8",
+  "Cámaras": "h8",
+  "GPS o RTK": "h8",
+  "Radar": "h8"
+ },
+ "exail-iguana-e": {
+  "Cámaras": "pdfiguana",
+  "GPS o RTK": "pdfiguana",
+  "Cámara térmica": "pdfiguana"
+ },
+ "exail-r7": {
+  "Visión 3D": "pdfr7",
+  "Cámaras": "pdfr7",
+  "Sonar o ultrasonido": "pdfr7"
+ },
+ "eyerov-iboat-alpha": {
+  "LiDAR o escáner láser": "iboat",
+  "Sonar o ultrasonido": "iboat",
+  "4G o 5G": "iboat",
+  "Wi-Fi": "iboat"
+ },
+ "eyerov-trout": {
+  "Cámaras": "trout",
+  "Sonar o ultrasonido": "trout"
+ },
+ "eyerov-tuna": {
+  "Cámaras": "tuna",
+  "Sonar o ultrasonido": "tuna",
+  "Inteligencia artificial": "tuna"
+ },
+ "fanuc-crx-10ia": {
+  "Cámaras": "crx10",
+  "Sensores de fuerza": "crx10"
+ },
+ "fanuc-m-20id-25": {
+  "Cámaras": "m20",
+  "Sensores de fuerza": "m20"
+ },
+ "fbr-mantis": {
+  "LiDAR o escáner láser": "mantis"
+ },
+ "fieldprinter-2": {
+  "4G o 5G": "specs",
+  "Wi-Fi": "specs"
+ },
+ "figure-03": {
+  "Inteligencia artificial": "f03"
+ },
+ "flippy": {
+  "Inteligencia artificial": "flippy"
+ },
+ "flir-packbot-510": {
+  "Cámaras": "flir510",
+  "Cámara térmica": "flir510.pdf"
+ },
+ "flir-packbot-525": {
+  "Cámaras": "flir525"
+ },
+ "flyability-elios-3": {
+  "LiDAR o escáner láser": "home",
+  "Cámaras": "home",
+  "SLAM": "home",
+  "GPS o RTK": "home",
+  "Sonar o ultrasonido": "home"
+ },
+ "fourier-gr2": {
+  "Visión 3D": "gr2pdf",
+  "Cámaras": "gr2pdf",
+  "SLAM": "gr2pdf",
+  "Sensores de fuerza": "gr2pdf",
+  "Inteligencia artificial": "gr2pdf",
+  "ROS": "gr2pdf",
+  "Control por voz": "gr2pdf"
+ },
+ "fp-robotics-ax6": {
+  "Inteligencia artificial": "cobots"
+ },
+ "fp-robotics-lio": {
+  "IA generativa o VLA": "movil",
+  "Control por voz": "movil"
+ },
+ "fp-robotics-sola": {
+  "Inteligencia artificial": "movil"
+ },
+ "franka-research-3": {
+  "Sensores de fuerza": "franka",
+  "Inteligencia artificial": "franka",
+  "ROS": "franka"
+ },
+ "freedom-auv": {
+  "Cámaras": "freedom",
+  "Sonar o ultrasonido": "freedom"
+ },
+ "furhat-furhat-robot": {
+  "Cámaras": "robot",
+  "IA generativa o VLA": "robot",
+  "Wi-Fi": "robot"
+ },
+ "galbot-g1": {
+  "Cámaras": "g1",
+  "NVIDIA Jetson": "g1",
+  "Wi-Fi": "g1",
+  "Bluetooth": "g1"
+ },
+ "galbot-s1": {
+  "NVIDIA Jetson": "s1",
+  "Wi-Fi": "s1"
+ },
+ "gausium-beetle": {
+  "LiDAR o escáner láser": "beetle",
+  "Visión 3D": "spbeetle",
+  "Cámaras": "spbeetle"
+ },
+ "gausium-omnie": {
+  "LiDAR o escáner láser": "omnie",
+  "Cámaras": "omnie",
+  "SLAM": "omnie",
+  "Inteligencia artificial": "omnie",
+  "Visión 3D": "spomnie"
+ },
+ "gausium-phantas": {
+  "Inteligencia artificial": "phantas",
+  "LiDAR o escáner láser": "spphantas",
+  "Visión 3D": "spphantas",
+  "Cámaras": "spphantas"
+ },
+ "geekplus-rs-hyper": {
+  "Inteligencia artificial": "rshyper"
+ },
+ "genrobotics-bandicoot": {
+  "Cámaras": "bandicoot"
+ },
+ "genrobotics-g-gaiter": {
+  "Inteligencia artificial": "ggaiter"
+ },
+ "genrobotics-wilboar": {
+  "Cámaras": "wilboar"
+ },
+ "goat-a3000-lidar-pro": {
+  "LiDAR o escáner láser": "goat",
+  "Cámaras": "goat",
+  "Inteligencia artificial": "goat",
+  "Wi-Fi": "goat"
+ },
+ "haipick-a42t": {
+  "Wi-Fi": "a42t"
+ },
+ "hercules": {
+  "Visión 3D": "hercules",
+  "Cámaras": "hercules",
+  "Wi-Fi": "hercules"
+ },
+ "honda-avatar-robot": {
+  "Cámaras": "avatar",
+  "Sensores de fuerza": "avatar",
+  "Inteligencia artificial": "avatar"
+ },
+ "honda-awv": {
+  "LiDAR o escáner láser": "awv",
+  "Cámaras": "awv",
+  "GPS o RTK": "awv",
+  "Radar": "awv"
+ },
+ "hugo-ras": {
+  "Inteligencia artificial": "hugo"
+ },
+ "humanoid-hmnd-01-bipedal": {
+  "Visión 3D": "bipedal",
+  "Cámaras": "bipedal",
+  "Inteligencia artificial": "bipedal"
+ },
+ "humanoid-hmnd-01-wheeled": {
+  "Visión 3D": "wheeled",
+  "Cámaras": "wheeled",
+  "Inteligencia artificial": "wheeled"
+ },
+ "husarion-lynx": {
+  "LiDAR o escáner láser": "lynx",
+  "Visión 3D": "lynx",
+  "Cámaras": "lynx",
+  "GPS o RTK": "lynx",
+  "NVIDIA Jetson": "lynx",
+  "ROS": "lynx",
+  "4G o 5G": "lynx",
+  "Wi-Fi": "lynx"
+ },
+ "husarion-panther": {
+  "LiDAR o escáner láser": "panther",
+  "Visión 3D": "panther",
+  "Cámaras": "panther",
+  "GPS o RTK": "panther",
+  "NVIDIA Jetson": "panther",
+  "ROS": "panther",
+  "4G o 5G": "panther",
+  "Wi-Fi": "panther"
+ },
+ "husarion-rosbot-xl": {
+  "SLAM": "rosbotxl",
+  "NVIDIA Jetson": "rosbotxl",
+  "ROS": "rosbotxl",
+  "Wi-Fi": "rosbotxl"
+ },
+ "husqvarna-automower-312v": {
+  "Cámaras": "312v",
+  "GPS o RTK": "312v",
+  "Inteligencia artificial": "312v",
+  "Wi-Fi": "312v",
+  "Bluetooth": "312v",
+  "Control por voz": "312v"
+ },
+ "husqvarna-automower-430v-nera": {
+  "Cámaras": "430v",
+  "GPS o RTK": "430v",
+  "Inteligencia artificial": "430v",
+  "Wi-Fi": "430v",
+  "Bluetooth": "430v",
+  "Control por voz": "430v"
+ },
+ "hyundai-mobed-pro": {
+  "LiDAR o escáner láser": "mobed",
+  "Inteligencia artificial": "mobed"
+ },
+ "icor-caliber-mk4": {
+  "Cámaras": "icor",
+  "Cámara térmica": "icor"
+ },
+ "ideaforge-netra-v4-plus": {
+  "Cámaras": "netra"
+ },
+ "iqua-girona-500": {
+  "Sonar o ultrasonido": "girona",
+  "ROS": "girona",
+  "Wi-Fi": "girona"
+ },
+ "iqua-sparus-ii": {
+  "Cámaras": "sparus",
+  "Sonar o ultrasonido": "sparus",
+  "ROS": "sparus",
+  "Wi-Fi": "sparus"
+ },
+ "kachaka-evo": {
+  "LiDAR o escáner láser": "evo",
+  "Wi-Fi": "evo"
+ },
+ "kachaka-pro": {
+  "LiDAR o escáner láser": "kachaka",
+  "IA generativa o VLA": "kachaka",
+  "Wi-Fi": "kachaka"
+ },
+ "karcher-kira-b-200": {
+  "LiDAR o escáner láser": "b200",
+  "Visión 3D": "b200"
+ },
+ "karcher-kira-b-50": {
+  "LiDAR o escáner láser": "b50",
+  "Visión 3D": "b50"
+ },
+ "karcher-kira-cv-50": {
+  "LiDAR o escáner láser": "cv50",
+  "4G o 5G": "cv50"
+ },
+ "kas": {
+  "LiDAR o escáner láser": "kasds",
+  "Visión 3D": "kasds",
+  "Cámaras": "kasds"
+ },
+ "kawada-nextage-nxa": {
+  "ROS": "en"
+ },
+ "keenon-dinerbot-t10": {
+  "Visión 3D": "keenont10",
+  "Cámaras": "keenont10",
+  "SLAM": "keenont10",
+  "Inteligencia artificial": "keenont10"
+ },
+ "keenon-dinerbot-t11": {
+  "Visión 3D": "keenont11",
+  "SLAM": "keenont11"
+ },
+ "keenon-xman-r1": {
+  "LiDAR o escáner láser": "keenonx",
+  "Visión 3D": "keenonx",
+  "Cámaras": "keenonx",
+  "IA generativa o VLA": "keenonx"
+ },
+ "knightscope-k5": {
+  "Cámaras": "k5",
+  "Cámara térmica": "k5",
+  "Inteligencia artificial": "k5"
+ },
+ "kubota-agri-robo-mr": {
+  "Cámaras": "mr26",
+  "GPS o RTK": "mr26",
+  "Radar": "mr26",
+  "Inteligencia artificial": "mr26"
+ },
+ "kubota-drh1200a": {
+  "Cámaras": "combine",
+  "Radar": "combine",
+  "Sonar o ultrasonido": "combine",
+  "Inteligencia artificial": "combine"
+ },
+ "kuka-kmp-1500p": {
+  "LiDAR o escáner láser": "topload",
+  "Visión 3D": "topload",
+  "Cámaras": "topload",
+  "SLAM": "topload",
+  "Inteligencia artificial": "topload",
+  "4G o 5G": "topload",
+  "Wi-Fi": "topload"
+ },
+ "kuka-kmr-iisy": {
+  "LiDAR o escáner láser": "kmriisy",
+  "Visión 3D": "kmriisy",
+  "Cámaras": "kmriisy",
+  "SLAM": "kmriisy",
+  "Sensores de fuerza": "kmriisy"
+ },
+ "kuka-lbr-iisy": {
+  "LiDAR o escáner láser": "iisy",
+  "Cámaras": "iisy",
+  "Sensores de fuerza": "iisy"
+ },
+ "laserweeder": {
+  "Cámaras": "lw"
+ },
+ "laserweeder-g2": {
+  "Cámaras": "g2",
+  "4G o 5G": "g2"
+ },
+ "lely-astronaut-a5-next": {
+  "Cámaras": "astronaut",
+  "Control por voz": "astronaut"
+ },
+ "lely-exos": {
+  "Cámaras": "exos",
+  "GPS o RTK": "exos"
+ },
+ "lexx500": {
+  "LiDAR o escáner láser": "lexx500",
+  "Cámaras": "lexx500",
+  "Wi-Fi": "lexx500"
+ },
+ "lg-cloi-servebot-ldltr30": {
+  "LiDAR o escáner láser": "ldltr30",
+  "Visión 3D": "ldltr30",
+  "Cámaras": "ldltr30"
+ },
+ "limx-oli": {
+  "LiDAR o escáner láser": "oli",
+  "Visión 3D": "oli",
+  "Cámaras": "oli",
+  "Control por voz": "oli",
+  "NVIDIA Jetson": "olispec",
+  "4G o 5G": "olispec",
+  "Wi-Fi": "olispec",
+  "Bluetooth": "olispec"
+ },
+ "limx-tron2": {
+  "Cámaras": "tron2",
+  "IA generativa o VLA": "tron2",
+  "ROS": "tron2"
+ },
+ "lionsbot-r3-scrub-pro": {
+  "LiDAR o escáner láser": "r3scrub",
+  "Inteligencia artificial": "r3scrub"
+ },
+ "lionsbot-r3-vac": {
+  "LiDAR o escáner láser": "r3vac",
+  "Inteligencia artificial": "r3vac"
+ },
+ "lionsbot-r5": {
+  "LiDAR o escáner láser": "r5",
+  "Visión 3D": "r5",
+  "Cámaras": "r5",
+  "Sonar o ultrasonido": "r5",
+  "Inteligencia artificial": "r5"
+ },
+ "lionsbot-s3": {
+  "LiDAR o escáner láser": "s3",
+  "Visión 3D": "s3",
+  "Cámaras": "s3",
+  "Inteligencia artificial": "s3"
+ },
+ "locus-origin": {
+  "Cámaras": "origin"
+ },
+ "locus-vector": {
+  "Cámaras": "vector"
+ },
+ "lovot-3": {
+  "Visión 3D": "tech3",
+  "Cámaras": "tech3",
+  "Sonar o ultrasonido": "tech3",
+  "Cámara térmica": "tech3",
+  "Inteligencia artificial": "tech3",
+  "NVIDIA Jetson": "tech3",
+  "Bluetooth": "tech3"
+ },
+ "luxai-qtrobot": {
+  "Visión 3D": "qtrobot",
+  "Cámaras": "qtrobot",
+  "IA generativa o VLA": "qtrobot",
+  "NVIDIA Jetson": "qtrobot",
+  "ROS": "qtrobot",
+  "Control por voz": "qtrobot"
+ },
+ "magicbot-gen1": {
+  "LiDAR o escáner láser": "gen1",
+  "Visión 3D": "gen1",
+  "Cámaras": "gen1",
+  "Inteligencia artificial": "gen1",
+  "4G o 5G": "gen1",
+  "Wi-Fi": "gen1",
+  "Bluetooth": "gen1",
+  "Control por voz": "gen1"
+ },
+ "magicbot-z1": {
+  "LiDAR o escáner láser": "z1",
+  "Visión 3D": "z1",
+  "Cámaras": "z1",
+  "Sensores de fuerza": "z1",
+  "IA generativa o VLA": "z1",
+  "Wi-Fi": "z1",
+  "Bluetooth": "z1"
+ },
+ "magicdog-y1": {
+  "LiDAR o escáner láser": "dogy",
+  "Visión 3D": "dogy",
+  "Cámaras": "dogy",
+  "Cámara térmica": "dogy",
+  "4G o 5G": "dogy",
+  "Wi-Fi": "dogy",
+  "Bluetooth": "dogy"
+ },
+ "mako-4": {
+  "Cámaras": "mako"
+ },
+ "matradee-plus": {
+  "LiDAR o escáner láser": "matradee",
+  "Visión 3D": "matradee",
+  "Cámaras": "matradee",
+  "SLAM": "matradee"
+ },
+ "melfa-assista-rv-5as-d": {
+  "Visión 3D": "assistaeu",
+  "Sensores de fuerza": "assistaeu"
+ },
+ "mercury-x1": {
+  "LiDAR o escáner láser": "x1",
+  "Visión 3D": "x1",
+  "SLAM": "x1",
+  "Sonar o ultrasonido": "x1",
+  "IA generativa o VLA": "x1",
+  "NVIDIA Jetson": "x1",
+  "ROS": "x1"
+ },
+ "micropolis-logx-max": {
+  "Cámaras": "logx"
+ },
+ "milvus-seit-f1500s": {
+  "LiDAR o escáner láser": "seitf1500s",
+  "Cámaras": "seitf1500s"
+ },
+ "milvus-seit1500s": {
+  "LiDAR o escáner láser": "seit1500s"
+ },
+ "milvus-seit300s": {
+  "LiDAR o escáner láser": "seit300s"
+ },
+ "mir-250": {
+  "LiDAR o escáner láser": "mir",
+  "Visión 3D": "mir",
+  "Cámaras": "mir",
+  "Wi-Fi": "mir"
+ },
+ "momentum-rov": {
+  "Cámaras": "momentum"
+ },
+ "mp-colossus": {
+  "Cámaras": "mpcolossus"
+ },
+ "mp-kino": {
+  "Cámaras": "mpkino"
+ },
+ "mp-kira": {
+  "Cámaras": "mpkira"
+ },
+ "mrmc-bolt": {
+  "Cámaras": "mrmcbolt"
+ },
+ "mrmc-cinebot-mini": {
+  "Cámaras": "mrmcmini"
+ },
+ "naio-oz": {
+  "GPS o RTK": "naio"
+ },
+ "neo-2w": {
+  "Cámaras": "neo2w",
+  "Inteligencia artificial": "neo2w",
+  "4G o 5G": "neo2w",
+  "Wi-Fi": "neo2w",
+  "LiDAR o escáner láser": "neo2wds"
+ },
+ "neura-robotics-4ne1": {
+  "IA generativa o VLA": "4ne1",
+  "Control por voz": "4ne1"
+ },
+ "neura-robotics-lara-10": {
+  "Sensores de fuerza": "lara"
+ },
+ "neura-robotics-maira": {
+  "Visión 3D": "maira",
+  "Cámaras": "maira",
+  "Sensores de fuerza": "maira",
+  "Inteligencia artificial": "maira",
+  "Control por voz": "maira"
+ },
+ "neura-robotics-mav-1500": {
+  "LiDAR o escáner láser": "mav"
+ },
+ "nuwa-kebbi-3": {
+  "Cámaras": "kebbi3",
+  "IA generativa o VLA": "kebbi3",
+  "Wi-Fi": "kebbi3",
+  "Bluetooth": "kebbi3"
+ },
+ "orionstar-cleanibot-c5": {
+  "4G o 5G": "orion-c5",
+  "Wi-Fi": "orion-c5"
+ },
+ "orionstar-cleanibot-k1": {
+  "4G o 5G": "orion-k1",
+  "Wi-Fi": "orion-k1"
+ },
+ "orionstar-cleanibot-m1": {
+  "4G o 5G": "orion-m1",
+  "Wi-Fi": "orion-m1"
+ },
+ "orionstar-greetingbot-ad": {
+  "LiDAR o escáner láser": "orion-ad",
+  "Inteligencia artificial": "orion-ad",
+  "4G o 5G": "orion-ad",
+  "Wi-Fi": "orion-ad"
+ },
+ "orionstar-greetingbot-mini": {
+  "LiDAR o escáner láser": "orion-mini",
+  "Cámaras": "orion-mini",
+  "Inteligencia artificial": "orion-mini",
+  "Control por voz": "orion-mini"
+ },
+ "orionstar-greetingbot-nova": {
+  "LiDAR o escáner láser": "orion-nova",
+  "Cámaras": "orion-nova",
+  "IA generativa o VLA": "orion-nova",
+  "Control por voz": "orion-nova"
+ },
+ "orionstar-luckibot": {
+  "SLAM": "orion-lucki",
+  "Radar": "orion-lucki",
+  "Inteligencia artificial": "orion-lucki",
+  "Control por voz": "orion-lucki"
+ },
+ "orionstar-luckibot-autodoor": {
+  "LiDAR o escáner láser": "orion-autodoor",
+  "Visión 3D": "orion-autodoor",
+  "Cámaras": "orion-autodoor",
+  "Control por voz": "orion-autodoor"
+ },
+ "orionstar-luckibot-pro": {
+  "Visión 3D": "orion-luckipro",
+  "Cámaras": "orion-luckipro",
+  "Inteligencia artificial": "orion-luckipro",
+  "Control por voz": "orion-luckipro"
+ },
+ "orionstar-s55-pro": {
+  "LiDAR o escáner láser": "orion-cleaning",
+  "Visión 3D": "orion-cleaning",
+  "Cámaras": "orion-cleaning",
+  "Sonar o ultrasonido": "orion-cleaning"
+ },
+ "otsaw-camello-plus": {
+  "LiDAR o escáner láser": "camello"
+ },
+ "otsaw-or3": {
+  "Cámaras": "or3",
+  "SLAM": "or3",
+  "Inteligencia artificial": "or3"
+ },
+ "otto-100": {
+  "LiDAR o escáner láser": "ds100",
+  "Visión 3D": "ds100",
+  "Cámaras": "ds100",
+  "Wi-Fi": "ds100"
+ },
+ "otto-1200": {
+  "LiDAR o escáner láser": "ds1200",
+  "Cámaras": "ds1200",
+  "Wi-Fi": "ds1200",
+  "Visión 3D": "otto1200"
+ },
+ "otto-1500": {
+  "Visión 3D": "ds1500",
+  "Cámaras": "ds1500",
+  "Wi-Fi": "ds1500",
+  "LiDAR o escáner láser": "otto1500"
+ },
+ "otto-600": {
+  "LiDAR o escáner láser": "ds600",
+  "Cámaras": "ds600",
+  "Wi-Fi": "ds600",
+  "Visión 3D": "otto600"
+ },
+ "oversonic-robee-f": {
+  "Cámaras": "robee-f",
+  "Sensores de fuerza": "robee-f"
+ },
+ "oversonic-robee-m": {
+  "4G o 5G": "robee-m",
+  "Wi-Fi": "robee-m",
+  "Control por voz": "robee-m"
+ },
+ "oversonic-robee-r": {
+  "Cámaras": "robee-r",
+  "Cámara térmica": "robee-r",
+  "Sensores de fuerza": "robee-r",
+  "Inteligencia artificial": "robee-r",
+  "Control por voz": "robee-r"
+ },
+ "pal-tiago": {
+  "Cámaras": "paltiago",
+  "Cámara térmica": "paltiago",
+  "Sensores de fuerza": "paltiago",
+  "Inteligencia artificial": "paltiago",
+  "NVIDIA Jetson": "paltiago",
+  "ROS": "paltiago",
+  "Control por voz": "paltiago"
+ },
+ "pal-tiago-pro": {
+  "LiDAR o escáner láser": "paltiagopro",
+  "Visión 3D": "paltiagopro",
+  "Cámaras": "paltiagopro",
+  "Sensores de fuerza": "paltiagopro",
+  "IA generativa o VLA": "paltiagopro",
+  "NVIDIA Jetson": "paltiagopro",
+  "ROS": "paltiagopro",
+  "Wi-Fi": "paltiagopro",
+  "Bluetooth": "paltiagopro"
+ },
+ "panasonic-hospi": {
+  "Cámaras": "hospi",
+  "Inteligencia artificial": "hospi"
+ },
+ "pollen-robotics-microduck": {
+  "LiDAR o escáner láser": "microduck"
+ },
+ "pollen-robotics-reachy-2": {
+  "LiDAR o escáner láser": "reachy2",
+  "Visión 3D": "reachy2",
+  "Cámaras": "reachy2",
+  "Inteligencia artificial": "reachy2",
+  "ROS": "reachy2"
+ },
+ "pollen-robotics-reachy-mini": {
+  "Cámaras": "mini",
+  "Inteligencia artificial": "mini",
+  "Wi-Fi": "mini",
+  "Bluetooth": "mini"
+ },
+ "primech-hytron": {
+  "LiDAR o escáner láser": "spec",
+  "SLAM": "spec",
+  "Sensores de fuerza": "spec",
+  "Inteligencia artificial": "spec",
+  "NVIDIA Jetson": "spec",
+  "4G o 5G": "spec",
+  "Wi-Fi": "spec"
+ },
+ "proteus": {
+  "Inteligencia artificial": "rob"
+ },
+ "pudu-bellabot": {
+  "LiDAR o escáner láser": "pudubella",
+  "Visión 3D": "pudubella",
+  "Cámaras": "pudubella",
+  "SLAM": "pudubella",
+  "4G o 5G": "pudubella"
+ },
+ "pudu-cc1-pro": {
+  "LiDAR o escáner láser": "puducc1c",
+  "Cámaras": "puducc1c",
+  "SLAM": "puducc1c",
+  "Inteligencia artificial": "puducc1c",
+  "4G o 5G": "puducc1c",
+  "Wi-Fi": "puducc1c",
+  "Bluetooth": "puducc1c"
+ },
+ "qinetiq-talon": {
+  "Cámaras": "home"
+ },
+ "quantum-systems-trinity-pro": {
+  "LiDAR o escáner láser": "trinity",
+  "Cámaras": "trinity",
+  "GPS o RTK": "trinity",
+  "Inteligencia artificial": "trinity"
+ },
+ "quantum-systems-vector-ai": {
+  "Cámaras": "vector",
+  "SLAM": "vector",
+  "GPS o RTK": "vector",
+  "Inteligencia artificial": "vector",
+  "NVIDIA Jetson": "vector"
+ },
+ "rainbow-rb-y1": {
+  "Cámaras": "rby1",
+  "Inteligencia artificial": "rby1",
+  "ROS": "rby1"
+ },
+ "rainbow-rb5-850": {
+  "ROS": "rb5"
+ },
+ "rainbow-rbm-d400": {
+  "LiDAR o escáner láser": "rbmd400",
+  "Visión 3D": "rbmd400",
+  "Cámaras": "rbmd400",
+  "SLAM": "rbmd400"
+ },
+ "rainbow-rbq-10": {
+  "LiDAR o escáner láser": "rbq10",
+  "Visión 3D": "rbq10",
+  "Cámaras": "rbq10",
+  "Cámara térmica": "rbq10",
+  "Inteligencia artificial": "rbq10",
+  "ROS": "rbq10",
+  "4G o 5G": "rbq10",
+  "Wi-Fi": "rbq10"
+ },
+ "relay": {
+  "LiDAR o escáner láser": "home",
+  "Cámaras": "home"
+ },
+ "rice-patrol": {
+  "Cámaras": "patrol"
+ },
+ "roborock-saros-z70": {
+  "Cámaras": "specs",
+  "Control por voz": "specs",
+  "Inteligencia artificial": "z70"
+ },
+ "roboteam-rt-20": {
+  "Inteligencia artificial": "roboteam20"
+ },
+ "robotera-l7": {
+  "LiDAR o escáner láser": "sitio",
+  "Cámaras": "sitio",
+  "IA generativa o VLA": "sitio",
+  "NVIDIA Jetson": "sitio"
+ },
+ "robotera-q5": {
+  "IA generativa o VLA": "sitio"
+ },
+ "robotican-rooster": {
+  "Cámaras": "rooster",
+  "GPS o RTK": "rooster",
+  "Cámara térmica": "rooster"
+ },
+ "robotis-ai-sapiens-k0": {
+  "Sensores de fuerza": "sapiens",
+  "Inteligencia artificial": "sapiens",
+  "NVIDIA Jetson": "sapiens",
+  "Wi-Fi": "sapiens",
+  "Bluetooth": "sapiens"
+ },
+ "robotis-ai-worker-sg2": {
+  "LiDAR o escáner láser": "aiwspec",
+  "Visión 3D": "aiwspec",
+  "Cámaras": "aiwspec",
+  "SLAM": "aiwspec",
+  "Sensores de fuerza": "aiwspec",
+  "Inteligencia artificial": "aiwspec",
+  "NVIDIA Jetson": "aiwspec",
+  "ROS": "aiwspec"
+ },
+ "robotis-omy": {
+  "Visión 3D": "omy",
+  "Cámaras": "omy",
+  "Inteligencia artificial": "omy",
+  "ROS": "omy"
+ },
+ "robotnik-rb-robout": {
+  "LiDAR o escáner láser": "rbrobout",
+  "Visión 3D": "rbrobout",
+  "Cámaras": "rbrobout",
+  "SLAM": "rbrobout",
+  "Inteligencia artificial": "rbrobout",
+  "ROS": "rbrobout"
+ },
+ "robotnik-rb-watcher": {
+  "LiDAR o escáner láser": "rbwatcher",
+  "Visión 3D": "rbwatcher",
+  "Cámaras": "rbwatcher",
+  "GPS o RTK": "rbwatcher",
+  "Inteligencia artificial": "rbwatcher"
+ },
+ "roomba-105": {
+  "LiDAR o escáner láser": "105",
+  "Wi-Fi": "105",
+  "Control por voz": "105"
+ },
+ "roomba-max-875": {
+  "LiDAR o escáner láser": "max875",
+  "Sonar o ultrasonido": "max875",
+  "Inteligencia artificial": "max875",
+  "Control por voz": "max875"
+ },
+ "rpd-35": {
+  "Inteligencia artificial": "home",
+  "GPS o RTK": "piling"
+ },
+ "rps-25": {
+  "LiDAR o escáner láser": "piling",
+  "GPS o RTK": "piling"
+ },
+ "saildrone-explorer": {
+  "Cámaras": "explorer"
+ },
+ "saildrone-surveyor": {
+  "Cámaras": "surveyor",
+  "Radar": "surveyor",
+  "Cámara térmica": "surveyor"
+ },
+ "saildrone-voyager": {
+  "Cámaras": "voyager",
+  "Radar": "voyager",
+  "Cámara térmica": "voyager"
+ },
+ "scorpion": {
+  "Control por voz": "scorpion"
+ },
+ "shadow-robot-dex-ee": {
+  "Visión 3D": "dexee",
+  "Cámaras": "dexee",
+  "Sensores de fuerza": "dexee",
+  "Inteligencia artificial": "dexee",
+  "ROS": "dexee"
+ },
+ "shadow-robot-dexterous-hand": {
+  "Sensores de fuerza": "hand",
+  "Inteligencia artificial": "hand",
+  "ROS": "hand"
+ },
+ "shark-colossus": {
+  "Cámaras": "shark",
+  "GPS o RTK": "shark",
+  "Inteligencia artificial": "shark"
+ },
+ "skydio-r10": {
+  "Cámaras": "r10",
+  "4G o 5G": "r10"
+ },
+ "skydio-x10": {
+  "Cámaras": "specs",
+  "GPS o RTK": "specs",
+  "Cámara térmica": "specs",
+  "NVIDIA Jetson": "specs",
+  "4G o 5G": "specs",
+  "Wi-Fi": "specs",
+  "Bluetooth": "specs"
+ },
+ "softbank-pepper": {
+  "Wi-Fi": "spec"
+ },
+ "softbank-whiz-v": {
+  "Visión 3D": "whizv",
+  "Inteligencia artificial": "whizv"
+ },
+ "sony-aibo-ers-1000": {
+  "Inteligencia artificial": "ai",
+  "Wi-Fi": "ai",
+  "Cámaras": "spec",
+  "SLAM": "spec",
+  "4G o 5G": "spec"
+ },
+ "starship-robot": {
+  "Cámaras": "faq",
+  "GPS o RTK": "faq",
+  "Radar": "faq",
+  "Sonar o ultrasonido": "faq",
+  "Inteligencia artificial": "faq"
+ },
+ "stretch-4": {
+  "LiDAR o escáner láser": "ds",
+  "Visión 3D": "ds",
+  "Cámaras": "ds",
+  "NVIDIA Jetson": "ds",
+  "Wi-Fi": "ds",
+  "SLAM": "s4",
+  "IA generativa o VLA": "s4",
+  "ROS": "s4"
+ },
+ "swarmfarm-swarmbot": {
+  "LiDAR o escáner láser": "swarmbot",
+  "GPS o RTK": "swarmbot",
+  "4G o 5G": "swarmbot"
+ },
+ "techman-tm12s": {
+  "Inteligencia artificial": "tm12s"
+ },
+ "techman-tm30s": {
+  "Sensores de fuerza": "tm30s",
+  "Inteligencia artificial": "tm30s"
+ },
+ "techman-tm5s": {
+  "Inteligencia artificial": "tm5s"
+ },
+ "tekever-ar3-evo": {
+  "GPS o RTK": "ar3",
+  "Radar": "ar3",
+  "4G o 5G": "ar3"
+ },
+ "temi-v3": {
+  "LiDAR o escáner láser": "temi",
+  "Visión 3D": "temi",
+  "Cámaras": "temi",
+  "Inteligencia artificial": "temi",
+  "4G o 5G": "temi",
+  "Wi-Fi": "temi",
+  "Bluetooth": "temi",
+  "Control por voz": "temi"
+ },
+ "terra-archer-x": {
+  "Cámara térmica": "archer"
+ },
+ "terra-duma-isr": {
+  "Cámaras": "duma",
+  "Radar": "duma",
+  "Cámara térmica": "duma",
+  "Inteligencia artificial": "duma"
+ },
+ "terra-iroko": {
+  "LiDAR o escáner láser": "iroko",
+  "GPS o RTK": "iroko",
+  "Cámara térmica": "iroko",
+  "4G o 5G": "iroko"
+ },
+ "titan-amazon": {
+  "Cámaras": "rob"
+ },
+ "titan-l1300": {
+  "LiDAR o escáner láser": "titan",
+  "Visión 3D": "titan",
+  "Cámaras": "titan",
+  "4G o 5G": "titan",
+  "Wi-Fi": "titan"
+ },
+ "twinny-nargo100": {
+  "LiDAR o escáner láser": "nargo",
+  "4G o 5G": "nargo",
+  "Wi-Fi": "nargo"
+ },
+ "twinny-nargo500ft": {
+  "LiDAR o escáner láser": "nargo",
+  "4G o 5G": "nargo",
+  "Wi-Fi": "nargo"
+ },
+ "twinny-nargow100": {
+  "LiDAR o escáner láser": "nargow",
+  "4G o 5G": "nargow",
+  "Wi-Fi": "nargow"
+ },
+ "twinny-targo100": {
+  "LiDAR o escáner láser": "targo",
+  "Visión 3D": "targo",
+  "Cámaras": "targo"
+ },
+ "tx-ghost": {
+  "IA generativa o VLA": "n26"
+ },
+ "ubtech-walker-s2": {
+  "Visión 3D": "ubtech",
+  "Cámaras": "ubtech",
+  "Inteligencia artificial": "ubtech"
+ },
+ "unitree-b2": {
+  "LiDAR o escáner láser": "unitreeb2",
+  "Visión 3D": "unitreeb2",
+  "Cámaras": "unitreeb2",
+  "NVIDIA Jetson": "unitreeb2"
+ },
+ "unitree-g1": {
+  "Sensores de fuerza": "unitreeg1",
+  "Inteligencia artificial": "unitreeg1"
+ },
+ "ur20": {
+  "Inteligencia artificial": "ur"
+ },
+ "ur30": {
+  "Inteligencia artificial": "ur"
+ },
+ "vinmotion-motion-2": {
+  "LiDAR o escáner láser": "motion2",
+  "Visión 3D": "motion2",
+  "Cámaras": "motion2",
+  "ROS": "motion2",
+  "4G o 5G": "motion2",
+  "Wi-Fi": "motion2",
+  "Bluetooth": "motion2",
+  "Control por voz": "motion2"
+ },
+ "vision-60": {
+  "LiDAR o escáner láser": "v60",
+  "Visión 3D": "v60",
+  "Cámaras": "v60",
+  "SLAM": "v60",
+  "GPS o RTK": "v60",
+  "Cámara térmica": "v60",
+  "NVIDIA Jetson": "v60",
+  "ROS": "v60",
+  "4G o 5G": "v60",
+  "Wi-Fi": "v60"
+ },
+ "wandercraft-calvin-40": {
+  "Visión 3D": "calvin"
+ },
+ "wingtra-ray": {
+  "LiDAR o escáner láser": "ray",
+  "Cámaras": "ray",
+  "GPS o RTK": "ray",
+  "Radar": "ray"
+ },
+ "x2-rovr-scrub": {
+  "LiDAR o escáner láser": "x2",
+  "Cámaras": "x2",
+  "Inteligencia artificial": "x2"
+ },
+ "xag-p100-pro": {
+  "Cámaras": "xagp100",
+  "GPS o RTK": "xagp100",
+  "Radar": "xagp100",
+  "Wi-Fi": "xagp100"
+ },
+ "xag-p150": {
+  "Cámaras": "xagp150",
+  "GPS o RTK": "xagp150",
+  "Radar": "xagp150",
+  "Wi-Fi": "xagp150",
+  "Bluetooth": "xagp150"
+ },
+ "xag-r200": {
+  "Cámaras": "xagr",
+  "GPS o RTK": "xagr"
+ },
+ "xpeng-iron": {
+  "Sensores de fuerza": "iron",
+  "IA generativa o VLA": "iron",
+  "Visión 3D": "ironprod",
+  "Control por voz": "ironprod"
+ },
+ "yamaha-motor-cobot": {
+  "Sensores de fuerza": "cobot"
+ },
+ "yaskawa-gp25": {
+  "Inteligencia artificial": "gp25"
+ },
+ "yaskawa-hc20dt": {
+  "Sonar o ultrasonido": "hc20",
+  "Sensores de fuerza": "hc20",
+  "ROS": "hc20"
+ },
+ "zenrobotics-fast-picker": {
+  "Inteligencia artificial": "robots"
+ },
+ "zenrobotics-heavy-picker": {
+  "Inteligencia artificial": "robots"
+ }
+}

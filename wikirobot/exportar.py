@@ -24,7 +24,8 @@ def _fuente(f) -> str:
 def ficha_md(b: Biblioteca, robot: str, nivel: int = 1) -> str:
     r, h = b.por_id[robot], "#" * nivel
     l = [f"{h} {r['nombre']} · {r['empresa_nombre']}", "", r["resumen"], "",
-         f"- **Tipo:** {r['tipo']}", f"- **País de la empresa:** {r['pais_nombre']}",
+         f"- **Sector:** {r['sector']}", f"- **¿Se programa?** {r['programable']}. {r['programable_txt']}",
+         f"- **Tecnologías:** {r['tecnologias_txt']}", f"- **Calificación de la empresa en WikiRobot:** {r['estrellas']:g} de 5", f"- **País de la empresa:** {r['pais_nombre']}",
          f"- **Nivel agéntico:** {r['nivel_txt']}. {r['agentico_evidencia']} Fuente: {_fuente(b.fuentes.loc[r['agentico_fuente']])}",
          f"- **Página oficial:** {r['url']}"]
     if r["nota"]:
@@ -95,7 +96,7 @@ def paises_md(b: Biblioteca) -> str:
         l.append("")
     l.append("## Directorio mundial: otras empresas de robots\n")
     for pais, g in b.directorio.groupby("pais_nombre"):
-        l.append(f"**{pais}:** " + "; ".join(f"[{_c(e['nombre'])}]({e['web']}) ({e['categoria'].lower()})" for _, e in g.iterrows()) + "\n")
+        l.append(f"**{pais}:** " + "; ".join(f"[{_c(e['nombre'])}]({e['web']}) ({e['sector'].lower()})" for _, e in g.iterrows()) + "\n")
     l.append("## Proyectos open source con país comprobable\n")
     l += [f"- **{p['pais_nombre']}**: [{p['nombre']}]({p['repo']}). {p['resumen']}"
           for _, p in b.proyectos[b.proyectos["pais"].notna()].sort_values("pais_nombre").iterrows()]

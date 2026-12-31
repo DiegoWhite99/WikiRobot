@@ -78,6 +78,11 @@
           "clave": "sensores",
           "valor": "Cámara biespectral con giro, inclinación y zoom",
           "fuente": "rbwatcher"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "rbwatcher"
         }
       ],
       "videos": [
@@ -153,6 +158,11 @@
           "clave": "locomocion",
           "valor": "Omnidireccional, ruedas Mecanum",
           "fuente": "rbrobout"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "rbrobout"
         }
       ],
       "videos": [
@@ -166,5 +176,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://robotnik.eu/contact/"
 }

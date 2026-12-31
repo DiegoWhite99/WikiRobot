@@ -65,6 +65,12 @@
           "clave": "computo",
           "valor": "Dos placas Jetson Orin",
           "fuente": "vector"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "vector",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [
@@ -118,5 +124,6 @@
       "imagen": "https://quantum-systems.com/wp-content/uploads/2025/07/DSC09022_small-size-1.jpg",
       "url": "https://quantum-systems.com/trinity-pro/"
     }
-  ]
+  ],
+  "contacto_url": "https://quantum-systems.com/contact-us/"
 }

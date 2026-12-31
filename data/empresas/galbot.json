@@ -1,255 +1,256 @@
 {
- "id": "galbot",
- "nombre": "Galbot",
- "pais": "CN",
- "pais_fuente": "privacidad",
- "web": "https://www.galbot.com",
- "resumen": "Empresa de Pekín que hace robots con ruedas y dos brazos para tiendas, farmacias y almacenes.",
- "fuentes": {
-  "g1": {
-   "titulo": "Galbot G1 (ficha oficial)",
-   "url": "https://www.galbot.com/g1",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "galbot",
+  "nombre": "Galbot",
+  "pais": "CN",
+  "pais_fuente": "privacidad",
+  "web": "https://www.galbot.com",
+  "resumen": "Empresa de Pekín que hace robots con ruedas y dos brazos para tiendas, farmacias y almacenes.",
+  "fuentes": {
+    "g1": {
+      "titulo": "Galbot G1 (ficha oficial)",
+      "url": "https://www.galbot.com/g1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "s1": {
+      "titulo": "Galbot S1 (ficha oficial)",
+      "url": "https://www.galbot.com/s1",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "privacidad": {
+      "titulo": "Política de privacidad de Galbot",
+      "url": "https://www.galbot.com/privacy",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "北京银河通用机器人股份有限公司（北京市海淀区海淀大街3号1幢14层1401）"
+    }
   },
-  "s1": {
-   "titulo": "Galbot S1 (ficha oficial)",
-   "url": "https://www.galbot.com/s1",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "privacidad": {
-   "titulo": "Política de privacidad de Galbot",
-   "url": "https://www.galbot.com/privacy",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "北京银河通用机器人股份有限公司（北京市海淀区海淀大街3号1幢14层1401）"
-  }
- },
- "robots": [
-  {
-   "id": "galbot-g1",
-   "nombre": "Galbot G1",
-   "tipo": "Humanoide",
-   "resumen": "Robot de dos brazos sobre base con ruedas. Prepara y entrega pedidos en tiendas.",
-   "url": "https://www.galbot.com/g1",
-   "agentico": {
-    "nivel": 3,
-    "evidencia": "Percibe, entiende, decide y ejecuta a la vez, según el fabricante.",
-    "fuente": "g1"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Coge y entrega productos, cuenta existencias y repone en tiendas.",
-     "fuente": "g1"
+      "id": "galbot-g1",
+      "nombre": "Galbot G1",
+      "tipo": "Humanoide",
+      "resumen": "Robot de dos brazos sobre base con ruedas. Prepara y entrega pedidos en tiendas.",
+      "url": "https://www.galbot.com/g1",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Percibe, entiende, decide y ejecuta a la vez, según el fabricante.",
+        "fuente": "g1"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Coge y entrega productos, cuenta existencias y repone en tiendas.",
+          "fuente": "g1"
+        },
+        {
+          "id": "educacion",
+          "uso": "El fabricante cita la educación entre sus sectores.",
+          "fuente": "g1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1730 mm",
+          "condicion": "Altura máxima",
+          "fuente": "g1"
+        },
+        {
+          "clave": "peso",
+          "valor": "92.5 kg",
+          "fuente": "g1"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54",
+          "fuente": "g1"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0–40 ℃",
+          "fuente": "g1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máxima",
+          "fuente": "g1"
+        },
+        {
+          "clave": "gdl",
+          "valor": "21",
+          "condicion": "Sin contar la base ni las manos",
+          "fuente": "g1"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "5 kg",
+          "condicion": "Por brazo, medido en la muñeca; 10 kg entre los dos",
+          "fuente": "g1"
+        },
+        {
+          "clave": "alcance",
+          "valor": "710 mm",
+          "condicion": "Largo del brazo, de hombro a muñeca",
+          "fuente": "g1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "De trabajo",
+          "fuente": "g1"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3.5 h",
+          "condicion": "Con adaptador",
+          "fuente": "g1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48 V 30 Ah",
+          "fuente": "g1"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA AGX Orin 64GB",
+          "fuente": "g1"
+        },
+        {
+          "clave": "tops",
+          "valor": "275 TOPS",
+          "fuente": "g1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 2.4/5GHz, Bluetooth 5.2",
+          "fuente": "g1"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "5.5 寸",
+          "condicion": "5,5 pulgadas, táctil, 1920 × 1080",
+          "fuente": "g1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "The World’s First 100% Autonomous Humanoid Robot-Operated Store is Here",
+          "url": "https://www.youtube.com/watch?v=QrqvDQoMnFo",
+          "tipo": "demostracion",
+          "autor": "Galbot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.galbot.com/_nuxt/g1-670w.BYUAn6RQ.jpg"
     },
     {
-     "id": "educacion",
-     "uso": "El fabricante cita la educación entre sus sectores.",
-     "fuente": "g1"
+      "id": "galbot-s1",
+      "nombre": "Galbot S1",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot de dos brazos para mover cargas pesadas en fábricas y almacenes.",
+      "url": "https://www.galbot.com/s1",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Entiende el entorno y los cambios de la tarea, y replanifica solo, según el fabricante.",
+        "fuente": "s1"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Levanta y traslada cargas pesadas y llega a estantes altos.",
+          "fuente": "s1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "1793 mm",
+          "condicion": "Altura máxima",
+          "fuente": "s1"
+        },
+        {
+          "clave": "peso",
+          "valor": "320 kg",
+          "fuente": "s1"
+        },
+        {
+          "clave": "carga",
+          "valor": "50 kg",
+          "condicion": "Entre los dos brazos, máximo",
+          "fuente": "s1"
+        },
+        {
+          "clave": "alcance",
+          "valor": "920 mm",
+          "condicion": "Largo del brazo, de hombro a muñeca",
+          "fuente": "s1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máxima",
+          "fuente": "s1"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "0–40 °C",
+          "fuente": "s1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Con la batería llena",
+          "fuente": "s1"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2.0 h",
+          "condicion": "Con adaptador de una batería",
+          "fuente": "s1"
+        },
+        {
+          "clave": "bateria",
+          "valor": "48 V 30 Ah × 2",
+          "condicion": "Se cambian sin apagar el robot",
+          "fuente": "s1"
+        },
+        {
+          "clave": "computo",
+          "valor": "NVIDIA AGX Orin 64GB",
+          "fuente": "s1"
+        },
+        {
+          "clave": "tops",
+          "valor": "275 TOPS",
+          "fuente": "s1"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 2.4/5 GHz, 蓝牙 5.2",
+          "condicion": "WiFi y Bluetooth",
+          "fuente": "s1"
+        },
+        {
+          "clave": "pantalla",
+          "valor": "7 英寸",
+          "condicion": "7 pulgadas, táctil",
+          "fuente": "s1"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Galbot S1: Heavy-Duty Robot",
+          "url": "https://www.youtube.com/watch?v=3ezq-WJbPJw",
+          "tipo": "demostracion",
+          "autor": "Galbot",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.galbot.com/_nuxt/s1-900w.BSvgtlns.webp"
     }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "1730 mm",
-     "condicion": "Altura máxima",
-     "fuente": "g1"
-    },
-    {
-     "clave": "peso",
-     "valor": "92.5 kg",
-     "fuente": "g1"
-    },
-    {
-     "clave": "proteccion",
-     "valor": "IP54",
-     "fuente": "g1"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "0–40 ℃",
-     "fuente": "g1"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.5 m/s",
-     "condicion": "Máxima",
-     "fuente": "g1"
-    },
-    {
-     "clave": "gdl",
-     "valor": "21",
-     "condicion": "Sin contar la base ni las manos",
-     "fuente": "g1"
-    },
-    {
-     "clave": "carga_brazo",
-     "valor": "5 kg",
-     "condicion": "Por brazo, medido en la muñeca; 10 kg entre los dos",
-     "fuente": "g1"
-    },
-    {
-     "clave": "alcance",
-     "valor": "710 mm",
-     "condicion": "Largo del brazo, de hombro a muñeca",
-     "fuente": "g1"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 h",
-     "condicion": "De trabajo",
-     "fuente": "g1"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "3.5 h",
-     "condicion": "Con adaptador",
-     "fuente": "g1"
-    },
-    {
-     "clave": "bateria",
-     "valor": "48 V 30 Ah",
-     "fuente": "g1"
-    },
-    {
-     "clave": "computo",
-     "valor": "NVIDIA AGX Orin 64GB",
-     "fuente": "g1"
-    },
-    {
-     "clave": "tops",
-     "valor": "275 TOPS",
-     "fuente": "g1"
-    },
-    {
-     "clave": "conectividad",
-     "valor": "WiFi 2.4/5GHz, Bluetooth 5.2",
-     "fuente": "g1"
-    },
-    {
-     "clave": "pantalla",
-     "valor": "5.5 寸",
-     "condicion": "5,5 pulgadas, táctil, 1920 × 1080",
-     "fuente": "g1"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "The World’s First 100% Autonomous Humanoid Robot-Operated Store is Here",
-     "url": "https://www.youtube.com/watch?v=QrqvDQoMnFo",
-     "tipo": "demostracion",
-     "autor": "Galbot",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://www.galbot.com/_nuxt/g1-670w.BYUAn6RQ.jpg"
-  },
-  {
-   "id": "galbot-s1",
-   "nombre": "Galbot S1",
-   "tipo": "Manipulador móvil",
-   "resumen": "Robot de dos brazos para mover cargas pesadas en fábricas y almacenes.",
-   "url": "https://www.galbot.com/s1",
-   "agentico": {
-    "nivel": 3,
-    "evidencia": "Entiende el entorno y los cambios de la tarea, y replanifica solo, según el fabricante.",
-    "fuente": "s1"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Levanta y traslada cargas pesadas y llega a estantes altos.",
-     "fuente": "s1"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "1793 mm",
-     "condicion": "Altura máxima",
-     "fuente": "s1"
-    },
-    {
-     "clave": "peso",
-     "valor": "320 kg",
-     "fuente": "s1"
-    },
-    {
-     "clave": "carga",
-     "valor": "50 kg",
-     "condicion": "Entre los dos brazos, máximo",
-     "fuente": "s1"
-    },
-    {
-     "clave": "alcance",
-     "valor": "920 mm",
-     "condicion": "Largo del brazo, de hombro a muñeca",
-     "fuente": "s1"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.5 m/s",
-     "condicion": "Máxima",
-     "fuente": "s1"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "0–40 °C",
-     "fuente": "s1"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 h",
-     "condicion": "Con la batería llena",
-     "fuente": "s1"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "2.0 h",
-     "condicion": "Con adaptador de una batería",
-     "fuente": "s1"
-    },
-    {
-     "clave": "bateria",
-     "valor": "48 V 30 Ah × 2",
-     "condicion": "Se cambian sin apagar el robot",
-     "fuente": "s1"
-    },
-    {
-     "clave": "computo",
-     "valor": "NVIDIA AGX Orin 64GB",
-     "fuente": "s1"
-    },
-    {
-     "clave": "tops",
-     "valor": "275 TOPS",
-     "fuente": "s1"
-    },
-    {
-     "clave": "conectividad",
-     "valor": "WiFi 2.4/5 GHz, 蓝牙 5.2",
-     "condicion": "WiFi y Bluetooth",
-     "fuente": "s1"
-    },
-    {
-     "clave": "pantalla",
-     "valor": "7 英寸",
-     "condicion": "7 pulgadas, táctil",
-     "fuente": "s1"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "Galbot S1: Heavy-Duty Robot",
-     "url": "https://www.youtube.com/watch?v=3ezq-WJbPJw",
-     "tipo": "demostracion",
-     "autor": "Galbot",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://www.galbot.com/_nuxt/s1-900w.BSvgtlns.webp"
-  }
- ]
+  ],
+  "contacto_url": "https://www.galbot.com/contact"
 }

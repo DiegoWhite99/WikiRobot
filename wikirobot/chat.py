@@ -50,7 +50,7 @@ def herramientas(b: Biblioteca) -> list[dict]:
         f("buscar_robots", "Busca robots comerciales en la biblioteca. Úsala para cualquier dato sobre robots.", {
             "texto": {"type": "string", "description": "Palabras del nombre, la empresa o el uso."},
             "entorno": {"type": "string", "enum": list(b.entornos["id"])},
-            "tipo": {"type": "string", "enum": sorted(b.robots["tipo"].unique())},
+            "sector": {"type": "string", "enum": sorted(b.robots["sector"].unique())},
             "pais": {"type": "string", "description": "País en español."},
             "nivel_min": nivel,
             "carga_min_kg": {"type": "number"}, "autonomia_min_h": {"type": "number"},
@@ -126,7 +126,8 @@ class _MuyLargo(Exception):
 
 
 def _robot(f, b: Biblioteca) -> dict:
-    d = {"id": f["id"], "nombre": f["nombre"], "empresa": f["empresa_nombre"], "pais": f["pais_nombre"], "tipo": f["tipo"],
+    d = {"id": f["id"], "nombre": f["nombre"], "empresa": f["empresa_nombre"], "pais": f["pais_nombre"], "sector": f["sector"],
+         "estrellas_empresa": f["estrellas"], "se_programa": f["programable"], "tecnologias": f["tecnologias_txt"],
          "agentico": f["nivel_txt"], "resumen": f["resumen"], "entornos": f["entornos_txt"], "enlace": f["url"],
          **{k: b.valor(f["id"], k) for k in ("altura", "peso", "velocidad", "carga", "carga_brazo", "autonomia", "paso_minimo")}}
     return {k: v for k, v in d.items() if v}
@@ -138,7 +139,7 @@ def ejecutar(b: Biblioteca, nombre: str, args: dict) -> dict:
         limite = max(1, min(8, int(args.get("limite") or 5)))
         if nombre == "buscar_robots":
             r = b.filtrar(texto=args.get("texto") or "", entornos=[args["entorno"]] if args.get("entorno") else None,
-                          tipos=[args["tipo"]] if args.get("tipo") else None,
+                          sectores=[args["sector"]] if args.get("sector") else None,
                           nivel_min=int(args.get("nivel_min") or 0),
                           carga_min=float(args.get("carga_min_kg") or 0), autonomia_min=float(args.get("autonomia_min_h") or 0))
             d = r.robots

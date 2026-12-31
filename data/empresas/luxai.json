@@ -59,6 +59,11 @@
           "valor": "30",
           "condicion": "Más de 30 en la síntesis de voz",
           "fuente": "qtrobot"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, ROS, SDK, Python, C++, programación por bloques",
+          "fuente": "qtrobot"
         }
       ],
       "videos": [
@@ -74,5 +79,6 @@
       "imagen": "https://luxai.com/wp-content/uploads/website-refactor/qt-robots/Qtrobot-arm-up-happy.png",
       "url": "https://luxai.com/humanoid-social-robot-for-research-and-teaching/"
     }
-  ]
+  ],
+  "contacto_url": "https://luxai.com/contact/"
 }

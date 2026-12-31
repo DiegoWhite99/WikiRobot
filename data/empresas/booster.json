@@ -185,6 +185,11 @@
           "valor": "3 months",
           "condicion": "Edición Geek; 1 año en Education",
           "fuente": "k1"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, Python, C++",
+          "fuente": "k1"
         }
       ],
       "videos": [

@@ -1,93 +1,94 @@
 {
- "id": "enova",
- "nombre": "Enova Robotics",
- "pais": "TN",
- "ciudad": "Susa",
- "pais_fuente": "contact",
- "web": "https://www.enovarobotics.eu",
- "resumen": "Empresa de Túnez que fabrica robots de vigilancia, telepresencia y enseñanza. También tiene oficina en Francia.",
- "fuentes": {
-  "contact": {
-   "titulo": "Enova Robotics · página oficial",
-   "url": "https://www.enovarobotics.eu/contact/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "enova",
+  "nombre": "Enova Robotics",
+  "pais": "TN",
+  "ciudad": "Susa",
+  "pais_fuente": "contact",
+  "web": "https://www.enovarobotics.eu",
+  "resumen": "Empresa de Túnez que fabrica robots de vigilancia, telepresencia y enseñanza. También tiene oficina en Francia.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Enova Robotics · página oficial",
+      "url": "https://www.enovarobotics.eu/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "pguard": {
+      "titulo": "Enova Robotics · página oficial",
+      "url": "https://www.enovarobotics.eu/en-pguard/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "pguard": {
-   "titulo": "Enova Robotics · página oficial",
-   "url": "https://www.enovarobotics.eu/en-pguard/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "enova-pguard",
-   "nombre": "P-Guard",
-   "tipo": "Vigilancia",
-   "resumen": "Vehículo robótico que patrulla recintos exteriores de día y de noche y vuelve solo a cargarse.",
-   "url": "https://www.enovarobotics.eu/en-pguard/",
-   "imagen": "https://www.enovarobotics.eu/wp-content/uploads/2021/05/PGuard-site-pétrolier-1024x768.jpg",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Patrulla de forma continua, evita obstáculos y regresa solo a su estación de carga.",
-    "fuente": "pguard"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "seguridad",
-     "uso": "Patrulla de recintos industriales.",
-     "fuente": "pguard"
+      "id": "enova-pguard",
+      "nombre": "P-Guard",
+      "tipo": "Vigilancia",
+      "resumen": "Vehículo robótico que patrulla recintos exteriores de día y de noche y vuelve solo a cargarse.",
+      "url": "https://www.enovarobotics.eu/en-pguard/",
+      "imagen": "https://www.enovarobotics.eu/wp-content/uploads/2021/05/PGuard-site-pétrolier-1024x768.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Patrulla de forma continua, evita obstáculos y regresa solo a su estación de carga.",
+        "fuente": "pguard"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Patrulla de recintos industriales.",
+          "fuente": "pguard"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "12 km/h",
+          "condicion": "Máxima",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to +50°C",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "En patrulla continua",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "2 hours",
+          "condicion": "Carga completa",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "peso",
+          "valor": "250 kg",
+          "condicion": "Total, con carga útil",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "length 150 cm x width 110 cm x height 160 cm",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "sensores",
+          "valor": "four HD color cameras",
+          "condicion": "Más torreta con cámara térmica y cámara día/noche",
+          "fuente": "pguard"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "Wi-Fi, 4G",
+          "fuente": "pguard"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "velocidad",
-     "valor": "12 km/h",
-     "condicion": "Máxima",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20°C to +50°C",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 hours",
-     "condicion": "En patrulla continua",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "2 hours",
-     "condicion": "Carga completa",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "peso",
-     "valor": "250 kg",
-     "condicion": "Total, con carga útil",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "length 150 cm x width 110 cm x height 160 cm",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "sensores",
-     "valor": "four HD color cameras",
-     "condicion": "Más torreta con cámara térmica y cámara día/noche",
-     "fuente": "pguard"
-    },
-    {
-     "clave": "conectividad",
-     "valor": "Wi-Fi, 4G",
-     "fuente": "pguard"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://www.enovarobotics.eu/contact/"
 }

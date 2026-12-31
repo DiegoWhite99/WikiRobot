@@ -1,91 +1,92 @@
 {
- "id": "xpeng",
- "nombre": "XPENG Robotics",
- "pais": "CN",
- "pais_fuente": "ironprod",
- "web": "https://www.xpeng.com",
- "resumen": "Fabricante de coches eléctricos de Guangzhou que desarrolla el humanoide IRON.",
- "fuentes": {
-  "iron": {
-   "titulo": "XPENG IRON (página oficial)",
-   "url": "https://www.xpeng.com/technology/ai_robot_iron",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "xpeng",
+  "nombre": "XPENG Robotics",
+  "pais": "CN",
+  "pais_fuente": "ironprod",
+  "web": "https://www.xpeng.com",
+  "resumen": "Fabricante de coches eléctricos de Guangzhou que desarrolla el humanoide IRON.",
+  "fuentes": {
+    "iron": {
+      "titulo": "XPENG IRON (página oficial)",
+      "url": "https://www.xpeng.com/technology/ai_robot_iron",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ironprod": {
+      "titulo": "Nota oficial sobre la producción de IRON",
+      "url": "https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Headquartered in Guangzhou, China"
+    }
   },
-  "ironprod": {
-   "titulo": "Nota oficial sobre la producción de IRON",
-   "url": "https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Headquartered in Guangzhou, China"
-  }
- },
- "robots": [
-  {
-   "id": "xpeng-iron",
-   "nombre": "XPENG IRON",
-   "tipo": "Humanoide",
-   "resumen": "Humanoide para atender visitas y guiar compras. La producción en serie está prevista para enero de 2027.",
-   "url": "https://www.xpeng.com/technology/ai_robot_iron",
-   "agentico": {
-    "nivel": 3,
-    "evidencia": "Usa modelos propios para percibir, decidir por sí solo y mover todo el cuerpo.",
-    "fuente": "iron"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "marketing",
-     "uso": "Guía de visitas y de compras.",
-     "fuente": "iron"
-    },
-    {
-     "id": "seguridad",
-     "uso": "Rondas de vigilancia.",
-     "fuente": "iron"
+      "id": "xpeng-iron",
+      "nombre": "XPENG IRON",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para atender visitas y guiar compras. La producción en serie está prevista para enero de 2027.",
+      "url": "https://www.xpeng.com/technology/ai_robot_iron",
+      "agentico": {
+        "nivel": 3,
+        "evidencia": "Usa modelos propios para percibir, decidir por sí solo y mover todo el cuerpo.",
+        "fuente": "iron"
+      },
+      "entornos": [
+        {
+          "id": "marketing",
+          "uso": "Guía de visitas y de compras.",
+          "fuente": "iron"
+        },
+        {
+          "id": "seguridad",
+          "uso": "Rondas de vigilancia.",
+          "fuente": "iron"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "76",
+          "condicion": "Última generación",
+          "fuente": "ironprod"
+        },
+        {
+          "clave": "manos",
+          "valor": "21-degree-of-freedom",
+          "condicion": "Grados de libertad de la mano",
+          "fuente": "ironprod"
+        },
+        {
+          "clave": "tops",
+          "valor": "2,250 TOPS",
+          "condicion": "Potencia efectiva, con tres chips Turing",
+          "fuente": "ironprod"
+        },
+        {
+          "clave": "sensores",
+          "valor": "more than 1,500 tactile sensing points, 3D vision",
+          "condicion": "Tacto, visión 3D y percepción de 360 grados",
+          "fuente": "ironprod"
+        },
+        {
+          "clave": "bateria",
+          "valor": "All-Solid-State Battery",
+          "condicion": "Estado sólido, sin capacidad publicada",
+          "fuente": "iron"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "IRON’s First Day on the Job: AUTO GUANGZHOU 2026 with He Xiaopeng",
+          "url": "https://www.youtube.com/watch?v=fjjI9lYj26Q",
+          "tipo": "demostracion",
+          "autor": "XPENG",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://s-cdn.xpeng.com/commoncms/prod/2026-08-03/0bf1861efbe84acc91e040f42835dfb5.jpg?name=XPENG+IRON+humanoid+robots+walking&x-oss-process=image%2Fresize%2Cw_1920%2Fformat%2Cwebp%2Fquality%2CQ_80"
     }
-   ],
-   "specs": [
-    {
-     "clave": "gdl",
-     "valor": "76",
-     "condicion": "Última generación",
-     "fuente": "ironprod"
-    },
-    {
-     "clave": "manos",
-     "valor": "21-degree-of-freedom",
-     "condicion": "Grados de libertad de la mano",
-     "fuente": "ironprod"
-    },
-    {
-     "clave": "tops",
-     "valor": "2,250 TOPS",
-     "condicion": "Potencia efectiva, con tres chips Turing",
-     "fuente": "ironprod"
-    },
-    {
-     "clave": "sensores",
-     "valor": "more than 1,500 tactile sensing points, 3D vision",
-     "condicion": "Tacto, visión 3D y percepción de 360 grados",
-     "fuente": "ironprod"
-    },
-    {
-     "clave": "bateria",
-     "valor": "All-Solid-State Battery",
-     "condicion": "Estado sólido, sin capacidad publicada",
-     "fuente": "iron"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "IRON’s First Day on the Job: AUTO GUANGZHOU 2026 with He Xiaopeng",
-     "url": "https://www.youtube.com/watch?v=fjjI9lYj26Q",
-     "tipo": "demostracion",
-     "autor": "XPENG",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://s-cdn.xpeng.com/commoncms/prod/2026-08-03/0bf1861efbe84acc91e040f42835dfb5.jpg?name=XPENG+IRON+humanoid+robots+walking&x-oss-process=image%2Fresize%2Cw_1920%2Fformat%2Cwebp%2Fquality%2CQ_80"
-  }
- ]
+  ],
+  "contacto_url": "https://www.xpeng.com/contact-us"
 }

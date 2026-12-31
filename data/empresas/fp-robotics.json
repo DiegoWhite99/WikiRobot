@@ -114,11 +114,17 @@
           "clave": "repetibilidad",
           "valor": "±0.03 mm",
           "fuente": "cobots"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Python",
+          "fuente": "cobots"
         }
       ],
       "videos": [],
       "imagen": "https://www.fp-robotics.com/wp-content/uploads/2026/07/Frame-212.png",
       "url": "https://www.fp-robotics.com/solutions/cobots/"
     }
-  ]
+  ],
+  "contacto_url": "https://www.fp-robotics.com/company/contact/"
 }

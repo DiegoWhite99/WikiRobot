@@ -19,13 +19,20 @@ from wikirobot.construir import DatosInvalidos, asegurar
 from wikirobot.consultas import NO_PUBLICADO, SIN_PAIS, Biblioteca, abrir
 from wikirobot.db import NIVELES, TIPOS_VIDEO
 from wikirobot.excel import MIME as EXCEL, directorio_excel, libro_excel
+from wikirobot.informe import MIME as WORD, informe_docx, informe_md
+from wikirobot.perfil import CRITERIOS, DESTACADA, SECTORES, dibujar
 from wikirobot.exportar import MAX_FUENTES, empresa_md, ficha_md, paquete, paquete_zip, robots_md
 from wikirobot.unidades import GRUPOS
 
 st.set_page_config(page_title="WikiRobot · Biblioteca de robots", page_icon="🤖", layout="wide")
 st.html(
     """<script>(function(){var d=document;try{if(window.parent&&window.parent.document)d=window.parent.document}catch(e){}
-    d.documentElement.setAttribute("lang","es");d.documentElement.setAttribute("translate","no")})();</script>""",
+    d.documentElement.setAttribute("lang","es");d.documentElement.setAttribute("translate","no");
+    // Si el servidor se reinicia, las descargas de una pestaña ya abierta caducan: al reconectar se refresca con «r», el atajo de Streamlit.
+    if(d.wrReconexion)return;d.wrReconexion=true;var caida=false;setInterval(function(){
+      var a=d.querySelector('[data-testid="stApp"]');if(!a)return;var ok=a.getAttribute("data-test-connection-state")==="CONNECTED";
+      if(ok&&caida){["keydown","keyup"].forEach(function(t){d.dispatchEvent(new KeyboardEvent(t,{key:"r",code:"KeyR",keyCode:82,which:82,bubbles:true}))})}
+      caida=!ok},500)})();</script>""",
     unsafe_allow_javascript=True,
 )
 
@@ -33,11 +40,6 @@ AZUL = "#3300ff"
 POR_PAGINA = 12
 VISTAS = {"explorar": "Explorar", "entornos": "Por entorno", "comparar": "Comparar", "paises": "Países",
           "empresas": "Empresas", "lab": "Open source", "datos": "Estadísticas", "notebook": "NotebookLM"}
-ICONO_TIPO = {"Humanoide": "🧍", "Cuadrúpedo": "🐕", "Servicio y recepción": "🙋", "Reparto": "🍽️", "Limpieza": "🧹",
-              "Vigilancia": "👁️", "Desinfección": "🧴", "Móvil autónomo (AMR)": "📦", "Brazo": "🦾", "Manipulador móvil": "🤲",
-              "Terrestre táctico": "🚜", "Cámara robótica": "🎥", "Tractor o vehículo agrícola": "🌱", "Dron": "🚁",
-              "Médico o quirúrgico": "🩺", "Exoesqueleto": "🦿", "Submarino o acuático": "🌊", "Compañía y hogar": "🏠",
-              "Construcción": "🏗️", "Reparto exterior": "🛵", "Almacén automatizado": "🏬"}
 CSS = """<style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 @font-face { font-family: "Banderas"; src: url("app/static/TwemojiCountryFlags.woff2") format("woff2"); unicode-range: U+1F1E6-1F1FF; }
@@ -55,11 +57,14 @@ CSS = """<style>
 .wr-sub { font-size: .84rem; color: color-mix(in srgb, currentColor 74%, transparent); margin-top: 2px; }
 [data-testid="stButtonGroup"] img { width: 19px !important; height: 14px !important; max-width: none !important; object-fit: cover; border-radius: 2px; }
 .wr-ban { height: 1em; width: 1.333em; object-fit: cover; vertical-align: -.13em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(120,120,150,.35); }
+.wr-est { position: relative; display: inline-block; white-space: nowrap; color: #c3c3d2; letter-spacing: 1px; line-height: 1; }
+.wr-est i { position: absolute; left: 0; top: 0; overflow: hidden; font-style: normal; color: #d98a00; }
 .wr-res { font-size: .88rem; line-height: 1.45; margin-top: 8px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 3.85rem; }
 .wr-datos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 10px; font-size: .8rem; }
 .wr-datos div { min-width: 0; } .wr-datos small { display: block; opacity: .65; font-size: .72rem; }
 .wr-datos b { font-weight: 600; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wr-datos b.no { font-weight: 400; opacity: .6; }
+.wr-rk { display: flex; gap: 14px; align-items: center; } .wr-rk > b { font-size: 1.5rem; font-weight: 800; min-width: 2.1rem; color: #3300ff; }
 .wr-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .wr-chips span { font-size: .77rem; font-weight: 500; padding: 3px 9px; border-radius: 6px; background: rgba(51,0,255,.07); }
 .wr-chips span.ok { background: #0b7a4b; color: #fff; } .wr-chips span.ojo { background: #ffe9c7; color: #5c3a00; }
@@ -93,6 +98,21 @@ def _biblioteca(huella: str) -> Biblioteca:  # la huella cambia cuando cambian l
 def _paquete(huella: str) -> tuple[bytes, dict[str, int]]:
     b = _biblioteca(huella)
     return paquete_zip(b), {n: len(t.encode()) for n, t in paquete(b).items()}
+
+
+@st.cache_data(show_spinner=False, max_entries=60)
+def _excel(huella: str, ids: tuple[str, ...]) -> bytes:
+    return libro_excel(_biblioteca(huella), list(ids))
+
+
+@st.cache_data(show_spinner=False, max_entries=20)
+def _excel_directorio(huella: str, texto: str, paises: tuple[str, ...], sectores: tuple[str, ...]) -> bytes:
+    return directorio_excel(_biblioteca(huella).filtrar_directorio(texto, list(paises), list(sectores)))
+
+
+@st.cache_data(show_spinner=False, max_entries=60)
+def _informe(huella: str, ids: tuple[str, ...], titulo: str, entorno: str | None) -> bytes:
+    return informe_docx(_biblioteca(huella), list(ids), titulo, entorno)
 
 
 @st.cache_data(ttl=600, show_spinner=False)
@@ -138,7 +158,7 @@ def cambiar_vista() -> None:
 
 
 def limpiar_filtros() -> None:
-    for k in ("f_texto", "f_entorno", "f_nivel", "f_tipo", "f_empresa", "f_pais", "f_carga", "f_autonomia", "f_terreno"):
+    for k in ("f_texto", "f_entorno", "f_nivel", "f_sector", "f_empresa", "f_pais", "f_carga", "f_autonomia", "f_terreno", "f_programa"):
         st.session_state.pop(k, None)
 
 
@@ -160,12 +180,34 @@ def bandera(codigo) -> str:
     return f'<img class="wr-ban" src="{url_bandera(codigo)}" alt="">' if codigo else "🏳️"
 
 
+def coma(n: float) -> str:
+    return f"{n:g}".replace(".", ",")
+
+
+def estrellas_html(n: float) -> str:
+    """Cinco estrellas grises con la parte ganada encima; el número va en el texto alternativo."""
+    return (f'<span class="wr-est" role="img" aria-label="{coma(n)} de 5 estrellas" title="{coma(n)} de 5 estrellas">★★★★★'
+            f'<i style="width:{n * 20:g}%">★★★★★</i></span>')
+
+
+def boton_contacto(donde, e, clave: str, tipo: str = "secondary") -> None:
+    """La página de contacto del fabricante; si no la encontramos, su sitio oficial."""
+    donde.link_button("Contactar" if e["contacto_url"] else "Sitio web", e["contacto_url"] or e["web"], icon=":material/mail:", type=tipo, key=clave,
+                      width="stretch", help=None if e["contacto_url"] else "No encontramos una página de contacto: se abre su sitio oficial.")
+
+
+def ver_empresa(empresa: str) -> None:
+    cerrar_robot()
+    st.session_state.update(vista="empresas", modo_empresas="ficha", empresa_elegida=empresa)
+    st.query_params["vista"] = "empresas"
+
+
 def foto(r, alto: int) -> str:
     """El icono queda detrás: si el sitio del fabricante no entrega la imagen, se ve el icono."""
     capa = ""
     if r["imagen"] and r["imagen"] not in ROTOS:
         capa = f"<span style=\"background-image:url('{E(quote(r['imagen'], safe=':/?&=%~+,@!*;#'))}')\"></span>"
-    return f'<div class="wr-foto" style="height:{alto}px">{capa or ICONO_TIPO.get(r["tipo"], "🤖")}</div>'
+    return f'<div class="wr-foto" style="height:{alto}px">{capa or SECTORES[r["sector"]][0]}</div>'
 
 
 def tarjeta(r, donde: str) -> None:
@@ -177,8 +219,10 @@ def tarjeta(r, donde: str) -> None:
         for claves, nombre in ((("peso",), "Peso"), (("carga", "carga_brazo"), "Carga"), (("autonomia",), "Autonomía")):
             valor = next((v for c in claves if (v := B.corto(r["id"], c))), "")
             celdas += f'<div><small>{nombre}</small><b class="{"" if valor else "no"}" title="{E(valor)}">{E(valor or "Sin publicar")}</b></div>'
+        if r["programable"] == "Sí":
+            chips.append("<span>⌨️ Programable</span>")
         st.html(f'{foto(r, 170)}<div class="wr-nombre">{E(r["nombre"])}</div>'
-                f'<div class="wr-sub">{bandera(r["pais"])} {E(r["empresa_nombre"])} · {E(r["tipo"])}</div>'
+                f'<div class="wr-sub">{bandera(r["pais"])} {E(r["empresa_nombre"])} {estrellas_html(r["estrellas"])}</div><div class="wr-sub">{E(r["sector"])}</div>'
                 f'<div class="wr-res">{E(r["resumen"])}</div><div class="wr-datos">{celdas}</div>'
                 f'<div class="wr-chips">{"".join(chips)}</div>')
         a, c = st.columns(2, gap="small")
@@ -211,9 +255,16 @@ def enlace_fuente(fuente: str) -> str:
 
 
 def boton_excel(donde, etiqueta: str, ids: list[str], archivo: str, clave: str) -> None:
-    """El libro se arma solo al tocar el botón."""
-    donde.download_button(etiqueta, lambda: libro_excel(B, ids), f"{archivo}.xlsx", EXCEL, key=clave, icon=":material/table_view:",
-                          on_click="ignore", width="stretch")
+    """El archivo va listo en la página. Los grandes tardan unos segundos, así que se arman al pedirlos."""
+    if len(ids) > 30 and st.session_state.get(f"listo_{clave}") != ids:
+        if not donde.button(f"Preparar {etiqueta}", key=f"prep_{clave}", icon=":material/table_view:", width="stretch"):
+            return
+        st.session_state[f"listo_{clave}"] = ids
+        with st.spinner("Armando el Excel…"):
+            _excel(HUELLA, tuple(ids))
+        st.rerun()
+    donde.download_button(f"Descargar {etiqueta}" if len(ids) > 30 else etiqueta, _excel(HUELLA, tuple(ids)), f"{archivo}.xlsx", EXCEL, key=clave,
+                          icon=":material/download:", on_click="ignore", width="stretch", type="primary" if len(ids) > 30 else "secondary")
 
 
 def seccion_videos(videos: pd.DataFrame, clave: str) -> None:
@@ -250,20 +301,31 @@ def mostrar_ficha(robot: str) -> None:
         izq.caption(f"Imagen: {r['empresa_nombre']}")
     with der:
         st.header(r["nombre"], anchor=False)
-        st.html(f'<div class="wr-sub" style="font-size:.95rem">{bandera(r["pais"])} {E(r["empresa_nombre"])} · {E(r["pais_nombre"])} · {E(r["tipo"])}</div>')
+        st.html(f'<div class="wr-sub" style="font-size:.95rem">{bandera(r["pais"])} {E(r["empresa_nombre"])} · {E(r["pais_nombre"])} · {E(r["sector"])}</div>'
+                f'<div class="wr-sub">Calificación de la empresa: {estrellas_html(r["estrellas"])} {coma(r["estrellas"])} de 5</div>')
         st.write(r["resumen"])
         st.markdown(f"**{r['nivel_icono']} Nivel agéntico: {r['nivel_txt']}.** {r['agentico_evidencia']}")
-        usos = B.robot_entornos[B.robot_entornos["robot"] == robot]
-        st.markdown("**Dónde se usa**\n" + "\n".join(f"- {u['icono']} {u['nombre']}" + (f": {u['uso']}" if u["uso"] else "") for _, u in usos.iterrows()))
         if r["nota"]:
             st.warning(r["nota"], icon="⚠️")
-        a, b = st.columns(2)
-        a.link_button("Página oficial", r["url"], width="stretch", type="primary")
+        k, a, b = st.columns(3)
+        boton_contacto(k, EMPRESA.loc[r["empresa"]], "contacto_ficha", "primary")
+        a.link_button("Página oficial", r["url"], width="stretch")
         puesto = robot in st.session_state.get("comparar", [])
         b.button("✓ En comparación" if puesto else "Comparar", key="cmp_ficha", on_click=alternar_comparar, args=(robot,), width="stretch")
         c, d = st.columns(2)
         boton_excel(c, "Ficha en Excel", [robot], f"ficha-{robot}", "xls_ficha")
         d.download_button("Ficha en Markdown", ficha_md(B, robot), f"{robot}.md", "text/markdown", width="stretch")
+        st.button(f"Ver todo sobre {r['empresa_nombre']}", key="ficha_empresa", on_click=ver_empresa, args=(r["empresa"],), type="tertiary")
+
+    usos = B.robot_entornos[B.robot_entornos["robot"] == robot]
+    for col, titulo, cuerpo in zip(st.columns(3, gap="medium"), ("Sectores donde se destaca", "¿Se puede programar?", "Tecnologías que usa"), (
+            "\n".join(f"- {u['icono']} **{u['nombre']}**" + (f": {u['uso']}" if u["uso"] else "") for _, u in usos.iterrows()),
+            f"**{ {'Sí': '✅', 'Limitado': '🟡', 'No': '⛔'}.get(r['programable'], '❔')} {r['programable']}.** {r['programable_txt']}",
+            " ".join(f":blue-badge[{x}]" for x in r["tecnologias"]) or "Las fuentes consultadas no nombran tecnologías concretas.")):
+        with col.container(border=True, height="stretch"):
+            st.markdown(f"##### {titulo}\n{cuerpo}")
+            if titulo.startswith("Tec") and r["tecnologias"]:
+                st.caption("Nombradas en la página o la ficha del fabricante. Algunas pueden ser opcionales.")
 
     st.subheader("En acción", anchor=False)
     seccion_videos(B.videos[B.videos["robot"] == robot], robot)
@@ -283,7 +345,7 @@ def mostrar_ficha(robot: str) -> None:
             st.html(f'<b>{g}</b><table class="wr-tabla"><thead><tr><th>Dato</th><th>Valor publicado</th><th>Condición</th><th>Fuente</th></tr></thead><tbody>{filas}</tbody></table>')
     if falta := B.faltantes(robot):
         st.markdown(f"**{NO_PUBLICADO} por el fabricante:** {', '.join(falta).lower()}.")
-    parecidos = B.robots[(B.robots["tipo"] == r["tipo"]) & (B.robots["id"] != robot)].head(3)
+    parecidos = B.robots[(B.robots["tipo"] == r["tipo"]) & (B.robots["id"] != robot)].head(3)  # el tipo detallado solo se usa aquí
     if len(parecidos):
         st.subheader("Robots parecidos", anchor=False)
         cuadricula(parecidos, "parecidos")
@@ -296,19 +358,29 @@ def aviso_sin_dato(faltan: pd.DataFrame) -> None:
             st.write(", ".join(f"{f['nombre']} ({f['empresa_nombre']})" for _, f in faltan.iterrows()) + ".")
 
 
+def aviso_resto(cuantos: int) -> None:
+    """Los robots que deja fuera «Solo empresas destacadas»."""
+    if cuantos:
+        a, b = st.columns([4, 1.4], vertical_alignment="center")
+        a.caption(f"Ves solo empresas destacadas ({coma(DESTACADA)} estrellas o más). Hay {cuantos} robots más de otras empresas.")
+        b.button("Mostrar todas", key="ver_resto", on_click=lambda: st.session_state.update(f_destacadas=False), width="stretch")
+
+
 def vista_explorar(res) -> None:
     d = res.robots
-    a, x, b = st.columns([3, 1.3, 1.2], vertical_alignment="center")
+    a, x, b = st.columns([1.6, 1.5, 1.2], vertical_alignment="center")
     if len(d):
         boton_excel(x, f"Excel ({len(d)})", list(d["id"]), "robots", "xls_explorar")
     a.markdown(f"**{len(d)} {'robot' if len(d) == 1 else 'robots'}**")
+    aviso_resto(RESTO)
     modo = b.segmented_control("Ver como", ["Tarjetas", "Tabla"], default="Tarjetas", key="modo", persist_state="session", label_visibility="collapsed")
     if d.empty:
-        st.info("Ningún robot cumple todos los filtros. Quita alguno o escribe menos palabras.")
+        st.info("Ningún robot de las empresas destacadas cumple los filtros, pero sí de otras." if RESTO else
+                "Ningún robot cumple todos los filtros. Quita alguno o escribe menos palabras.")
         st.button("Quitar filtros", on_click=limpiar_filtros)
     elif modo == "Tabla":
-        t = pd.DataFrame({"Robot": d["nombre"], "Empresa": d["empresa_nombre"], " ": d["pais"].map(url_bandera), "País": d["pais_nombre"], "Tipo": d["tipo"],
-                          "Nivel agéntico": d["nivel_txt"], "Entornos": d["entornos_txt"],
+        t = pd.DataFrame({"Robot": d["nombre"], "Empresa": d["empresa_nombre"], " ": d["pais"].map(url_bandera), "País": d["pais_nombre"], "Estrellas": d["estrellas"], "Sector": d["sector"],
+                          "¿Se programa?": d["programable"], "Tecnologías": d["tecnologias_txt"], "Nivel agéntico": d["nivel_txt"], "Entornos": d["entornos_txt"],
                           **{n: d["id"].map(lambda i, c=c: B.valor(i, c) or NO_PUBLICADO) for n, c in
                              (("Peso", "peso"), ("Carga", "carga"), ("Autonomía", "autonomia"), ("Velocidad", "velocidad"))}})
         ev = st.dataframe(t, hide_index=True, on_select="rerun", selection_mode="single-row", key="tabla_robots", height=560,
@@ -331,6 +403,7 @@ def vista_entornos(res) -> None:
     elegido = st.pills("Elige un entorno", ids, default=ids[0], key="entorno_elegido", persist_state="session", required=True,
                        format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']} ({conteo.get(i, 0)})")
     st.write(ENTORNO.loc[elegido, "descripcion"])
+    aviso_resto(RESTO)
     del_entorno = d[d["entornos"].map(lambda e: elegido in e)]
     if del_entorno.empty:
         st.info("Con los filtros de la barra lateral no queda ningún robot en este entorno.")
@@ -371,6 +444,16 @@ def vista_comparar() -> None:
     boton_excel(x, "Comparación en Excel", ids, "comparacion-robots", "xls_comparar")
     a.download_button("Descargar CSV", t.drop(columns="distinto").to_csv(index=False).encode("utf-8-sig"), "comparacion-robots.csv", "text/csv", width="stretch")
     b.download_button("Descargar para NotebookLM", robots_md(B, ids, "Comparación de robots"), "comparacion-robots.md", "text/markdown", width="stretch")
+    st.subheader("Informe de la comparación", anchor=False)
+    a, b, c = st.columns([2, 2, 1.4], vertical_alignment="bottom")
+    titulo = a.text_input("Título (opcional)", key="inf_titulo", persist_state="session", max_chars=120, placeholder="Informe comparativo de robots")
+    entorno = b.selectbox("¿Para qué sector lo necesitas?", list(ENTORNO.index), index=None, key="inf_entorno", persist_state="session",
+                          placeholder="Cualquiera", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
+    c.download_button("Descargar en Word", _informe(HUELLA, tuple(ids), titulo.strip(), entorno), "informe-comparacion-robots.docx", WORD, key="informe_word",
+                      type="primary", icon=":material/description:", on_click="ignore", width="stretch")
+    with st.container(border=True):
+        st.markdown(informe_md(B, ids, entorno))
+    st.caption("El Word incluye además el perfil y el contacto de cada empresa, la tabla completa y las fuentes. Las conclusiones se calculan con las cifras publicadas.")
 
 
 def barras(serie: pd.Series, nombre: str, unidad: str = "Robots", formato: str = "d", maximo: float | None = None):
@@ -406,13 +489,13 @@ def vista_paises() -> None:
     if elegido == SIN_PAIS:
         st.write("Las páginas oficiales consultadas de estas empresas no indican el país de su sede.")
     suyos = B.robots[B.robots["pais_nombre"] == elegido]
-    for _, e in B.empresas[B.empresas["pais_nombre"] == elegido].iterrows():
+    for _, e in B.ranking[B.ranking["pais_nombre"] == elegido].iterrows():
         with st.container(border=True):
             lista = suyos[suyos["empresa"] == e["id"]]
-            st.markdown(f"**{e['nombre']}**" + (f" · {e['ciudad']}" if e["ciudad"] else "") + f"  \n{e['resumen']}")
+            st.markdown(f"**{e['nombre']}** · {dibujar(e['estrellas'])}" + (f" · {e['ciudad']}" if e["ciudad"] else "") + f"  \n{e['resumen']}")
             with st.container(horizontal=True):
                 for _, r in lista.iterrows():
-                    st.button(f"{ICONO_TIPO.get(r['tipo'], '🤖')} {r['nombre']}", key=f"pais_{r['id']}", on_click=abrir_robot, args=(r["id"],))
+                    st.button(f"{SECTORES[r['sector']][0]} {r['nombre']}", key=f"pais_{r['id']}", on_click=abrir_robot, args=(r["id"],))
     otras = B.directorio[B.directorio["pais_nombre"] == elegido]
     if len(otras):
         st.markdown("**Más empresas de robots del país**")
@@ -429,7 +512,7 @@ def vista_paises() -> None:
 
 
 def tabla_directorio(d: pd.DataFrame, clave: str) -> None:
-    st.dataframe(pd.DataFrame({" ": d["pais"].map(url_bandera), "Empresa": d["nombre"], "País": d["pais_nombre"], "Categoría": d["categoria"],
+    st.dataframe(pd.DataFrame({" ": d["pais"].map(url_bandera), "Empresa": d["nombre"], "País": d["pais_nombre"], "Sector": d["sector"],
                                "Productos": d["productos"], "Sitio web": d["web"], "Fuente": d["fuente"]}),
                  hide_index=True, key=clave, column_config={
                      " ": st.column_config.ImageColumn(width=45), "Productos": st.column_config.TextColumn(width="large"),
@@ -441,36 +524,77 @@ def vista_directorio() -> None:
     a, b, c, x = st.columns([2, 2, 2, 1.3], vertical_alignment="bottom")
     texto = a.text_input("Buscar empresa", key="dir_texto", persist_state="session", placeholder="nombre, producto o ciudad")
     paises = b.multiselect("País", sorted(B.directorio["pais_nombre"].unique()), key="dir_pais_f", persist_state="session", placeholder="Todos", format_func=pais_con_bandera)
-    tipos = c.multiselect("Categoría", sorted(B.directorio["categoria"].unique()), key="dir_cat", persist_state="session", placeholder="Todas")
+    tipos = c.multiselect("Sector", [s for s in SECTORES if s in set(B.directorio["sector"])], key="dir_cat", persist_state="session", placeholder="Todas")
     d = B.filtrar_directorio(texto, paises, tipos)
     if d.empty:
         st.info("Ninguna empresa cumple esos filtros.")
         return
-    x.download_button("Excel", lambda: directorio_excel(d), "directorio-empresas-robots.xlsx", EXCEL, key="xls_dir", icon=":material/table_view:", on_click="ignore", width="stretch")
+    x.download_button("Excel", _excel_directorio(HUELLA, texto, tuple(paises), tuple(tipos)), "directorio-empresas-robots.xlsx", EXCEL, key="xls_dir", icon=":material/download:", on_click="ignore", width="stretch")
     st.markdown(f"**{len(d)} empresas** de {d['pais'].nunique()} países")
     tabla_directorio(d, "dir_tabla")
 
 
+def vista_ranking() -> None:
+    a, b, c = st.columns([2, 2, 1.6], vertical_alignment="bottom")
+    sector = a.selectbox("Sector", [s for s in SECTORES if s in set(B.robots["sector"])], index=None, key="rk_sector", persist_state="session",
+                         placeholder="Todos", format_func=lambda s: f"{SECTORES[s][0]} {s}")
+    pais = b.selectbox("País", sorted(B.ranking["pais_nombre"].unique()), index=None, key="rk_pais", persist_state="session", placeholder="Todos", format_func=pais_con_bandera)
+    todas = c.toggle("Mostrar todas", key="rk_todas", persist_state="session")
+    d = B.ranking
+    if sector:
+        d = d[d["sectores"].map(lambda s: sector in s)]
+    if pais:
+        d = d[d["pais_nombre"] == pais]
+    fuera = int((d["estrellas"] < DESTACADA).sum())
+    if not todas:
+        d = d[d["estrellas"] >= DESTACADA]
+    st.markdown(f"**{len(d)} empresas**" + (f" destacadas, con {coma(DESTACADA)} estrellas o más. Otras {fuera} quedan ocultas." if fuera and not todas else ""))
+    with st.expander("Cómo se calculan las estrellas"):
+        st.markdown("| Criterio | Aporta hasta | Cómo se mide |\n|---|---|---|\n" + "\n".join(f"| {n} | {coma(p)} ★ | {t} |" for n, p, t in CRITERIOS))
+        st.caption("Es una calificación de WikiRobot con datos públicos, no de compradores. El reconocimiento es el de la marca completa: Yamaha o Honda "
+                   "también son conocidas por sus motos. Una nota baja puede significar solo que hay poca información publicada.")
+    if d.empty:
+        st.info("Ninguna empresa destacada con esos filtros. Activa «Mostrar todas».")
+        return
+    paginas = max(1, -(-len(d) // 10))
+    if st.session_state.get("pag_rk", 1) > paginas:
+        st.session_state["pag_rk"] = paginas
+    inicio = (st.session_state.get("pag_rk", 1) - 1) * 10
+    for n, (_, e) in enumerate(d.iloc[inicio:inicio + 10].iterrows(), inicio + 1):
+        with st.container(border=True):
+            info, v, k = st.columns([5, 1.3, 1.6], vertical_alignment="center")
+            info.html(f'<div class="wr-rk"><b>{n}</b><div><div class="wr-nombre" style="margin:0">{bandera(e["pais"])} {E(e["nombre"])} {estrellas_html(e["estrellas"])} '
+                      f'<small>{coma(e["estrellas"])}</small></div><div class="wr-sub">{E(e["pais_nombre"])} · {e["n_robots"]} {"robot" if e["n_robots"] == 1 else "robots"} · '
+                      f'{E(", ".join(e["sectores"]))}</div></div></div>')
+            v.button("Ver empresa", key=f"rk_ver_{e['id']}", on_click=ver_empresa, args=(e["id"],), width="stretch")
+            boton_contacto(k, e, f"rk_con_{e['id']}", "primary")
+    if paginas > 1:
+        st.pagination(paginas, key="pag_rk", persist_state="session")
+
+
 def vista_empresas() -> None:
-    modos = {"ficha": f"Con ficha técnica ({len(B.empresas)})", "mundo": f"Directorio mundial ({len(B.directorio)})"}
-    if st.segmented_control("Ver", list(modos), default="ficha", key="modo_empresas", persist_state="session", required=True,
-                            format_func=modos.get, label_visibility="collapsed") == "mundo":
-        vista_directorio()
+    modos = {"ranking": "Ranking", "ficha": f"Con ficha técnica ({len(B.empresas)})", "mundo": f"Directorio mundial ({len(B.directorio)})"}
+    modo = st.segmented_control("Ver", list(modos), default="ranking", key="modo_empresas", persist_state="session", required=True,
+                                format_func=modos.get, label_visibility="collapsed")
+    if modo != "ficha":
+        {"ranking": vista_ranking, "mundo": vista_directorio}[modo]()
         return
     ids = list(EMPRESA.index)
     e = EMPRESA.loc[st.selectbox("Elige una empresa", ids, index=ids.index("agibot") if "agibot" in ids else 0, key="empresa_elegida", persist_state="session",
                                  format_func=lambda i: f"{EMPRESA.loc[i, 'bandera']} {EMPRESA.loc[i, 'nombre']} · {EMPRESA.loc[i, 'pais_nombre']} ({(B.robots['empresa'] == i).sum()})")]
-    st.html(f'<div style="font-size:1.6rem;font-weight:700">{bandera(e["pais"])} {E(e["nombre"])}</div>')
+    st.html(f'<div style="font-size:1.6rem;font-weight:700">{bandera(e["pais"])} {E(e["nombre"])} {estrellas_html(e["estrellas"])}</div>')
     st.write(e["resumen"])
+    st.caption(f"{coma(e['estrellas'])} de 5 estrellas: " + "; ".join(f"{n.lower()} {coma(round(f * p, 2))} de {coma(p)}" for f, (n, p, _) in zip(e["detalle"], CRITERIOS)) + ".")
     pais = e["pais_nombre"] + (f", {e['ciudad']}" if e["ciudad"] else "")
     if e["pais_fuente"]:
         f = B.fuentes.loc[e["pais_fuente"]]
         pais += f" ([fuente]({f['url']}))"
     st.markdown(f"**País:** {pais}" + (f"  \n**Contacto comercial:** {e['contacto']}" if e["contacto"] else ""))
     suyos = B.robots[B.robots["empresa"] == e["id"]]
-    a, x, b = st.columns(3)
+    k, a, x, b = st.columns(4)
+    boton_contacto(k, e, "contacto_empresa", "primary")
     boton_excel(x, "Sus fichas en Excel", list(suyos["id"]), f"fichas-{e['id']}", "xls_empresa")
-    a.link_button("Sitio oficial", e["web"], type="primary", width="stretch")
+    a.link_button("Sitio oficial", e["web"], width="stretch")
     b.download_button("Sus fichas en Markdown", empresa_md(B, e["id"]), f"{e['id']}.md", "text/markdown", width="stretch")
     cuadricula(suyos, f"emp_{e['id']}")
     with st.expander("Fuentes consultadas"):
@@ -540,8 +664,8 @@ def vista_datos() -> None:
     a, b = st.columns(2, gap="large")
     a.markdown("**Robots por entorno**")
     a.altair_chart(barras(r["entornos"].explode().map(ENTORNO["nombre"]).value_counts(), "Entorno"), width="stretch")
-    b.markdown("**Robots por tipo**")
-    b.altair_chart(barras(r["tipo"].value_counts(), "Tipo"), width="stretch")
+    b.markdown("**Robots por sector**")
+    b.altair_chart(barras(r["sector"].value_counts(), "Sector"), width="stretch")
     a.markdown("**Robots por país de la empresa**")
     a.altair_chart(barras(r["pais_nombre"].value_counts(), "País"), width="stretch")
     b.markdown("**Nivel agéntico**")
@@ -685,20 +809,27 @@ st.html(f'<div class="wr-cab"><div><b>Wiki<i>Robot</i></b><p>Encuentra, compara 
 
 with st.sidebar:
     boton_novedades()
+    st.session_state.setdefault("f_destacadas", True)
     st.markdown("### Filtros")
     f_texto = st.text_input("Buscar", key="f_texto", placeholder="nombre, empresa o uso")
+    f_destacadas = st.toggle("Solo empresas destacadas", key="f_destacadas", help="Las mejor calificadas del ranking. Está en la sección Empresas, con el cálculo.")
+    f_sector = st.multiselect("Sector", [s for s in SECTORES if s in set(B.robots["sector"])], key="f_sector", placeholder="Todos", format_func=lambda s: f"{SECTORES[s][0]} {s}")
     f_entorno = st.multiselect("Entorno", list(ENTORNO.index), key="f_entorno", placeholder="Todos", format_func=lambda i: f"{ENTORNO.loc[i, 'icono']} {ENTORNO.loc[i, 'nombre']}")
     f_nivel = st.multiselect("Nivel agéntico", list(NIVELES), key="f_nivel", placeholder="Todos", format_func=lambda n: " ".join(NIVELES[n]),
                              help="Qué tanto decide el robot por sí mismo. Se asigna solo con lo que declara el fabricante, y cada ficha muestra la evidencia.")
     f_terreno = st.toggle("Con video en terreno real", key="f_terreno")
-    f_tipo = st.multiselect("Tipo", sorted(B.robots["tipo"].unique()), key="f_tipo", placeholder="Todos", format_func=lambda t: f"{ICONO_TIPO.get(t, '🤖')} {t}")
+    f_programa = st.toggle("Se puede programar", key="f_programa")
     f_empresa = st.multiselect("Empresa", list(EMPRESA.index), key="f_empresa", placeholder="Todas", format_func=lambda i: EMPRESA.loc[i, "nombre"])
     f_pais = st.multiselect("País", sorted(B.robots["pais_nombre"].unique()), key="f_pais", placeholder="Todos", format_func=pais_con_bandera)
     f_carga = st.number_input("Carga mínima (kg)", 0, 10000, key="f_carga", step=5, help="Usa la carga máxima publicada; en brazos y humanoides, la carga por brazo.")
     f_autonomia = st.number_input("Autonomía mínima (horas)", 0, 48, key="f_autonomia")
     st.button("Quitar filtros", on_click=limpiar_filtros, width="stretch", key="quitar_lateral")
     st.caption("Se aplican en Explorar y en Por entorno.")
-FILTRO = B.filtrar(f_texto, f_entorno, f_tipo, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno)
+COMPLETO = B.filtrar(f_texto, f_entorno, None, f_empresa, f_pais, f_nivel, 0, f_carga, f_autonomia, f_terreno, sectores=f_sector, solo_programables=f_programa)
+FILTRO = COMPLETO
+if f_destacadas and not f_empresa:  # si la persona elige una empresa, se respeta aunque no sea destacada
+    FILTRO = type(COMPLETO)(*(x[x["estrellas"] >= DESTACADA].reset_index(drop=True) for x in (COMPLETO.robots, COMPLETO.sin_dato)))
+RESTO = len(COMPLETO.robots) - len(FILTRO.robots)
 
 n_cmp = len(st.session_state.get("comparar", []))
 st.session_state["comparar"] = list(st.session_state.get("comparar", []))  # se conserva aunque el selector no esté en pantalla

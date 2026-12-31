@@ -214,6 +214,11 @@
           "clave": "gdl",
           "valor": "3 DOF",
           "fuente": "alpha-alice"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API",
+          "fuente": "alpha-alice"
         }
       ]
     },
@@ -301,6 +306,11 @@
           "clave": "alimentacion",
           "valor": "50W",
           "condicion": "Potencia",
+          "fuente": "alpha-amy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API",
           "fuente": "alpha-amy"
         }
       ],
@@ -492,6 +502,11 @@
           "clave": "alimentacion",
           "valor": "50W",
           "condicion": "Potencia",
+          "fuente": "alpha-fairy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
           "fuente": "alpha-fairy"
         }
       ]
@@ -1450,5 +1465,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.alpharobotics.ai/contact-us/"
 }

@@ -212,6 +212,11 @@
           "clave": "velocidad",
           "valor": "2.8 m/s",
           "fuente": "thor"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "thor"
         }
       ],
       "videos": [
@@ -226,5 +231,6 @@
       "imagen": "https://www.agile-robots.com/media/files/New_website/Products/Thor_series/AgileRobots-ThorSeries-Thor20.jpg",
       "url": "https://www.agile-robots.com/en/products/thor-series/"
     }
-  ]
+  ],
+  "contacto_url": "https://www.agile-robots.com/en/lets-connect/"
 }

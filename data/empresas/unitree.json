@@ -413,6 +413,11 @@
           "clave": "sensores",
           "valor": "3D LiDAR ×1 + Depth camera ×2 + Optical camera ×2",
           "fuente": "unitreeb2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Desarrollo secundario",
+          "fuente": "unitreeb2"
         }
       ],
       "videos": [
@@ -434,5 +439,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.unitree.com/contact"
 }

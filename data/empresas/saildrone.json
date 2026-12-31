@@ -66,6 +66,12 @@
           "clave": "autonomia",
           "valor": "12+ months",
           "fuente": "explorer"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "explorer",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [
@@ -127,6 +133,12 @@
           "valor": "3.5 kW peak",
           "fuente": "voyager",
           "condicion": "para la carga útil"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "voyager",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [],
@@ -173,6 +185,12 @@
           "valor": "100 days",
           "fuente": "surveyor",
           "condicion": "entre paradas de servicio"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "surveyor",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [],
@@ -181,5 +199,6 @@
   ],
   "pais": "US",
   "pais_fuente": "hq",
-  "ciudad": "Alameda, California"
+  "ciudad": "Alameda, California",
+  "contacto_url": "https://www.saildrone.com/contact"
 }

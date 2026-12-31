@@ -1,72 +1,73 @@
 {
- "id": "roborock",
- "nombre": "Roborock",
- "pais": "CN",
- "pais_fuente": "global",
- "web": "https://us.roborock.com",
- "resumen": "Empresa de Pekín que hace robots aspiradores para casa.",
- "fuentes": {
-  "z70": {
-   "titulo": "Saros Z70 (tienda oficial)",
-   "url": "https://us.roborock.com/pages/roborock-saros-z70",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "specs": {
-   "titulo": "Saros Z70 (página técnica oficial)",
-   "url": "https://us.roborock.com/products/roborock-saros-z70",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "global": {
-   "titulo": "Sobre Roborock",
-   "url": "https://global.roborock.com/pages/about-us",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Roborock is headquartered in Beijing"
-  }
- },
- "robots": [
-  {
-   "id": "roborock-saros-z70",
-   "nombre": "Roborock Saros Z70",
-   "tipo": "Compañía y hogar",
-   "resumen": "Aspirador con un brazo que recoge objetos ligeros del suelo.",
-   "url": "https://us.roborock.com/pages/roborock-saros-z70",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Reconoce objetos y los aparta con el brazo; hay que activarlo antes en la app.",
-    "fuente": "z70"
-   },
-   "entornos": [
-    {
-     "id": "limpieza",
-     "uso": "Aspira y friega suelos de casa y aparta objetos.",
-     "fuente": "z70"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "7.98 cm",
-     "fuente": "specs"
+  "id": "roborock",
+  "nombre": "Roborock",
+  "pais": "CN",
+  "pais_fuente": "global",
+  "web": "https://us.roborock.com",
+  "resumen": "Empresa de Pekín que hace robots aspiradores para casa.",
+  "fuentes": {
+    "z70": {
+      "titulo": "Saros Z70 (tienda oficial)",
+      "url": "https://us.roborock.com/pages/roborock-saros-z70",
+      "tipo": "web",
+      "consultado": "2026-12-30"
     },
-    {
-     "clave": "carga_brazo",
-     "valor": "300g",
-     "condicion": "Objetos de menos de 300 g",
-     "fuente": "z70"
+    "specs": {
+      "titulo": "Saros Z70 (página técnica oficial)",
+      "url": "https://us.roborock.com/products/roborock-saros-z70",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "global": {
+      "titulo": "Sobre Roborock",
+      "url": "https://global.roborock.com/pages/about-us",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Roborock is headquartered in Beijing"
     }
-   ],
-   "videos": [
+  },
+  "robots": [
     {
-     "titulo": "Saros Z70 - Grasp the Future with Intelligence",
-     "url": "https://www.youtube.com/watch?v=87Q6hE4cKPM",
-     "tipo": "demostracion",
-     "autor": "Roborock Global",
-     "oficial": true
+      "id": "roborock-saros-z70",
+      "nombre": "Roborock Saros Z70",
+      "tipo": "Compañía y hogar",
+      "resumen": "Aspirador con un brazo que recoge objetos ligeros del suelo.",
+      "url": "https://us.roborock.com/pages/roborock-saros-z70",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Reconoce objetos y los aparta con el brazo; hay que activarlo antes en la app.",
+        "fuente": "z70"
+      },
+      "entornos": [
+        {
+          "id": "limpieza",
+          "uso": "Aspira y friega suelos de casa y aparta objetos.",
+          "fuente": "z70"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "7.98 cm",
+          "fuente": "specs"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "300g",
+          "condicion": "Objetos de menos de 300 g",
+          "fuente": "z70"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Saros Z70 - Grasp the Future with Intelligence",
+          "url": "https://www.youtube.com/watch?v=87Q6hE4cKPM",
+          "tipo": "demostracion",
+          "autor": "Roborock Global",
+          "oficial": true
+        }
+      ]
     }
-   ]
-  }
- ]
+  ],
+  "contacto_url": "https://us.roborock.com/pages/contact-us"
 }

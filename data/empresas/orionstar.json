@@ -671,6 +671,11 @@
           "clave": "audio",
           "valor": "6 micrófonos; precisión de voz declarada de hasta 97 %",
           "fuente": "orion-luckipro"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API",
+          "fuente": "orion-luckipro"
         }
       ],
       "videos": [
@@ -1305,5 +1310,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://es.orionstar.com/zxly.html"
 }

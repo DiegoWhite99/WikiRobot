@@ -1,131 +1,131 @@
 {
- "id": "versabox",
- "nombre": "VersaBox",
- "pais": "PL",
- "ciudad": "Varsovia",
- "pais_fuente": "contact",
- "web": "https://versabox.eu",
- "resumen": "Marca polaca de robots móviles autónomos para mover materiales dentro de fábricas y almacenes.",
- "fuentes": {
-  "contact": {
-   "titulo": "VersaBox · página oficial",
-   "url": "https://versabox.eu/contact/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "versabox",
+  "nombre": "VersaBox",
+  "pais": "PL",
+  "ciudad": "Varsovia",
+  "pais_fuente": "contact",
+  "web": "https://versabox.eu",
+  "resumen": "Marca polaca de robots móviles autónomos para mover materiales dentro de fábricas y almacenes.",
+  "fuentes": {
+    "contact": {
+      "titulo": "VersaBox · página oficial",
+      "url": "https://versabox.eu/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vb1500": {
+      "titulo": "VersaBox · página oficial",
+      "url": "https://versabox.eu/products/versabot-1500/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "vb500": {
+      "titulo": "VersaBox · página oficial",
+      "url": "https://versabox.eu/products/versabot-500/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "vb1500": {
-   "titulo": "VersaBox · página oficial",
-   "url": "https://versabox.eu/products/versabot-1500/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "vb500": {
-   "titulo": "VersaBox · página oficial",
-   "url": "https://versabox.eu/products/versabot-500/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "versabot-1500",
-   "nombre": "VERSABOT 1500",
-   "familia": "VERSABOT",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot móvil para cargas de hasta tonelada y media, con módulos superiores intercambiables.",
-   "url": "https://versabox.eu/products/versabot-1500/",
-   "imagen": "https://versabox.eu/wp-content/uploads/2024/08/VersaBox-Product-Header-VERSABOT-1500-16x9-1.webp",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Usa cámaras 3D para maniobrar y evitar obstáculos.",
-    "fuente": "vb1500"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Transporte interno de cargas pesadas.",
-     "fuente": "vb1500"
+      "id": "versabot-1500",
+      "nombre": "VERSABOT 1500",
+      "familia": "VERSABOT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil para cargas de hasta tonelada y media, con módulos superiores intercambiables.",
+      "url": "https://versabox.eu/products/versabot-1500/",
+      "imagen": "https://versabox.eu/wp-content/uploads/2024/08/VersaBox-Product-Header-VERSABOT-1500-16x9-1.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Usa cámaras 3D para maniobrar y evitar obstáculos.",
+        "fuente": "vb1500"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno de cargas pesadas.",
+          "fuente": "vb1500"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1500 kg",
+          "fuente": "vb1500"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.8 M/S",
+          "condicion": "Máxima",
+          "fuente": "vb1500"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "condicion": "Batería",
+          "fuente": "vb1500"
+        },
+        {
+          "clave": "peso",
+          "valor": "420 kg",
+          "fuente": "vb1500"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Versabox AMR Robots – a Modern Solution in Intralogistics 4.0",
+          "url": "https://www.youtube.com/watch?v=MJuBoG3s5v0",
+          "tipo": "demostracion",
+          "autor": "VersaBox",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "versabot-500",
+      "nombre": "VERSABOT 500",
+      "familia": "VERSABOT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil de uso general para llevar cargas en planta sin modificar el edificio.",
+      "url": "https://versabox.eu/products/versabot-500/",
+      "imagen": "https://versabox.eu/wp-content/uploads/2024/08/VersaBox-Product-Header-VERSABOT-500-16x9-1.webp",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Se indica un punto en el mapa y el robot conduce hasta allí solo, sin control manual.",
+        "fuente": "vb500"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Transporte interno en almacén y línea de producción.",
+          "fuente": "vb500"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "750 kg",
+          "fuente": "vb500"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2.0 M/S",
+          "condicion": "Máxima",
+          "fuente": "vb500"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 H",
+          "condicion": "Batería",
+          "fuente": "vb500"
+        },
+        {
+          "clave": "peso",
+          "valor": "267 kg",
+          "fuente": "vb500"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "1500 kg",
-     "fuente": "vb1500"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.8 M/S",
-     "condicion": "Máxima",
-     "fuente": "vb1500"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 h",
-     "condicion": "Batería",
-     "fuente": "vb1500"
-    },
-    {
-     "clave": "peso",
-     "valor": "420 kg",
-     "fuente": "vb1500"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "Versabox AMR Robots – a Modern Solution in Intralogistics 4.0",
-     "url": "https://www.youtube.com/watch?v=MJuBoG3s5v0",
-     "tipo": "demostracion",
-     "autor": "VersaBox",
-     "oficial": true
-    }
-   ]
-  },
-  {
-   "id": "versabot-500",
-   "nombre": "VERSABOT 500",
-   "familia": "VERSABOT",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot móvil de uso general para llevar cargas en planta sin modificar el edificio.",
-   "url": "https://versabox.eu/products/versabot-500/",
-   "imagen": "https://versabox.eu/wp-content/uploads/2024/08/VersaBox-Product-Header-VERSABOT-500-16x9-1.webp",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Se indica un punto en el mapa y el robot conduce hasta allí solo, sin control manual.",
-    "fuente": "vb500"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Transporte interno en almacén y línea de producción.",
-     "fuente": "vb500"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "750 kg",
-     "fuente": "vb500"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "2.0 M/S",
-     "condicion": "Máxima",
-     "fuente": "vb500"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 H",
-     "condicion": "Batería",
-     "fuente": "vb500"
-    },
-    {
-     "clave": "peso",
-     "valor": "267 kg",
-     "fuente": "vb500"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ]
 }

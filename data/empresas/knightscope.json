@@ -68,5 +68,6 @@
   ],
   "pais": "US",
   "pais_fuente": "contact",
-  "ciudad": "Sunnyvale, California"
+  "ciudad": "Sunnyvale, California",
+  "contacto_url": "https://knightscope.com/contact?hsLang=en"
 }

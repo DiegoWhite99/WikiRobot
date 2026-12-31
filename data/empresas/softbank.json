@@ -96,6 +96,11 @@
           "valor": "10.1インチ",
           "condicion": "Pulgadas, táctil",
           "fuente": "spec"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "pepper"
         }
       ],
       "videos": [

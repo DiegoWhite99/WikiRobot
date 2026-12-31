@@ -1,133 +1,133 @@
 {
- "id": "kepler",
- "nombre": "Kepler",
- "pais": "CN",
- "pais_fuente": "sitio",
- "web": "https://www.gotokepler.com",
- "resumen": "Empresa de Shanghái que hace los humanoides Forerunner para la industria.",
- "fuentes": {
-  "sitio": {
-   "titulo": "Textos de la web oficial de Kepler (la página se dibuja con JavaScript)",
-   "url": "https://www.gotokepler.com/js/app.6503224d.js",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Tower 12, Zhangjiang Artificial Intell.Is, 55 Chuanhe Road, Pudong, Shanghai, China"
-  }
- },
- "robots": [
-  {
-   "id": "kepler-k2",
-   "nombre": "Kepler Forerunner K2",
-   "tipo": "Humanoide",
-   "resumen": "Humanoide para tareas de fábrica y almacén.",
-   "url": "https://www.gotokepler.com",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Navega con visión, crea el mapa y planea su ruta sola, según el fabricante.",
-    "fuente": "sitio"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Almacén y transporte de materiales.",
-     "fuente": "sitio"
-    },
-    {
-     "id": "inspeccion",
-     "uso": "Rondas de vigilancia y detección de fallos con sensores y cámaras.",
-     "fuente": "sitio"
+  "id": "kepler",
+  "nombre": "Kepler",
+  "pais": "CN",
+  "pais_fuente": "sitio",
+  "web": "https://www.gotokepler.com",
+  "resumen": "Empresa de Shanghái que hace los humanoides Forerunner para la industria.",
+  "fuentes": {
+    "sitio": {
+      "titulo": "Textos de la web oficial de Kepler (la página se dibuja con JavaScript)",
+      "url": "https://www.gotokepler.com/js/app.6503224d.js",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Tower 12, Zhangjiang Artificial Intell.Is, 55 Chuanhe Road, Pudong, Shanghai, China"
     }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "175cm",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "peso",
-     "valor": "75kg",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "gdl",
-     "valor": "52",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "tops",
-     "valor": "275 TOPS",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "carga",
-     "valor": "25-30 kg",
-     "condicion": "Con los dos brazos a la vez",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 h",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "1 h",
-     "fuente": "sitio"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "Kepler K2 “Bumblebee” | On-the-Job Log — Zhaofeng Motor",
-     "url": "https://www.youtube.com/watch?v=dJpUTzaRFxk",
-     "tipo": "terreno",
-     "lugar": "Zhaofeng Motor",
-     "autor": "Kepler Humanoid Robot",
-     "oficial": true
-    }
-   ]
   },
-  {
-   "id": "kepler-k1",
-   "nombre": "Kepler Forerunner K1",
-   "tipo": "Humanoide",
-   "resumen": "Humanoide anterior al K2, pensado para producción industrial.",
-   "url": "https://www.gotokepler.com",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Navega con visión y planea su ruta sola, según el fabricante.",
-    "fuente": "sitio"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Ayuda en la producción y el almacén.",
-     "fuente": "sitio"
+      "id": "kepler-k2",
+      "nombre": "Kepler Forerunner K2",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide para tareas de fábrica y almacén.",
+      "url": "https://www.gotokepler.com",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega con visión, crea el mapa y planea su ruta sola, según el fabricante.",
+        "fuente": "sitio"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Almacén y transporte de materiales.",
+          "fuente": "sitio"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Rondas de vigilancia y detección de fallos con sensores y cámaras.",
+          "fuente": "sitio"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "175cm",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "peso",
+          "valor": "75kg",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "gdl",
+          "valor": "52",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "tops",
+          "valor": "275 TOPS",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "carga",
+          "valor": "25-30 kg",
+          "condicion": "Con los dos brazos a la vez",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 h",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "1 h",
+          "fuente": "sitio"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Kepler K2 “Bumblebee” | On-the-Job Log — Zhaofeng Motor",
+          "url": "https://www.youtube.com/watch?v=dJpUTzaRFxk",
+          "tipo": "terreno",
+          "lugar": "Zhaofeng Motor",
+          "autor": "Kepler Humanoid Robot",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "kepler-k1",
+      "nombre": "Kepler Forerunner K1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide anterior al K2, pensado para producción industrial.",
+      "url": "https://www.gotokepler.com",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega con visión y planea su ruta sola, según el fabricante.",
+        "fuente": "sitio"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Ayuda en la producción y el almacén.",
+          "fuente": "sitio"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "178cm",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "peso",
+          "valor": "85kg",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "gdl",
+          "valor": "40",
+          "fuente": "sitio"
+        },
+        {
+          "clave": "tops",
+          "valor": "100 TOPS",
+          "fuente": "sitio"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "178cm",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "peso",
-     "valor": "85kg",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "gdl",
-     "valor": "40",
-     "fuente": "sitio"
-    },
-    {
-     "clave": "tops",
-     "valor": "100 TOPS",
-     "fuente": "sitio"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ]
 }

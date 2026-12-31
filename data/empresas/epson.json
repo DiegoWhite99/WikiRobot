@@ -83,6 +83,11 @@
           "clave": "alimentacion",
           "valor": "AC 100 - 240 V",
           "fuente": "t6b"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Sin código, consola de programación",
+          "fuente": "t6b"
         }
       ],
       "videos": [
@@ -147,5 +152,6 @@
       ],
       "videos": []
     }
-  ]
+  ],
+  "contacto_url": "https://epson.com/contact-us"
 }

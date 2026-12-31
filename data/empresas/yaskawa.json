@@ -63,6 +63,11 @@
           "valor": "3089 mm",
           "condicion": "Vertical",
           "fuente": "gp25"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Consola de programación",
+          "fuente": "gp25"
         }
       ],
       "videos": [
@@ -137,6 +142,11 @@
           "clave": "alimentacion",
           "valor": "1.5 kVA",
           "fuente": "hc20"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "hc20"
         }
       ],
       "videos": [
@@ -149,5 +159,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.yaskawa-global.com/contact/privacy_ir"
 }

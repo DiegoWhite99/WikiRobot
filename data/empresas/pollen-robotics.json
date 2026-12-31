@@ -124,6 +124,11 @@
           "clave": "audio",
           "valor": "4 micrófonos y altavoz",
           "fuente": "mini"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "mini"
         }
       ],
       "videos": [],
@@ -173,11 +178,17 @@
           "clave": "sensores",
           "valor": "Cámara, LiDAR y dos IMU",
           "fuente": "microduck"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "microduck"
         }
       ],
       "videos": [],
       "imagen": "https://huggingface.co/datasets/pollen-robotics/robot-previews/resolve/main/microduck/policies/bluepanda--mad-spin/31d0139.jpg",
       "url": "https://www.pollen-robotics.com/microduck/"
     }
-  ]
+  ],
+  "contacto_url": "https://pollen-robotics.com/contact-us/"
 }

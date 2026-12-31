@@ -11,7 +11,7 @@ ESQUEMA = """
 CREATE TABLE paises(codigo TEXT PRIMARY KEY, nombre TEXT NOT NULL, bandera TEXT, iso_num INTEGER, lat REAL, lon REAL);
 CREATE TABLE entornos(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, icono TEXT, descripcion TEXT, orden INTEGER);
 CREATE TABLE empresas(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, pais TEXT REFERENCES paises(codigo), ciudad TEXT,
-  pais_fuente TEXT REFERENCES fuentes(id), web TEXT NOT NULL, resumen TEXT, contacto TEXT);
+  pais_fuente TEXT REFERENCES fuentes(id), web TEXT NOT NULL, resumen TEXT, contacto TEXT, contacto_url TEXT, idiomas INTEGER NOT NULL DEFAULT 0, entidad TEXT);
 CREATE TABLE directorio(id INTEGER PRIMARY KEY, nombre TEXT NOT NULL, pais TEXT NOT NULL REFERENCES paises(codigo), ciudad TEXT,
   web TEXT NOT NULL, categoria TEXT NOT NULL, productos TEXT, fuente TEXT NOT NULL);
 CREATE TABLE fuentes(id TEXT PRIMARY KEY, titulo TEXT NOT NULL, url TEXT, tipo TEXT NOT NULL, consultado TEXT NOT NULL, nota TEXT);
@@ -22,6 +22,8 @@ CREATE TABLE specs(id INTEGER PRIMARY KEY, robot TEXT NOT NULL REFERENCES robots
   minimo REAL, maximo REAL, unidad TEXT, condicion TEXT, fuente TEXT NOT NULL REFERENCES fuentes(id));
 CREATE TABLE robot_entornos(robot TEXT NOT NULL REFERENCES robots(id), entorno TEXT NOT NULL REFERENCES entornos(id),
   uso TEXT, fuente TEXT NOT NULL REFERENCES fuentes(id), PRIMARY KEY(robot, entorno));
+CREATE TABLE tecnologias(robot TEXT NOT NULL REFERENCES robots(id), nombre TEXT NOT NULL,
+  fuente TEXT NOT NULL REFERENCES fuentes(id), PRIMARY KEY(robot, nombre));
 CREATE TABLE videos(id INTEGER PRIMARY KEY, robot TEXT REFERENCES robots(id), proyecto TEXT REFERENCES proyectos(id),
   titulo TEXT NOT NULL, url TEXT NOT NULL, tipo TEXT NOT NULL, lugar TEXT, autor TEXT NOT NULL, oficial INTEGER NOT NULL);
 CREATE TABLE placas(id TEXT PRIMARY KEY, nombre TEXT NOT NULL, familia TEXT, resumen TEXT, ideal TEXT, url TEXT, fuente_nota TEXT, orden INTEGER);

@@ -99,6 +99,12 @@
           "clave": "proteccion",
           "valor": "IPX4",
           "fuente": "robee-r"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "robee-r",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [
@@ -272,5 +278,6 @@
       "imagen": "https://oversonicrobotics.com/images/robee-f-011.jpg",
       "url": "https://oversonicrobotics.com/robee-f/"
     }
-  ]
+  ],
+  "contacto_url": "https://www.oversonicrobotics.com/contacts/"
 }

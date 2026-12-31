@@ -109,6 +109,11 @@
           "clave": "material",
           "valor": "Aluminio, plástico y acero",
           "fuente": "rb5"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "rb5"
         }
       ]
     },
@@ -337,5 +342,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://rainbow-robotics.com/en/support/contact"
 }

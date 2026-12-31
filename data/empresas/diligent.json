@@ -60,5 +60,6 @@
   ],
   "pais": "US",
   "ciudad": "Austin",
-  "pais_fuente": "pais"
+  "pais_fuente": "pais",
+  "contacto_url": "https://www.diligentrobots.com/contact"
 }

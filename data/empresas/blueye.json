@@ -76,6 +76,11 @@
           "clave": "computo",
           "valor": "NVIDIA Jetson Orin NX",
           "fuente": "x7"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "x7"
         }
       ],
       "videos": [
@@ -128,6 +133,11 @@
           "clave": "computo",
           "valor": "NVIDIA Jetson Orin NX",
           "fuente": "x3"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "x3"
         }
       ],
       "videos": [
@@ -142,5 +152,6 @@
       "imagen": "https://images.ctfassets.net/qpo1z0ycuc50/4fl6WFCEJ6jlU1Kp75IhIS/e49a7398c14235b623f775d872def70a/X3-Ultra_tether_transparent__2100x_2100px.png",
       "url": "https://www.blueyerobotics.com/rov/x3-ultra"
     }
-  ]
+  ],
+  "contacto_url": "https://www.blueyerobotics.com/contact"
 }

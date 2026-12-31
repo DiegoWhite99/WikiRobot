@@ -1,149 +1,160 @@
 {
- "id": "iqua",
- "nombre": "Iqua Robotics",
- "pais": "ES",
- "ciudad": "Girona",
- "pais_fuente": "contact",
- "web": "https://iquarobotics.com",
- "resumen": "Empresa de Girona que fabrica submarinos autónomos para cartografiar e inspeccionar el fondo.",
- "fuentes": {
-  "contact": {
-   "titulo": "Iqua Robotics · página oficial",
-   "url": "https://iquarobotics.com/contact-us/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "iqua",
+  "nombre": "Iqua Robotics",
+  "pais": "ES",
+  "ciudad": "Girona",
+  "pais_fuente": "contact",
+  "web": "https://iquarobotics.com",
+  "resumen": "Empresa de Girona que fabrica submarinos autónomos para cartografiar e inspeccionar el fondo.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Iqua Robotics · página oficial",
+      "url": "https://iquarobotics.com/contact-us/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "sparus": {
+      "titulo": "Iqua Robotics · página oficial",
+      "url": "https://iquarobotics.com/sparus-ii/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "girona": {
+      "titulo": "Iqua Robotics · página oficial",
+      "url": "https://iquarobotics.com/girona-500/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "sparus": {
-   "titulo": "Iqua Robotics · página oficial",
-   "url": "https://iquarobotics.com/sparus-ii/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "girona": {
-   "titulo": "Iqua Robotics · página oficial",
-   "url": "https://iquarobotics.com/girona-500/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "iqua-sparus-ii",
-   "nombre": "SPARUS II",
-   "tipo": "Submarino o acuático",
-   "resumen": "Submarino autónomo ligero, manejado por dos personas, para levantar mapas e inspeccionar de cerca el fondo.",
-   "url": "https://iquarobotics.com/sparus-ii/",
-   "imagen": "https://iquarobotics.com/wp-content/uploads/2019/04/IMG_2171-scaled.png",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Es un vehículo submarino autónomo (AUV) que ejecuta misiones planificadas.",
-    "fuente": "sparus"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "inspeccion",
-     "uso": "Mapas e inspección del fondo marino.",
-     "fuente": "sparus"
+      "id": "iqua-sparus-ii",
+      "nombre": "SPARUS II",
+      "tipo": "Submarino o acuático",
+      "resumen": "Submarino autónomo ligero, manejado por dos personas, para levantar mapas e inspeccionar de cerca el fondo.",
+      "url": "https://iquarobotics.com/sparus-ii/",
+      "imagen": "https://iquarobotics.com/wp-content/uploads/2019/04/IMG_2171-scaled.png",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Es un vehículo submarino autónomo (AUV) que ejecuta misiones planificadas.",
+        "fuente": "sparus"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Mapas e inspección del fondo marino.",
+          "fuente": "sparus"
+        },
+        {
+          "id": "defensa",
+          "uso": "Aplicaciones del sector de defensa.",
+          "fuente": "sparus"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "200m",
+          "condicion": "Profundidad máxima",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8-10 hours",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-3 knots",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "peso",
+          "valor": "52 kg",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1.6 m x 0.46 m x 0.49 m",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "volumen",
+          "valor": "8 litres",
+          "condicion": "Espacio para equipos",
+          "fuente": "sparus"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "sparus"
+        }
+      ],
+      "videos": []
     },
     {
-     "id": "defensa",
-     "uso": "Aplicaciones del sector de defensa.",
-     "fuente": "sparus"
+      "id": "iqua-girona-500",
+      "nombre": "GIRONA 500",
+      "tipo": "Submarino o acuático",
+      "resumen": "Submarino autónomo de tres cascos, muy estable, para llevar equipos más complejos a mayor profundidad.",
+      "url": "https://iquarobotics.com/girona-500/",
+      "imagen": "https://iquarobotics.com/wp-content/uploads/2019/03/JAGO-Team_G500_ANTON-scaled.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Es un vehículo submarino autónomo (AUV) que ejecuta misiones planificadas.",
+        "fuente": "girona"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Mapas e inspección del fondo marino.",
+          "fuente": "girona"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "distancia",
+          "valor": "500m",
+          "condicion": "Profundidad máxima",
+          "fuente": "girona"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "6-8 hours",
+          "fuente": "girona"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0-2 knots",
+          "fuente": "girona"
+        },
+        {
+          "clave": "peso",
+          "valor": "140-200 kg",
+          "condicion": "Según configuración",
+          "fuente": "girona"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1.5 m x 1 m x 1 m",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "girona"
+        },
+        {
+          "clave": "volumen",
+          "valor": "35 litres",
+          "condicion": "Espacio para equipos",
+          "fuente": "girona"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "girona"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "distancia",
-     "valor": "200m",
-     "condicion": "Profundidad máxima",
-     "fuente": "sparus"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8-10 hours",
-     "fuente": "sparus"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "0-3 knots",
-     "fuente": "sparus"
-    },
-    {
-     "clave": "peso",
-     "valor": "52 kg",
-     "fuente": "sparus"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1.6 m x 0.46 m x 0.49 m",
-     "condicion": "Largo, ancho y alto",
-     "fuente": "sparus"
-    },
-    {
-     "clave": "volumen",
-     "valor": "8 litres",
-     "condicion": "Espacio para equipos",
-     "fuente": "sparus"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "iqua-girona-500",
-   "nombre": "GIRONA 500",
-   "tipo": "Submarino o acuático",
-   "resumen": "Submarino autónomo de tres cascos, muy estable, para llevar equipos más complejos a mayor profundidad.",
-   "url": "https://iquarobotics.com/girona-500/",
-   "imagen": "https://iquarobotics.com/wp-content/uploads/2019/03/JAGO-Team_G500_ANTON-scaled.jpg",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Es un vehículo submarino autónomo (AUV) que ejecuta misiones planificadas.",
-    "fuente": "girona"
-   },
-   "entornos": [
-    {
-     "id": "inspeccion",
-     "uso": "Mapas e inspección del fondo marino.",
-     "fuente": "girona"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "distancia",
-     "valor": "500m",
-     "condicion": "Profundidad máxima",
-     "fuente": "girona"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "6-8 hours",
-     "fuente": "girona"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "0-2 knots",
-     "fuente": "girona"
-    },
-    {
-     "clave": "peso",
-     "valor": "140-200 kg",
-     "condicion": "Según configuración",
-     "fuente": "girona"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1.5 m x 1 m x 1 m",
-     "condicion": "Largo, ancho y alto",
-     "fuente": "girona"
-    },
-    {
-     "clave": "volumen",
-     "valor": "35 litres",
-     "condicion": "Espacio para equipos",
-     "fuente": "girona"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://iquarobotics.com/contact-us/"
 }

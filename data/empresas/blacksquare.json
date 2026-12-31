@@ -1,188 +1,189 @@
 {
- "id": "blacksquare",
- "nombre": "Black Square",
- "pais": "CO",
- "ciudad": "Bogotá",
- "pais_fuente": "home",
- "web": "https://blacksquare.com.co",
- "resumen": "Empresa de ingeniería de Bogotá que fabrica drones industriales y sensores para medir desde el aire.",
- "fuentes": {
-  "home": {
-   "titulo": "Black Square · página oficial",
-   "url": "https://blacksquare.com.co/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "blacksquare",
+  "nombre": "Black Square",
+  "pais": "CO",
+  "ciudad": "Bogotá",
+  "pais_fuente": "home",
+  "web": "https://blacksquare.com.co",
+  "resumen": "Empresa de ingeniería de Bogotá que fabrica drones industriales y sensores para medir desde el aire.",
+  "fuentes": {
+    "home": {
+      "titulo": "Black Square · página oficial",
+      "url": "https://blacksquare.com.co/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "dron": {
+      "titulo": "Black Square · página oficial",
+      "url": "https://blacksquare.com.co/dron/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "brochure": {
+      "titulo": "Black Square · catálogo de drones",
+      "url": "https://blacksquare.com.co/wp-content/uploads/2026/12/Blacksquare_Brochure_Drones_ENG.pdf",
+      "tipo": "pdf",
+      "consultado": "2026-12-30"
+    }
   },
-  "dron": {
-   "titulo": "Black Square · página oficial",
-   "url": "https://blacksquare.com.co/dron/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "brochure": {
-   "titulo": "Black Square · catálogo de drones",
-   "url": "https://blacksquare.com.co/wp-content/uploads/2026/12/Blacksquare_Brochure_Drones_ENG.pdf",
-   "tipo": "pdf",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "blacksquare-hercules-x4",
-   "nombre": "Hercules X4",
-   "familia": "Hercules",
-   "tipo": "Dron",
-   "resumen": "Dron de cuatro hélices para llevar sensores en minería, petróleo y agricultura, también a gran altitud.",
-   "url": "https://blacksquare.com.co/dron/",
-   "imagen": "https://blacksquare.com.co/wp-content/uploads/2026/09/home-drone-hercules-x4.webp",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "La página ofrece mando de radio y formación de pilotos; no describe decisiones propias.",
-    "fuente": "dron"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "inspeccion",
-     "uso": "Levantamientos con sensores en zonas difíciles.",
-     "fuente": "dron"
+      "id": "blacksquare-hercules-x4",
+      "nombre": "Hercules X4",
+      "familia": "Hercules",
+      "tipo": "Dron",
+      "resumen": "Dron de cuatro hélices para llevar sensores en minería, petróleo y agricultura, también a gran altitud.",
+      "url": "https://blacksquare.com.co/dron/",
+      "imagen": "https://blacksquare.com.co/wp-content/uploads/2026/09/home-drone-hercules-x4.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La página ofrece mando de radio y formación de pilotos; no describe decisiones propias.",
+        "fuente": "dron"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Levantamientos con sensores en zonas difíciles.",
+          "fuente": "dron"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "8 kg",
+          "condicion": "Estructura, sin baterías",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "carga",
+          "valor": "6 kg",
+          "condicion": "Máxima",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "61.88 min",
+          "condicion": "Sin carga, a nivel del mar, dos baterías de 41000 mAh y 25% de reserva",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20 °C a 40 °C",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "bateria",
+          "valor": "45.6 V (12 S)",
+          "condicion": "Voltaje nominal",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "computo",
+          "valor": "Cube Orange +",
+          "condicion": "Controlador de vuelo",
+          "fuente": "brochure"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "blacksquare-hercules-x8",
+      "nombre": "Hercules X8",
+      "familia": "Hercules",
+      "tipo": "Dron",
+      "resumen": "Versión de ocho motores para sensores más pesados, con certificación europea de clase C3.",
+      "url": "https://blacksquare.com.co/dron/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La página ofrece mando de radio y formación de pilotos; no describe decisiones propias.",
+        "fuente": "dron"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Levantamientos con sensores en zonas difíciles.",
+          "fuente": "dron"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "10 kg",
+          "condicion": "Estructura, sin baterías",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "carga",
+          "valor": "12 kg",
+          "condicion": "Máxima",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "48.53 min",
+          "condicion": "Sin carga, a nivel del mar, cuatro baterías de 25000 mAh y 25% de reserva",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20 °C a 40 °C",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "bateria",
+          "valor": "45.6 V (12 S)",
+          "condicion": "Voltaje nominal",
+          "fuente": "brochure"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "blacksquare-atlas-x4",
+      "nombre": "Atlas X4",
+      "familia": "Atlas",
+      "tipo": "Dron",
+      "resumen": "Dron de cuatro hélices de mayor tamaño para cargas de hasta 20 kg.",
+      "url": "https://blacksquare.com.co/wp-content/uploads/2026/12/Blacksquare_Brochure_Drones_ENG.pdf",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "El catálogo indica control por radio; no describe decisiones propias.",
+        "fuente": "brochure"
+      },
+      "entornos": [
+        {
+          "id": "inspeccion",
+          "uso": "Vuelos con sensores e instrumentos pesados.",
+          "fuente": "brochure"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "16 kg",
+          "condicion": "Estructura, sin baterías",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "carga",
+          "valor": "20 kg",
+          "condicion": "Máxima",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20 °C a 40 °C",
+          "fuente": "brochure"
+        },
+        {
+          "clave": "bateria",
+          "valor": "45.6 V (12 S)",
+          "condicion": "Voltaje nominal",
+          "fuente": "brochure"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "8 kg",
-     "condicion": "Estructura, sin baterías",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "carga",
-     "valor": "6 kg",
-     "condicion": "Máxima",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "61.88 min",
-     "condicion": "Sin carga, a nivel del mar, dos baterías de 41000 mAh y 25% de reserva",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20 °C a 40 °C",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "bateria",
-     "valor": "45.6 V (12 S)",
-     "condicion": "Voltaje nominal",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "computo",
-     "valor": "Cube Orange +",
-     "condicion": "Controlador de vuelo",
-     "fuente": "brochure"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "blacksquare-hercules-x8",
-   "nombre": "Hercules X8",
-   "familia": "Hercules",
-   "tipo": "Dron",
-   "resumen": "Versión de ocho motores para sensores más pesados, con certificación europea de clase C3.",
-   "url": "https://blacksquare.com.co/dron/",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "La página ofrece mando de radio y formación de pilotos; no describe decisiones propias.",
-    "fuente": "dron"
-   },
-   "entornos": [
-    {
-     "id": "inspeccion",
-     "uso": "Levantamientos con sensores en zonas difíciles.",
-     "fuente": "dron"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "10 kg",
-     "condicion": "Estructura, sin baterías",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "carga",
-     "valor": "12 kg",
-     "condicion": "Máxima",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "48.53 min",
-     "condicion": "Sin carga, a nivel del mar, cuatro baterías de 25000 mAh y 25% de reserva",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20 °C a 40 °C",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "bateria",
-     "valor": "45.6 V (12 S)",
-     "condicion": "Voltaje nominal",
-     "fuente": "brochure"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "blacksquare-atlas-x4",
-   "nombre": "Atlas X4",
-   "familia": "Atlas",
-   "tipo": "Dron",
-   "resumen": "Dron de cuatro hélices de mayor tamaño para cargas de hasta 20 kg.",
-   "url": "https://blacksquare.com.co/wp-content/uploads/2026/12/Blacksquare_Brochure_Drones_ENG.pdf",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "El catálogo indica control por radio; no describe decisiones propias.",
-    "fuente": "brochure"
-   },
-   "entornos": [
-    {
-     "id": "inspeccion",
-     "uso": "Vuelos con sensores e instrumentos pesados.",
-     "fuente": "brochure"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "16 kg",
-     "condicion": "Estructura, sin baterías",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "carga",
-     "valor": "20 kg",
-     "condicion": "Máxima",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20 °C a 40 °C",
-     "fuente": "brochure"
-    },
-    {
-     "clave": "bateria",
-     "valor": "45.6 V (12 S)",
-     "condicion": "Voltaje nominal",
-     "fuente": "brochure"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://blacksquare.com.co/contacto/"
 }

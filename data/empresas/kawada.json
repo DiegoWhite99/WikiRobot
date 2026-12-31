@@ -45,6 +45,11 @@
           "valor": "2.5kg/arm",
           "condicion": "Por brazo",
           "fuente": "en"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "en"
         }
       ],
       "videos": [
@@ -58,5 +63,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.kawadarobot.co.jp/contact"
 }

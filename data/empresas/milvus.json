@@ -1,181 +1,182 @@
 {
- "id": "milvus",
- "nombre": "Milvus Robotics",
- "pais": "TR",
- "ciudad": "Ankara",
- "pais_fuente": "contact",
- "web": "https://milvusrobotics.com",
- "resumen": "Fabricante turco de robots móviles y carretillas autónomas para fábricas y almacenes.",
- "fuentes": {
-  "contact": {
-   "titulo": "Milvus Robotics · página oficial",
-   "url": "https://milvusrobotics.com/contact-us",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "milvus",
+  "nombre": "Milvus Robotics",
+  "pais": "TR",
+  "ciudad": "Ankara",
+  "pais_fuente": "contact",
+  "web": "https://milvusrobotics.com",
+  "resumen": "Fabricante turco de robots móviles y carretillas autónomas para fábricas y almacenes.",
+  "fuentes": {
+    "contact": {
+      "titulo": "Milvus Robotics · página oficial",
+      "url": "https://milvusrobotics.com/contact-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "seit1500s": {
+      "titulo": "Milvus Robotics · página oficial",
+      "url": "https://milvusrobotics.com/amrs/seit1500s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "seit300s": {
+      "titulo": "Milvus Robotics · página oficial",
+      "url": "https://milvusrobotics.com/amrs/seit300s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "seitf1500s": {
+      "titulo": "Milvus Robotics · página oficial",
+      "url": "https://milvusrobotics.com/amrs/seit-f1500s",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "seit1500s": {
-   "titulo": "Milvus Robotics · página oficial",
-   "url": "https://milvusrobotics.com/amrs/seit1500s",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "seit300s": {
-   "titulo": "Milvus Robotics · página oficial",
-   "url": "https://milvusrobotics.com/amrs/seit300s",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "seitf1500s": {
-   "titulo": "Milvus Robotics · página oficial",
-   "url": "https://milvusrobotics.com/amrs/seit-f1500s",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "milvus-seit1500s",
-   "nombre": "SEIT1500S",
-   "familia": "SEIT",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot móvil que transporta cargas pesadas dentro de fábricas y almacenes sin imanes ni balizas en el suelo.",
-   "url": "https://milvusrobotics.com/amrs/seit1500s",
-   "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL2ltYWdlcy8xNTAwX2xpZnQuanBn/1500_lift.jpg?w=480&fit=max&fm=webp&q=95&s=19c7f0c049955c0a9d8cf3dcabfe54d3",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Navega por la instalación sin infraestructura física como imanes o balizas.",
-    "fuente": "seit1500s"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Mover cargas pesadas en almacenes y fábricas.",
-     "fuente": "seit1500s"
+      "id": "milvus-seit1500s",
+      "nombre": "SEIT1500S",
+      "familia": "SEIT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil que transporta cargas pesadas dentro de fábricas y almacenes sin imanes ni balizas en el suelo.",
+      "url": "https://milvusrobotics.com/amrs/seit1500s",
+      "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL2ltYWdlcy8xNTAwX2xpZnQuanBn/1500_lift.jpg?w=480&fit=max&fm=webp&q=95&s=19c7f0c049955c0a9d8cf3dcabfe54d3",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega por la instalación sin infraestructura física como imanes o balizas.",
+        "fuente": "seit1500s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Mover cargas pesadas en almacenes y fábricas.",
+          "fuente": "seit1500s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1800 kg",
+          "fuente": "seit1500s"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "14 hours",
+          "fuente": "seit1500s"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máxima",
+          "fuente": "seit1500s"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1415 x 1078 x 302 mm",
+          "fuente": "seit1500s"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "milvus-seit300s",
+      "nombre": "SEIT300S",
+      "familia": "SEIT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil compacto para llevar cargas medianas entre puestos de producción y almacén.",
+      "url": "https://milvusrobotics.com/amrs/seit300s",
+      "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL2ltYWdlcy9zZWl0MzAwc19jYXJ0LndlYnA/seit300s_cart.webp?w=480&fit=max&fm=webp&q=95&s=936253c6c9045bb5667b3c4d7993d17d",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Navega por la instalación sin infraestructura física como imanes o balizas.",
+        "fuente": "seit300s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Suministro de materiales en almacén y producción.",
+          "fuente": "seit300s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "350 kg",
+          "fuente": "seit300s"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "9 hours",
+          "fuente": "seit300s"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima",
+          "fuente": "seit300s"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "815 x 580 x 297 mm",
+          "fuente": "seit300s"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "milvus-seit-f1500s",
+      "nombre": "SEIT F1500S",
+      "familia": "SEIT",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carretilla apiladora autónoma que lleva palés del suelo a la estantería, también en pasillos estrechos.",
+      "url": "https://milvusrobotics.com/amrs/seit-f1500s",
+      "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL3Byb2R1Y3RzL3NlaXRmMTUwMHMvc2VpdC1mMTUwMHMtcmlnaHQtcGVyc3BlY3RpdmUucG5n/seit-f1500s-right-perspective.png?w=700&fit=max&fm=webp&q=95&s=d0e42707eddf0484f1d662c6b56c8978",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Es un robot móvil autónomo que automatiza el transporte de palés del suelo a la estantería.",
+        "fuente": "seitf1500s"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Mover y apilar palés en almacenes.",
+          "fuente": "seitf1500s"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1500 kg",
+          "fuente": "seitf1500s"
+        },
+        {
+          "clave": "alcance",
+          "valor": "3000 mm",
+          "condicion": "Altura máxima de elevación",
+          "fuente": "seitf1500s"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima",
+          "fuente": "seitf1500s"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "1750 x 800 x 2280 mm",
+          "fuente": "seitf1500s"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "SEIT F1500S Fork AMR | Autonomous Mobile Robot Stacker Fork Unit in Logistics & Manufacturing",
+          "url": "https://www.youtube.com/watch?v=TRxg8HKWPSY",
+          "tipo": "demostracion",
+          "autor": "Milvus Robotics",
+          "oficial": true
+        }
+      ]
     }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "1800 kg",
-     "fuente": "seit1500s"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "14 hours",
-     "fuente": "seit1500s"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.5 m/s",
-     "condicion": "Máxima",
-     "fuente": "seit1500s"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1415 x 1078 x 302 mm",
-     "fuente": "seit1500s"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "milvus-seit300s",
-   "nombre": "SEIT300S",
-   "familia": "SEIT",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot móvil compacto para llevar cargas medianas entre puestos de producción y almacén.",
-   "url": "https://milvusrobotics.com/amrs/seit300s",
-   "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL2ltYWdlcy9zZWl0MzAwc19jYXJ0LndlYnA/seit300s_cart.webp?w=480&fit=max&fm=webp&q=95&s=936253c6c9045bb5667b3c4d7993d17d",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Navega por la instalación sin infraestructura física como imanes o balizas.",
-    "fuente": "seit300s"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Suministro de materiales en almacén y producción.",
-     "fuente": "seit300s"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "350 kg",
-     "fuente": "seit300s"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "9 hours",
-     "fuente": "seit300s"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "2 m/s",
-     "condicion": "Máxima",
-     "fuente": "seit300s"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "815 x 580 x 297 mm",
-     "fuente": "seit300s"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "milvus-seit-f1500s",
-   "nombre": "SEIT F1500S",
-   "familia": "SEIT",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Carretilla apiladora autónoma que lleva palés del suelo a la estantería, también en pasillos estrechos.",
-   "url": "https://milvusrobotics.com/amrs/seit-f1500s",
-   "imagen": "https://milvusrobotics.com/img/asset/YXNzZXRzL3Byb2R1Y3RzL3NlaXRmMTUwMHMvc2VpdC1mMTUwMHMtcmlnaHQtcGVyc3BlY3RpdmUucG5n/seit-f1500s-right-perspective.png?w=700&fit=max&fm=webp&q=95&s=d0e42707eddf0484f1d662c6b56c8978",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Es un robot móvil autónomo que automatiza el transporte de palés del suelo a la estantería.",
-    "fuente": "seitf1500s"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Mover y apilar palés en almacenes.",
-     "fuente": "seitf1500s"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "1500 kg",
-     "fuente": "seitf1500s"
-    },
-    {
-     "clave": "alcance",
-     "valor": "3000 mm",
-     "condicion": "Altura máxima de elevación",
-     "fuente": "seitf1500s"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "2 m/s",
-     "condicion": "Máxima",
-     "fuente": "seitf1500s"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "1750 x 800 x 2280 mm",
-     "fuente": "seitf1500s"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "SEIT F1500S Fork AMR | Autonomous Mobile Robot Stacker Fork Unit in Logistics & Manufacturing",
-     "url": "https://www.youtube.com/watch?v=TRxg8HKWPSY",
-     "tipo": "demostracion",
-     "autor": "Milvus Robotics",
-     "oficial": true
-    }
-   ]
-  }
- ]
+  ],
+  "contacto_url": "https://milvusrobotics.com/contact-us"
 }

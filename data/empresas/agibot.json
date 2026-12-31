@@ -1021,6 +1021,11 @@
           "clave": "sensores",
           "valor": "LiDAR 360°, 4 sensores de visión con IA y 2 sensores de fuerza de seis ejes",
           "fuente": "agibot-A2_W"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Desarrollo secundario con interfaces abiertas",
+          "fuente": "agibot-A2_W"
         }
       ]
     },
@@ -1853,5 +1858,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://agibot.com/about/contact"
 }

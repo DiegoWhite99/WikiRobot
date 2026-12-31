@@ -114,6 +114,11 @@
           "clave": "sensores",
           "valor": "Sensores de par en cada eje",
           "fuente": "iisy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "iisy"
         }
       ],
       "videos": [
@@ -157,6 +162,11 @@
           "valor": "Cámaras 3D",
           "condicion": "Detectan personas y obstáculos hasta 2 m de altura",
           "fuente": "kmriisy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Consola de programación",
+          "fuente": "kmriisy"
         }
       ],
       "videos": [
@@ -193,6 +203,11 @@
           "clave": "carga",
           "valor": "1500 kg",
           "fuente": "topload"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Sin código",
+          "fuente": "topload"
         }
       ],
       "videos": [
@@ -206,5 +221,6 @@
       ],
       "url": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/topload-transport-robots"
     }
-  ]
+  ],
+  "contacto_url": "https://www.kuka.com/es-es/empresa/contacto"
 }

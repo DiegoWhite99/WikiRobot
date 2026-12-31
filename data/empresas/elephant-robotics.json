@@ -1,86 +1,87 @@
 {
- "id": "elephant-robotics",
- "nombre": "Elephant Robotics",
- "pais": "CN",
- "pais_fuente": "contacto",
- "web": "https://www.elephantrobotics.com",
- "resumen": "Empresa de Shenzhen que hace brazos ligeros y robots para enseñar e investigar.",
- "fuentes": {
-  "x1": {
-   "titulo": "Mercury X1 (página oficial)",
-   "url": "https://www.elephantrobotics.com/en/mercury-x1-en/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "elephant-robotics",
+  "nombre": "Elephant Robotics",
+  "pais": "CN",
+  "pais_fuente": "contacto",
+  "web": "https://www.elephantrobotics.com",
+  "resumen": "Empresa de Shenzhen que hace brazos ligeros y robots para enseñar e investigar.",
+  "fuentes": {
+    "x1": {
+      "titulo": "Mercury X1 (página oficial)",
+      "url": "https://www.elephantrobotics.com/en/mercury-x1-en/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "contacto": {
+      "titulo": "Contacto de Elephant Robotics",
+      "url": "https://www.elephantrobotics.com/en/contact-us-en/",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Futian Dist, Shenzhen, China 518000"
+    }
   },
-  "contacto": {
-   "titulo": "Contacto de Elephant Robotics",
-   "url": "https://www.elephantrobotics.com/en/contact-us-en/",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Futian Dist, Shenzhen, China 518000"
-  }
- },
- "robots": [
-  {
-   "id": "mercury-x1",
-   "nombre": "Mercury X1",
-   "tipo": "Humanoide",
-   "resumen": "Humanoide con ruedas y dos brazos para desarrollo.",
-   "url": "https://www.elephantrobotics.com/en/mercury-x1-en/",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Es una plataforma abierta para programar.",
-    "fuente": "x1"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "educacion",
-     "uso": "Desarrollo e investigación con programas abiertos.",
-     "fuente": "x1"
+      "id": "mercury-x1",
+      "nombre": "Mercury X1",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide con ruedas y dos brazos para desarrollo.",
+      "url": "https://www.elephantrobotics.com/en/mercury-x1-en/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es una plataforma abierta para programar.",
+        "fuente": "x1"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Desarrollo e investigación con programas abiertos.",
+          "fuente": "x1"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "gdl",
+          "valor": "19",
+          "fuente": "x1"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.2m/s",
+          "condicion": "Máxima",
+          "fuente": "x1"
+        },
+        {
+          "clave": "escalon",
+          "valor": "2cm",
+          "condicion": "Máximo",
+          "fuente": "x1"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "15°",
+          "condicion": "Máxima",
+          "fuente": "x1"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "8 hours",
+          "condicion": "Máxima",
+          "fuente": "x1"
+        },
+        {
+          "clave": "computo",
+          "valor": "Jetson Orin Nano SUPER 8GB",
+          "fuente": "x1"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Python API, C++ API",
+          "fuente": "x1"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "gdl",
-     "valor": "19",
-     "fuente": "x1"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.2m/s",
-     "condicion": "Máxima",
-     "fuente": "x1"
-    },
-    {
-     "clave": "escalon",
-     "valor": "2cm",
-     "condicion": "Máximo",
-     "fuente": "x1"
-    },
-    {
-     "clave": "pendiente",
-     "valor": "15°",
-     "condicion": "Máxima",
-     "fuente": "x1"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "8 hours",
-     "condicion": "Máxima",
-     "fuente": "x1"
-    },
-    {
-     "clave": "computo",
-     "valor": "Jetson Orin Nano SUPER 8GB",
-     "fuente": "x1"
-    },
-    {
-     "clave": "sdk",
-     "valor": "Python API, C++ API",
-     "fuente": "x1"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://www.elephantrobotics.com/contact-us/"
 }

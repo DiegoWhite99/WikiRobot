@@ -1,80 +1,87 @@
 {
- "id": "starship",
- "nombre": "Starship Technologies",
- "pais": "EE",
- "ciudad": "Tallin",
- "pais_fuente": "faq",
- "web": "https://www.starship.xyz",
- "resumen": "Empresa con sede en Tallin que hace robots de reparto por aceras.",
- "fuentes": {
-  "faq": {
-   "titulo": "Starship Technologies · preguntas frecuentes",
-   "url": "https://www.starship.xyz/faq/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "starship",
+  "nombre": "Starship Technologies",
+  "pais": "EE",
+  "ciudad": "Tallin",
+  "pais_fuente": "faq",
+  "web": "https://www.starship.xyz",
+  "resumen": "Empresa con sede en Tallin que hace robots de reparto por aceras.",
+  "fuentes": {
+    "faq": {
+      "titulo": "Starship Technologies · preguntas frecuentes",
+      "url": "https://www.starship.xyz/faq/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "robots": {
+      "titulo": "Starship Technologies · página oficial",
+      "url": "https://www.starship.xyz/our-robots/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "robots": {
-   "titulo": "Starship Technologies · página oficial",
-   "url": "https://www.starship.xyz/our-robots/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "starship-robot",
-   "nombre": "Robot de reparto Starship",
-   "tipo": "Reparto exterior",
-   "resumen": "Robot de seis ruedas que lleva comida, compras y suministros por la acera.",
-   "url": "https://www.starship.xyz/our-robots/",
-   "imagen": "https://www.starship.xyz/wp-content/uploads/2024/11/OurRobots_Tech_RoadCross.jpg",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Funciona con autonomía de nivel 4, detecta obstáculos y una persona puede ayudarlo a distancia.",
-    "fuente": "robots"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Entrega de comida, compras y suministros a corta distancia.",
-     "fuente": "robots"
+      "id": "starship-robot",
+      "nombre": "Robot de reparto Starship",
+      "tipo": "Reparto exterior",
+      "resumen": "Robot de seis ruedas que lleva comida, compras y suministros por la acera.",
+      "url": "https://www.starship.xyz/our-robots/",
+      "imagen": "https://www.starship.xyz/wp-content/uploads/2024/11/OurRobots_Tech_RoadCross.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Funciona con autonomía de nivel 4, detecta obstáculos y una persona puede ayudarlo a distancia.",
+        "fuente": "robots"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Entrega de comida, compras y suministros a corta distancia.",
+          "fuente": "robots"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "38kg",
+          "condicion": "Aproximado, sin carga",
+          "fuente": "faq"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "6.4kmh",
+          "condicion": "Aproximada",
+          "fuente": "faq"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "18 hours",
+          "condicion": "Por carga de batería",
+          "fuente": "robots"
+        },
+        {
+          "clave": "sensores",
+          "valor": "12 cameras, radars, ultrasonic sensors",
+          "condicion": "Incluye cámaras de tiempo de vuelo",
+          "fuente": "robots"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "faq",
+          "condicion": "para integrarlo con otros sistemas"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "A Day in the Life of a Starship Robot",
+          "url": "https://www.youtube.com/watch?v=Z417CncwQsg",
+          "tipo": "demostracion",
+          "autor": "Starship Technologies",
+          "oficial": true
+        }
+      ]
     }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "38kg",
-     "condicion": "Aproximado, sin carga",
-     "fuente": "faq"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "6.4kmh",
-     "condicion": "Aproximada",
-     "fuente": "faq"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "18 hours",
-     "condicion": "Por carga de batería",
-     "fuente": "robots"
-    },
-    {
-     "clave": "sensores",
-     "valor": "12 cameras, radars, ultrasonic sensors",
-     "condicion": "Incluye cámaras de tiempo de vuelo",
-     "fuente": "robots"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "A Day in the Life of a Starship Robot",
-     "url": "https://www.youtube.com/watch?v=Z417CncwQsg",
-     "tipo": "demostracion",
-     "autor": "Starship Technologies",
-     "oficial": true
-    }
-   ]
-  }
- ]
+  ],
+  "contacto_url": "https://www.starship.xyz/contact/"
 }

@@ -86,6 +86,11 @@
           "clave": "temperatura",
           "valor": "−20 to +40 °C",
           "fuente": "robots"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, API, sin código",
+          "fuente": "robots"
         }
       ],
       "videos": [
@@ -108,5 +113,6 @@
       "imagen": "https://caprarobotics.com/wp-content/themes/capra/assets/scroll-story/spin/poster.webp",
       "url": "https://capra.ooo/robots/"
     }
-  ]
+  ],
+  "contacto_url": "https://caprarobotics.com/contact/"
 }

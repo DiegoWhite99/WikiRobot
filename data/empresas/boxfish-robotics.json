@@ -69,6 +69,11 @@
           "valor": "6km",
           "condicion": "Máximo",
           "fuente": "auv"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API",
+          "fuente": "comp"
         }
       ]
     },
@@ -125,5 +130,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.boxfishrobotics.com/contact/"
 }

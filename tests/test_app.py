@@ -47,3 +47,31 @@ def test_filtro_sin_resultados():
     at = abrir_app().run()
     at.text_input(key="f_texto").set_value("xyzzy").run()
     assert not at.exception and any("Ningún robot" in i.value for i in at.info)
+
+
+def test_destacadas_y_mostrar_todas():
+    at = abrir_app().run()
+    pocos = next(m.value for m in at.markdown if m.value.endswith("robots**"))
+    at.button(key="ver_resto").click().run()
+    assert not at.exception and at.toggle(key="f_destacadas").value is False
+    assert next(m.value for m in at.markdown if m.value.endswith("robots**")) != pocos
+
+
+def test_ranking_abre_empresa_y_contacto():
+    at = abrir_app(vista="empresas").run()
+    primero = next(b for b in at.button if (b.key or "").startswith("rk_ver_"))
+    empresa = primero.key.removeprefix("rk_ver_")
+    primero.click().run()
+    assert not at.exception and at.selectbox(key="empresa_elegida").value == empresa
+
+
+def test_ficha_con_sectores_programacion_y_tecnologias():
+    at = abrir_app(robot="agibot-d1-ultra").run()
+    texto = " ".join(m.value for m in at.markdown)
+    assert all(t in texto for t in ("Sectores donde se destaca", "¿Se puede programar?", "Tecnologías que usa"))
+
+
+def test_excel_grande_en_dos_pasos():
+    at = abrir_app().run()
+    at.button(key="prep_xls_explorar").click().run()
+    assert not at.exception and "prep_xls_explorar" not in {b.key for b in at.button}

@@ -86,7 +86,9 @@ def _ficha(libro: Workbook, b: Biblioteca, robot: str) -> None:
     h = _hoja(libro, r["nombre"])
     _titulo(h, f"{r['nombre']} · {r['empresa_nombre']}", r["resumen"])
     n = 4
-    for dato, valor, enlace in (("Tipo", r["tipo"], None), ("País de la empresa", r["pais_nombre"], None),
+    for dato, valor, enlace in (("Sector", r["sector"], None), ("Calificación de la empresa", f"{r['estrellas']:g} de 5", None),
+                                ("¿Se programa?", f"{r['programable']}. {r['programable_txt']}", None), ("Tecnologías", r["tecnologias_txt"], None),
+                                ("País de la empresa", r["pais_nombre"], None),
                                 ("Nivel agéntico", f"{r['nivel_txt']}. {r['agentico_evidencia']}", None), ("Entornos", r["entornos_txt"], None),
                                 ("Página oficial", r["url"], r["url"]), ("Nota", r["nota"], None)):
         if valor:
@@ -164,10 +166,10 @@ def _resumen(libro: Workbook, b: Biblioteca, ids: list[str]) -> None:
     filas = []
     for i in ids:
         r = b.por_id[i]
-        filas.append([r["nombre"], r["empresa_nombre"], r["pais_nombre"], r["tipo"], r["nivel_txt"], r["entornos_txt"],
+        filas.append([r["nombre"], r["empresa_nombre"], r["pais_nombre"], r["estrellas"], r["sector"], r["programable"], r["tecnologias_txt"], r["nivel_txt"], r["entornos_txt"],
                       *[b.valor(i, k) or NO_PUBLICADO for k in claves], int(r["en_terreno"]), (r["url"], r["url"])])
-    _tabla(libro, "Robots", ["Robot", "Empresa", "País", "Tipo", "Nivel agéntico", "Entornos", *[CLAVES[k][1] for k in claves],
-                             "Videos en terreno real", "Página oficial"], filas, [24, 22, 16, 24, 24, 36, *[24] * len(claves), 13, 46])
+    _tabla(libro, "Robots", ["Robot", "Empresa", "País", "Estrellas", "Sector", "¿Se programa?", "Tecnologías", "Nivel agéntico", "Entornos", *[CLAVES[k][1] for k in claves],
+                             "Videos en terreno real", "Página oficial"], filas, [24, 22, 16, 10, 26, 14, 40, 24, 36, *[24] * len(claves), 13, 46])
 
 
 def _datos(libro: Workbook, b: Biblioteca, ids: list[str]) -> None:
@@ -213,7 +215,7 @@ def _nuevo(titulo: str) -> Workbook:
 def directorio_excel(d) -> bytes:
     libro = _nuevo("Directorio mundial de empresas de robots")
     _tabla(libro, "Empresas", ["Empresa", "País", "Ciudad", "Categoría", "Productos", "Sitio web", "Fuente"],
-           [[f["nombre"], f["pais_nombre"], f["ciudad"], f["categoria"], f["productos"], (f["web"], f["web"]), (f["fuente"], f["fuente"])]
+           [[f["nombre"], f["pais_nombre"], f["ciudad"], f["sector"], f["productos"], (f["web"], f["web"]), (f["fuente"], f["fuente"])]
             for _, f in d.iterrows()], [30, 20, 20, 24, 60, 40, 50])
     return _guardar(libro)
 

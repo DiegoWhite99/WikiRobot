@@ -89,6 +89,11 @@
           "clave": "alimentacion",
           "valor": "AC100 - 240 V",
           "fuente": "cobotta"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API, guiado manual",
+          "fuente": "cobotta"
         }
       ],
       "videos": [
@@ -258,5 +263,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.denso-wave.com/en/contact/"
 }

@@ -98,6 +98,11 @@
           "clave": "computo",
           "valor": "Ubuntu LTS, Real Time OS",
           "fuente": "paltiago"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "paltiago"
         }
       ],
       "videos": [
@@ -204,5 +209,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://pal-robotics.com/contact/"
 }

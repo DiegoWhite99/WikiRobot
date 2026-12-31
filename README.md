@@ -21,6 +21,8 @@ La base se compila sola la primera vez y cada vez que cambian los datos.
 |---|---|
 | `data/empresas/<id>.json` | Empresa, sus robots, datos técnicos, entornos, videos y fuentes |
 | `data/directorio.json` | Directorio mundial: otras empresas, con país, categoría, web y fuente |
+| `data/reconocimiento.json` | Idiomas en que cada empresa tiene artículo en Wikipedia (fuente: Wikidata) |
+| `data/tecnologias.json` | Tecnologías que nombra la página oficial de cada robot, con su fuente |
 | `static/` | Banderas ([flag-icons](https://github.com/lipis/flag-icons), MIT) y su fuente para las listas |
 | `data/proyectos/<id>.json` | Proyectos open source |
 | `data/{entornos,placas,paises}.json` | Listas de referencia |
@@ -62,6 +64,13 @@ automática se revisan a mano. La configuración está al inicio de `.github/wor
 Desde la app, **Actualizar → Buscar novedades** hace la misma revisión al momento y, si nada cambió, responde «No hay
 movimiento». Los datos nuevos se guardan en `data/`; publicada en Streamlit Cloud, esos cambios se pierden al reiniciar la
 app, y los permanentes llegan por el Pull Request diario. La revisión mira las páginas ya registradas: no descubre empresas.
+
+## Ranking e informe
+
+- **Estrellas (0 a 5)**: se calculan en `wikirobot/perfil.py` con reconocimiento, uso real, autonomía, ficha abierta y si se programa. No se ponen a mano.
+- **Empresas destacadas**: las de 2,5 estrellas o más. La app abre mostrando solo esas; el resto se ve con un botón.
+- **Contacto**: campo opcional `contacto_url` de cada empresa. Si falta, el botón abre el sitio oficial.
+- **Informe**: en Comparar, resumen en pantalla y descarga en Word (`wikirobot/informe.py`), con conclusiones calculadas de las cifras publicadas.
 
 ## Exportar a Excel
 

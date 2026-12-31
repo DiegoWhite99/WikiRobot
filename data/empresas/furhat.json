@@ -64,6 +64,11 @@
           "clave": "temperatura",
           "valor": "5-25° C",
           "fuente": "robot"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API",
+          "fuente": "robot"
         }
       ],
       "videos": [
@@ -77,5 +82,6 @@
       ],
       "url": "https://www.furhatrobotics.com/furhat-robot"
     }
-  ]
+  ],
+  "contacto_url": "https://www.furhatrobotics.com/contact-us"
 }

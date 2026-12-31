@@ -1,147 +1,148 @@
 {
- "id": "gideon",
- "nombre": "Gideon",
- "pais": "HR",
- "ciudad": "Osijek",
- "pais_fuente": "specs",
- "web": "https://www.gideon.ai",
- "resumen": "Empresa croata que fabrica carretillas autónomas para cargar y descargar camiones.",
- "fuentes": {
-  "specs": {
-   "titulo": "Gideon · página oficial",
-   "url": "https://www.gideon.ai/technical-specifications/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "gideon",
+  "nombre": "Gideon",
+  "pais": "HR",
+  "ciudad": "Osijek",
+  "pais_fuente": "specs",
+  "web": "https://www.gideon.ai",
+  "resumen": "Empresa croata que fabrica carretillas autónomas para cargar y descargar camiones.",
+  "fuentes": {
+    "specs": {
+      "titulo": "Gideon · página oficial",
+      "url": "https://www.gideon.ai/technical-specifications/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "trey": {
+      "titulo": "Gideon · página oficial",
+      "url": "https://www.gideon.ai/solutions/trey/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "trey": {
-   "titulo": "Gideon · página oficial",
-   "url": "https://www.gideon.ai/solutions/trey/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "gideon-trey-hd",
-   "nombre": "TREY Heavy Duty",
-   "familia": "TREY",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Carretilla contrapesada autónoma para cargar y descargar remolques con palés pesados.",
-   "url": "https://www.gideon.ai/technical-specifications/",
-   "imagen": "https://www.gideon.ai/wp-content/uploads/2025/10/HD-TREY.png?x10410",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "La ficha la clasifica como robot móvil autónomo (AMR), con protección láser en 360 grados.",
-    "fuente": "specs"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Carga y descarga de palés en remolques.",
-     "fuente": "trey"
+      "id": "gideon-trey-hd",
+      "nombre": "TREY Heavy Duty",
+      "familia": "TREY",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Carretilla contrapesada autónoma para cargar y descargar remolques con palés pesados.",
+      "url": "https://www.gideon.ai/technical-specifications/",
+      "imagen": "https://www.gideon.ai/wp-content/uploads/2025/10/HD-TREY.png?x10410",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La ficha la clasifica como robot móvil autónomo (AMR), con protección láser en 360 grados.",
+        "fuente": "specs"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga y descarga de palés en remolques.",
+          "fuente": "trey"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "160.9 in x 59.1 in x 88 in",
+          "fuente": "specs"
+        },
+        {
+          "clave": "peso",
+          "valor": "10,031 lbs",
+          "fuente": "specs"
+        },
+        {
+          "clave": "carga",
+          "valor": "6,000 lbs",
+          "fuente": "specs"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "10+ hours",
+          "condicion": "Carga completa",
+          "fuente": "specs"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "4 hours",
+          "fuente": "specs"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Li-Ion, 48V DC, 400Ah",
+          "fuente": "specs"
+        },
+        {
+          "clave": "alcance",
+          "valor": "53 in",
+          "condicion": "Altura máxima de elevación",
+          "fuente": "specs"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "gideon-trey-md",
+      "nombre": "TREY Medium Duty",
+      "familia": "TREY",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Versión de capacidad media de la carretilla autónoma para carga y descarga de remolques.",
+      "url": "https://www.gideon.ai/technical-specifications/",
+      "imagen": "https://www.gideon.ai/wp-content/uploads/2025/10/MD-TREY.png?x10410",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La ficha la clasifica como robot móvil autónomo (AMR), con protección láser en 360 grados.",
+        "fuente": "specs"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Carga y descarga de palés en remolques.",
+          "fuente": "trey"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "134 in x 56 in x 83 in",
+          "fuente": "specs"
+        },
+        {
+          "clave": "peso",
+          "valor": "10,620 lbs",
+          "fuente": "specs"
+        },
+        {
+          "clave": "carga",
+          "valor": "3,500 lbs",
+          "fuente": "specs"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "12+ hours",
+          "condicion": "Batería de 820 Ah, carga completa",
+          "fuente": "specs"
+        },
+        {
+          "clave": "tiempo_carga",
+          "valor": "3.5 hours",
+          "fuente": "specs"
+        },
+        {
+          "clave": "bateria",
+          "valor": "Li-Ion, 36V DC, 500/820 Ah",
+          "fuente": "specs"
+        },
+        {
+          "clave": "alcance",
+          "valor": "65 in",
+          "condicion": "Altura máxima de elevación",
+          "fuente": "specs"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "160.9 in x 59.1 in x 88 in",
-     "fuente": "specs"
-    },
-    {
-     "clave": "peso",
-     "valor": "10,031 lbs",
-     "fuente": "specs"
-    },
-    {
-     "clave": "carga",
-     "valor": "6,000 lbs",
-     "fuente": "specs"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "10+ hours",
-     "condicion": "Carga completa",
-     "fuente": "specs"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "4 hours",
-     "fuente": "specs"
-    },
-    {
-     "clave": "bateria",
-     "valor": "Li-Ion, 48V DC, 400Ah",
-     "fuente": "specs"
-    },
-    {
-     "clave": "alcance",
-     "valor": "53 in",
-     "condicion": "Altura máxima de elevación",
-     "fuente": "specs"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "gideon-trey-md",
-   "nombre": "TREY Medium Duty",
-   "familia": "TREY",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Versión de capacidad media de la carretilla autónoma para carga y descarga de remolques.",
-   "url": "https://www.gideon.ai/technical-specifications/",
-   "imagen": "https://www.gideon.ai/wp-content/uploads/2025/10/MD-TREY.png?x10410",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "La ficha la clasifica como robot móvil autónomo (AMR), con protección láser en 360 grados.",
-    "fuente": "specs"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Carga y descarga de palés en remolques.",
-     "fuente": "trey"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "134 in x 56 in x 83 in",
-     "fuente": "specs"
-    },
-    {
-     "clave": "peso",
-     "valor": "10,620 lbs",
-     "fuente": "specs"
-    },
-    {
-     "clave": "carga",
-     "valor": "3,500 lbs",
-     "fuente": "specs"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "12+ hours",
-     "condicion": "Batería de 820 Ah, carga completa",
-     "fuente": "specs"
-    },
-    {
-     "clave": "tiempo_carga",
-     "valor": "3.5 hours",
-     "fuente": "specs"
-    },
-    {
-     "clave": "bateria",
-     "valor": "Li-Ion, 36V DC, 500/820 Ah",
-     "fuente": "specs"
-    },
-    {
-     "clave": "alcance",
-     "valor": "65 in",
-     "condicion": "Altura máxima de elevación",
-     "fuente": "specs"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://info.gideon.ai/contact-us"
 }

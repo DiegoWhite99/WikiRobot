@@ -81,6 +81,11 @@
           "clave": "alimentacion",
           "valor": "AC 200-230V",
           "fuente": "assistaeu"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Consola de programación",
+          "fuente": "assistaeu"
         }
       ],
       "videos": [
@@ -93,5 +98,6 @@
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://www.mitsubishielectric.com/en/contact"
 }

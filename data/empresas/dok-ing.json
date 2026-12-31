@@ -1,294 +1,295 @@
 {
- "id": "dok-ing",
- "nombre": "DOK-ING (Rheinmetall Unmanned Vehicles)",
- "pais": "HR",
- "ciudad": "Zagreb",
- "pais_fuente": "contacts",
- "web": "https://dok-ing.hr",
- "resumen": "Empresa croata, hoy parte de Rheinmetall, que fabrica máquinas teledirigidas para desminado, incendios y minería.",
- "fuentes": {
-  "contacts": {
-   "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
-   "url": "https://dok-ing.hr/contacts/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "dok-ing",
+  "nombre": "DOK-ING (Rheinmetall Unmanned Vehicles)",
+  "pais": "HR",
+  "ciudad": "Zagreb",
+  "pais_fuente": "contacts",
+  "web": "https://dok-ing.hr",
+  "resumen": "Empresa croata, hoy parte de Rheinmetall, que fabrica máquinas teledirigidas para desminado, incendios y minería.",
+  "fuentes": {
+    "contacts": {
+      "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
+      "url": "https://dok-ing.hr/contacts/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mv4": {
+      "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
+      "url": "https://dok-ing.hr/defence-security/mv-4/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mv10": {
+      "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
+      "url": "https://dok-ing.hr/defence-security/mv-10/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "mvf5": {
+      "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
+      "url": "https://dok-ing.hr/defence-security/mvf-5/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "komodo": {
+      "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
+      "url": "https://dok-ing.hr/defence-security/komodo/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "mv4": {
-   "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
-   "url": "https://dok-ing.hr/defence-security/mv-4/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "mv10": {
-   "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
-   "url": "https://dok-ing.hr/defence-security/mv-10/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "mvf5": {
-   "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
-   "url": "https://dok-ing.hr/defence-security/mvf-5/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "komodo": {
-   "titulo": "DOK-ING (Rheinmetall Unmanned Vehicles) · página oficial",
-   "url": "https://dok-ing.hr/defence-security/komodo/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "dok-ing-mv-4",
-   "nombre": "MV-4",
-   "tipo": "Terrestre táctico",
-   "resumen": "Máquina teledirigida ligera que limpia terrenos con minas y artefactos sin explotar.",
-   "url": "https://dok-ing.hr/defence-security/mv-4/",
-   "imagen": "https://dok-ing.hr/wp-content/uploads/2020/07/dok-ing-mv-4-gallery-04-1024x652.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Se maneja por control remoto a distancia de hasta 1500 m.",
-    "fuente": "mv4"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "defensa",
-     "uso": "Desminado y eliminación de explosivos.",
-     "fuente": "mv4"
+      "id": "dok-ing-mv-4",
+      "nombre": "MV-4",
+      "tipo": "Terrestre táctico",
+      "resumen": "Máquina teledirigida ligera que limpia terrenos con minas y artefactos sin explotar.",
+      "url": "https://dok-ing.hr/defence-security/mv-4/",
+      "imagen": "https://dok-ing.hr/wp-content/uploads/2020/07/dok-ing-mv-4-gallery-04-1024x652.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja por control remoto a distancia de hasta 1500 m.",
+        "fuente": "mv4"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Desminado y eliminación de explosivos.",
+          "fuente": "mv4"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "4635 mm x 2030 mm x 1740 mm",
+          "condicion": "Largo, ancho y alto con herramienta de mayales",
+          "fuente": "mv4"
+        },
+        {
+          "clave": "peso",
+          "valor": "~6120 kg",
+          "condicion": "Configuración estándar",
+          "fuente": "mv4"
+        },
+        {
+          "clave": "distancia",
+          "valor": "1500m",
+          "condicion": "Alcance del control remoto",
+          "fuente": "mv4"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7,15 km/h",
+          "condicion": "En transporte",
+          "fuente": "mv4"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "1400 - 1800 m²/h",
+          "condicion": "Desminado, máximo",
+          "fuente": "mv4"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "36°",
+          "condicion": "Longitudinal, según terreno",
+          "fuente": "mv4"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Self extracting MV 4",
+          "url": "https://www.youtube.com/watch?v=rTJmtAnLLYM",
+          "tipo": "demostracion",
+          "autor": "DOK-ING by Rheinmetall",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "dok-ing-mv-10",
+      "nombre": "MV-10",
+      "tipo": "Terrestre táctico",
+      "resumen": "Máquina teledirigida pesada con doble herramienta para limpiar minas en grandes superficies.",
+      "url": "https://dok-ing.hr/defence-security/mv-10/",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La página la presenta como sistema con control remoto.",
+        "fuente": "mv10"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Desminado de grandes superficies.",
+          "fuente": "mv10"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "8075 mm x 2970 mm x 2330 mm",
+          "condicion": "Largo, ancho y alto con doble herramienta",
+          "fuente": "mv10"
+        },
+        {
+          "clave": "peso",
+          "valor": "~20920 kg",
+          "condicion": "Configuración estándar",
+          "fuente": "mv10"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "7 km/h",
+          "condicion": "En transporte",
+          "fuente": "mv10"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "4000 m²/h",
+          "condicion": "Desminado, máximo",
+          "fuente": "mv10"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "37°",
+          "condicion": "Longitudinal, según terreno",
+          "fuente": "mv10"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MV-10 against anti-tank mine",
+          "url": "https://www.youtube.com/watch?v=mpbhwgmwCo4",
+          "tipo": "demostracion",
+          "autor": "DOK-ING by Rheinmetall",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "dok-ing-mvf-5",
+      "nombre": "MVF-5",
+      "tipo": "Terrestre táctico",
+      "resumen": "Robot bombero sobre orugas que apaga incendios y retira escombros en zonas peligrosas.",
+      "url": "https://dok-ing.hr/defence-security/mvf-5/",
+      "imagen": "https://dok-ing.hr/wp-content/uploads/2020/07/mvf-5-fire-extinguishing-capabilities.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Actúa sin exponer al operador, que lo maneja a distancia.",
+        "fuente": "mvf5"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Extinción de incendios y retirada de obstáculos.",
+          "fuente": "mvf5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "5750 mm x 2280mm x 2320 mm",
+          "condicion": "Largo, ancho en transporte y alto",
+          "fuente": "mvf5"
+        },
+        {
+          "clave": "peso",
+          "valor": "16000 kg",
+          "fuente": "mvf5"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "11 km/h",
+          "condicion": "En operación",
+          "fuente": "mvf5"
+        },
+        {
+          "clave": "depositos",
+          "valor": "2500 l agua, 500 l espuma",
+          "fuente": "mvf5"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "30°",
+          "condicion": "Longitudinal, según terreno",
+          "fuente": "mvf5"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "MVF 5 Promo Video New",
+          "url": "https://www.youtube.com/watch?v=giGl0bDLNa0",
+          "tipo": "demostracion",
+          "autor": "DOK-ING by Rheinmetall",
+          "oficial": true
+        }
+      ]
+    },
+    {
+      "id": "dok-ing-komodo",
+      "nombre": "Komodo",
+      "tipo": "Terrestre táctico",
+      "resumen": "Vehículo teledirigido sobre orugas con pala, pinza y brazo manipulador intercambiables.",
+      "url": "https://dok-ing.hr/defence-security/komodo/",
+      "imagen": "https://dok-ing.hr/wp-content/uploads/2025/10/24.4.2024.-DOK-ING-Netherlands-delegation-visit_Komodo-pictures-67-1024x683.webp",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se maneja con un sistema de control remoto con enlace de hasta 1500 m.",
+        "fuente": "komodo"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Trabajos de ingeniería y manipulación en zonas de riesgo.",
+          "fuente": "komodo"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "7,2 m x 2,3 m x 2,9 m",
+          "condicion": "Largo, ancho y alto",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "peso",
+          "valor": "17.000 kg",
+          "condicion": "Peso bruto",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "30 km/h",
+          "condicion": "Limitada",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "carga",
+          "valor": "2.000 kg",
+          "condicion": "Elevación con pala o pinza delantera",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "990 kg",
+          "condicion": "Brazo trasero",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "alcance",
+          "valor": "4 m",
+          "condicion": "Brazo trasero",
+          "fuente": "komodo"
+        },
+        {
+          "clave": "distancia",
+          "valor": "1500m",
+          "condicion": "Alcance del control remoto",
+          "fuente": "komodo"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "4635 mm x 2030 mm x 1740 mm",
-     "condicion": "Largo, ancho y alto con herramienta de mayales",
-     "fuente": "mv4"
-    },
-    {
-     "clave": "peso",
-     "valor": "~6120 kg",
-     "condicion": "Configuración estándar",
-     "fuente": "mv4"
-    },
-    {
-     "clave": "distancia",
-     "valor": "1500m",
-     "condicion": "Alcance del control remoto",
-     "fuente": "mv4"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "7,15 km/h",
-     "condicion": "En transporte",
-     "fuente": "mv4"
-    },
-    {
-     "clave": "rendimiento",
-     "valor": "1400 - 1800 m²/h",
-     "condicion": "Desminado, máximo",
-     "fuente": "mv4"
-    },
-    {
-     "clave": "pendiente",
-     "valor": "36°",
-     "condicion": "Longitudinal, según terreno",
-     "fuente": "mv4"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "Self extracting MV 4",
-     "url": "https://www.youtube.com/watch?v=rTJmtAnLLYM",
-     "tipo": "demostracion",
-     "autor": "DOK-ING by Rheinmetall",
-     "oficial": true
-    }
-   ]
-  },
-  {
-   "id": "dok-ing-mv-10",
-   "nombre": "MV-10",
-   "tipo": "Terrestre táctico",
-   "resumen": "Máquina teledirigida pesada con doble herramienta para limpiar minas en grandes superficies.",
-   "url": "https://dok-ing.hr/defence-security/mv-10/",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "La página la presenta como sistema con control remoto.",
-    "fuente": "mv10"
-   },
-   "entornos": [
-    {
-     "id": "defensa",
-     "uso": "Desminado de grandes superficies.",
-     "fuente": "mv10"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "8075 mm x 2970 mm x 2330 mm",
-     "condicion": "Largo, ancho y alto con doble herramienta",
-     "fuente": "mv10"
-    },
-    {
-     "clave": "peso",
-     "valor": "~20920 kg",
-     "condicion": "Configuración estándar",
-     "fuente": "mv10"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "7 km/h",
-     "condicion": "En transporte",
-     "fuente": "mv10"
-    },
-    {
-     "clave": "rendimiento",
-     "valor": "4000 m²/h",
-     "condicion": "Desminado, máximo",
-     "fuente": "mv10"
-    },
-    {
-     "clave": "pendiente",
-     "valor": "37°",
-     "condicion": "Longitudinal, según terreno",
-     "fuente": "mv10"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "MV-10 against anti-tank mine",
-     "url": "https://www.youtube.com/watch?v=mpbhwgmwCo4",
-     "tipo": "demostracion",
-     "autor": "DOK-ING by Rheinmetall",
-     "oficial": true
-    }
-   ]
-  },
-  {
-   "id": "dok-ing-mvf-5",
-   "nombre": "MVF-5",
-   "tipo": "Terrestre táctico",
-   "resumen": "Robot bombero sobre orugas que apaga incendios y retira escombros en zonas peligrosas.",
-   "url": "https://dok-ing.hr/defence-security/mvf-5/",
-   "imagen": "https://dok-ing.hr/wp-content/uploads/2020/07/mvf-5-fire-extinguishing-capabilities.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Actúa sin exponer al operador, que lo maneja a distancia.",
-    "fuente": "mvf5"
-   },
-   "entornos": [
-    {
-     "id": "seguridad",
-     "uso": "Extinción de incendios y retirada de obstáculos.",
-     "fuente": "mvf5"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "5750 mm x 2280mm x 2320 mm",
-     "condicion": "Largo, ancho en transporte y alto",
-     "fuente": "mvf5"
-    },
-    {
-     "clave": "peso",
-     "valor": "16000 kg",
-     "fuente": "mvf5"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "11 km/h",
-     "condicion": "En operación",
-     "fuente": "mvf5"
-    },
-    {
-     "clave": "depositos",
-     "valor": "2500 l agua, 500 l espuma",
-     "fuente": "mvf5"
-    },
-    {
-     "clave": "pendiente",
-     "valor": "30°",
-     "condicion": "Longitudinal, según terreno",
-     "fuente": "mvf5"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "MVF 5 Promo Video New",
-     "url": "https://www.youtube.com/watch?v=giGl0bDLNa0",
-     "tipo": "demostracion",
-     "autor": "DOK-ING by Rheinmetall",
-     "oficial": true
-    }
-   ]
-  },
-  {
-   "id": "dok-ing-komodo",
-   "nombre": "Komodo",
-   "tipo": "Terrestre táctico",
-   "resumen": "Vehículo teledirigido sobre orugas con pala, pinza y brazo manipulador intercambiables.",
-   "url": "https://dok-ing.hr/defence-security/komodo/",
-   "imagen": "https://dok-ing.hr/wp-content/uploads/2025/10/24.4.2024.-DOK-ING-Netherlands-delegation-visit_Komodo-pictures-67-1024x683.webp",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Se maneja con un sistema de control remoto con enlace de hasta 1500 m.",
-    "fuente": "komodo"
-   },
-   "entornos": [
-    {
-     "id": "defensa",
-     "uso": "Trabajos de ingeniería y manipulación en zonas de riesgo.",
-     "fuente": "komodo"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "7,2 m x 2,3 m x 2,9 m",
-     "condicion": "Largo, ancho y alto",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "peso",
-     "valor": "17.000 kg",
-     "condicion": "Peso bruto",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "30 km/h",
-     "condicion": "Limitada",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "carga",
-     "valor": "2.000 kg",
-     "condicion": "Elevación con pala o pinza delantera",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "carga_brazo",
-     "valor": "990 kg",
-     "condicion": "Brazo trasero",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "alcance",
-     "valor": "4 m",
-     "condicion": "Brazo trasero",
-     "fuente": "komodo"
-    },
-    {
-     "clave": "distancia",
-     "valor": "1500m",
-     "condicion": "Alcance del control remoto",
-     "fuente": "komodo"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://dok-ing.hr/contacts/"
 }

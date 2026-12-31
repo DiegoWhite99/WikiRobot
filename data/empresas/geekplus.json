@@ -1,74 +1,81 @@
 {
- "id": "geekplus",
- "nombre": "Geek+",
- "pais": "CN",
- "pais_fuente": "about",
- "web": "https://www.geekplus.com",
- "resumen": "Empresa de Pekín que hace robots móviles y almacenes automatizados.",
- "fuentes": {
-  "rshyper": {
-   "titulo": "RS Hyper (página oficial)",
-   "url": "https://www.geekplus.com/solutions/tote-to-person/rs-hyper",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "geekplus",
+  "nombre": "Geek+",
+  "pais": "CN",
+  "pais_fuente": "about",
+  "web": "https://www.geekplus.com",
+  "resumen": "Empresa de Pekín que hace robots móviles y almacenes automatizados.",
+  "fuentes": {
+    "rshyper": {
+      "titulo": "RS Hyper (página oficial)",
+      "url": "https://www.geekplus.com/solutions/tote-to-person/rs-hyper",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "about": {
+      "titulo": "Oficinas de Geek+",
+      "url": "https://www.geekplus.com/global-offices-contacts",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Geekplus Technology Co., Ltd. (Beijing Headquarters)"
+    }
   },
-  "about": {
-   "titulo": "Oficinas de Geek+",
-   "url": "https://www.geekplus.com/global-offices-contacts",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Geekplus Technology Co., Ltd. (Beijing Headquarters)"
-  }
- },
- "robots": [
-  {
-   "id": "geekplus-rs-hyper",
-   "nombre": "Geek+ RS Hyper",
-   "tipo": "Almacén automatizado",
-   "resumen": "Robots que trepan por las estanterías y llevan cajas al puesto de trabajo.",
-   "url": "https://www.geekplus.com/solutions/tote-to-person/rs-hyper",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Los robots trepan, recogen y entregan las cajas sin conductor.",
-    "fuente": "rshyper"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Guarda y recupera cajas en estanterías altas.",
-     "fuente": "rshyper"
+      "id": "geekplus-rs-hyper",
+      "nombre": "Geek+ RS Hyper",
+      "tipo": "Almacén automatizado",
+      "resumen": "Robots que trepan por las estanterías y llevan cajas al puesto de trabajo.",
+      "url": "https://www.geekplus.com/solutions/tote-to-person/rs-hyper",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Los robots trepan, recogen y entregan las cajas sin conductor.",
+        "fuente": "rshyper"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Guarda y recupera cajas en estanterías altas.",
+          "fuente": "rshyper"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "velocidad",
+          "valor": "4.0M/S",
+          "condicion": "En el suelo; 1.5 M/S trepando",
+          "fuente": "rshyper"
+        },
+        {
+          "clave": "alcance",
+          "valor": "15 m",
+          "condicion": "Altura máxima de estantería",
+          "fuente": "rshyper"
+        },
+        {
+          "clave": "rendimiento",
+          "valor": "800 totes/hr",
+          "condicion": "Por puesto; hasta 6,000 cajas por hora y 1000 m² en el sistema",
+          "fuente": "rshyper"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "rshyper",
+          "condicion": "para integrarlo con otros sistemas"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "RoboShuttle Hyper | Born for Performance",
+          "url": "https://www.youtube.com/watch?v=NzGiecnMywI",
+          "tipo": "demostracion",
+          "autor": "Geekplus - Logistics & Warehouse Automation",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://www.geekplus.com/hubfs/front%20rs%20hyper.png"
     }
-   ],
-   "specs": [
-    {
-     "clave": "velocidad",
-     "valor": "4.0M/S",
-     "condicion": "En el suelo; 1.5 M/S trepando",
-     "fuente": "rshyper"
-    },
-    {
-     "clave": "alcance",
-     "valor": "15 m",
-     "condicion": "Altura máxima de estantería",
-     "fuente": "rshyper"
-    },
-    {
-     "clave": "rendimiento",
-     "valor": "800 totes/hr",
-     "condicion": "Por puesto; hasta 6,000 cajas por hora y 1000 m² en el sistema",
-     "fuente": "rshyper"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "RoboShuttle Hyper | Born for Performance",
-     "url": "https://www.youtube.com/watch?v=NzGiecnMywI",
-     "tipo": "demostracion",
-     "autor": "Geekplus - Logistics & Warehouse Automation",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://www.geekplus.com/hubfs/front%20rs%20hyper.png"
-  }
- ]
+  ],
+  "contacto_url": "https://www.geekplus.com/contact-us?hsLang=en"
 }

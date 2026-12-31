@@ -1,135 +1,135 @@
 {
- "id": "quicktron",
- "nombre": "Quicktron",
- "pais": "CN",
- "pais_fuente": "about",
- "web": "https://www.quicktron.com",
- "resumen": "Empresa de Shanghái que hace robots móviles y sistemas de almacén.",
- "fuentes": {
-  "mseries": {
-   "titulo": "Serie M (página oficial)",
-   "url": "https://www.quicktron.com/en_US/products/m-series",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "quicktron",
+  "nombre": "Quicktron",
+  "pais": "CN",
+  "pais_fuente": "about",
+  "web": "https://www.quicktron.com",
+  "resumen": "Empresa de Shanghái que hace robots móviles y sistemas de almacén.",
+  "fuentes": {
+    "mseries": {
+      "titulo": "Serie M (página oficial)",
+      "url": "https://www.quicktron.com/en_US/products/m-series",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "cseries": {
+      "titulo": "Serie C (página oficial)",
+      "url": "https://www.quicktron.com/en_US/products/c-series",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "about": {
+      "titulo": "Sobre Quicktron",
+      "url": "https://www.quicktron.com/en_US/about-us",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "headquartered in Shanghai"
+    }
   },
-  "cseries": {
-   "titulo": "Serie C (página oficial)",
-   "url": "https://www.quicktron.com/en_US/products/c-series",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "about": {
-   "titulo": "Sobre Quicktron",
-   "url": "https://www.quicktron.com/en_US/about-us",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "headquartered in Shanghai"
-  }
- },
- "robots": [
-  {
-   "id": "quicktron-m100",
-   "nombre": "Quicktron M100",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot bajo que levanta y mueve cargas de hasta una tonelada.",
-   "url": "https://www.quicktron.com/en_US/products/m-series",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Circula sin conductor guiado por códigos QR.",
-    "fuente": "mseries"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "logistica",
-     "uso": "Mueve cargas dentro del almacén.",
-     "fuente": "mseries"
+      "id": "quicktron-m100",
+      "nombre": "Quicktron M100",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot bajo que levanta y mueve cargas de hasta una tonelada.",
+      "url": "https://www.quicktron.com/en_US/products/m-series",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Circula sin conductor guiado por códigos QR.",
+        "fuente": "mseries"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Mueve cargas dentro del almacén.",
+          "fuente": "mseries"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "1000kg",
+          "fuente": "mseries"
+        },
+        {
+          "clave": "precision",
+          "valor": "±10mm",
+          "condicion": "Al colocarse",
+          "fuente": "mseries"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5m/s",
+          "fuente": "mseries"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "7.5h",
+          "fuente": "mseries"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "QR Code",
+          "fuente": "mseries"
+        }
+      ],
+      "videos": [],
+      "imagen": "https://www.quicktron.com/storage/659/conversions/M100-md.webp"
+    },
+    {
+      "id": "quicktron-c56a-bd2",
+      "nombre": "Quicktron C56A(S)-BD2",
+      "tipo": "Almacén automatizado",
+      "resumen": "Robot con mástil doble que coge cajas en estanterías altas.",
+      "url": "https://www.quicktron.com/en_US/products/c-series",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "Coge cajas y circula sin conductor guiado por códigos QR.",
+        "fuente": "cseries"
+      },
+      "entornos": [
+        {
+          "id": "logistica",
+          "uso": "Coge y guarda cajas en estanterías.",
+          "fuente": "cseries"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "50kg",
+          "fuente": "cseries"
+        },
+        {
+          "clave": "alcance",
+          "valor": "12000mm",
+          "condicion": "Altura de elevación",
+          "fuente": "cseries"
+        },
+        {
+          "clave": "precision",
+          "valor": "±10mm",
+          "condicion": "Al colocarse",
+          "fuente": "cseries"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.8m/s",
+          "condicion": "Máxima, sin carga",
+          "fuente": "cseries"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "6-8h",
+          "fuente": "cseries"
+        },
+        {
+          "clave": "navegacion",
+          "valor": "QR Code",
+          "fuente": "cseries"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "1000kg",
-     "fuente": "mseries"
-    },
-    {
-     "clave": "precision",
-     "valor": "±10mm",
-     "condicion": "Al colocarse",
-     "fuente": "mseries"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.5m/s",
-     "fuente": "mseries"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "7.5h",
-     "fuente": "mseries"
-    },
-    {
-     "clave": "navegacion",
-     "valor": "QR Code",
-     "fuente": "mseries"
-    }
-   ],
-   "videos": [],
-   "imagen": "https://www.quicktron.com/storage/659/conversions/M100-md.webp"
-  },
-  {
-   "id": "quicktron-c56a-bd2",
-   "nombre": "Quicktron C56A(S)-BD2",
-   "tipo": "Almacén automatizado",
-   "resumen": "Robot con mástil doble que coge cajas en estanterías altas.",
-   "url": "https://www.quicktron.com/en_US/products/c-series",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "Coge cajas y circula sin conductor guiado por códigos QR.",
-    "fuente": "cseries"
-   },
-   "entornos": [
-    {
-     "id": "logistica",
-     "uso": "Coge y guarda cajas en estanterías.",
-     "fuente": "cseries"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "50kg",
-     "fuente": "cseries"
-    },
-    {
-     "clave": "alcance",
-     "valor": "12000mm",
-     "condicion": "Altura de elevación",
-     "fuente": "cseries"
-    },
-    {
-     "clave": "precision",
-     "valor": "±10mm",
-     "condicion": "Al colocarse",
-     "fuente": "cseries"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.8m/s",
-     "condicion": "Máxima, sin carga",
-     "fuente": "cseries"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "6-8h",
-     "fuente": "cseries"
-    },
-    {
-     "clave": "navegacion",
-     "valor": "QR Code",
-     "fuente": "cseries"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ]
 }

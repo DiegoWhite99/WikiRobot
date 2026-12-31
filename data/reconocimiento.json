@@ -1,0 +1,378 @@
+{
+ "1x": {
+  "entidad": "Q63790046",
+  "idiomas": 6
+ },
+ "acsl": {
+  "entidad": "Q108377012",
+  "idiomas": 1
+ },
+ "agibot": {
+  "entidad": "Q131901025",
+  "idiomas": 7
+ },
+ "agility": {
+  "entidad": "Q107411744",
+  "idiomas": 7
+ },
+ "amazon-robotics": {
+  "entidad": "Q6418754",
+  "idiomas": 8
+ },
+ "autostore": {
+  "entidad": "Q106457791",
+  "idiomas": 6
+ },
+ "boston-dynamics": {
+  "entidad": "Q2298325",
+  "idiomas": 37
+ },
+ "built-robotics": {
+  "entidad": "Q104845000",
+  "idiomas": 1
+ },
+ "ciac": {
+  "entidad": "Q5737120",
+  "idiomas": 4
+ },
+ "cmr-surgical": {
+  "entidad": "Q60775579",
+  "idiomas": 1
+ },
+ "comau": {
+  "entidad": "Q2271894",
+  "idiomas": 9
+ },
+ "cyberdyne": {
+  "entidad": "Q5197777",
+  "idiomas": 3
+ },
+ "deep-robotics": {
+  "entidad": "Q132447859",
+  "idiomas": 5
+ },
+ "delaval": {
+  "entidad": "Q1179543",
+  "idiomas": 8
+ },
+ "delta": {
+  "entidad": "Q5254620",
+  "idiomas": 14
+ },
+ "denso": {
+  "entidad": "Q11320880",
+  "idiomas": 1
+ },
+ "dji-agriculture": {
+  "entidad": "Q16924332",
+  "idiomas": 39
+ },
+ "dji-enterprise": {
+  "entidad": "Q16924332",
+  "idiomas": 39
+ },
+ "dobot": {
+  "entidad": "Q55080223",
+  "idiomas": 6
+ },
+ "dok-ing": {
+  "entidad": "Q3501188",
+  "idiomas": 15
+ },
+ "doosan-robotics": {
+  "entidad": "Q110114780",
+  "idiomas": 2
+ },
+ "dreame": {
+  "entidad": "Q117460845",
+  "idiomas": 7
+ },
+ "ecovacs": {
+  "entidad": "Q28224328",
+  "idiomas": 7
+ },
+ "ehang": {
+  "entidad": "Q18124524",
+  "idiomas": 18
+ },
+ "ekso": {
+  "entidad": "Q5350582",
+  "idiomas": 3
+ },
+ "enchanted-tools": {
+  "entidad": "Q115533834",
+  "idiomas": 1
+ },
+ "engineai": {
+  "entidad": "Q133274268",
+  "idiomas": 2
+ },
+ "epson": {
+  "entidad": "Q159614",
+  "idiomas": 35
+ },
+ "estun": {
+  "entidad": "Q98807019",
+  "idiomas": 2
+ },
+ "exail": {
+  "entidad": "Q125849806",
+  "idiomas": 3
+ },
+ "exotec": {
+  "entidad": "Q106178442",
+  "idiomas": 6
+ },
+ "fanuc": {
+  "entidad": "Q212116",
+  "idiomas": 23
+ },
+ "fbr": {
+  "entidad": "Q43081116",
+  "idiomas": 2
+ },
+ "figure": {
+  "entidad": "Q124989007",
+  "idiomas": 18
+ },
+ "furhat": {
+  "entidad": "Q115450079",
+  "idiomas": 1
+ },
+ "hd-hyundai-robotics": {
+  "entidad": "Q110118448",
+  "idiomas": 2
+ },
+ "honda": {
+  "entidad": "Q9584",
+  "idiomas": 98
+ },
+ "husqvarna": {
+  "entidad": "Q899356",
+  "idiomas": 32
+ },
+ "hyundai-robotics-lab": {
+  "entidad": "Q55931",
+  "idiomas": 75
+ },
+ "igus": {
+  "entidad": "Q476643",
+  "idiomas": 8
+ },
+ "irobot": {
+  "entidad": "Q285161",
+  "idiomas": 25
+ },
+ "karcher": {
+  "entidad": "Q696798",
+  "idiomas": 26
+ },
+ "kawasaki": {
+  "entidad": "Q748148",
+  "idiomas": 45
+ },
+ "knightscope": {
+  "entidad": "Q17063140",
+  "idiomas": 3
+ },
+ "kubota": {
+  "entidad": "Q1514221",
+  "idiomas": 28
+ },
+ "kuka": {
+  "entidad": "Q163566",
+  "idiomas": 32
+ },
+ "lely": {
+  "entidad": "Q628343",
+  "idiomas": 9
+ },
+ "lg": {
+  "entidad": "Q162345",
+  "idiomas": 52
+ },
+ "lifeward": {
+  "entidad": "Q7300035",
+  "idiomas": 8
+ },
+ "mda": {
+  "entidad": "Q1165227",
+  "idiomas": 8
+ },
+ "medtronic": {
+  "entidad": "Q642189",
+  "idiomas": 22
+ },
+ "melfa": {
+  "entidad": "Q53257",
+  "idiomas": 31
+ },
+ "miso": {
+  "entidad": "Q140188377",
+  "idiomas": 1
+ },
+ "mrmc": {
+  "entidad": "Q6769464",
+  "idiomas": 1
+ },
+ "nachi": {
+  "entidad": "Q11361559",
+  "idiomas": 6
+ },
+ "naio": {
+  "entidad": "Q32560783",
+  "idiomas": 1
+ },
+ "neura-robotics": {
+  "entidad": "Q133867186",
+  "idiomas": 4
+ },
+ "neuromeka": {
+  "entidad": "Q110114588",
+  "idiomas": 1
+ },
+ "oceaneering": {
+  "entidad": "Q1150535",
+  "idiomas": 7
+ },
+ "omron": {
+  "entidad": "Q501376",
+  "idiomas": 23
+ },
+ "pal-robotics": {
+  "entidad": "Q20105901",
+  "idiomas": 1
+ },
+ "panasonic": {
+  "entidad": "Q833266",
+  "idiomas": 15
+ },
+ "pollen-robotics": {
+  "entidad": "Q116218336",
+  "idiomas": 1
+ },
+ "pudu": {
+  "entidad": "Q114754614",
+  "idiomas": 3
+ },
+ "qinetiq": {
+  "entidad": "Q1759946",
+  "idiomas": 12
+ },
+ "quantum-systems": {
+  "entidad": "Q106298593",
+  "idiomas": 6
+ },
+ "rainbow-robotics": {
+  "entidad": "Q110114830",
+  "idiomas": 2
+ },
+ "roborock": {
+  "entidad": "Q88180448",
+  "idiomas": 8
+ },
+ "robotnik": {
+  "entidad": "Q7353448",
+  "idiomas": 1
+ },
+ "saildrone": {
+  "entidad": "Q110618244",
+  "idiomas": 2
+ },
+ "serve": {
+  "entidad": "Q112583437",
+  "idiomas": 1
+ },
+ "shark-robotics": {
+  "entidad": "Q63230207",
+  "idiomas": 2
+ },
+ "skydio": {
+  "entidad": "Q97321374",
+  "idiomas": 5
+ },
+ "softbank": {
+  "entidad": "Q21019111",
+  "idiomas": 1
+ },
+ "sony": {
+  "entidad": "Q403438",
+  "idiomas": 31
+ },
+ "starship": {
+  "entidad": "Q25245388",
+  "idiomas": 11
+ },
+ "stryker": {
+  "entidad": "Q2357515",
+  "idiomas": 12
+ },
+ "tekever": {
+  "entidad": "Q24293069",
+  "idiomas": 3
+ },
+ "teledyne-flir": {
+  "entidad": "Q5426537",
+  "idiomas": 8
+ },
+ "tennant": {
+  "entidad": "Q19884156",
+  "idiomas": 5
+ },
+ "tmsuk": {
+  "entidad": "Q11319368",
+  "idiomas": 1
+ },
+ "toyota": {
+  "entidad": "Q53268",
+  "idiomas": 142
+ },
+ "twinny": {
+  "entidad": "Q143131997",
+  "idiomas": 1
+ },
+ "ubtech": {
+  "entidad": "Q65179876",
+  "idiomas": 7
+ },
+ "unitree": {
+  "entidad": "Q106369174",
+  "idiomas": 18
+ },
+ "universal-robots": {
+  "entidad": "Q7894055",
+  "idiomas": 11
+ },
+ "uvd-robots": {
+  "entidad": "Q97311158",
+  "idiomas": 1
+ },
+ "wandercraft": {
+  "entidad": "Q97188750",
+  "idiomas": 1
+ },
+ "xag": {
+  "entidad": "Q136075125",
+  "idiomas": 1
+ },
+ "xpeng": {
+  "entidad": "Q63035278",
+  "idiomas": 32
+ },
+ "yamaha": {
+  "entidad": "Q158888",
+  "idiomas": 92
+ },
+ "yaskawa": {
+  "entidad": "Q2620239",
+  "idiomas": 14
+ },
+ "yujin-robot": {
+  "entidad": "Q110115958",
+  "idiomas": 1
+ },
+ "zipline": {
+  "entidad": "Q30271968",
+  "idiomas": 10
+ }
+}

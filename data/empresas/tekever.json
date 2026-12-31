@@ -1,132 +1,133 @@
 {
- "id": "tekever",
- "nombre": "TEKEVER",
- "pais": "PT",
- "ciudad": "Lisboa",
- "pais_fuente": "contact",
- "web": "https://www.tekever.com",
- "resumen": "Empresa portuguesa que fabrica aviones no tripulados para vigilancia marítima, seguridad y defensa.",
- "fuentes": {
-  "contact": {
-   "titulo": "TEKEVER · página oficial",
-   "url": "https://www.tekever.com/contact/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "tekever",
+  "nombre": "TEKEVER",
+  "pais": "PT",
+  "ciudad": "Lisboa",
+  "pais_fuente": "contact",
+  "web": "https://www.tekever.com",
+  "resumen": "Empresa portuguesa que fabrica aviones no tripulados para vigilancia marítima, seguridad y defensa.",
+  "fuentes": {
+    "contact": {
+      "titulo": "TEKEVER · página oficial",
+      "url": "https://www.tekever.com/contact/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ar3": {
+      "titulo": "TEKEVER · página oficial",
+      "url": "https://www.tekever.com/ar3-evo/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "ar5": {
+      "titulo": "TEKEVER · página oficial",
+      "url": "https://www.tekever.com/ar5/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "ar3": {
-   "titulo": "TEKEVER · página oficial",
-   "url": "https://www.tekever.com/ar3-evo/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "ar5": {
-   "titulo": "TEKEVER · página oficial",
-   "url": "https://www.tekever.com/ar5/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "tekever-ar3-evo",
-   "nombre": "AR3 EVO",
-   "tipo": "Dron",
-   "resumen": "Avión no tripulado modular que despega con catapulta o en vertical, para vigilancia de larga duración.",
-   "url": "https://www.tekever.com/ar3-evo/",
-   "imagen": "https://www.tekever.com/wp-content/uploads/2026/02/20250805-_DSC0569_Youz-1-scaled.jpg",
-   "agentico": {
-    "nivel": 1,
-    "evidencia": "La página dice que opera incluso sin GPS ni comunicaciones.",
-    "fuente": "ar3"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "defensa",
-     "uso": "Vigilancia, reconocimiento y detección.",
-     "fuente": "ar3"
+      "id": "tekever-ar3-evo",
+      "nombre": "AR3 EVO",
+      "tipo": "Dron",
+      "resumen": "Avión no tripulado modular que despega con catapulta o en vertical, para vigilancia de larga duración.",
+      "url": "https://www.tekever.com/ar3-evo/",
+      "imagen": "https://www.tekever.com/wp-content/uploads/2026/02/20250805-_DSC0569_Youz-1-scaled.jpg",
+      "agentico": {
+        "nivel": 1,
+        "evidencia": "La página dice que opera incluso sin GPS ni comunicaciones.",
+        "fuente": "ar3"
+      },
+      "entornos": [
+        {
+          "id": "defensa",
+          "uso": "Vigilancia, reconocimiento y detección.",
+          "fuente": "ar3"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "25 kg",
+          "condicion": "Máximo al despegue; hasta 30 kg en versión vertical",
+          "fuente": "ar3"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "22h",
+          "condicion": "Ala fija; 14h en versión vertical",
+          "fuente": "ar3"
+        },
+        {
+          "clave": "carga",
+          "valor": "6 kg",
+          "fuente": "ar3"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "46 knots",
+          "condicion": "Crucero",
+          "fuente": "ar3"
+        },
+        {
+          "clave": "distancia",
+          "valor": "230 km",
+          "condicion": "Alcance máximo de comunicaciones",
+          "fuente": "ar3"
+        },
+        {
+          "clave": "dimensiones",
+          "valor": "4.2 m (W) x 1.96 m (L)",
+          "fuente": "ar3"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "tekever-ar5",
+      "nombre": "AR5",
+      "tipo": "Dron",
+      "resumen": "Avión no tripulado bimotor para vigilancia marítima, que usa pistas sin preparar.",
+      "url": "https://www.tekever.com/ar5/",
+      "imagen": "https://www.tekever.com/wp-content/uploads/2026/01/P1031582-2-scaled.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "La página no describe decisiones propias; se presenta como sistema de vigilancia no tripulado.",
+        "fuente": "ar5"
+      },
+      "entornos": [
+        {
+          "id": "seguridad",
+          "uso": "Vigilancia marítima.",
+          "fuente": "ar5"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "7.3 x 4.0 m",
+          "fuente": "ar5"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "20 h",
+          "fuente": "ar5"
+        },
+        {
+          "clave": "carga",
+          "valor": "50 kg",
+          "fuente": "ar5"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "100 km/h",
+          "condicion": "Crucero",
+          "fuente": "ar5"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "25 kg",
-     "condicion": "Máximo al despegue; hasta 30 kg en versión vertical",
-     "fuente": "ar3"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "22h",
-     "condicion": "Ala fija; 14h en versión vertical",
-     "fuente": "ar3"
-    },
-    {
-     "clave": "carga",
-     "valor": "6 kg",
-     "fuente": "ar3"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "46 knots",
-     "condicion": "Crucero",
-     "fuente": "ar3"
-    },
-    {
-     "clave": "distancia",
-     "valor": "230 km",
-     "condicion": "Alcance máximo de comunicaciones",
-     "fuente": "ar3"
-    },
-    {
-     "clave": "dimensiones",
-     "valor": "4.2 m (W) x 1.96 m (L)",
-     "fuente": "ar3"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "tekever-ar5",
-   "nombre": "AR5",
-   "tipo": "Dron",
-   "resumen": "Avión no tripulado bimotor para vigilancia marítima, que usa pistas sin preparar.",
-   "url": "https://www.tekever.com/ar5/",
-   "imagen": "https://www.tekever.com/wp-content/uploads/2026/01/P1031582-2-scaled.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "La página no describe decisiones propias; se presenta como sistema de vigilancia no tripulado.",
-    "fuente": "ar5"
-   },
-   "entornos": [
-    {
-     "id": "seguridad",
-     "uso": "Vigilancia marítima.",
-     "fuente": "ar5"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "7.3 x 4.0 m",
-     "fuente": "ar5"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "20 h",
-     "fuente": "ar5"
-    },
-    {
-     "clave": "carga",
-     "valor": "50 kg",
-     "fuente": "ar5"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "100 km/h",
-     "condicion": "Crucero",
-     "fuente": "ar5"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ],
+  "contacto_url": "https://www.tekever.com/contact/"
 }

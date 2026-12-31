@@ -104,6 +104,11 @@
           "clave": "sensores",
           "valor": "2 LiDAR y 3 cámaras de profundidad",
           "fuente": "mobed"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "mobed"
         }
       ],
       "videos": [

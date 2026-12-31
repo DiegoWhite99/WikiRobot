@@ -1,232 +1,237 @@
 {
- "id": "husarion",
- "nombre": "Husarion",
- "pais": "PL",
- "ciudad": "Cracovia",
- "pais_fuente": "about",
- "web": "https://husarion.com",
- "resumen": "Empresa polaca que fabrica plataformas robóticas con ruedas para investigación y desarrollo, programables con ROS.",
- "fuentes": {
-  "about": {
-   "titulo": "Husarion · página oficial",
-   "url": "https://husarion.com/about-us",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "husarion",
+  "nombre": "Husarion",
+  "pais": "PL",
+  "ciudad": "Cracovia",
+  "pais_fuente": "about",
+  "web": "https://husarion.com",
+  "resumen": "Empresa polaca que fabrica plataformas robóticas con ruedas para investigación y desarrollo, programables con ROS.",
+  "fuentes": {
+    "about": {
+      "titulo": "Husarion · página oficial",
+      "url": "https://husarion.com/about-us",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "panther": {
+      "titulo": "Husarion · página oficial",
+      "url": "https://husarion.com/manuals/panther/overview/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "lynx": {
+      "titulo": "Husarion · página oficial",
+      "url": "https://husarion.com/manuals/lynx/overview/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "rosbotxl": {
+      "titulo": "Husarion · página oficial",
+      "url": "https://husarion.com/manuals/rosbot-xl/overview/",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    }
   },
-  "panther": {
-   "titulo": "Husarion · página oficial",
-   "url": "https://husarion.com/manuals/panther/overview/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "lynx": {
-   "titulo": "Husarion · página oficial",
-   "url": "https://husarion.com/manuals/lynx/overview/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "rosbotxl": {
-   "titulo": "Husarion · página oficial",
-   "url": "https://husarion.com/manuals/rosbot-xl/overview/",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  }
- },
- "robots": [
-  {
-   "id": "husarion-panther",
-   "nombre": "Panther",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Vehículo robótico todoterreno de cuatro ruedas sobre el que se montan sensores, brazos u ordenadores.",
-   "url": "https://husarion.com/manuals/panther/overview/",
-   "imagen": "https://husarion.com/assets/images/baner-panther-291b4bc344964b6b03b950b9b7a5ed77.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Es una plataforma para que el usuario instale su ordenador y programe la aplicación con ROS.",
-    "fuente": "panther"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "educacion",
-     "uso": "Proyectos de investigación y desarrollo de robots.",
-     "fuente": "panther"
+      "id": "husarion-panther",
+      "nombre": "Panther",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Vehículo robótico todoterreno de cuatro ruedas sobre el que se montan sensores, brazos u ordenadores.",
+      "url": "https://husarion.com/manuals/panther/overview/",
+      "imagen": "https://husarion.com/assets/images/baner-panther-291b4bc344964b6b03b950b9b7a5ed77.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es una plataforma para que el usuario instale su ordenador y programe la aplicación con ROS.",
+        "fuente": "panther"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Proyectos de investigación y desarrollo de robots.",
+          "fuente": "panther"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "dimensiones",
+          "valor": "0.81 x 0.85 x 0.37 m",
+          "fuente": "panther"
+        },
+        {
+          "clave": "peso",
+          "valor": "55 kg",
+          "condicion": "Con una batería",
+          "fuente": "panther"
+        },
+        {
+          "clave": "carga",
+          "valor": "120 kg",
+          "fuente": "panther"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "2 m/s",
+          "condicion": "Máxima",
+          "fuente": "panther"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "3.5 h - 8 h",
+          "condicion": "Una batería; con dos: 7 h - 16 h",
+          "fuente": "panther"
+        },
+        {
+          "clave": "pendiente",
+          "valor": "96% (44°)",
+          "condicion": "Con 52 kg de carga",
+          "fuente": "panther"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54 / IP66",
+          "condicion": "Según versión",
+          "fuente": "panther"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to 50°C",
+          "fuente": "panther"
+        },
+        {
+          "clave": "bateria",
+          "valor": "720 Wh [1440 Wh] / 36V",
+          "condicion": "Entre corchetes, con dos baterías",
+          "fuente": "panther"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS",
+          "fuente": "panther"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "husarion-lynx",
+      "nombre": "Lynx",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Vehículo robótico modular para interior y exterior, con batería que se cambia sin apagarlo.",
+      "url": "https://husarion.com/manuals/lynx/overview/",
+      "imagen": "https://husarion.com/assets/images/baner_lynx-394b573235d1bd13f70b69717708b0e3.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es una plataforma que se controla con ROS 2 y sobre la que el usuario desarrolla su aplicación.",
+        "fuente": "lynx"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Proyectos de investigación y desarrollo de robots.",
+          "fuente": "lynx"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "40 kg",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "carga",
+          "valor": "65 kg",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "1.5 m/s",
+          "condicion": "Máxima",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "4.5-9 h",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "proteccion",
+          "valor": "IP54 / IP66",
+          "condicion": "Según versión",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "bateria",
+          "valor": "36V / 720Wh",
+          "condicion": "Se cambia en caliente",
+          "fuente": "lynx"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2",
+          "fuente": "lynx"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "husarion-rosbot-xl",
+      "nombre": "ROSbot XL",
+      "tipo": "Móvil autónomo (AMR)",
+      "resumen": "Robot móvil pequeño de interior para aprender y desarrollar aplicaciones con ROS.",
+      "url": "https://husarion.com/manuals/rosbot-xl/overview/",
+      "imagen": "https://husarion.com/assets/images/baner-rosbot-xl-c748aa0bab954d7a38062abbbd0b6d5d.jpg",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Se vende como plataforma de desarrollo; la autonomía depende del paquete y del programa que se instale.",
+        "fuente": "rosbotxl"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Aprendizaje y desarrollo de aplicaciones robóticas.",
+          "fuente": "rosbotxl"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "peso",
+          "valor": "5.4 kg",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "carga",
+          "valor": "10 kg",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "0.8 m/s",
+          "condicion": "Máxima",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "2 - 6 h",
+          "condicion": "Uso típico",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "bateria",
+          "valor": "11.1V 7800mAh 86Wh",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "temperatura",
+          "valor": "-20°C to 50°C",
+          "fuente": "rosbotxl"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS 2, ROS",
+          "fuente": "rosbotxl"
+        }
+      ],
+      "videos": []
     }
-   ],
-   "specs": [
-    {
-     "clave": "dimensiones",
-     "valor": "0.81 x 0.85 x 0.37 m",
-     "fuente": "panther"
-    },
-    {
-     "clave": "peso",
-     "valor": "55 kg",
-     "condicion": "Con una batería",
-     "fuente": "panther"
-    },
-    {
-     "clave": "carga",
-     "valor": "120 kg",
-     "fuente": "panther"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "2 m/s",
-     "condicion": "Máxima",
-     "fuente": "panther"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "3.5 h - 8 h",
-     "condicion": "Una batería; con dos: 7 h - 16 h",
-     "fuente": "panther"
-    },
-    {
-     "clave": "pendiente",
-     "valor": "96% (44°)",
-     "condicion": "Con 52 kg de carga",
-     "fuente": "panther"
-    },
-    {
-     "clave": "proteccion",
-     "valor": "IP54 / IP66",
-     "condicion": "Según versión",
-     "fuente": "panther"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20°C to 50°C",
-     "fuente": "panther"
-    },
-    {
-     "clave": "bateria",
-     "valor": "720 Wh [1440 Wh] / 36V",
-     "condicion": "Entre corchetes, con dos baterías",
-     "fuente": "panther"
-    },
-    {
-     "clave": "sdk",
-     "valor": "ROS",
-     "fuente": "panther"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "husarion-lynx",
-   "nombre": "Lynx",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Vehículo robótico modular para interior y exterior, con batería que se cambia sin apagarlo.",
-   "url": "https://husarion.com/manuals/lynx/overview/",
-   "imagen": "https://husarion.com/assets/images/baner_lynx-394b573235d1bd13f70b69717708b0e3.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Es una plataforma que se controla con ROS 2 y sobre la que el usuario desarrolla su aplicación.",
-    "fuente": "lynx"
-   },
-   "entornos": [
-    {
-     "id": "educacion",
-     "uso": "Proyectos de investigación y desarrollo de robots.",
-     "fuente": "lynx"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "40 kg",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "carga",
-     "valor": "65 kg",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "1.5 m/s",
-     "condicion": "Máxima",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "4.5-9 h",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "proteccion",
-     "valor": "IP54 / IP66",
-     "condicion": "Según versión",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "bateria",
-     "valor": "36V / 720Wh",
-     "condicion": "Se cambia en caliente",
-     "fuente": "lynx"
-    },
-    {
-     "clave": "sdk",
-     "valor": "ROS 2",
-     "fuente": "lynx"
-    }
-   ],
-   "videos": []
-  },
-  {
-   "id": "husarion-rosbot-xl",
-   "nombre": "ROSbot XL",
-   "tipo": "Móvil autónomo (AMR)",
-   "resumen": "Robot móvil pequeño de interior para aprender y desarrollar aplicaciones con ROS.",
-   "url": "https://husarion.com/manuals/rosbot-xl/overview/",
-   "imagen": "https://husarion.com/assets/images/baner-rosbot-xl-c748aa0bab954d7a38062abbbd0b6d5d.jpg",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Se vende como plataforma de desarrollo; la autonomía depende del paquete y del programa que se instale.",
-    "fuente": "rosbotxl"
-   },
-   "entornos": [
-    {
-     "id": "educacion",
-     "uso": "Aprendizaje y desarrollo de aplicaciones robóticas.",
-     "fuente": "rosbotxl"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "peso",
-     "valor": "5.4 kg",
-     "fuente": "rosbotxl"
-    },
-    {
-     "clave": "carga",
-     "valor": "10 kg",
-     "fuente": "rosbotxl"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "0.8 m/s",
-     "condicion": "Máxima",
-     "fuente": "rosbotxl"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "2 - 6 h",
-     "condicion": "Uso típico",
-     "fuente": "rosbotxl"
-    },
-    {
-     "clave": "bateria",
-     "valor": "11.1V 7800mAh 86Wh",
-     "fuente": "rosbotxl"
-    },
-    {
-     "clave": "temperatura",
-     "valor": "-20°C to 50°C",
-     "fuente": "rosbotxl"
-    }
-   ],
-   "videos": []
-  }
- ]
+  ]
 }

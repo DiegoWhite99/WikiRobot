@@ -1,188 +1,199 @@
 {
- "id": "limx",
- "nombre": "LimX Dynamics",
- "pais": "CN",
- "pais_fuente": "videos",
- "web": "https://www.limxdynamics.com",
- "resumen": "Empresa de Shenzhen que hace humanoides y robots modulares de dos patas.",
- "fuentes": {
-  "oli": {
-   "titulo": "LimX Oli (página oficial)",
-   "url": "https://www.limxdynamics.com/en/products/oli",
-   "tipo": "web",
-   "consultado": "2026-12-30"
+  "id": "limx",
+  "nombre": "LimX Dynamics",
+  "pais": "CN",
+  "pais_fuente": "videos",
+  "web": "https://www.limxdynamics.com",
+  "resumen": "Empresa de Shenzhen que hace humanoides y robots modulares de dos patas.",
+  "fuentes": {
+    "oli": {
+      "titulo": "LimX Oli (página oficial)",
+      "url": "https://www.limxdynamics.com/en/products/oli",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "olispec": {
+      "titulo": "LimX Oli (ficha técnica oficial)",
+      "url": "https://www.limxdynamics.com/en/products/oli/spec",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "tron2": {
+      "titulo": "LimX TRON 2 (página oficial)",
+      "url": "https://www.limxdynamics.com/en/products/tron2",
+      "tipo": "web",
+      "consultado": "2026-12-30"
+    },
+    "videos": {
+      "titulo": "Vídeos y contacto de LimX Dynamics",
+      "url": "https://www.limxdynamics.com/en/videos",
+      "tipo": "web",
+      "consultado": "2026-12-30",
+      "nota": "Company Address: 15th Floor, Building E, Nanshan I Valley, Shenzhen, China"
+    }
   },
-  "olispec": {
-   "titulo": "LimX Oli (ficha técnica oficial)",
-   "url": "https://www.limxdynamics.com/en/products/oli/spec",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "tron2": {
-   "titulo": "LimX TRON 2 (página oficial)",
-   "url": "https://www.limxdynamics.com/en/products/tron2",
-   "tipo": "web",
-   "consultado": "2026-12-30"
-  },
-  "videos": {
-   "titulo": "Vídeos y contacto de LimX Dynamics",
-   "url": "https://www.limxdynamics.com/en/videos",
-   "tipo": "web",
-   "consultado": "2026-12-30",
-   "nota": "Company Address: 15th Floor, Building E, Nanshan I Valley, Shenzhen, China"
-  }
- },
- "robots": [
-  {
-   "id": "limx-oli",
-   "nombre": "LimX Oli",
-   "tipo": "Humanoide",
-   "resumen": "Humanoide abierto para investigar, enseñar y guiar visitas.",
-   "url": "https://www.limxdynamics.com/en/products/oli",
-   "agentico": {
-    "nivel": 2,
-    "evidencia": "Conversa en chino e inglés y obedece órdenes de voz.",
-    "fuente": "oli"
-   },
-   "entornos": [
+  "robots": [
     {
-     "id": "educacion",
-     "uso": "Enseñanza, recogida de datos e investigación.",
-     "fuente": "oli"
+      "id": "limx-oli",
+      "nombre": "LimX Oli",
+      "tipo": "Humanoide",
+      "resumen": "Humanoide abierto para investigar, enseñar y guiar visitas.",
+      "url": "https://www.limxdynamics.com/en/products/oli",
+      "agentico": {
+        "nivel": 2,
+        "evidencia": "Conversa en chino e inglés y obedece órdenes de voz.",
+        "fuente": "oli"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Enseñanza, recogida de datos e investigación.",
+          "fuente": "oli"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "altura",
+          "valor": "165cm",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "peso",
+          "valor": "≤55kg",
+          "condicion": "Con batería",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "gdl",
+          "valor": "31",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "3kg",
+          "condicion": "Por brazo",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "velocidad",
+          "valor": "5km/h",
+          "condicion": "Máxima",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "par_maximo",
+          "valor": "150N·m",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "alcance",
+          "valor": "70cm",
+          "condicion": "Largo del brazo",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "autonomia",
+          "valor": "1.5h",
+          "condicion": "Aproximada",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "bateria",
+          "valor": "9,500mAh",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "tops",
+          "valor": "157TOPS",
+          "condicion": "Módulo Orin NX",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "conectividad",
+          "valor": "WiFi 6, Bluetooth, 5G",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "garantia",
+          "valor": "12 Months",
+          "fuente": "olispec"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK, API, Python, sin código",
+          "fuente": "oli"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "Smart Guided Tours in Just Four Simple Steps!",
+          "url": "https://www.youtube.com/watch?v=ITzu6nyV15k",
+          "tipo": "demostracion",
+          "autor": "LimX Dynamics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://limx-video-oss.limxdynamics.com/limx-website/products/oli/card/6.webp"
+    },
+    {
+      "id": "limx-tron2",
+      "nombre": "LimX TRON 2",
+      "tipo": "Manipulador móvil",
+      "resumen": "Robot modular: se monta con dos brazos, dos piernas o ruedas.",
+      "url": "https://www.limxdynamics.com/en/products/tron2",
+      "agentico": {
+        "nivel": 0,
+        "evidencia": "Es una plataforma para programar e investigar; admite voz y visión como extras.",
+        "fuente": "tron2"
+      },
+      "entornos": [
+        {
+          "id": "educacion",
+          "uso": "Plataforma de investigación en robótica.",
+          "fuente": "tron2"
+        },
+        {
+          "id": "inspeccion",
+          "uso": "Ayuda a percibir el entorno durante tareas de inspección.",
+          "fuente": "tron2"
+        }
+      ],
+      "specs": [
+        {
+          "clave": "carga",
+          "valor": "30kg",
+          "condicion": "Con piernas de ruedas",
+          "fuente": "tron2"
+        },
+        {
+          "clave": "carga_brazo",
+          "valor": "10kg",
+          "condicion": "Entre los dos brazos",
+          "fuente": "tron2"
+        },
+        {
+          "clave": "alcance",
+          "valor": "73cm",
+          "condicion": "Brazo de 7 grados de libertad",
+          "fuente": "tron2"
+        },
+        {
+          "clave": "sdk",
+          "valor": "ROS, SDK, Python",
+          "fuente": "tron2"
+        }
+      ],
+      "videos": [
+        {
+          "titulo": "TRON 2 in Action: Autonomous Utility Tunnel Inspection",
+          "url": "https://www.youtube.com/watch?v=qfRnieKeQzM",
+          "tipo": "demostracion",
+          "autor": "LimX Dynamics",
+          "oficial": true
+        }
+      ],
+      "imagen": "https://limx-video-oss.limxdynamics.com/limx-website/products/tron2/image-134.png"
     }
-   ],
-   "specs": [
-    {
-     "clave": "altura",
-     "valor": "165cm",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "peso",
-     "valor": "≤55kg",
-     "condicion": "Con batería",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "gdl",
-     "valor": "31",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "carga_brazo",
-     "valor": "3kg",
-     "condicion": "Por brazo",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "velocidad",
-     "valor": "5km/h",
-     "condicion": "Máxima",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "par_maximo",
-     "valor": "150N·m",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "alcance",
-     "valor": "70cm",
-     "condicion": "Largo del brazo",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "autonomia",
-     "valor": "1.5h",
-     "condicion": "Aproximada",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "bateria",
-     "valor": "9,500mAh",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "tops",
-     "valor": "157TOPS",
-     "condicion": "Módulo Orin NX",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "conectividad",
-     "valor": "WiFi 6, Bluetooth, 5G",
-     "fuente": "olispec"
-    },
-    {
-     "clave": "garantia",
-     "valor": "12 Months",
-     "fuente": "olispec"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "Smart Guided Tours in Just Four Simple Steps!",
-     "url": "https://www.youtube.com/watch?v=ITzu6nyV15k",
-     "tipo": "demostracion",
-     "autor": "LimX Dynamics",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://limx-video-oss.limxdynamics.com/limx-website/products/oli/card/6.webp"
-  },
-  {
-   "id": "limx-tron2",
-   "nombre": "LimX TRON 2",
-   "tipo": "Manipulador móvil",
-   "resumen": "Robot modular: se monta con dos brazos, dos piernas o ruedas.",
-   "url": "https://www.limxdynamics.com/en/products/tron2",
-   "agentico": {
-    "nivel": 0,
-    "evidencia": "Es una plataforma para programar e investigar; admite voz y visión como extras.",
-    "fuente": "tron2"
-   },
-   "entornos": [
-    {
-     "id": "educacion",
-     "uso": "Plataforma de investigación en robótica.",
-     "fuente": "tron2"
-    },
-    {
-     "id": "inspeccion",
-     "uso": "Ayuda a percibir el entorno durante tareas de inspección.",
-     "fuente": "tron2"
-    }
-   ],
-   "specs": [
-    {
-     "clave": "carga",
-     "valor": "30kg",
-     "condicion": "Con piernas de ruedas",
-     "fuente": "tron2"
-    },
-    {
-     "clave": "carga_brazo",
-     "valor": "10kg",
-     "condicion": "Entre los dos brazos",
-     "fuente": "tron2"
-    },
-    {
-     "clave": "alcance",
-     "valor": "73cm",
-     "condicion": "Brazo de 7 grados de libertad",
-     "fuente": "tron2"
-    }
-   ],
-   "videos": [
-    {
-     "titulo": "TRON 2 in Action: Autonomous Utility Tunnel Inspection",
-     "url": "https://www.youtube.com/watch?v=qfRnieKeQzM",
-     "tipo": "demostracion",
-     "autor": "LimX Dynamics",
-     "oficial": true
-    }
-   ],
-   "imagen": "https://limx-video-oss.limxdynamics.com/limx-website/products/tron2/image-134.png"
-  }
- ]
+  ],
+  "contacto_url": "https://www.limxdynamics.com/contact"
 }

@@ -49,6 +49,11 @@
           "clave": "pantalla",
           "valor": "Tableta para programar",
           "fuente": "indy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "indy"
         }
       ],
       "videos": [
@@ -89,8 +94,14 @@
           "clave": "pantalla",
           "valor": "Tableta para programar",
           "fuente": "indy"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "indy"
         }
       ]
     }
-  ]
+  ],
+  "contacto_url": "https://en.neuromeka.com/inquiry"
 }

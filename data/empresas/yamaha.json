@@ -82,6 +82,11 @@
           "clave": "alimentacion",
           "valor": "DC 48 V",
           "fuente": "cobot"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
+          "fuente": "cobot"
         }
       ],
       "videos": [
@@ -125,6 +130,11 @@
           "clave": "carga_brazo",
           "valor": "50kg",
           "condicion": "Máxima de la serie",
+          "fuente": "large"
+        },
+        {
+          "clave": "sdk",
+          "valor": "SDK",
           "fuente": "large"
         }
       ],

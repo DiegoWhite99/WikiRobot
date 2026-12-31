@@ -171,6 +171,11 @@
           "clave": "proteccion",
           "valor": "IP65",
           "fuente": "maira"
+        },
+        {
+          "clave": "sdk",
+          "valor": "Guiado manual",
+          "fuente": "maira"
         }
       ],
       "videos": [],
@@ -265,5 +270,6 @@
       "imagen": "https://neura-robotics.com/wp-content/uploads/2026/04/MAV_Trans01desktop-scaled.webp",
       "url": "https://neura-robotics.com/products/mav/"
     }
-  ]
+  ],
+  "contacto_url": "https://neura-robotics.com/contact-us/"
 }

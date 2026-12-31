@@ -9,6 +9,7 @@ from dataclasses import dataclass
 import pandas as pd
 
 from . import db
+from .perfil import SECTOR_DE_CATEGORIA, SECTOR_DE_TIPO, estrellas, programable, puntos, tecnologias
 from .unidades import CLAVES, GRUPOS
 from .unidades import mostrar_numero as n
 
@@ -57,6 +58,7 @@ class Biblioteca:
         self.empresas = t("SELECT e.*, p.nombre pais_nombre, p.bandera FROM empresas e LEFT JOIN paises p ON p.codigo=e.pais "
                           "ORDER BY e.nombre COLLATE NOCASE")
         self.directorio = t("SELECT d.*, p.nombre pais_nombre FROM directorio d JOIN paises p ON p.codigo=d.pais ORDER BY d.nombre COLLATE NOCASE")
+        self.directorio["sector"] = self.directorio["categoria"].map(SECTOR_DE_CATEGORIA)
         self.directorio["_busca"] = [normal(f"{f['nombre']} {f['productos'] or ''} {f['categoria']} {f['pais_nombre']} {f['ciudad'] or ''}")
                                      for _, f in self.directorio.iterrows()]
         self.proyecto_placas = t("SELECT pp.*, p.nombre FROM proyecto_placas pp JOIN placas p ON p.id=pp.placa")
@@ -85,10 +87,21 @@ class Biblioteca:
         publicadas = self.specs.groupby("robot")["clave"].apply(set).to_dict()
         r["cobertura"] = r["id"].map(lambda i: sum(
             any(c in publicadas.get(i, ()) for c in EQUIVALENTES.get(k, (k,))) for k in ESENCIALES) / len(ESENCIALES))
+        r["sector"] = r["tipo"].map(SECTOR_DE_TIPO)
+        self.tecnologias = t("SELECT * FROM tecnologias")
+        halladas = self.tecnologias.groupby("robot")["nombre"].agg(set).to_dict()
+        por_robot = dict(iter(self.specs.groupby("robot")))
+        vacio = self.specs.iloc[0:0]
+        prog = [programable(f, por_robot.get(f["id"], vacio)) for _, f in r.iterrows()]
+        r["programable"], r["programable_txt"] = [p[0] for p in prog], [p[1] for p in prog]
+        r["tecnologias"] = [tecnologias(f, por_robot.get(f["id"], vacio), halladas.get(f["id"], ())) for _, f in r.iterrows()]
+        r["tecnologias_txt"] = [", ".join(t) or NO_PUBLICADO for t in r["tecnologias"]]
+        self._calificar(r)
+        r["estrellas"] = r["empresa"].map(self.empresas.set_index("id")["estrellas"])
         r["_busca"] = r.apply(lambda f: normal(" ".join(str(f[c] or "") for c in (
-            "nombre", "familia", "empresa_nombre", "tipo", "resumen", "entornos_txt", "usos", "pais_nombre", "nivel_txt"))), axis=1)
+            "nombre", "familia", "empresa_nombre", "tipo", "resumen", "entornos_txt", "usos", "pais_nombre", "nivel_txt"))) + " " + normal(" ".join(f["tecnologias"])), axis=1)
         r["_or"] = (r["en_terreno"] > 0).astype(int)
-        self.robots = r.sort_values(["_or", "cobertura", "nombre"], ascending=[False, False, True]).drop(columns="_or").reset_index(drop=True)
+        self.robots = r.sort_values(["estrellas", "_or", "cobertura", "nombre"], ascending=[False, False, False, True]).drop(columns="_or").reset_index(drop=True)
         self.por_id = {f["id"]: f for _, f in self.robots.iterrows()}
 
         p = t("SELECT p.*, pa.nombre pais_nombre, pa.bandera FROM proyectos p LEFT JOIN paises pa ON pa.codigo=p.pais "
@@ -101,6 +114,17 @@ class Biblioteca:
         p["_busca"] = p.apply(lambda f: normal(" ".join(str(f[c] or "") for c in (
             "nombre", "resumen", "placas_txt", "nivel_txt", "agentico_evidencia", "pais_nombre"))), axis=1)
         self.proyectos = p
+
+    def _calificar(self, r: pd.DataFrame) -> None:
+        """Agrega a cada empresa sus estrellas, el detalle por criterio y su puesto."""
+        g = r.groupby("empresa").agg(terreno=("en_terreno", "sum"), nivel=("agentico", "max"), cobertura=("cobertura", "mean"),
+                                     robots=("id", "size"), programa=("programable", lambda p: (p == "Sí").any()))
+        e = self.empresas
+        detalle = [puntos(f["idiomas"], *g.loc[f["id"], ["terreno", "nivel", "cobertura", "programa"]]) if f["id"] in g.index else None for _, f in e.iterrows()]
+        e["detalle"], e["estrellas"] = detalle, [None if d is None else estrellas(d) for d in detalle]
+        e["n_robots"] = e["id"].map(g["robots"]).fillna(0).astype(int)
+        e["sectores"] = e["id"].map(r.groupby("empresa")["sector"].agg(lambda s: list(s.value_counts().index)))
+        self.ranking = e[e["estrellas"].notna()].sort_values(["estrellas", "idiomas", "n_robots", "nombre"], ascending=[False, False, False, True]).reset_index(drop=True)
 
     # ---------- filtros ----------
     @staticmethod
@@ -115,20 +139,25 @@ class Biblioteca:
         d = d[self._contiene(d["_busca"], texto)]
         if paises:
             d = d[d["pais_nombre"].isin(paises)]
-        return d[d["categoria"].isin(categorias)] if categorias else d
+        return d[d["sector"].isin(categorias)] if categorias else d
 
     def filtrar(self, texto: str = "", entornos=None, tipos=None, empresas=None, paises=None, niveles=None, nivel_min: int = 0,
-                carga_min: float = 0, autonomia_min: float = 0, solo_terreno: bool = False) -> Resultado:
+                carga_min: float = 0, autonomia_min: float = 0, solo_terreno: bool = False, sectores=None,
+                estrellas_min: float = 0, solo_programables: bool = False) -> Resultado:
         d = self.robots
         if texto.strip():
             d = d[self._contiene(d["_busca"], texto)]
         if entornos:
             d = d[d["entornos"].map(lambda e: bool(set(e) & set(entornos)))]
-        for columna, elegidos in (("tipo", tipos), ("empresa", empresas), ("pais_nombre", paises), ("agentico", niveles)):
+        for columna, elegidos in (("tipo", tipos), ("sector", sectores), ("empresa", empresas), ("pais_nombre", paises), ("agentico", niveles)):
             if elegidos:
                 d = d[d[columna].isin(elegidos)]
         if nivel_min:
             d = d[d["agentico"] >= nivel_min]
+        if estrellas_min:
+            d = d[d["estrellas"] >= estrellas_min]
+        if solo_programables:
+            d = d[d["programable"] == "Sí"]
         if solo_terreno:
             d = d[d["en_terreno"] > 0]
         cumple, falta = pd.Series(True, index=d.index), pd.Series(False, index=d.index)
@@ -176,7 +205,8 @@ class Biblioteca:
         """Una fila por dato y una columna por robot. «distinto» marca las filas donde los publicados no coinciden."""
         nombres = {i: f"{self.por_id[i]['nombre']} · {self.por_id[i]['empresa_nombre']}" for i in ids}
         filas = [{"Grupo": "General", "Dato": dato, **{nombres[i]: self.por_id[i][col] for i in ids}} for dato, col in (
-            ("Tipo", "tipo"), ("País", "pais_nombre"), ("Nivel agéntico", "nivel_txt"), ("Entornos", "entornos_txt"))]
+            ("Sector", "sector"), ("País", "pais_nombre"), ("Nivel agéntico", "nivel_txt"), ("Dónde se usa", "entornos_txt"),
+            ("¿Se programa?", "programable"), ("Tecnologías", "tecnologias_txt"))]
         hay = set(self.specs.loc[self.specs["robot"].isin(ids), "clave"]) | set(ESENCIALES)
         for clave, (grupo, etiqueta, unidad) in CLAVES.items():
             if clave in hay:

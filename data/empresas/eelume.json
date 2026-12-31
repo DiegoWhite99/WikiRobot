@@ -62,6 +62,12 @@
           "clave": "sensores",
           "valor": "Sonar MAS y cámara 4K",
           "fuente": "productos"
+        },
+        {
+          "clave": "sdk",
+          "valor": "API",
+          "fuente": "productos",
+          "condicion": "para integrarlo con otros sistemas"
         }
       ],
       "videos": [],
