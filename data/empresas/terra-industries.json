@@ -41,8 +41,8 @@
    "resumen": "Avión no tripulado de despegue vertical y larga autonomía para vigilar zonas extensas.",
    "url": "https://www.terraindustries.co/archer",
    "agentico": {
-    "nivel": 0,
-    "evidencia": "La página describe vigilancia supervisada por operadores; no detalla decisiones propias.",
+    "nivel": 1,
+    "evidencia": "La página describe patrullas y misiones de reconocimiento autónomas.",
     "fuente": "archer"
    },
    "entornos": [
