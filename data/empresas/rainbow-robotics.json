@@ -17,19 +17,19 @@
       "titulo": "Rainbow Robotics · RB5-850",
       "url": "https://rainbow-robotics.com/en/products/rbc/rb5-850",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "rby1": {
       "titulo": "Rainbow Robotics · RB-Y1",
       "url": "https://rainbow-robotics.com/en/products/rby/rb-y1",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "rbq10": {
       "titulo": "Rainbow Robotics · RBQ-10",
       "url": "https://rainbow-robotics.com/en/products/rbq/rbq-10",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "rbmd400": {
       "titulo": "Rainbow Robotics · RBM-D400",
@@ -61,7 +61,7 @@
       "specs": [
         {
           "clave": "carga",
-          "valor": "5kg / 6.6lbs",
+          "valor": "5kg / 11lbs",
           "fuente": "rb5"
         },
         {
@@ -76,7 +76,7 @@
         },
         {
           "clave": "peso",
-          "valor": "22 kg",
+          "valor": "22 kg/ 48.5 Ibs",
           "fuente": "rb5"
         },
         {
@@ -107,7 +107,7 @@
         },
         {
           "clave": "material",
-          "valor": "Aluminio, plástico y acero",
+          "valor": "Aluminum, Plastic, Steel",
           "fuente": "rb5"
         },
         {
@@ -176,7 +176,7 @@
         },
         {
           "clave": "sdk",
-          "valor": "SDK propio y ROS 2",
+          "valor": "SDK Provided",
           "fuente": "rby1"
         }
       ],
@@ -261,17 +261,17 @@
         },
         {
           "clave": "sensores",
-          "valor": "IMU, 2 cámaras RGB con profundidad y 4 de profundidad; LiDAR 3D opcional",
+          "valor": "IMU (RGB + Depth) ×2 Depth ×4 3D LiDAR (optional)",
           "fuente": "rbq10"
         },
         {
           "clave": "conectividad",
-          "valor": "Wi-Fi; LTE opcional",
+          "valor": "Wi-Fi / LTE (optional)",
           "fuente": "rbq10"
         },
         {
           "clave": "sdk",
-          "valor": "API ROS 2/DDS",
+          "valor": "APIs are provided by control level from LV0 joint-level control to LV1 gait and posture control. ROS 2, DDS integration, and simulation support make upper-system integration and feature expansion easier.",
           "fuente": "rbq10"
         }
       ],

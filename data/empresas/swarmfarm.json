@@ -16,7 +16,7 @@
       "titulo": "SwarmFarm Robotics · SwarmBot",
       "url": "https://www.swarmfarm.com/solutions/swarmbot",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     }
   },
   "robots": [
@@ -62,7 +62,7 @@
         },
         {
           "clave": "alimentacion",
-          "valor": "Diésel, 86hp, depósito de 210L",
+          "valor": "86hp diesel, 100L/min hydraulics",
           "fuente": "swarmbot"
         },
         {
@@ -78,7 +78,7 @@
         },
         {
           "clave": "conectividad",
-          "valor": "4G, 5G y Starlink",
+          "valor": "4G and 5G cellular, where available Starlink",
           "fuente": "swarmbot"
         }
       ],

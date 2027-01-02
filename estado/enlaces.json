@@ -407,6 +407,12 @@
   "detalle": "ok",
   "revisado": "2026-12-31"
  },
+ "https://cambiocolombia.com/pais/el-gobierno-requiere-millonarios-recursos-para-rescatar-mas-de-500-puentes-en-estado-critico": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://camerabotics.com/": {
   "ok": true,
   "codigo": 200,
@@ -436,6 +442,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minminas_40117_2024.htm": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://capra.ooo/": {
   "ok": true,
@@ -857,6 +869,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://developer.nvidia.com/embedded/faq": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://docs.arduino.cc/hardware/uno-q/": {
   "ok": true,
   "codigo": 200,
@@ -977,6 +995,18 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://dplnews.com/panama-enel-innova-con-el-uso-de-un-robot-cuadrupedo-para-mantenimiento-en-tuneles/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
+ "https://dronexl.co/2026/09/21/livox-mid-360l-lidar-half-point-rate-robots/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://ecorobotix.com/": {
   "ok": true,
   "codigo": 200,
@@ -1054,6 +1084,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://elnorte.com.co/cornflake-el-robot-de-promigas-para-la-inspeccion-de-infraestructura-de-gas-sobre-superficie/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://en.engineai.com.cn": {
   "ok": true,
@@ -1511,6 +1547,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://github.com/Livox-SDK/livox_ros_driver2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://github.com/LuwuDynamics/xgoduck_hardware": {
   "ok": true,
   "codigo": 200,
@@ -1577,6 +1619,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://github.com/SteveMacenski/slam_toolbox": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://github.com/TheRobotStudio/SO-ARM100": {
   "ok": true,
   "codigo": 200,
@@ -1588,6 +1636,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://github.com/agilexrobotics/scout_ros2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://github.com/apirrone/Open_Duck_Mini": {
   "ok": true,
@@ -1720,6 +1774,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://github.com/ros-navigation/navigation2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://github.com/stack-chan/stack-chan": {
   "ok": true,
@@ -2307,7 +2367,7 @@
   "ok": null,
   "codigo": 403,
   "detalle": "no deja revisarlo automáticamente",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://kawasakirobotics.com/uploads/sites/2/2022/01/Lineup_EN_no.2625-2.pdf": {
   "ok": true,
@@ -2692,6 +2752,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://news.microsoft.com/es-xl/?p=123582": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://news.panasonic.com/global/stories/852": {
   "ok": true,
@@ -3215,6 +3281,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://robotflow.co/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://robotican.net": {
   "ok": true,
   "codigo": 200,
@@ -3489,25 +3561,25 @@
   "ok": null,
   "codigo": null,
   "detalle": "certificado mal configurado; suele abrir en el navegador",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://static.xag.cn/img/product2022/p100-pro/p100pro-en-index.mp4": {
   "ok": null,
   "codigo": null,
   "detalle": "certificado mal configurado; suele abrir en el navegador",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://static.xag.cn/img/products2024/p150/en/main-video.mp4": {
   "ok": null,
   "codigo": null,
   "detalle": "certificado mal configurado; suele abrir en el navegador",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://static.xag.cn/img/products2025/r200/r200-ruipen.mp4": {
   "ok": null,
   "codigo": null,
   "detalle": "certificado mal configurado; suele abrir en el navegador",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://support.dustyrobotics.com/hc/en-us/articles/52682349645851-FieldPrinter-Specs": {
   "ok": true,
@@ -3568,6 +3640,18 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://top3dshop.com/product/unitree-robotics-b2": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
+ "https://transformer-magazine.com/news/boston-dynamics-robots-bring-safety-to-national-grid-converter-station/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://twinny.ai/assets/img/full_targo_02.png": {
   "ok": true,
@@ -4067,6 +4151,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=90906": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://www.alpharobotics.ai/": {
   "ok": true,
   "codigo": 200,
@@ -4306,6 +4396,18 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.asuntoslegales.com.co/actualidad/la-contraloria-general-identifico-40-puentes-que-se-encuentran-en-situacion-critica-3833721": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
+ "https://www.asuntoslegales.com.co/analisis/gerardo-chadid-santamaria-4169557/regulacion-de-drones-en-colombia-4223365": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.autostoresystem.com/": {
   "ok": true,
@@ -5051,6 +5153,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.eltiempo.com/datos/con-los-muertos-de-sutatausa-victimas-fatales-por-accidentes-en-minas-son-mas-de-900-en-seis-anos-3553330": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://www.enovarobotics.eu": {
   "ok": true,
   "codigo": 200,
@@ -5074,6 +5182,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-31"
+ },
+ "https://www.epm.com.co": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.espressif.com/en/products/socs/esp32-s3": {
   "ok": true,
@@ -5603,6 +5717,12 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.infoplc.net/noticias/anymal-x-cuadrupedo-atmosferas-explosivas": {
+  "ok": null,
+  "codigo": 403,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2027-01-02"
+ },
  "https://www.irobot.com/": {
   "ok": true,
   "codigo": 200,
@@ -5638,6 +5758,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.isaintercolombia.com": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.kaercher.com/": {
   "ok": true,
@@ -5770,6 +5896,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.larepublica.co/empresas/drones-en-las-operaciones-de-epm-4479250": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.lejurobot.com": {
   "ok": true,
@@ -5914,6 +6046,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.livoxtech.com/mid-360/specs": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.magazino.eu/": {
   "ok": true,
@@ -6323,6 +6461,18 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.promigas.com": {
+  "ok": null,
+  "codigo": 403,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2027-01-02"
+ },
+ "https://www.promigas.com/Paginas/NoticiasESP/CornFlake.aspx": {
+  "ok": null,
+  "codigo": 403,
+  "detalle": "no deja revisarlo automáticamente",
+  "revisado": "2027-01-02"
+ },
  "https://www.pudurobotics.com/_next/image?url=https%3A%2F%2Fcdn.pudutech.com%2Fpop_bellabot_6dbb362a0b.png&w=3840&q=75": {
   "ok": true,
   "codigo": 200,
@@ -6435,7 +6585,7 @@
   "ok": null,
   "codigo": 403,
   "detalle": "no deja revisarlo automáticamente",
-  "revisado": "2026-12-31"
+  "revisado": "2027-01-02"
  },
  "https://www.relayrobotics.com/": {
   "ok": true,
@@ -6593,11 +6743,23 @@
   "detalle": "ok",
   "revisado": "2026-12-30"
  },
+ "https://www.roboticscenter.ai/store/product/agilex-scout-2-0": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
  "https://www.robotis.com/": {
   "ok": true,
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.robotlab.com/store/scout-2-0/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.sagarobotics.com/": {
   "ok": true,
@@ -6670,6 +6832,18 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.sei.org/wp-content/uploads/2026/03/transmision-electrica-colombia-sei2026-009.pdf": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
+ },
+ "https://www.semana.com/economia/empresas/articulo/del-espectaculo-a-la-vigilancia-los-robots-empiezan-a-buscar-trabajo-en-colombia/202606/": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.serverobotics.com/": {
   "ok": true,
@@ -6802,6 +6976,12 @@
   "codigo": 200,
   "detalle": "ok",
   "revisado": "2026-12-30"
+ },
+ "https://www.sparkfun.com/purethermal-mini-pro-jst-sr-with-flir-lepton-3-5.html": {
+  "ok": true,
+  "codigo": 200,
+  "detalle": "ok",
+  "revisado": "2027-01-02"
  },
  "https://www.starship.xyz": {
   "ok": true,

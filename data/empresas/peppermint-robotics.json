@@ -17,13 +17,13 @@
       "titulo": "Peppermint Robotics · SD45",
       "url": "https://www.peppermintrobotics.com/products/sd45",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "sd20": {
       "titulo": "Peppermint Robotics · SD20",
       "url": "https://www.peppermintrobotics.com/products/sd20",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     }
   },
   "robots": [
@@ -49,7 +49,7 @@
       "specs": [
         {
           "clave": "ancho_trabajo",
-          "valor": "600mm",
+          "valor": "24 in",
           "fuente": "sd45"
         },
         {
@@ -70,7 +70,7 @@
         },
         {
           "clave": "peso",
-          "valor": "300 kg",
+          "valor": "661 lbs",
           "fuente": "sd45"
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "clave": "conectividad",
-          "valor": "WiFi 6; funciona sin conexión",
+          "valor": "Works Offline / WiFi 6",
           "fuente": "sd45"
         }
       ]
@@ -112,7 +112,7 @@
         },
         {
           "clave": "depositos",
-          "valor": "20L limpia / 28L sucia",
+          "valor": "Fresh Water Tank 5.2 gal Waste Water Tank 7.4 gal",
           "fuente": "sd20"
         },
         {
@@ -128,12 +128,12 @@
         },
         {
           "clave": "peso",
-          "valor": "135 kg",
+          "valor": "298 lbs",
           "fuente": "sd20"
         },
         {
           "clave": "conectividad",
-          "valor": "WiFi 6; funciona sin conexión",
+          "valor": "Works Offline / WiFi 6",
           "fuente": "sd20"
         }
       ]

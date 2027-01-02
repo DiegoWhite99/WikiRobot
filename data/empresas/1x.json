@@ -11,7 +11,7 @@
       "titulo": "NEO · página oficial",
       "url": "https://www.1x.tech/neo",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "neoabout": {
       "titulo": "1X · About",
@@ -131,7 +131,7 @@
         },
         {
           "clave": "sdk",
-          "valor": "SDK, API, C++",
+          "valor": "NEO SDK v0.0.64 (Early Access, Linux x86_64)",
           "fuente": "neo"
         }
       ],

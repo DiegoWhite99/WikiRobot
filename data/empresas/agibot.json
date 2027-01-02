@@ -36,7 +36,7 @@
       "titulo": "AGIBOT X2 · página oficial",
       "url": "https://agibot.com/products/X2",
       "tipo": "web",
-      "consultado": "2026-12-30"
+      "consultado": "2027-01-02"
     },
     "agibot-X1": {
       "titulo": "AGIBOT X1 · página oficial",
@@ -631,7 +631,7 @@
         },
         {
           "clave": "sdk",
-          "valor": "No disponible en esta versión",
+          "valor": "/",
           "fuente": "agibot-X2"
         },
         {
@@ -748,7 +748,7 @@
         },
         {
           "clave": "sensores",
-          "valor": "RGB, RGB estéreo, RGB-D, cámara trasera y LiDAR",
+          "valor": "RGB camera for interaction, stereo RGB camera, RGB-D camera, rear-view camera, LiDAR",
           "fuente": "agibot-X2"
         },
         {
@@ -763,7 +763,7 @@
         },
         {
           "clave": "sdk",
-          "valor": "Compatible; las interfaces dependen de la versión entregada",
+          "valor": "/",
           "fuente": "agibot-X2"
         },
         {
@@ -778,7 +778,7 @@
         },
         {
           "clave": "manos",
-          "valor": "Opcional: 10 active + 6 passive DOF",
+          "valor": "Each hand: 10 active · 6 passive",
           "fuente": "agibot-X2"
         }
       ]
